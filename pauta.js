@@ -1,0 +1,221 @@
+window.PAUTA = {
+  "snapshot": "2026-12-08",
+  "checkedAt": "2026-12-08T01:08:32-03:00",
+  "cards": [
+    {
+      "id": "genesis_01_arca",
+      "channel": "genesis",
+      "title": "A Arca de Noé existiu? O que a Bíblia, o cinema e a arqueologia dizem",
+      "format": "Episódio",
+      "status": "publicado",
+      "studio": "publicado",
+      "date": "2026-12-07T22:50:00-03:00",
+      "image": "assets/genesis_01_arca.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/watch?v=-b_ify7pTBM"
+    },
+    {
+      "id": "genesis_01_short_sete_pares",
+      "channel": "genesis",
+      "title": "Noé não levou só um casal de cada animal?",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "date": "2026-12-07T22:55:00-03:00",
+      "image": "assets/genesis_01_short_sete_pares.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/y_LrzbubXmo"
+    },
+    {
+      "id": "genesis_01_short_tabua",
+      "channel": "genesis",
+      "title": "A tábua de argila que conta um dilúvio antes de Noé",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "date": "2026-12-07T23:00:00-03:00",
+      "image": "assets/genesis_01_short_tabua.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/L2_cHwYtQo0"
+    },
+    {
+      "id": "dossie_001_db_cooper",
+      "channel": "arquivo",
+      "title": "Dossiê 001 · O homem que pulou de um avião com 200 mil dólares e sumiu",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "date": "2026-12-08T00:05:00-03:00",
+      "image": "assets/dossie_001_db_cooper.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/FRSAQAkiI2s"
+    },
+    {
+      "id": "origens_01_cavaleiro",
+      "channel": "multiverso",
+      "title": "Origens 01 · Cavaleiro da Lua — a origem que a série mudou",
+      "format": "Episódio",
+      "status": "publicado",
+      "studio": "publicado",
+      "date": "2026-12-06T22:00:00-03:00",
+      "image": "assets/origens_01_cavaleiro.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/watch?v=0T-4nePUW74"
+    },
+    {
+      "id": "origens_01_cavaleiro_short",
+      "channel": "multiverso",
+      "title": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "date": "2026-12-07T22:00:00-03:00",
+      "image": "assets/origens_01_cavaleiro_short.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+    },
+    {
+      "id": "pauta-5608051478474710aa12b3c4d67c2957",
+      "channel": "multiverso",
+      "title": "Origens · Homem-Aranha: de onde veio o Peter Parker",
+      "format": "Short",
+      "status": "producao",
+      "date": "2026-12-09T12:00:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Short ~60 s. Amazing Fantasy #15 (1962) × filmes × desenho: a picada, o tio Ben e a frase. Bruno gera as imagens de referência. Voz do Bruno, Three-Note Omen.",
+      "url": ""
+    },
+    {
+      "id": "pauta-c572088c55ca422aad463360e63a68d3",
+      "channel": "genesis",
+      "title": "Ficha 02 · Davi e Golias: quão grande era o gigante?",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/genesis.webp",
+      "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: altura de Golias em côvados × jogador da NBA × porta de casa.",
+      "url": ""
+    },
+    {
+      "id": "pauta-e6e7197fdb6d4e2ca2c0733c5b177afd",
+      "channel": "genesis",
+      "title": "Ficha 03 · José do Egito: o escravo que virou governador",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/genesis.webp",
+      "note": "Longo 8–10 min + 2 Shorts de corte. Texto × José, o Rei dos Sonhos (2000) × Egito antigo.",
+      "url": ""
+    },
+    {
+      "id": "pauta-e31ce7d1123d420cabfae90cec0365d6",
+      "channel": "genesis",
+      "title": "Ficha 04 · Moisés e o Mar Vermelho",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/genesis.webp",
+      "note": "Longo 8–10 min + 2 Shorts de corte. Texto × O Príncipe do Egito × Os Dez Mandamentos × arqueologia. Conta: quanto tempo 600 mil pessoas levariam para atravessar.",
+      "url": ""
+    },
+    {
+      "id": "pauta-8a831bd1f4da41aca81b8becfb44a9a4",
+      "channel": "genesis",
+      "title": "Ficha 05 · Sansão: a força, o cabelo e o templo",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/genesis.webp",
+      "note": "Longo 8–10 min + 2 Shorts de corte. Texto × filmes × arqueologia filisteia.",
+      "url": ""
+    },
+    {
+      "id": "pauta-4db248feb26046a782da2f7d4932f169",
+      "channel": "genesis",
+      "title": "Ficha 06 · A Torre de Babel",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/genesis.webp",
+      "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: tijolos e altura possível com a técnica da época; zigurates da Mesopotâmia.",
+      "url": ""
+    },
+    {
+      "id": "pauta-27a80feebad3485597cb10dc709f4efe",
+      "channel": "genesis",
+      "title": "Ficha 07 · Jonas e o grande peixe",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/genesis.webp",
+      "note": "Longo 8–10 min + 2 Shorts de corte. Texto × desenhos × o que a ciência diz sobre baleias.",
+      "url": ""
+    },
+    {
+      "id": "pauta-3b0bb8ea003b4310843ae7e7a1a07c72",
+      "channel": "arquivo",
+      "title": "Dossiê 002 · Passo Dyatlov",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/arquivo.webp",
+      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito provável: TEORIA PROVÁVEL (avalanche em placa, estudo de 2021).",
+      "url": ""
+    },
+    {
+      "id": "pauta-a2ec27751dbe4fd598f45a5d0a1f06c9",
+      "channel": "arquivo",
+      "title": "Dossiê 003 · O Homem de Somerton",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/arquivo.webp",
+      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: CASO RESOLVIDO (identificado por DNA em 2022).",
+      "url": ""
+    },
+    {
+      "id": "pauta-9ee07597478e42de9ebf7ab5a19fe78d",
+      "channel": "arquivo",
+      "title": "Dossiê 004 · Voo MH370",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/arquivo.webp",
+      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO.",
+      "url": ""
+    },
+    {
+      "id": "pauta-68ba46c437fb4d0695c0c9b2bd0dc47a",
+      "channel": "arquivo",
+      "title": "Dossiê 005 · Triângulo das Bermudas",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/arquivo.webp",
+      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
+      "url": ""
+    },
+    {
+      "id": "pauta-b4bc60f7de6b49f883cb0f58f71215a1",
+      "channel": "arquivo",
+      "title": "Dossiê 006 · Voo 19",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/arquivo.webp",
+      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO (aviões nunca achados).",
+      "url": ""
+    },
+    {
+      "id": "pauta-b7ca7b47d88e44bf847a916748f770ce",
+      "channel": "arquivo",
+      "title": "Dossiê 007 · A colônia perdida de Roanoke",
+      "format": "Episódio",
+      "status": "ideias",
+      "date": null,
+      "image": "assets/arquivo.webp",
+      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
+      "url": ""
+    }
+  ]
+};
