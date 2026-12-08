@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T20:05:56-03:00",
+  "checkedAt": "2026-12-08T20:12:49-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T18:13:50-03:00",
+    "lidoEm": "2026-12-08T20:12:48-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
-        "views": 3355,
-        "views7": 3355,
+        "views": 3357,
+        "views7": 3357,
         "videos": 16
       },
       "multiverso": {
-        "inscritos": 50,
-        "views": 8730,
-        "views7": 5571,
+        "inscritos": 53,
+        "views": 8748,
+        "views7": 5589,
         "videos": 16
       },
       "genesis": {
         "inscritos": 8,
-        "views": 2754,
-        "views7": 2754,
+        "views": 2849,
+        "views7": 2849,
         "videos": 4
       },
       "mitologico": {
@@ -89,7 +89,7 @@ window.PAUTA = {
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou de um avião com 200 mil dólares e sumiu 🪂 #DBCooper #Shorts",
-        "views": 107,
+        "views": 109,
         "likes": 4,
         "comments": null,
         "data": "20261208"
@@ -161,7 +161,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua — a origem que a série mudou | Origens 01",
-        "views": 322,
+        "views": 324,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 535,
+        "views": 544,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -177,7 +177,7 @@ window.PAUTA = {
       "HDTbG1SdUPA": {
         "canal": "multiverso",
         "titulo": "Guerras Secretas 1984 - O torneio que o Destino hackeou",
-        "views": 28,
+        "views": 29,
         "likes": 1,
         "comments": null,
         "data": "20261206"
@@ -217,7 +217,7 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 478,
+        "views": 484,
         "likes": 10,
         "comments": null,
         "data": "20261208"
@@ -233,7 +233,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1102,
+        "views": 1101,
         "likes": 30,
         "comments": null,
         "data": "20261206"
@@ -257,7 +257,7 @@ window.PAUTA = {
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 601,
+        "views": 602,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 310,
+        "views": 405,
         "likes": 15,
         "comments": null,
         "data": "20261208"
