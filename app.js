@@ -21,7 +21,15 @@ const DIAS_AGENDA = 14;
 const TZ = "America/Sao_Paulo";
 
 const dados = window.PAUTA || { cards: [] };
-const cards = dados.cards.map(c => ({ ...c, stage: c.stage || (c.status === "publicado" ? "publicado" : "ideias"),
+// Agendado só vira "No ar" quando o horário passa (o painel é estático e pode ser gerado antes).
+const quando = c => (c.date && c.date.length > 10 ? Date.parse(c.date) : NaN);
+const etapaReal = c => {
+  const st = c.stage || (c.status === "publicado" ? "publicado" : "ideias"), t = quando(c);
+  if (st === "publicado" && t > Date.now()) return "agendado";
+  if (st === "agendado" && c.url && t <= Date.now()) return "publicado";
+  return st;
+};
+const cards = dados.cards.map(c => ({ ...c, stage: etapaReal(c),
   dia: c.date ? c.date.slice(0, 10) : null, hora: c.date && c.date.length > 10 ? c.date.slice(11, 16) : "" }));
 const estado = { visao: location.hash === "#agenda" ? "agenda" : "quadro", canal: "", formato: "", busca: "" };
 

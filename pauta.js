@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T11:16:36-03:00",
+  "checkedAt": "2026-12-08T11:32:39-03:00",
   "cards": [
     {
       "id": "genesis_01_arca",
@@ -13,7 +13,7 @@ window.PAUTA = {
       "serie": "Fichas do Gênesis",
       "date": "2026-12-07T22:50:00-03:00",
       "image": "assets/genesis_01_arca.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=-b_ify7pTBM"
     },
     {
@@ -27,7 +27,7 @@ window.PAUTA = {
       "serie": "Fichas do Gênesis",
       "date": "2026-12-07T22:55:00-03:00",
       "image": "assets/genesis_01_short_sete_pares.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/y_LrzbubXmo"
     },
     {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "serie": "Fichas do Gênesis",
       "date": "2026-12-07T23:00:00-03:00",
       "image": "assets/genesis_01_short_tabua.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/L2_cHwYtQo0"
     },
     {
@@ -55,7 +55,7 @@ window.PAUTA = {
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T12:00:00-03:00",
       "image": "assets/genesis_01_short_piscinas.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/s5WlYhPpk3E"
     },
     {
@@ -69,7 +69,7 @@ window.PAUTA = {
       "serie": "Dossiês Inexplicados",
       "date": "2026-12-08T00:05:00-03:00",
       "image": "assets/dossie_001_db_cooper.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/FRSAQAkiI2s"
     },
     {
@@ -83,7 +83,7 @@ window.PAUTA = {
       "serie": "Origens",
       "date": "2026-12-06T22:00:00-03:00",
       "image": "assets/origens_01_cavaleiro.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=0T-4nePUW74"
     },
     {
@@ -97,7 +97,7 @@ window.PAUTA = {
       "serie": "Origens",
       "date": "2026-12-07T22:00:00-03:00",
       "image": "assets/origens_01_cavaleiro_short.webp",
-      "note": "Publicado e conferido no YouTube Studio.",
+      "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
