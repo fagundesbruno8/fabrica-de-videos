@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T16:13:09-03:00",
+  "checkedAt": "2026-12-08T17:13:29-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T16:13:09-03:00",
+    "lidoEm": "2026-12-08T17:13:29-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
@@ -11,21 +11,21 @@ window.PAUTA = {
         "videos": 16
       },
       "multiverso": {
-        "inscritos": 46,
-        "views": 8691,
-        "views7": 5532,
+        "inscritos": 48,
+        "views": 8723,
+        "views7": 5564,
         "videos": 16
       },
       "genesis": {
         "inscritos": 8,
-        "views": 2482,
-        "views7": 2482,
+        "views": 2745,
+        "views7": 2745,
         "videos": 4
       },
       "mitologico": {
         "inscritos": 7,
-        "views": 96,
-        "views7": 96,
+        "views": 79,
+        "views7": 79,
         "videos": 1
       }
     },
@@ -161,7 +161,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua — a origem que a série mudou | Origens 01",
-        "views": 322,
+        "views": 324,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 534,
+        "views": 535,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -209,8 +209,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 152,
-        "likes": 8,
+        "views": 179,
+        "likes": 9,
         "comments": null,
         "data": "20261208"
       },
@@ -233,7 +233,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1101,
+        "views": 1102,
         "likes": 30,
         "comments": null,
         "data": "20261206"
@@ -241,7 +241,7 @@ window.PAUTA = {
       "IO5LqVjhlPo": {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 575,
+        "views": 576,
         "likes": 23,
         "comments": 1,
         "data": "20261204"
@@ -305,7 +305,7 @@ window.PAUTA = {
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 861,
+        "views": 1124,
         "likes": 15,
         "comments": null,
         "data": "20261208"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Thor já se vestiu de noiva? O mito do martelo roubado 🔨 #Shorts",
-        "views": 96,
+        "views": 79,
         "likes": 13,
         "comments": null,
         "data": "20261208"
