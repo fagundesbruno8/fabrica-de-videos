@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T14:00:43-03:00",
+  "checkedAt": "2026-12-08T14:01:49-03:00",
   "metricas": {
     "lidoEm": "2026-12-08T14:00:36-03:00",
     "canais": {
@@ -452,7 +452,7 @@ window.PAUTA = {
       "date": "2026-12-08T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Programado no Studio para 08/12 12:00 (Brasília). Voz Will, quadros de Amazing Fantasy #15 + cenas de Homem-Aranha (2002), capa Origens Nº 02.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": "https://www.youtube.com/shorts/IpWUnLCSkyw"
     },
     {
       "id": "pauta-c572088c55ca422aad463360e63a68d3",
@@ -465,7 +465,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: altura de Golias em côvados × jogador da NBA × porta de casa.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-e6e7197fdb6d4e2ca2c0733c5b177afd",
@@ -478,7 +478,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × José, o Rei dos Sonhos (2000) × Egito antigo.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-e31ce7d1123d420cabfae90cec0365d6",
@@ -491,7 +491,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × O Príncipe do Egito × Os Dez Mandamentos × arqueologia. Conta: quanto tempo 600 mil pessoas levariam para atravessar.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-8a831bd1f4da41aca81b8becfb44a9a4",
@@ -504,7 +504,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × filmes × arqueologia filisteia.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-4db248feb26046a782da2f7d4932f169",
@@ -517,7 +517,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: tijolos e altura possível com a técnica da época; zigurates da Mesopotâmia.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-27a80feebad3485597cb10dc709f4efe",
@@ -530,7 +530,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × desenhos × o que a ciência diz sobre baleias.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-3b0bb8ea003b4310843ae7e7a1a07c72",
@@ -543,7 +543,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito provável: TEORIA PROVÁVEL (avalanche em placa, estudo de 2021).",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-a2ec27751dbe4fd598f45a5d0a1f06c9",
@@ -556,7 +556,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: CASO RESOLVIDO (identificado por DNA em 2022).",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-9ee07597478e42de9ebf7ab5a19fe78d",
@@ -569,7 +569,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-68ba46c437fb4d0695c0c9b2bd0dc47a",
@@ -582,7 +582,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-b4bc60f7de6b49f883cb0f58f71215a1",
@@ -595,7 +595,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO (aviões nunca achados).",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     },
     {
       "id": "pauta-b7ca7b47d88e44bf847a916748f770ce",
@@ -608,7 +608,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
-      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
+      "url": null
     }
   ]
 };
