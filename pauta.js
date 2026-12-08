@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T11:32:39-03:00",
+  "checkedAt": "2026-12-08T11:37:45-03:00",
   "cards": [
     {
       "id": "genesis_01_arca",
@@ -56,7 +56,7 @@ window.PAUTA = {
       "date": "2026-12-08T12:00:00-03:00",
       "image": "assets/genesis_01_short_piscinas.webp",
       "note": "Enviado e conferido no YouTube Studio.",
-      "url": "https://www.youtube.com/shorts/s5WlYhPpk3E"
+      "url": "https://www.youtube.com/shorts/hLe52izvDE8"
     },
     {
       "id": "dossie_001_db_cooper",
