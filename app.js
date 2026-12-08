@@ -5,6 +5,7 @@ const CANAIS = {
   arquivo:    { nome: "Arquivo Inexplicado", serie: "Dossiês Inexplicados · mistérios reais", cor: "var(--arquivo)", longo: "domingo" },
   multiverso: { nome: "Arquivo Multiverso",  serie: "Série Origens · HQs, filmes e desenhos",  cor: "var(--multiverso)", longo: "domingo" },
   genesis:    { nome: "Arquivo Gênesis",     serie: "Fichas · Bíblia × cinema × arqueologia",  cor: "var(--genesis)", longo: "a cada 2 dias" },
+  mitologico: { nome: "Arquivo Mitológico",  serie: "Mitos em 1 minuto · nórdico → grego → egípcio", cor: "var(--mitologico)", longo: null },
 };
 const COLUNAS = [
   ["ideias", "Ideias", ["ideias"], "var(--fraco)"],
@@ -51,6 +52,12 @@ function prazo(c) {
   return { cls: "", txt: curto(c.dia) + (c.hora ? " " + c.hora : "") };
 }
 
+/* ---------- métricas públicas do YouTube (geradas por atualizar.py) ---------- */
+const MET = dados.metricas || { canais: {}, videos: {} };
+const idVideo = url => ((url || "").match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/) || [])[1];
+const fmtNum = n => n == null ? "—" : n >= 1e6 ? (n / 1e6).toFixed(1).replace(".", ",") + " mi" : n >= 1e4 ? Math.round(n / 1e3) + " mil" : n.toLocaleString("pt-BR");
+const metCard = c => MET.videos[idVideo(c.url)] || null;
+
 /* ---------- utilidades ---------- */
 const $ = id => document.getElementById(id);
 function el(tag, attrs = {}, ...filhos) {
@@ -71,6 +78,7 @@ const ordemData = (a, b) => (a.date || "9999").localeCompare(b.date || "9999");
 /* ---------- agenda: horários que o plano exige ---------- */
 function esperados(canal, dia) {
   const s = [{ formato: "Short", hora: HORA_SHORT }];
+  if (!CANAIS[canal].longo) return s;            // canal só de Shorts por enquanto
   const longo = canal === "genesis" ? (num(dia) - num(GENESIS_ANCORA)) % 2 === 0 && num(dia) >= num(GENESIS_ANCORA)
                                     : diaSemana(dia) === 0;
   if (longo) s.push({ formato: "Episódio", hora: HORA_LONGO });
@@ -103,6 +111,11 @@ function resumo() {
     box.append(el("button", { class: "canal", style: `--cor:${c.cor}`, "aria-pressed": String(estado.canal === k),
       title: "Filtrar por este canal", onclick: () => { estado.canal = estado.canal === k ? "" : k; render(); } },
       el("h3", {}, c.nome), el("p", { class: "serie" }, c.serie),
+      MET.canais[k] ? el("div", { class: "nums met" },
+        el("div", { class: "num" }, el("b", {}, fmtNum(MET.canais[k].inscritos)), el("span", {}, "inscritos")),
+        el("div", { class: "num" }, el("b", {}, fmtNum(MET.canais[k].views)), el("span", {}, "views")),
+        el("div", { class: "num" }, el("b", {}, fmtNum(MET.canais[k].views7)), el("span", {}, "views · vídeos de 7 dias")),
+        el("div", { class: "num" }, el("b", {}, String(MET.canais[k].videos)), el("span", {}, "vídeos"))) : null,
       el("div", { class: "nums" },
         el("div", { class: "num" }, el("b", {}, String(noAr7)), el("span", {}, "no ar em 7 dias")),
         el("div", { class: "num" }, el("b", {}, String(pauta7)), el("span", {}, "na pauta (7 dias)")),
@@ -132,7 +145,8 @@ function cartao(c) {
       el("div", { class: "meta" },
         el("span", { class: "tag" }, c.format === "Short" ? "Short" : "Longo"),
         c.serie ? el("span", { class: "tag" }, c.serie) : null,
-        p ? el("span", { class: "tag " + p.cls }, p.txt) : null)));
+        p ? el("span", { class: "tag " + p.cls }, p.txt) : null,
+        metCard(c) ? el("span", { class: "tag views", title: "views · curtidas" }, `▶ ${fmtNum(metCard(c).views)} · ♥ ${fmtNum(metCard(c).likes)}`) : null)));
 }
 function quadro() {
   const box = $("visao-quadro"); box.replaceChildren();
@@ -188,6 +202,7 @@ function detalhe(c) {
         el("span", { class: "tag" }, NOME_ETAPA[c.stage] || c.stage),
         c.serie ? el("span", { class: "tag" }, c.serie) : null,
         p ? el("span", { class: "tag " + p.cls }, p.txt) : null),
+      metCard(c) ? el("p", { class: "metricas" }, `${fmtNum(metCard(c).views)} views · ${fmtNum(metCard(c).likes)} curtidas · ${fmtNum(metCard(c).comments)} comentários`) : null,
       c.note ? el("p", {}, c.note) : null,
       c.url ? el("a", { class: "botao", href: c.url, target: "_blank", rel: "noopener" }, "Abrir no YouTube ↗") : null));
   $("detalhe").showModal();
@@ -209,6 +224,6 @@ $("busca").addEventListener("input", e => { estado.busca = e.target.value; rende
 $("detalhe").addEventListener("click", e => { if (e.target === $("detalhe")) $("detalhe").close(); });
 if (dados.checkedAt) {
   const t = new Date(dados.checkedAt);
-  $("atualizado").textContent = "atualizado " + t.toLocaleString("pt-BR", { timeZone: TZ, day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  $("atualizado").textContent = "atualizado " + t.toLocaleString("pt-BR", { timeZone: TZ, day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) + (MET.lidoEm ? " · números do YouTube" : "");
 }
 render();

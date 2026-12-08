@@ -1,6 +1,6 @@
 :root{
   --bg:#0e1117; --painel:#161b24; --painel2:#1d2430; --linha:#2a3342; --texto:#e9edf3; --suave:#9aa6b8; --fraco:#6b778a;
-  --arquivo:#e0614f; --multiverso:#9b8cff; --genesis:#d6a34a;
+  --arquivo:#e0614f; --multiverso:#9b8cff; --genesis:#d6a34a; --mitologico:#4fb6c9;
   --ok:#3fb27f; --prog:#5aa7ff; --falta:#f0a33a; --atraso:#ff5d5d;
   --raio:12px; --sombra:0 6px 20px rgba(0,0,0,.35);
 }
@@ -23,7 +23,7 @@ button{cursor:pointer}
 main{max-width:1400px;margin:0 auto;padding:16px}
 
 /* resumo por canal */
-.resumo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.resumo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
 .canal{position:relative;overflow:hidden;border-radius:var(--raio);background:var(--painel);border:1px solid var(--linha);padding:14px 14px 12px 18px;text-align:left;border-left:4px solid var(--cor)}
 .canal[aria-pressed=true]{box-shadow:0 0 0 2px var(--cor) inset}
 .canal h3{margin:0 0 2px;font-size:15px}
@@ -32,6 +32,10 @@ main{max-width:1400px;margin:0 auto;padding:16px}
 .canal .num b{display:block;font-size:20px;line-height:1.1}
 .canal .num span{color:var(--suave);font-size:12px}
 .canal .num.alerta b{color:var(--falta)}
+.canal .nums.met{margin-bottom:8px;padding-bottom:8px;border-bottom:1px dashed var(--linha)}
+.canal .nums.met b{color:var(--cor)}
+.tag.views{color:var(--texto)}
+#detalhe-corpo p.metricas{color:var(--texto);font-weight:600}
 
 /* filtros */
 .filtros{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
@@ -101,6 +105,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 #detalhe-corpo a.botao{display:inline-block;margin-top:14px;background:var(--texto);color:var(--bg);text-decoration:none;font-weight:700;padding:9px 14px;border-radius:9px}
 
 /* celular */
+@media (max-width:1100px){.resumo{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:820px){
   .resumo{grid-template-columns:1fr;gap:8px}
   .canal .nums{gap:12px}
