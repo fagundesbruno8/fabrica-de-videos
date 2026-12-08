@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T15:12:48-03:00",
+  "checkedAt": "2026-12-08T15:20:35-03:00",
   "metricas": {
     "lidoEm": "2026-12-08T15:12:48-03:00",
     "canais": {
@@ -459,12 +459,12 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "Ficha 02 · Davi e Golias: quão grande era o gigante?",
       "format": "Episódio",
-      "status": "ideias",
-      "stage": "ideias",
+      "status": "producao",
+      "stage": "roteiro",
       "serie": "Fichas do Gênesis",
-      "date": null,
+      "date": "2026-12-09T19:00:00-03:00",
       "image": "assets/genesis.webp",
-      "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: altura de Golias em côvados × jogador da NBA × porta de casa.",
+      "note": "Roteiro pronto (1.417 palavras ≈ 8 min): outputs/Arquivo Gênesis/02 - Davi e Golias/Roteiro.md. Voz à noite. Shorts: altura 2,90 × 2 m; quem matou Golias.",
       "url": null
     },
     {
@@ -608,6 +608,58 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
+      "url": null
+    },
+    {
+      "id": "pauta-04e14b85e5484dd1b7ba8f1edc56cb26",
+      "channel": "mitologico",
+      "title": "Mitos 02 · Atena × Poseidon: a disputa por Atenas",
+      "format": "Short",
+      "status": "producao",
+      "stage": "roteiro",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-09T12:00:00-03:00",
+      "image": "assets/mitologico.webp",
+      "note": "Grego. Roteiro: outputs/Arquivo Mitológico/Mitos 02 - Atena x Poseidon/Roteiro.md. Voz à noite.",
+      "url": null
+    },
+    {
+      "id": "pauta-9db1a7693702421187bf4d19b9072275",
+      "channel": "mitologico",
+      "title": "Mitos 03 · Anúbis e a pesagem do coração",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Mitos em 1 minuto",
+      "date": null,
+      "image": "assets/mitologico.webp",
+      "note": "Egípcio (rodízio nórdico → grego → egípcio).",
+      "url": null
+    },
+    {
+      "id": "pauta-4d47b585fcd740bba4d901d7fbcbe8e3",
+      "channel": "mitologico",
+      "title": "Mitos 04 · Ragnarök: o fim dos deuses",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Mitos em 1 minuto",
+      "date": null,
+      "image": "assets/mitologico.webp",
+      "note": "Nórdico.",
+      "url": null
+    },
+    {
+      "id": "pauta-71bbe127d43446ca9f03f2d71818737b",
+      "channel": "mitologico",
+      "title": "Mitos 05 · A Caixa de Pandora (que era um jarro)",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Mitos em 1 minuto",
+      "date": null,
+      "image": "assets/mitologico.webp",
+      "note": "Grego.",
       "url": null
     }
   ]
