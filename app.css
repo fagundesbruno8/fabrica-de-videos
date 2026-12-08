@@ -117,3 +117,11 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
   .grade .cel::before{content:attr(data-canal);font-size:11.5px;font-weight:700;color:var(--cor);text-transform:uppercase;letter-spacing:.04em}
 }
 @media (prefers-reduced-motion:reduce){.cartao{transition:none}}
+
+/* roteiro no detalhe */
+dialog{max-height:88vh}
+#detalhe-corpo details.roteiro{margin-top:14px;border:1px solid var(--linha);border-radius:10px;background:var(--painel2)}
+#detalhe-corpo details.roteiro summary{cursor:pointer;padding:10px 12px;font-weight:700}
+#detalhe-corpo details.roteiro ol{list-style:none;margin:0;padding:0 12px 12px;max-height:48vh;overflow:auto}
+#detalhe-corpo details.roteiro li{padding:8px 0;border-top:1px solid var(--linha);font-size:14px;line-height:1.5;color:var(--texto)}
+#detalhe-corpo details.roteiro .bloco{display:inline-block;min-width:34px;margin-right:8px;font-size:11.5px;font-weight:700;color:var(--fraco)}

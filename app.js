@@ -146,6 +146,7 @@ function cartao(c) {
         el("span", { class: "tag" }, c.format === "Short" ? "Short" : "Longo"),
         c.serie ? el("span", { class: "tag" }, c.serie) : null,
         p ? el("span", { class: "tag " + p.cls }, p.txt) : null,
+        c.roteiro ? el("span", { class: "tag" }, "📝 roteiro") : null,
         metCard(c) ? el("span", { class: "tag views", title: "views · curtidas" }, `▶ ${fmtNum(metCard(c).views)} · ♥ ${fmtNum(metCard(c).likes)}`) : null)));
 }
 function quadro() {
@@ -204,6 +205,9 @@ function detalhe(c) {
         p ? el("span", { class: "tag " + p.cls }, p.txt) : null),
       metCard(c) ? el("p", { class: "metricas" }, `${fmtNum(metCard(c).views)} views · ${fmtNum(metCard(c).likes)} curtidas · ${fmtNum(metCard(c).comments)} comentários`) : null,
       c.note ? el("p", {}, c.note) : null,
+      c.roteiro && c.roteiro.length ? el("details", { class: "roteiro", open: true },
+        el("summary", {}, `Roteiro · ${c.roteiro.length} blocos · ${c.roteiro.reduce((n, b) => n + b.fala.split(/\s+/).length, 0)} palavras (~${Math.max(1, Math.round(c.roteiro.reduce((n, b) => n + b.fala.split(/\s+/).length, 0) / 2.9 / 60 * 10) / 10).toString().replace(".", ",")} min)`),
+        el("ol", {}, c.roteiro.map(b => el("li", {}, el("span", { class: "bloco" }, b.id), b.fala)))) : null,
       c.url ? el("a", { class: "botao", href: c.url, target: "_blank", rel: "noopener" }, "Abrir no YouTube ↗") : null));
   $("detalhe").showModal();
 }
