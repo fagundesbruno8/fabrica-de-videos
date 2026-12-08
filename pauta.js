@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T15:26:10-03:00",
+  "checkedAt": "2026-12-08T16:13:09-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T15:12:48-03:00",
+    "lidoEm": "2026-12-08T16:13:09-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
-        "views": 3351,
-        "views7": 3351,
+        "views": 3355,
+        "views7": 3355,
         "videos": 16
       },
       "multiverso": {
-        "inscritos": 45,
-        "views": 8686,
-        "views7": 5527,
+        "inscritos": 46,
+        "views": 8691,
+        "views7": 5532,
         "videos": 16
       },
       "genesis": {
         "inscritos": 8,
-        "views": 2743,
-        "views7": 2743,
+        "views": 2482,
+        "views7": 2482,
         "videos": 4
       },
       "mitologico": {
         "inscritos": 7,
-        "views": 79,
-        "views7": 79,
+        "views": 96,
+        "views7": 96,
         "videos": 1
       }
     },
@@ -89,7 +89,7 @@ window.PAUTA = {
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou de um avião com 200 mil dólares e sumiu 🪂 #DBCooper #Shorts",
-        "views": 103,
+        "views": 107,
         "likes": 4,
         "comments": null,
         "data": "20261208"
@@ -209,7 +209,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 147,
+        "views": 152,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -305,7 +305,7 @@ window.PAUTA = {
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1127,
+        "views": 861,
         "likes": 15,
         "comments": null,
         "data": "20261208"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1284,
+        "views": 1289,
         "likes": 45,
         "comments": null,
         "data": "20261208"
@@ -321,8 +321,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Thor já se vestiu de noiva? O mito do martelo roubado 🔨 #Shorts",
-        "views": 79,
-        "likes": 12,
+        "views": 96,
+        "likes": 13,
         "comments": null,
         "data": "20261208"
       }
