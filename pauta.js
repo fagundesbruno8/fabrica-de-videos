@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T01:35:56-03:00",
+  "checkedAt": "2026-12-08T10:10:53-03:00",
   "cards": [
     {
       "id": "genesis_01_arca",
@@ -91,13 +91,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Origens · Homem-Aranha: de onde veio o Peter Parker",
       "format": "Short",
-      "status": "producao",
-      "stage": "narracao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "Origens",
-      "date": "2026-12-09T12:00:00-03:00",
+      "date": "2026-12-08T12:00:00-03:00",
       "image": "assets/multiverso.webp",
-      "note": "Short ~60 s. Amazing Fantasy #15 (1962) × filmes × desenho: a picada, o tio Ben e a frase. Bruno gera as imagens de referência. Voz do Bruno, Three-Note Omen. · Em produção 08/12: voz do Bruno gerando, montagem com as pranchas (escalada e teia quadro a quadro), capa Origens Nº 02 pronta.",
-      "url": ""
+      "note": "Programado no Studio para 08/12 12:00 (Brasília). Voz Will, quadros de Amazing Fantasy #15 + cenas de Homem-Aranha (2002), capa Origens Nº 02.",
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-c572088c55ca422aad463360e63a68d3",
@@ -110,7 +110,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: altura de Golias em côvados × jogador da NBA × porta de casa.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-e6e7197fdb6d4e2ca2c0733c5b177afd",
@@ -123,7 +123,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × José, o Rei dos Sonhos (2000) × Egito antigo.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-e31ce7d1123d420cabfae90cec0365d6",
@@ -136,7 +136,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × O Príncipe do Egito × Os Dez Mandamentos × arqueologia. Conta: quanto tempo 600 mil pessoas levariam para atravessar.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-8a831bd1f4da41aca81b8becfb44a9a4",
@@ -149,7 +149,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × filmes × arqueologia filisteia.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-4db248feb26046a782da2f7d4932f169",
@@ -162,7 +162,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: tijolos e altura possível com a técnica da época; zigurates da Mesopotâmia.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-27a80feebad3485597cb10dc709f4efe",
@@ -175,7 +175,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × desenhos × o que a ciência diz sobre baleias.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-3b0bb8ea003b4310843ae7e7a1a07c72",
@@ -188,7 +188,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito provável: TEORIA PROVÁVEL (avalanche em placa, estudo de 2021).",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-a2ec27751dbe4fd598f45a5d0a1f06c9",
@@ -201,7 +201,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: CASO RESOLVIDO (identificado por DNA em 2022).",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-9ee07597478e42de9ebf7ab5a19fe78d",
@@ -214,7 +214,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-68ba46c437fb4d0695c0c9b2bd0dc47a",
@@ -227,7 +227,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-b4bc60f7de6b49f883cb0f58f71215a1",
@@ -240,7 +240,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO (aviões nunca achados).",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
     {
       "id": "pauta-b7ca7b47d88e44bf847a916748f770ce",
@@ -253,7 +253,7 @@ window.PAUTA = {
       "date": null,
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
-      "url": ""
+      "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     }
   ]
 };
