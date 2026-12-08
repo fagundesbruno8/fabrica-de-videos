@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T01:08:32-03:00",
+  "checkedAt": "2026-12-08T01:12:40-03:00",
   "cards": [
     {
       "id": "genesis_01_arca",
