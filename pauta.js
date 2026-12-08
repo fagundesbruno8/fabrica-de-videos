@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T10:10:53-03:00",
+  "checkedAt": "2026-12-08T11:16:36-03:00",
   "cards": [
     {
       "id": "genesis_01_arca",
@@ -43,6 +43,20 @@ window.PAUTA = {
       "image": "assets/genesis_01_short_tabua.webp",
       "note": "Publicado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/L2_cHwYtQo0"
+    },
+    {
+      "id": "genesis_01_short_piscinas",
+      "channel": "genesis",
+      "title": "Quantas piscinas olímpicas cabem na Arca de Noé?",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-08T12:00:00-03:00",
+      "image": "assets/genesis_01_short_piscinas.webp",
+      "note": "Publicado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/s5WlYhPpk3E"
     },
     {
       "id": "dossie_001_db_cooper",
