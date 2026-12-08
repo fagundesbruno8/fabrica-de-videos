@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T17:13:29-03:00",
+  "checkedAt": "2026-12-08T18:13:50-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T17:13:29-03:00",
+    "lidoEm": "2026-12-08T18:13:50-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
@@ -11,21 +11,21 @@ window.PAUTA = {
         "videos": 16
       },
       "multiverso": {
-        "inscritos": 48,
-        "views": 8723,
-        "views7": 5564,
+        "inscritos": 50,
+        "views": 8730,
+        "views7": 5571,
         "videos": 16
       },
       "genesis": {
         "inscritos": 8,
-        "views": 2745,
-        "views7": 2745,
+        "views": 2754,
+        "views7": 2754,
         "videos": 4
       },
       "mitologico": {
         "inscritos": 7,
-        "views": 79,
-        "views7": 79,
+        "views": 100,
+        "views7": 100,
         "videos": 1
       }
     },
@@ -161,7 +161,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua — a origem que a série mudou | Origens 01",
-        "views": 324,
+        "views": 322,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -209,7 +209,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 179,
+        "views": 188,
         "likes": 9,
         "comments": null,
         "data": "20261208"
@@ -217,7 +217,7 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 475,
+        "views": 478,
         "likes": 10,
         "comments": null,
         "data": "20261208"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1142,
+        "views": 1139,
         "likes": 32,
         "comments": null,
         "data": "20261206"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1289,
+        "views": 1298,
         "likes": 45,
         "comments": null,
         "data": "20261208"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Thor já se vestiu de noiva? O mito do martelo roubado 🔨 #Shorts",
-        "views": 79,
+        "views": 100,
         "likes": 13,
         "comments": null,
         "data": "20261208"
