@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T14:01:49-03:00",
+  "checkedAt": "2026-12-08T15:12:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T14:00:36-03:00",
+    "lidoEm": "2026-12-08T15:12:48-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
-        "views": 3348,
-        "views7": 3348,
+        "views": 3351,
+        "views7": 3351,
         "videos": 16
       },
       "multiverso": {
         "inscritos": 45,
-        "views": 8630,
-        "views7": 5471,
+        "views": 8686,
+        "views7": 5527,
         "videos": 16
       },
       "genesis": {
         "inscritos": 8,
-        "views": 2632,
-        "views7": 2632,
+        "views": 2743,
+        "views7": 2743,
         "videos": 4
       },
       "mitologico": {
         "inscritos": 7,
-        "views": 71,
-        "views7": 71,
+        "views": 79,
+        "views7": 79,
         "videos": 1
       }
     },
@@ -89,7 +89,7 @@ window.PAUTA = {
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou de um avião com 200 mil dólares e sumiu 🪂 #DBCooper #Shorts",
-        "views": 100,
+        "views": 103,
         "likes": 4,
         "comments": null,
         "data": "20261208"
@@ -161,7 +161,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua — a origem que a série mudou | Origens 01",
-        "views": 305,
+        "views": 322,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 530,
+        "views": 534,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -209,7 +209,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 112,
+        "views": 147,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -297,15 +297,15 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 245,
-        "likes": 12,
+        "views": 310,
+        "likes": 15,
         "comments": null,
         "data": "20261208"
       },
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1081,
+        "views": 1127,
         "likes": 15,
         "comments": null,
         "data": "20261208"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Thor já se vestiu de noiva? O mito do martelo roubado 🔨 #Shorts",
-        "views": 71,
+        "views": 79,
         "likes": 12,
         "comments": null,
         "data": "20261208"
