@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T01:18:25-03:00",
+  "checkedAt": "2026-12-08T01:35:56-03:00",
   "cards": [
     {
       "id": "genesis_01_arca",
@@ -92,11 +92,11 @@ window.PAUTA = {
       "title": "Origens · Homem-Aranha: de onde veio o Peter Parker",
       "format": "Short",
       "status": "producao",
-      "stage": "roteiro",
+      "stage": "narracao",
       "serie": "Origens",
       "date": "2026-12-09T12:00:00-03:00",
       "image": "assets/multiverso.webp",
-      "note": "Short ~60 s. Amazing Fantasy #15 (1962) × filmes × desenho: a picada, o tio Ben e a frase. Bruno gera as imagens de referência. Voz do Bruno, Three-Note Omen.",
+      "note": "Short ~60 s. Amazing Fantasy #15 (1962) × filmes × desenho: a picada, o tio Ben e a frase. Bruno gera as imagens de referência. Voz do Bruno, Three-Note Omen. · Em produção 08/12: voz do Bruno gerando, montagem com as pranchas (escalada e teia quadro a quadro), capa Origens Nº 02 pronta.",
       "url": ""
     },
     {
