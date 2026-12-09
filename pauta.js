@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T09:16:40-03:00",
+  "checkedAt": "2026-12-09T11:09:08-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T09:16:40-03:00",
+    "lidoEm": "2026-12-09T11:09:08-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 13,
-        "views": 3861,
-        "views7": 2892,
+        "views": 3878,
+        "views7": 2909,
         "videos": 17
       },
       "multiverso": {
-        "inscritos": 58,
-        "views": 9303,
-        "views7": 6144,
+        "inscritos": 65,
+        "views": 9377,
+        "views7": 6218,
         "videos": 17
       },
       "genesis": {
-        "inscritos": 9,
-        "views": 3258,
-        "views7": 3258,
+        "inscritos": 10,
+        "views": 3812,
+        "views7": 3812,
         "videos": 6
       },
       "mitologico": {
         "inscritos": 8,
-        "views": 172,
-        "views7": 172,
+        "views": 173,
+        "views7": 173,
         "videos": 1
       }
     },
@@ -89,15 +89,15 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 426,
-        "likes": 18,
+        "views": 440,
+        "likes": 19,
         "comments": null,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 180,
+        "views": 183,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 466,
+        "views": 476,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -177,7 +177,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 557,
+        "views": 559,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "HDTbG1SdUPA": {
         "canal": "multiverso",
         "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 33,
+        "views": 35,
         "likes": 1,
         "comments": null,
         "data": "20261206"
@@ -225,23 +225,23 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 405,
-        "likes": 15,
+        "views": 448,
+        "likes": 19,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 615,
-        "likes": 20,
+        "views": 629,
+        "likes": 30,
         "comments": null,
         "data": "20261208"
       },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1142,
+        "views": 1144,
         "likes": 32,
         "comments": null,
         "data": "20261206"
@@ -249,7 +249,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1104,
+        "views": 1105,
         "likes": 30,
         "comments": null,
         "data": "20261206"
@@ -305,7 +305,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 33,
+        "views": 35,
         "likes": 2,
         "comments": null,
         "data": "20261209"
@@ -321,16 +321,16 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 295,
-        "likes": 17,
-        "comments": null,
+        "views": 846,
+        "likes": 53,
+        "comments": 1,
         "data": "20261209"
       },
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 451,
-        "likes": 17,
+        "views": 452,
+        "likes": 20,
         "comments": null,
         "data": "20261208"
       },
@@ -353,7 +353,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 172,
+        "views": 173,
         "likes": 14,
         "comments": null,
         "data": "20261208"
