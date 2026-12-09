@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T14:11:34-03:00",
+  "checkedAt": "2026-12-09T15:11:56-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T14:11:34-03:00",
+    "lidoEm": "2026-12-09T15:11:56-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 14,
-        "views": 3969,
-        "views7": 3000,
+        "inscritos": 15,
+        "views": 3998,
+        "views7": 3028,
         "videos": 17
       },
       "multiverso": {
-        "inscritos": 67,
-        "views": 10659,
-        "views7": 7500,
+        "inscritos": 64,
+        "views": 10686,
+        "views7": 7527,
         "videos": 17
       },
       "genesis": {
         "inscritos": 9,
-        "views": 4399,
-        "views7": 4399,
+        "views": 4427,
+        "views7": 4427,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 8,
-        "views": 211,
-        "views7": 211,
+        "views": 230,
+        "views7": 230,
         "videos": 2
       }
     },
@@ -73,7 +73,7 @@ window.PAUTA = {
       "vTBlML_iFGo": {
         "canal": "arquivo",
         "titulo": "O exército inflável que enganou Hitler",
-        "views": 11,
+        "views": 12,
         "likes": 2,
         "comments": null,
         "data": "20261202"
@@ -81,7 +81,7 @@ window.PAUTA = {
       "3_aG0i4NW-U": {
         "canal": "arquivo",
         "titulo": "Só faltou uma assinatura para a 3ª Guerra",
-        "views": 11,
+        "views": 12,
         "likes": 2,
         "comments": null,
         "data": "20261201"
@@ -89,8 +89,8 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 526,
-        "likes": 24,
+        "views": 553,
+        "likes": 26,
         "comments": 2,
         "data": "20261209"
       },
@@ -225,16 +225,16 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 612,
-        "likes": 27,
+        "views": 638,
+        "likes": 28,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 750,
-        "likes": 31,
+        "views": 751,
+        "likes": 28,
         "comments": null,
         "data": "20261208"
       },
@@ -305,7 +305,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 41,
+        "views": 42,
         "likes": 2,
         "comments": null,
         "data": "20261209"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 24,
+        "views": 29,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 52,
+        "views": 50,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 579,
+        "views": 603,
         "likes": 26,
         "comments": 1,
         "data": "20261208"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 26,
+        "views": 31,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -369,8 +369,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 185,
-        "likes": 15,
+        "views": 199,
+        "likes": 16,
         "comments": null,
         "data": "20261208"
       }
