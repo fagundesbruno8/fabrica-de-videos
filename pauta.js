@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T21:14:15-03:00",
+  "checkedAt": "2026-12-08T22:15:32-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T21:14:15-03:00",
+    "lidoEm": "2026-12-08T22:15:32-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
@@ -526,11 +526,11 @@ window.PAUTA = {
       "roteiro": [
         {
           "id": "00",
-          "fala": "Atenas quase se chamou Poseidônia. E quem decidiu o nome, segundo uma versão do mito, foram as mulheres!"
+          "fala": "Atenas quase se chamou Posseidônia. E quem decidiu o nome, segundo uma versão do mito, foram as mulheres!"
         },
         {
           "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dois: Atena contra Poseidon."
+          "fala": "Arquivo Mitológico. Mitos em um minuto, número dois: Atena contra Posseidôn."
         },
         {
           "id": "02",
@@ -538,7 +538,7 @@ window.PAUTA = {
         },
         {
           "id": "03",
-          "fala": "Poseidon bate o tridente na rocha da Acrópole e brota uma fonte. Só que a água é salgada. Bonito, mas ninguém consegue beber!"
+          "fala": "Posseidôn bate o tridente na rocha da Acrópole e brota uma fonte. Só que a água é salgada. Bonito, mas ninguém consegue beber!"
         },
         {
           "id": "04",
@@ -546,15 +546,15 @@ window.PAUTA = {
         },
         {
           "id": "05",
-          "fala": "Agora, o detalhe. Numa versão contada por um escritor romano, quem vota são os moradores. Os homens votam em Poseidon, as mulheres em Atena. E as mulheres ganham por um voto!"
+          "fala": "Agora, o detalhe. Numa versão contada por um escritor romano, quem vota são os moradores. Os homens votam em Posseidôn, as mulheres em Atena. E as mulheres ganham por um voto!"
         },
         {
           "id": "06",
-          "fala": "Poseidon perde e se vinga com uma enchente. E, pra acalmar o deus do mar, a cidade tira das mulheres o direito de votar."
+          "fala": "Posseidôn perde e se vinga com uma enchente. E, pra acalmar o deus do mar, a cidade tira das mulheres o direito de votar."
         },
         {
           "id": "07",
-          "fala": "E isso está no mármore. O frontão do Partenon mostrava essa disputa. E até hoje tem uma oliveira plantada na Acrópole, no lugar onde a de Atena teria nascido."
+          "fala": "E isso está no mármore. O frontão do Partenôn mostrava essa disputa. E até hoje tem uma oliveira plantada na Acrópole, no lugar onde a de Atena teria nascido."
         },
         {
           "id": "08",
@@ -627,11 +627,11 @@ window.PAUTA = {
         },
         {
           "id": "02",
-          "fala": "Arquivo Inexplicado. Dossiê, número dois: o Passo Diátlov."
+          "fala": "Arquivo Inexplicado. Dossiê, número dois: o Passo Diátlof."
         },
         {
           "id": "03",
-          "fala": "Fevereiro de mil novecentos e cinquenta e nove. Montes Urais, na União Soviética. Um grupo de estudantes experientes, liderado por Igor Diátlov, monta acampamento numa encosta."
+          "fala": "Fevereiro de mil novecentos e cinquenta e nove. Montes Urais, na União Soviética. Um grupo de estudantes experientes, liderado por Ígor Diátlof, monta acampamento numa encosta."
         },
         {
           "id": "04",
@@ -674,19 +674,19 @@ window.PAUTA = {
       "roteiro": [
         {
           "id": "00",
-          "fala": "O Wolverine dos quadrinhos tem um metro e sessenta de altura. E na primeira aparição, nem era um X-Men!"
+          "fala": "O Uólverin dos quadrinhos tem um metro e sessenta de altura. E na primeira aparição, nem era um Éks-Men!"
         },
         {
           "id": "01",
-          "fala": "Arquivo Multiverso. Origens, número três: Wolverine."
+          "fala": "Arquivo Multiverso. Origens, número três: Uólverin."
         },
         {
           "id": "02",
-          "fala": "Outubro de mil novecentos e setenta e quatro. O Incrível Hulk, número cento e oitenta. Na última página, aparece um baixinho canadense de uniforme amarelo e azul, com bigodes na máscara."
+          "fala": "Outubro de mil novecentos e setenta e quatro. O Incrível Râlk, número cento e oitenta. Na última página, aparece um baixinho canadense de uniforme amarelo e azul, com bigodes na máscara."
         },
         {
           "id": "03",
-          "fala": "Na edição seguinte, ele luta contra o Hulk. Era um agente do governo do Canadá, criado por Roy Tômas, Lén Uáin e Jón Romíta pai."
+          "fala": "Na edição seguinte, ele luta contra o Râlk. Era um agente do governo do Canadá, criado por Rói Tômas, Len Uáin e Djón Romíta pai."
         },
         {
           "id": "04",
@@ -698,11 +698,11 @@ window.PAUTA = {
         },
         {
           "id": "06",
-          "fala": "O esqueleto de adamantium veio do programa Arma X, numa história clássica de mil novecentos e noventa e um."
+          "fala": "O esqueleto de adamântium veio do programa Arma X, numa história clássica de mil novecentos e noventa e um."
         },
         {
           "id": "07",
-          "fala": "No cinema, o Rióu Djácman fez o Wolverine por mais de vinte anos. Com quase um metro e noventa. Trinta centímetros mais alto que o original!"
+          "fala": "No cinema, o Hiu Djékman fez o Uólverin por mais de vinte anos. Com quase um metro e noventa. Trinta centímetros mais alto que o original!"
         },
         {
           "id": "08",
@@ -737,7 +737,7 @@ window.PAUTA = {
         },
         {
           "id": "03",
-          "fala": "O lugar: Delaware, no estado de Ohaio. Ali ficava o Big Ír, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Ohaio. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
+          "fala": "O lugar: Délauer, no estado de Ohaio. Ali ficava o Big Ír, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Ohaio. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
         },
         {
           "id": "04",
@@ -825,11 +825,11 @@ window.PAUTA = {
         },
         {
           "id": "21",
-          "fala": "Em dois mil e doze, nos trinta e cinco anos do sinal, o radiotelescópio de Arecibo, em Porto Rico, chegou a mandar uma resposta pra aquela região do céu, com milhares de mensagens de pessoas do mundo inteiro. Se alguém mandou o sinal, a resposta ainda está viajando."
+          "fala": "Em dois mil e doze, nos trinta e cinco anos do sinal, o radiotelescópio de Aressíbo, em Porto Rico, chegou a mandar uma resposta pra aquela região do céu, com milhares de mensagens de pessoas do mundo inteiro. Se alguém mandou o sinal, a resposta ainda está viajando."
         },
         {
           "id": "21b",
-          "fala": "Em dois mil e vinte e dois, o astrônomo amador Alberto Caballero analisou catálogos de estrelas daquela região e apontou uma candidata: uma estrela muito parecida com o Sol, a uns mil e oitocentos anos-luz de distância. É só um palpite estatístico, mas deu um alvo concreto pra quem quer continuar ouvindo."
+          "fala": "Em dois mil e vinte e dois, o astrônomo amador Alberto Cabaiêro analisou catálogos de estrelas daquela região e apontou uma candidata: uma estrela muito parecida com o Sol, a uns mil e oitocentos anos-luz de distância. É só um palpite estatístico, mas deu um alvo concreto pra quem quer continuar ouvindo."
         },
         {
           "id": "22",
@@ -849,7 +849,7 @@ window.PAUTA = {
         },
         {
           "id": "26",
-          "fala": "Até que, em dois mil e vinte e quatro, apareceu a pista mais forte até agora. Um grupo liderado pelo astrobiólogo Ábel Méndez, de Porto Rico, vasculhou dados antigos de Arecibo e encontrou sinais parecidos, só que bem mais fracos, vindos de nuvens frias de hidrogênio no espaço."
+          "fala": "Até que, em dois mil e vinte e quatro, apareceu a pista mais forte até agora. Um grupo liderado pelo astrobiólogo Ábel Méndez, de Porto Rico, vasculhou dados antigos de Aressíbo e encontrou sinais parecidos, só que bem mais fracos, vindos de nuvens frias de hidrogênio no espaço."
         },
         {
           "id": "27",
@@ -869,7 +869,7 @@ window.PAUTA = {
         },
         {
           "id": "29c",
-          "fala": "É o velho paradoxo de Fermi: o universo é tão grande e tão antigo que deveria estar cheio de vida. Então, onde está todo mundo? O Sinal Uau é, até hoje, o mais perto que a gente chegou de uma resposta."
+          "fala": "É o velho paradoxo de Férmi: o universo é tão grande e tão antigo que deveria estar cheio de vida. Então, onde está todo mundo? O Sinal Uau é, até hoje, o mais perto que a gente chegou de uma resposta."
         },
         {
           "id": "30",
@@ -900,7 +900,7 @@ window.PAUTA = {
       "roteiro": [
         {
           "id": "00",
-          "fala": "Um estalar de dedos, e metade de todos os seres vivos do universo vira pó. A cena mais famosa da Marvel no cinema. Só que, nos quadrinhos, o Thanos estalou os dedos por um motivo completamente diferente."
+          "fala": "Um estalar de dedos, e metade de todos os seres vivos do universo vira pó. A cena mais famosa da Marvel no cinema. Só que, nos quadrinhos, o Tânos estalou os dedos por um motivo completamente diferente."
         },
         {
           "id": "01",
@@ -908,23 +908,23 @@ window.PAUTA = {
         },
         {
           "id": "02",
-          "fala": "Arquivo Multiverso. Hoje: por que o Thanos estalou os dedos? A HQ contra o filme."
+          "fala": "Arquivo Multiverso. Hoje: por que o Tânos estalou os dedos? A HQ contra o filme."
         },
         {
           "id": "03",
-          "fala": "Começando pela origem. O Thanos foi criado pelo desenhista e roteirista Djim Stárlin, e estreou em mil novecentos e setenta e três, na revista do Homem de Ferro, número cinquenta e cinco."
+          "fala": "Começando pela origem. O Tânos foi criado pelo desenhista e roteirista Djim Stárlin, e estreou em mil novecentos e setenta e três, na revista do Homem de Ferro, número cinquenta e cinco."
         },
         {
           "id": "04",
-          "fala": "O Stárlin tinha acabado de fazer uma aula de psicologia na faculdade e conheceu a ideia de Tânatos, o impulso de morte descrito por Freud. Daí veio o nome. E daí veio a obsessão do personagem: a Morte."
+          "fala": "O Stárlin tinha acabado de fazer uma aula de psicologia na faculdade e conheceu a ideia de Tânatos, o impulso de morte descrito por Fróid. Daí veio o nome. E daí veio a obsessão do personagem: a Morte."
         },
         {
           "id": "05",
-          "fala": "O visual tem outra história. O Stárlin se inspirou no Darkseid, o grande vilão da DC criado pelo Jack Kirby. O editor da Marvel na época, Roy Tômas, olhou o primeiro desenho e pediu: deixa ele mais parrudo. O Thanos ficou enorme."
+          "fala": "O visual tem outra história. O Stárlin se inspirou no Dárksaid, o grande vilão da DC criado pelo Djék Kãrbi. O editor da Marvel na época, Rói Tômas, olhou o primeiro desenho e pediu: deixa ele mais parrudo. O Tânos ficou enorme."
         },
         {
           "id": "06",
-          "fala": "Nos quadrinhos, o Thanos nasceu em Titã, uma lua de Saturno, numa raça chamada Eternos. Só que ele nasceu diferente, com a pele roxa e cheia de sulcos. A própria mãe tentou matá-lo quando viu o bebê."
+          "fala": "Nos quadrinhos, o Tânos nasceu em Titã, uma lua de Saturno, numa raça chamada Eternos. Só que ele nasceu diferente, com a pele roxa e cheia de sulcos. A própria mãe tentou matá-lo quando viu o bebê."
         },
         {
           "id": "06b",
@@ -936,11 +936,11 @@ window.PAUTA = {
         },
         {
           "id": "08",
-          "fala": "E o Thanos se apaixona por ela. Tudo o que ele faz nos quadrinhos, as guerras, as joias, o massacre, é uma tentativa de impressionar a Morte e conquistar o amor dela."
+          "fala": "E o Tânos se apaixona por ela. Tudo o que ele faz nos quadrinhos, as guerras, as joias, o massacre, é uma tentativa de impressionar a Morte e conquistar o amor dela."
         },
         {
           "id": "09",
-          "fala": "Agora, as joias. Nas HQs, elas nem começaram como Joias do Infinito. Eram as Joias da Alma, e só em mil novecentos e noventa, na história A Busca de Thanos, ganharam o nome que todo mundo conhece."
+          "fala": "Agora, as joias. Nas HQs, elas nem começaram como Joias do Infinito. Eram as Joias da Alma, e só em mil novecentos e noventa, na história A Busca de Tânos, ganharam o nome que todo mundo conhece."
         },
         {
           "id": "09b",
@@ -948,19 +948,19 @@ window.PAUTA = {
         },
         {
           "id": "09c",
-          "fala": "E pra conseguir as joias nos quadrinhos, o Thanos não invadiu planetas. Ele enganou e venceu os Anciões do Universo, seres antiquíssimos como o Colecionador e o Grão-Mestre. O Colecionador, aliás, aparece no cinema guardando uma das joias em Guardiões da Galáxia."
+          "fala": "E pra conseguir as joias nos quadrinhos, o Tânos não invadiu planetas. Ele enganou e venceu os Anciões do Universo, seres antiquíssimos como o Colecionador e o Grão-Mestre. O Colecionador, aliás, aparece no cinema guardando uma das joias em Guardiões da Galáxia."
         },
         {
           "id": "10",
-          "fala": "Nesse ano saiu a saga A Manopla do Infinito, escrita pelo próprio Djim Stárlin, com desenhos de Djórdj Pérez e Ron Lim. O Thanos junta as seis joias numa luva dourada e vira, literalmente, um deus."
+          "fala": "Nesse ano saiu a saga A Manopla do Infinito, escrita pelo próprio Djim Stárlin, com desenhos de Djórdj Pérez e Ron Lim. O Tânos junta as seis joias numa luva dourada e vira, literalmente, um deus."
         },
         {
           "id": "11",
-          "fala": "E aí vem a cena. Logo no primeiro número, a Morte continua ignorando o Thanos. Pra agradar a amada, ele estala os dedos. E metade do universo desaparece."
+          "fala": "E aí vem a cena. Logo no primeiro número, a Morte continua ignorando o Tânos. Pra agradar a amada, ele estala os dedos. E metade do universo desaparece."
         },
         {
           "id": "11b",
-          "fala": "E quem está do lado dele nessa saga, sussurrando conselhos no ouvido? O Mefisto, o demônio da Marvel, que finge ser servo do Thanos só esperando a chance de roubar a manopla."
+          "fala": "E quem está do lado dele nessa saga, sussurrando conselhos no ouvido? O Mefisto, o demônio da Marvel, que finge ser servo do Tânos só esperando a chance de roubar a manopla."
         },
         {
           "id": "12",
@@ -972,19 +972,19 @@ window.PAUTA = {
         },
         {
           "id": "14",
-          "fala": "Agora o cinema. Em dois mil e dezoito, Vingadores: Guerra Infinita trouxe o Thanos interpretado pelo Djósh Brólin, com captura de movimento. E os roteiristas fizeram uma escolha enorme: tiraram a Morte da história."
+          "fala": "Agora o cinema. Em dois mil e dezoito, Vingadores: Guerra Infinita trouxe o Tânos interpretado pelo Djósh Brólin, com captura de movimento. E os roteiristas fizeram uma escolha enorme: tiraram a Morte da história."
         },
         {
           "id": "14b",
-          "fala": "Mas a primeira aparição do Thanos no cinema foi bem antes, em dois mil e doze, numa cena depois dos créditos de Os Vingadores. Ele só vira pra câmera e sorri. Foram seis anos de espera até o estalo."
+          "fala": "Mas a primeira aparição do Tânos no cinema foi bem antes, em dois mil e doze, numa cena depois dos créditos de Os Vingadores. Ele só vira pra câmera e sorri. Foram seis anos de espera até o estalo."
         },
         {
           "id": "14c",
-          "fala": "E os diretores, os irmãos Rússo, disseram que Guerra Infinita é, na prática, um filme contado do ponto de vista do vilão. O Thanos é quase o protagonista."
+          "fala": "E os diretores, os irmãos Rússo, disseram que Guerra Infinita é, na prática, um filme contado do ponto de vista do vilão. O Tânos é quase o protagonista."
         },
         {
           "id": "15",
-          "fala": "No filme, o Thanos viu o próprio planeta, Titã, entrar em colapso por falta de recursos. A conclusão dele: se metade da população desaparecer, a outra metade vai viver melhor. Ele vira um vilão que acredita estar salvando o universo."
+          "fala": "No filme, o Tânos viu o próprio planeta, Titã, entrar em colapso por falta de recursos. A conclusão dele: se metade da população desaparecer, a outra metade vai viver melhor. Ele vira um vilão que acredita estar salvando o universo."
         },
         {
           "id": "16",
@@ -992,7 +992,7 @@ window.PAUTA = {
         },
         {
           "id": "17",
-          "fala": "E deu certo. Muita gente saiu do cinema discutindo se o Thanos tinha um pouco de razão. Isso é raro pra um vilão de filme de super-herói."
+          "fala": "E deu certo. Muita gente saiu do cinema discutindo se o Tânos tinha um pouco de razão. Isso é raro pra um vilão de filme de super-herói."
         },
         {
           "id": "18",
@@ -1000,11 +1000,11 @@ window.PAUTA = {
         },
         {
           "id": "19",
-          "fala": "Outra mudança grande é a Gamora. Nos quadrinhos, ela também é filha adotiva do Thanos e vira uma das maiores assassinas da galáxia. Mas a cena de Vormir não existe nas HQs."
+          "fala": "Outra mudança grande é a Gamora. Nos quadrinhos, ela também é filha adotiva do Tânos e vira uma das maiores assassinas da galáxia. Mas a cena de Vormir não existe nas HQs."
         },
         {
           "id": "20",
-          "fala": "No filme, pra pegar a Joia da Alma, o Thanos precisa sacrificar quem ele ama. E ele sacrifica a Gamora. Essa cena foi criada pro cinema, e virou uma das mais comentadas da saga, porque mostra que o vilão também sente alguma coisa."
+          "fala": "No filme, pra pegar a Joia da Alma, o Tânos precisa sacrificar quem ele ama. E ele sacrifica a Gamora. Essa cena foi criada pro cinema, e virou uma das mais comentadas da saga, porque mostra que o vilão também sente alguma coisa."
         },
         {
           "id": "20b",
@@ -1016,15 +1016,15 @@ window.PAUTA = {
         },
         {
           "id": "22",
-          "fala": "E o final? Nos quadrinhos, quem derrota o Thanos não são exatamente os heróis. A neta dele, a Nebulosa, rouba a Manopla. Depois, o herói cósmico Ádam Uórlock consegue ficar com ela e desfaz o estalo."
+          "fala": "E o final? Nos quadrinhos, quem derrota o Tânos não são exatamente os heróis. A neta dele, a Nebulosa, rouba a Manopla. Depois, o herói cósmico Ádam Uórlock consegue ficar com ela e desfaz o estalo."
         },
         {
           "id": "23",
-          "fala": "Nos cinemas, em Vingadores: Ultimato, de dois mil e dezenove, os heróis viajam no tempo pra recuperar as joias. E quem dá o estalo final é o Tony Stark, o Homem de Ferro, que se sacrifica."
+          "fala": "Nos cinemas, em Vingadores: Ultimato, de dois mil e dezenove, os heróis viajam no tempo pra recuperar as joias. E quem dá o estalo final é o Tôni Stárk, o Homem de Ferro, que se sacrifica."
         },
         {
           "id": "24",
-          "fala": "Curioso: o Thanos estreou nas HQs justamente numa revista do Homem de Ferro. Quarenta e seis anos depois, foi o Homem de Ferro que acabou com ele nas telonas."
+          "fala": "Curioso: o Tânos estreou nas HQs justamente numa revista do Homem de Ferro. Quarenta e seis anos depois, foi o Homem de Ferro que acabou com ele nas telonas."
         },
         {
           "id": "25",
@@ -1036,7 +1036,7 @@ window.PAUTA = {
         },
         {
           "id": "26",
-          "fala": "E o estalo virou cultura pop. Teve até uma brincadeira do Google: se você pesquisasse Thanos e clicasse na manopla, metade dos resultados da busca desaparecia na tela, virando pó."
+          "fala": "E o estalo virou cultura pop. Teve até uma brincadeira do Gúgou: se você pesquisasse Tânos e clicasse na manopla, metade dos resultados da busca desaparecia na tela, virando pó."
         },
         {
           "id": "27",
@@ -1044,11 +1044,11 @@ window.PAUTA = {
         },
         {
           "id": "28",
-          "fala": "A da HQ é mais louca, mais cósmica, mais de quadrinho. A do filme é mais humana, e por isso incomoda mais. As duas terminam do mesmo jeito: o Thanos perde, porque quem tenta controlar tudo acaba sem nada."
+          "fala": "A da HQ é mais louca, mais cósmica, mais de quadrinho. A do filme é mais humana, e por isso incomoda mais. As duas terminam do mesmo jeito: o Tânos perde, porque quem tenta controlar tudo acaba sem nada."
         },
         {
           "id": "29",
-          "fala": "E a Marvel não para. Depois do Thanos, o próximo grande vilão do cinema é outro que você já viu por aqui no canal: o Doutor Destino, em Vingadores: Doomsday."
+          "fala": "E a Marvel não para. Depois do Tânos, o próximo grande vilão do cinema é outro que você já viu por aqui no canal: o Doutor Destino, em Vingadores: Dúmsdei."
         },
         {
           "id": "30",
@@ -1056,7 +1056,7 @@ window.PAUTA = {
         },
         {
           "id": "31",
-          "fala": "E você, prefere o Thanos apaixonado pela Morte ou o Thanos do filme? Comenta aí! Deixa o like, se inscreve e ativa o sininho pra acompanhar as próximas."
+          "fala": "E você, prefere o Tânos apaixonado pela Morte ou o Tânos do filme? Comenta aí! Deixa o like, se inscreve e ativa o sininho pra acompanhar as próximas."
         }
       ]
     },
@@ -1087,7 +1087,7 @@ window.PAUTA = {
         },
         {
           "id": "03",
-          "fala": "Primeiro, as fontes. Quase tudo o que a gente sabe da mitologia nórdica vem de dois livros escritos na Islândia no século treze: a Edda poética, uma coleção de poemas antigos, e a Edda em prosa, escrita pelo historiador Snorri Sturlusson."
+          "fala": "Primeiro, as fontes. Quase tudo o que a gente sabe da mitologia nórdica vem de dois livros escritos na Islândia no século treze: a Edda poética, uma coleção de poemas antigos, e a Edda em prosa, escrita pelo historiador Snórri Stúrlusson."
         },
         {
           "id": "04",
@@ -1207,7 +1207,7 @@ window.PAUTA = {
         },
         {
           "id": "30",
-          "fala": "Agora, a Marvel. O Thor estreou nos quadrinhos em mil novecentos e sessenta e dois, criado por Stan Li, Larry Líber e Djék Kirby. E já chegou bem diferente: loiro, sem barba, com capa vermelha e capacete com asas."
+          "fala": "Agora, a Marvel. O Thor estreou nos quadrinhos em mil novecentos e sessenta e dois, criado por Stén Li, Lári Líber e Djék Kãrbi. E já chegou bem diferente: loiro, sem barba, com capa vermelha e capacete com asas."
         },
         {
           "id": "31",
@@ -1227,7 +1227,7 @@ window.PAUTA = {
         },
         {
           "id": "35",
-          "fala": "Quer ler na fonte? Procure a Edda em prosa, de Snorri Sturlusson. A viagem do Thor até o gigante Útgarda Loki está lá, e é uma das histórias mais divertidas da mitologia."
+          "fala": "Quer ler na fonte? Procure a Edda em prosa, de Snórri Stúrlusson. A viagem do Thor até o gigante Útgarda Loki está lá, e é uma das histórias mais divertidas da mitologia."
         },
         {
           "id": "36",
