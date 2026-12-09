@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T00:19:14-03:00",
+  "checkedAt": "2026-12-09T09:16:40-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T00:19:14-03:00",
+    "lidoEm": "2026-12-09T09:16:40-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 10,
-        "views": 3439,
-        "views7": 2470,
+        "inscritos": 13,
+        "views": 3861,
+        "views7": 2892,
         "videos": 17
       },
       "multiverso": {
-        "inscritos": 52,
-        "views": 9021,
-        "views7": 5863,
+        "inscritos": 58,
+        "views": 9303,
+        "views7": 6144,
         "videos": 17
       },
       "genesis": {
         "inscritos": 9,
-        "views": 3145,
-        "views7": 3145,
+        "views": 3258,
+        "views7": 3258,
         "videos": 6
       },
       "mitologico": {
-        "inscritos": 7,
-        "views": 118,
-        "views7": 118,
+        "inscritos": 8,
+        "views": 172,
+        "views7": 172,
         "videos": 1
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "eXRc_tIlYAQ": {
         "canal": "arquivo",
         "titulo": "Por que Hitler não deixou seu exército fugir?",
-        "views": 6,
+        "views": 8,
         "likes": 2,
         "comments": 1,
         "data": "20261205"
@@ -41,7 +41,7 @@ window.PAUTA = {
       "XhmZLcot6-4": {
         "canal": "arquivo",
         "titulo": "Uma curva errada começou a Primeira Guerra",
-        "views": 29,
+        "views": 31,
         "likes": 3,
         "comments": 1,
         "data": "20261205"
@@ -89,23 +89,23 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 67,
-        "likes": 6,
+        "views": 426,
+        "likes": 18,
         "comments": null,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
-        "titulo": "O homem que pulou de um avião com 200 mil dólares e sumiu 🪂 #DBCooper #Shorts",
-        "views": 124,
-        "likes": 5,
+        "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
+        "views": 180,
+        "likes": 8,
         "comments": null,
         "data": "20261208"
       },
       "JP27vQEgWeE": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1177,
+        "views": 1178,
         "likes": 29,
         "comments": null,
         "data": "20261203"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "ZUhr67zbhoo": {
         "canal": "arquivo",
         "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
-        "views": 64,
+        "views": 65,
         "likes": 6,
         "comments": null,
         "data": "20261203"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "lm5bsDYCkTY": {
         "canal": "arquivo",
         "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
-        "views": 581,
+        "views": 582,
         "likes": 9,
         "comments": null,
         "data": "20261202"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 411,
+        "views": 466,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -177,7 +177,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 555,
+        "views": 557,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "HDTbG1SdUPA": {
         "canal": "multiverso",
         "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 30,
+        "views": 33,
         "likes": 1,
         "comments": null,
         "data": "20261206"
@@ -201,7 +201,7 @@ window.PAUTA = {
       "PeDxWHF0MRw": {
         "canal": "multiverso",
         "titulo": "Como o Doutor Destino virou Deus",
-        "views": 29,
+        "views": 30,
         "likes": 6,
         "comments": null,
         "data": "20261130"
@@ -217,7 +217,7 @@ window.PAUTA = {
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 31,
+        "views": 40,
         "likes": 3,
         "comments": null,
         "data": "20261209"
@@ -225,23 +225,23 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 287,
-        "likes": 12,
+        "views": 405,
+        "likes": 15,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 527,
-        "likes": 11,
+        "views": 615,
+        "likes": 20,
         "comments": null,
         "data": "20261208"
       },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1139,
+        "views": 1142,
         "likes": 32,
         "comments": null,
         "data": "20261206"
@@ -249,7 +249,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1101,
+        "views": 1104,
         "likes": 30,
         "comments": null,
         "data": "20261206"
@@ -305,15 +305,15 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 0,
-        "likes": null,
+        "views": 33,
+        "likes": 2,
         "comments": null,
         "data": "20261209"
       },
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 22,
+        "views": 24,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -321,40 +321,40 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 231,
-        "likes": 14,
+        "views": 295,
+        "likes": 17,
         "comments": null,
         "data": "20261209"
       },
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 444,
-        "likes": 16,
+        "views": 451,
+        "likes": 17,
         "comments": null,
         "data": "20261208"
       },
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1125,
-        "likes": 16,
+        "views": 1127,
+        "likes": 17,
         "comments": null,
         "data": "20261208"
       },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1323,
-        "likes": 47,
+        "views": 1328,
+        "likes": 48,
         "comments": null,
         "data": "20261208"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 118,
-        "likes": 13,
+        "views": 172,
+        "likes": 14,
         "comments": null,
         "data": "20261208"
       }
@@ -427,7 +427,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis_02_short_altura.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -1108,6 +1108,10 @@ window.PAUTA = {
           "fala": "Quer ir além? Procure a imagem original do papel com o círculo vermelho. Ela está disponível na internet. Repare como o sinal sobe, chega no U e desce. São setenta e dois segundos que ninguém conseguiu repetir."
         },
         {
+          "id": "31x",
+          "fala": "E se você curte mistérios antigos, o Arquivo Gênesis, nosso canal irmão, investiga o que a arqueologia encontrou por trás das histórias da Bíblia."
+        },
+        {
           "id": "32",
           "fala": "E você? Acha que foi uma mensagem, ou um flash da natureza? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho pra receber um aviso quando sair um dossiê novo."
         }
@@ -1277,6 +1281,10 @@ window.PAUTA = {
         {
           "id": "29",
           "fala": "E a Marvel não para. Depois do Tânos, o próximo grande vilão do cinema é outro que você já viu por aqui no canal: o Doutor Destino, em Vingadores: Dúmsdei."
+        },
+        {
+          "id": "29x",
+          "fala": "E se você quer conhecer o Thor e o Loki de verdade, os dos mitos vikings, tem a história completa no Arquivo Mitológico, o nosso canal irmão."
         },
         {
           "id": "30",
@@ -1452,6 +1460,10 @@ window.PAUTA = {
         {
           "id": "34",
           "fala": "Então, qual Thor é o verdadeiro? O do mito é mais estranho, mais bruto e mais divertido do que muita gente imagina. A Marvel pegou o nome, o martelo e a força, e criou outro personagem."
+        },
+        {
+          "id": "34x",
+          "fala": "E se você curte a versão dos quadrinhos, o Arquivo Multiverso, nosso canal irmão, conta a origem dos heróis da Marvel, HQ contra filme."
         },
         {
           "id": "35",
