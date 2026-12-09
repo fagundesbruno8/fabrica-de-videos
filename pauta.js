@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T11:09:08-03:00",
+  "checkedAt": "2026-12-09T12:10:26-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T11:09:08-03:00",
+    "lidoEm": "2026-12-09T12:10:19-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 13,
-        "views": 3878,
-        "views7": 2909,
+        "views": 3945,
+        "views7": 2976,
         "videos": 17
       },
       "multiverso": {
-        "inscritos": 65,
-        "views": 9377,
-        "views7": 6218,
+        "inscritos": 66,
+        "views": 9551,
+        "views7": 6392,
         "videos": 17
       },
       "genesis": {
         "inscritos": 10,
-        "views": 3812,
-        "views7": 3812,
-        "videos": 6
+        "views": 3883,
+        "views7": 3883,
+        "videos": 7
       },
       "mitologico": {
         "inscritos": 8,
-        "views": 173,
-        "views7": 173,
-        "videos": 1
+        "views": 184,
+        "views7": 184,
+        "videos": 2
       }
     },
     "videos": {
@@ -89,8 +89,8 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 440,
-        "likes": 19,
+        "views": 507,
+        "likes": 21,
         "comments": null,
         "data": "20261209"
       },
@@ -185,7 +185,7 @@ window.PAUTA = {
       "HDTbG1SdUPA": {
         "canal": "multiverso",
         "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 35,
+        "views": 34,
         "likes": 1,
         "comments": null,
         "data": "20261206"
@@ -225,16 +225,16 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 448,
-        "likes": 19,
+        "views": 502,
+        "likes": 22,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 629,
-        "likes": 30,
+        "views": 750,
+        "likes": 31,
         "comments": null,
         "data": "20261208"
       },
@@ -318,20 +318,28 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "glm8WtWC73A": {
+        "canal": "genesis",
+        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
+        "views": 5,
+        "likes": 2,
+        "comments": null,
+        "data": "20261209"
+      },
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 846,
-        "likes": 53,
+        "views": 899,
+        "likes": 56,
         "comments": 1,
         "data": "20261209"
       },
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 452,
-        "likes": 20,
-        "comments": null,
+        "views": 465,
+        "likes": 25,
+        "comments": 1,
         "data": "20261208"
       },
       "L2_cHwYtQo0": {
@@ -350,11 +358,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "8h5qML1QFd4": {
+        "canal": "mitologico",
+        "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261209"
+      },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 173,
-        "likes": 14,
+        "views": 184,
+        "likes": 15,
         "comments": null,
         "data": "20261208"
       }
@@ -486,6 +502,20 @@ window.PAUTA = {
       "image": "assets/origens_03_wolverine_short.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/2icKI2ixKd0"
+    },
+    {
+      "id": "multiverso_hqxfilme_thanos",
+      "channel": "multiverso",
+      "title": "Por que o Thanos estalou os dedos? HQ × filme",
+      "format": "Episódio",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Origens",
+      "date": "2026-12-09T19:00:00-03:00",
+      "image": "assets/multiverso_hqxfilme_thanos.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/watch?v=gE9POXKsoDE"
     },
     {
       "id": "mitos_01_thor",
@@ -957,7 +987,7 @@ window.PAUTA = {
         },
         {
           "id": "01",
-          "fala": "O astrônomo que achou o registro escreveu uma palavra só na margem do papel: Uau! E esse virou o nome do maior mistério da busca por vida fora da Terra."
+          "fala": "O cientista que achou o registro escreveu uma palavra só na margem do papel: Uau! E esse virou o nome do maior mistério da busca por vida fora da Terra."
         },
         {
           "id": "02",
@@ -965,11 +995,11 @@ window.PAUTA = {
         },
         {
           "id": "03",
-          "fala": "O lugar: Délauer, no estado de Ohaio. Ali ficava o Big Ír, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Ohaio. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
+          "fala": "O lugar: Déla-uér, no estado de Orráiou. Ali ficava o Big Íer, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Orráiou. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
         },
         {
           "id": "04",
-          "fala": "O Big Ír não se mexia. Quem se mexia era a Terra. Conforme o planeta girava, o telescópio varria uma faixa do céu, como um farol ao contrário, escutando."
+          "fala": "O Big Íer não se mexia. Quem se mexia era a Terra. Conforme o planeta girava, o telescópio varria uma faixa do céu, como um farol ao contrário, escutando."
         },
         {
           "id": "05",
@@ -977,7 +1007,7 @@ window.PAUTA = {
         },
         {
           "id": "05b",
-          "fala": "Essa ideia já existia fazia tempo. Em mil novecentos e sessenta, o astrônomo Frénk Dreik fez a primeira busca organizada por sinais de outras civilizações. Apontou uma antena pra duas estrelas parecidas com o Sol e escutou por semanas. O projeto se chamou Ozma. E não ouviu nada além de ruído."
+          "fala": "Essa ideia já existia fazia tempo. Em mil novecentos e sessenta, o cientista Frénk Dreik fez a primeira busca organizada por sinais de outras civilizações. Apontou uma antena pra duas estrelas parecidas com o Sol e escutou por semanas. O projeto se chamou Ozma. E não ouviu nada além de ruído."
         },
         {
           "id": "06",
@@ -993,7 +1023,7 @@ window.PAUTA = {
         },
         {
           "id": "09",
-          "fala": "Só que ninguém viu na hora. Dias depois, um voluntário do projeto, o astrônomo Djéri Êman, estava revisando as folhas na mesa da cozinha de casa. Ele encontrou a sequência, pegou uma caneta vermelha, fez um círculo e escreveu ao lado: Uau!"
+          "fala": "Só que ninguém viu na hora. Dias depois, um voluntário do projeto, o pesquisador Djéri Íman, estava revisando as folhas na mesa da cozinha de casa. Ele encontrou a sequência, pegou uma caneta vermelha, fez um círculo e escreveu ao lado: Uau!"
         },
         {
           "id": "10",
@@ -1001,7 +1031,7 @@ window.PAUTA = {
         },
         {
           "id": "11",
-          "fala": "Primeiro detalhe: a duração. Setenta e dois segundos é exatamente o tempo que um ponto fixo do céu levava pra atravessar o campo de visão do Big Ír. Ou seja: o sinal se comportou como algo que vinha de longe, lá do espaço, e não de um avião ou de um satélite passando."
+          "fala": "Primeiro detalhe: a duração. Setenta e dois segundos é exatamente o tempo que um ponto fixo do céu levava pra atravessar o campo de visão do Big Íer. Ou seja: o sinal se comportou como algo que vinha de longe, lá do espaço, e não de um avião ou de um satélite passando."
         },
         {
           "id": "11b",
@@ -1009,11 +1039,11 @@ window.PAUTA = {
         },
         {
           "id": "12",
-          "fala": "Segundo detalhe: a frequência. O sinal estava pertinho de mil quatrocentos e vinte megahertz. Essa é a frequência natural do hidrogênio, o elemento mais comum do universo."
+          "fala": "Segundo detalhe: a frequência. O sinal estava pertinho de mil quatrocentos e vinte mega-hértz. Essa é a frequência natural do hidrogênio, o elemento mais comum do universo."
         },
         {
           "id": "13",
-          "fala": "Em mil novecentos e cinquenta e nove, dois físicos sugeriram que, se uma civilização quisesse ser ouvida, usaria justamente essa frequência. Seria como um canal universal, que qualquer astrônomo do cosmos conheceria."
+          "fala": "Em mil novecentos e cinquenta e nove, dois físicos sugeriram que, se uma civilização quisesse ser ouvida, usaria justamente essa frequência. Seria como um canal universal, que qualquer cientista do cosmos conheceria."
         },
         {
           "id": "13b",
@@ -1029,11 +1059,11 @@ window.PAUTA = {
         },
         {
           "id": "16",
-          "fala": "De onde ele veio? Da direção da constelação de Sagitário, perto de um grupo de estrelas chamado Chi Sagitário. Uma região do céu, não uma estrela específica."
+          "fala": "De onde ele veio? Da direção da constelação de Sagitário, perto de um grupo de estrelas chamado Qui Sagitário. Uma região do céu, não uma estrela específica."
         },
         {
           "id": "17",
-          "fala": "E aqui tem um enigma técnico. O Big Ír tinha duas cornetas de recepção, olhando pro mesmo ponto com alguns minutos de diferença. O sinal apareceu em uma só. Quando a segunda passou pelo mesmo lugar do céu, não tinha mais nada."
+          "fala": "E aqui tem um enigma técnico. O Big Íer tinha duas cornetas de recepção, olhando pro mesmo ponto com alguns minutos de diferença. O sinal apareceu em uma só. Quando a segunda passou pelo mesmo lugar do céu, não tinha mais nada."
         },
         {
           "id": "18",
@@ -1045,11 +1075,11 @@ window.PAUTA = {
         },
         {
           "id": "19",
-          "fala": "Então começou a caça. O próprio Êman apontou o telescópio pra mesma região dezenas de vezes nos meses seguintes. Nada."
+          "fala": "Então começou a caça. O próprio Íman apontou o telescópio pra mesma região dezenas de vezes nos meses seguintes. Nada."
         },
         {
           "id": "20",
-          "fala": "Anos depois, o pesquisador Róbert Grei passou décadas atrás do sinal. Usou radiotelescópios muito mais sensíveis, nos Estados Unidos e na Austrália. Ouviu a mesma região por horas. Silêncio."
+          "fala": "Anos depois, o pesquisador Róbert Grêi passou décadas atrás do sinal. Usou radiotelescópios muito mais sensíveis, nos Estados Unidos e na Austrália. Ouviu a mesma região por horas. Silêncio."
         },
         {
           "id": "21",
@@ -1057,11 +1087,11 @@ window.PAUTA = {
         },
         {
           "id": "21b",
-          "fala": "Em dois mil e vinte e dois, o astrônomo amador Alberto Cabaiêro analisou catálogos de estrelas daquela região e apontou uma candidata: uma estrela muito parecida com o Sol, a uns mil e oitocentos anos-luz de distância. É só um palpite estatístico, mas deu um alvo concreto pra quem quer continuar ouvindo."
+          "fala": "Em dois mil e vinte e dois, o pesquisador amador Alberto Cabaiêro analisou catálogos de estrelas daquela região e apontou uma candidata: uma estrela muito parecida com o Sol, a uns mil e oitocentos anos-luz de distância. É só um palpite estatístico, mas deu um alvo concreto pra quem quer continuar ouvindo."
         },
         {
           "id": "22",
-          "fala": "E o Big Ír? Foi desmontado em mil novecentos e noventa e oito. O terreno virou parte de um campo de golfe."
+          "fala": "E o Big Íer? Foi desmontado em mil novecentos e noventa e oito. O terreno virou parte de um campo de golfe."
         },
         {
           "id": "23",
@@ -1069,7 +1099,7 @@ window.PAUTA = {
         },
         {
           "id": "24",
-          "fala": "Mas outros astrônomos apontaram problemas: os cometas não estavam no lugar certo na hora certa, e cometas não costumam emitir um sinal tão forte e tão estreito. A teoria dos cometas perdeu força."
+          "fala": "Mas outros cientistas apontaram problemas: os cometas não estavam no lugar certo na hora certa, e cometas não costumam emitir um sinal tão forte e tão estreito. A teoria dos cometas perdeu força."
         },
         {
           "id": "25",
@@ -1093,7 +1123,7 @@ window.PAUTA = {
         },
         {
           "id": "29b",
-          "fala": "E o próprio Djéri Êman sempre foi cauteloso. Ele disse em entrevistas que, se fosse mesmo uma mensagem, a gente deveria ter ouvido de novo. Pra ele, o sinal é sugestivo, mas não prova nada."
+          "fala": "E o próprio Djéri Íman sempre foi cauteloso. Ele disse em entrevistas que, se fosse mesmo uma mensagem, a gente deveria ter ouvido de novo. Pra ele, o sinal é sugestivo, mas não prova nada."
         },
         {
           "id": "29c",
