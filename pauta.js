@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T22:49:12-03:00",
+  "checkedAt": "2026-12-08T22:58:52-03:00",
   "metricas": {
     "lidoEm": "2026-12-08T22:15:32-03:00",
     "canais": {
@@ -115,6 +115,34 @@ window.PAUTA = {
       "image": "assets/genesis_02_short_quem_matou.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/glm8WtWC73A"
+    },
+    {
+      "id": "dossie_002_dyatlov",
+      "channel": "arquivo",
+      "title": "Dossiê 002 · Nove jovens cortaram a barraca por dentro e fugiram na neve",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Dossiês Inexplicados",
+      "date": "2026-12-08T22:58:00-03:00",
+      "image": "assets/dossie_002_dyatlov.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/_oN3Qy4tIJk"
+    },
+    {
+      "id": "mitos_02_atena",
+      "channel": "mitologico",
+      "title": "Atenas quase se chamou Poseidônia? Atena × Poseidon",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-09T12:00:00-03:00",
+      "image": "assets/mitos_02_atena.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/8h5qML1QFd4"
     },
     {
       "id": "mitos_01_thor",
@@ -456,20 +484,6 @@ window.PAUTA = {
       "roteiro": null
     },
     {
-      "id": "pauta-3b0bb8ea003b4310843ae7e7a1a07c72",
-      "channel": "arquivo",
-      "title": "Dossiê 002 · Passo Dyatlov",
-      "format": "Episódio",
-      "status": "em_revisao",
-      "stage": "revisao",
-      "serie": "Dossiês Inexplicados",
-      "date": null,
-      "image": "assets/arquivo.webp",
-      "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito provável: TEORIA PROVÁVEL (avalanche em placa, estudo de 2021).",
-      "url": null,
-      "roteiro": null
-    },
-    {
       "id": "pauta-a2ec27751dbe4fd598f45a5d0a1f06c9",
       "channel": "arquivo",
       "title": "Dossiê 003 · O Homem de Somerton",
@@ -540,57 +554,6 @@ window.PAUTA = {
       "roteiro": null
     },
     {
-      "id": "pauta-04e14b85e5484dd1b7ba8f1edc56cb26",
-      "channel": "mitologico",
-      "title": "Mitos 02 · Atena × Poseidon: a disputa por Atenas",
-      "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
-      "serie": "Mitos em 1 minuto",
-      "date": "2026-12-08T21:00:00-03:00",
-      "image": "assets/mitologico.webp",
-      "note": "Grego.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Atenas quase se chamou Posseidônia. E quem decidiu o nome, segundo uma versão do mito, foram as mulheres!"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dois: Atena contra Posseidôn."
-        },
-        {
-          "id": "02",
-          "fala": "Na mitologia grega, dois deuses querem a mesma cidade. Pra decidir, cada um tem que dar um presente pro povo."
-        },
-        {
-          "id": "03",
-          "fala": "Posseidôn bate o tridente na rocha da Acrópole e brota uma fonte. Só que a água é salgada. Bonito, mas ninguém consegue beber!"
-        },
-        {
-          "id": "04",
-          "fala": "Atena planta a primeira oliveira. Dela vem azeitona, azeite, madeira e sombra. O presente vence, e a cidade vira Atenas."
-        },
-        {
-          "id": "05",
-          "fala": "Agora, o detalhe. Numa versão contada por um escritor romano, quem vota são os moradores. Os homens votam em Posseidôn, as mulheres em Atena. E as mulheres ganham por um voto!"
-        },
-        {
-          "id": "06",
-          "fala": "Posseidôn perde e se vinga com uma enchente. E, pra acalmar o deus do mar, a cidade tira das mulheres o direito de votar."
-        },
-        {
-          "id": "07",
-          "fala": "E isso está no mármore. O frontão do Partenôn mostrava essa disputa. E até hoje tem uma oliveira plantada na Acrópole, no lugar onde a de Atena teria nascido."
-        },
-        {
-          "id": "08",
-          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
-    },
-    {
       "id": "pauta-9db1a7693702421187bf4d19b9072275",
       "channel": "mitologico",
       "title": "Mitos 03 · Anúbis e a pesagem do coração",
@@ -631,61 +594,6 @@ window.PAUTA = {
       "note": "Grego.",
       "url": null,
       "roteiro": null
-    },
-    {
-      "id": "pauta-6f844ca40832476fb05d7a4c00991f68",
-      "channel": "arquivo",
-      "title": "Dossiê 002 · Passo Diátlov",
-      "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
-      "serie": "Dossiês Inexplicados",
-      "date": "2026-12-08T21:00:00-03:00",
-      "image": "assets/arquivo.webp",
-      "note": "Voz do Bruno (oratória). Esteira de hoje à noite.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Nove jovens montanhistas cortaram a própria barraca por dentro… e saíram correndo na neve, de meia, a trinta graus abaixo de zero."
-        },
-        {
-          "id": "01",
-          "fala": "Por quê?"
-        },
-        {
-          "id": "02",
-          "fala": "Arquivo Inexplicado. Dossiê, número dois: o Passo Diátlof."
-        },
-        {
-          "id": "03",
-          "fala": "Fevereiro de mil novecentos e cinquenta e nove. Montes Urais, na União Soviética. Um grupo de estudantes experientes, liderado por Ígor Diátlof, monta acampamento numa encosta."
-        },
-        {
-          "id": "04",
-          "fala": "Semanas depois, o resgate encontra a barraca rasgada de dentro pra fora, com as botas e os casacos ainda lá dentro."
-        },
-        {
-          "id": "05",
-          "fala": "Os corpos estavam espalhados a mais de um quilômetro. Alguns morreram de frio. Outros tinham fraturas graves no peito e na cabeça, sem marcas por fora."
-        },
-        {
-          "id": "06",
-          "fala": "A investigação soviética concluiu só isso: uma força da natureza irresistível. E as teorias explodiram: tempestade, teste militar, até ataque de alienígenas."
-        },
-        {
-          "id": "07",
-          "fala": "Em dois mil e vinte e um, dois cientistas suíços fizeram uma simulação com a neve daquela encosta. Uma pequena avalanche de placa, pesada, podia ter caído sobre a barraca à noite, causando aqueles ferimentos e o pânico."
-        },
-        {
-          "id": "08",
-          "fala": "Veredito do Arquivo: teoria provável."
-        },
-        {
-          "id": "09",
-          "fala": "E você? Acredita na avalanche? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
     },
     {
       "id": "pauta-d48134672f044ed8838d7feea75e2be0",
