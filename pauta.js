@@ -1,38 +1,38 @@
 window.PAUTA = {
-  "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T23:17:40-03:00",
+  "snapshot": "2026-12-09",
+  "checkedAt": "2026-12-09T00:19:14-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T23:17:37-03:00",
+    "lidoEm": "2026-12-09T00:19:14-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 10,
-        "views": 3385,
-        "views7": 2416,
+        "views": 3439,
+        "views7": 2470,
         "videos": 17
       },
       "multiverso": {
-        "inscritos": 53,
-        "views": 8959,
-        "views7": 5801,
+        "inscritos": 52,
+        "views": 9021,
+        "views7": 5863,
         "videos": 17
       },
       "genesis": {
         "inscritos": 9,
-        "views": 3086,
-        "views7": 3086,
+        "views": 3145,
+        "views7": 3145,
         "videos": 6
       },
       "mitologico": {
         "inscritos": 7,
-        "views": 113,
-        "views7": 113,
+        "views": 118,
+        "views7": 118,
         "videos": 1
       }
     },
     "videos": {
       "eXRc_tIlYAQ": {
         "canal": "arquivo",
-        "titulo": "Stalingrado: Por Que Hitler Não Deixou o 6º Exército Fugir",
+        "titulo": "Por que Hitler não deixou seu exército fugir?",
         "views": 6,
         "likes": 2,
         "comments": 1,
@@ -40,7 +40,7 @@ window.PAUTA = {
       },
       "XhmZLcot6-4": {
         "canal": "arquivo",
-        "titulo": "A Curva Errada Que Começou a Primeira Guerra Mundial",
+        "titulo": "Uma curva errada começou a Primeira Guerra",
         "views": 29,
         "likes": 3,
         "comments": 1,
@@ -48,7 +48,7 @@ window.PAUTA = {
       },
       "Tq0qVi0OIXQ": {
         "canal": "arquivo",
-        "titulo": "A Cidade Que Escapou da Bomba Atômica Por Causa das Nuvens",
+        "titulo": "As nuvens que salvaram uma cidade da bomba",
         "views": 8,
         "likes": 2,
         "comments": null,
@@ -56,7 +56,7 @@ window.PAUTA = {
       },
       "BTq1MxeAGtg": {
         "canal": "arquivo",
-        "titulo": "25 Mil Brasileiros Contra os Nazistas: A História da FEB",
+        "titulo": "Por que o Brasil mandou 25 mil soldados à guerra?",
         "views": 12,
         "likes": 1,
         "comments": null,
@@ -64,7 +64,7 @@ window.PAUTA = {
       },
       "HncQwOSIMU0": {
         "canal": "arquivo",
-        "titulo": "A Falha Que Destruiu a Máquina 'Inquebrável' de Hitler",
+        "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
         "views": 10,
         "likes": 2,
         "comments": null,
@@ -72,7 +72,7 @@ window.PAUTA = {
       },
       "vTBlML_iFGo": {
         "canal": "arquivo",
-        "titulo": "O Exército Que Nunca Existiu e Enganou Hitler no Dia D",
+        "titulo": "O exército inflável que enganou Hitler",
         "views": 11,
         "likes": 2,
         "comments": null,
@@ -80,7 +80,7 @@ window.PAUTA = {
       },
       "3_aG0i4NW-U": {
         "canal": "arquivo",
-        "titulo": "Faltava Uma Assinatura Para a Terceira Guerra Mundial",
+        "titulo": "Só faltou uma assinatura para a 3ª Guerra",
         "views": 11,
         "likes": 2,
         "comments": null,
@@ -88,16 +88,16 @@ window.PAUTA = {
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
-        "titulo": "Nove jovens cortaram a barraca por dentro e fugiram na neve 🏔️ #PassoDyatlov #Shorts",
-        "views": 24,
-        "likes": 1,
+        "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
+        "views": 67,
+        "likes": 6,
         "comments": null,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou de um avião com 200 mil dólares e sumiu 🪂 #DBCooper #Shorts",
-        "views": 113,
+        "views": 124,
         "likes": 5,
         "comments": null,
         "data": "20261208"
@@ -168,8 +168,8 @@ window.PAUTA = {
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
-        "titulo": "Cavaleiro da Lua — a origem que a série mudou | Origens 01",
-        "views": 410,
+        "titulo": "O que a série mudou no Cavaleiro da Lua",
+        "views": 411,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -184,7 +184,7 @@ window.PAUTA = {
       },
       "HDTbG1SdUPA": {
         "canal": "multiverso",
-        "titulo": "Guerras Secretas 1984 - O torneio que o Destino hackeou",
+        "titulo": "O torneio cósmico que o Doutor Destino roubou",
         "views": 30,
         "likes": 1,
         "comments": null,
@@ -192,7 +192,7 @@ window.PAUTA = {
       },
       "26yDgPt8uAY": {
         "canal": "multiverso",
-        "titulo": "Galactus chegou à Terra. Por que ele aceitou ir embora?",
+        "titulo": "Por que Galactus desistiu de devorar a Terra?",
         "views": 133,
         "likes": 8,
         "comments": null,
@@ -200,7 +200,7 @@ window.PAUTA = {
       },
       "PeDxWHF0MRw": {
         "canal": "multiverso",
-        "titulo": "Guerras Secretas 2015 - Como o Destino virou Deus Imperador",
+        "titulo": "Como o Doutor Destino virou Deus",
         "views": 29,
         "likes": 6,
         "comments": null,
@@ -208,7 +208,7 @@ window.PAUTA = {
       },
       "9IVcf8WoGCE": {
         "canal": "multiverso",
-        "titulo": "Triunfo e Tormento - O favor que levou o Estranho ao inferno",
+        "titulo": "Por que o Doutor Estranho desceu ao inferno?",
         "views": 18,
         "likes": 5,
         "comments": 1,
@@ -216,24 +216,24 @@ window.PAUTA = {
       },
       "2icKI2ixKd0": {
         "canal": "multiverso",
-        "titulo": "O Wolverine dos quadrinhos tem 1,60 m? Origens 03 🐺 #Shorts",
-        "views": 0,
-        "likes": null,
+        "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
+        "views": 31,
+        "likes": 3,
         "comments": null,
         "data": "20261209"
       },
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 285,
-        "likes": 11,
+        "views": 287,
+        "likes": 12,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 499,
+        "views": 527,
         "likes": 11,
         "comments": null,
         "data": "20261208"
@@ -304,7 +304,7 @@ window.PAUTA = {
       },
       "94HqA5sOpPE": {
         "canal": "genesis",
-        "titulo": "Davi e Golias: quão grande era o gigante? O que a Bíblia, o cinema e a arqueologia dizem",
+        "titulo": "Qual era o tamanho real de Golias?",
         "views": 0,
         "likes": null,
         "comments": null,
@@ -312,7 +312,7 @@ window.PAUTA = {
       },
       "-b_ify7pTBM": {
         "canal": "genesis",
-        "titulo": "A Arca de Noé existiu? O que a Bíblia, o cinema e a arqueologia dizem",
+        "titulo": "A Arca de Noé existiu de verdade?",
         "views": 22,
         "likes": 2,
         "comments": null,
@@ -321,39 +321,39 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 196,
-        "likes": 12,
+        "views": 231,
+        "likes": 14,
         "comments": null,
         "data": "20261209"
       },
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 426,
-        "likes": 15,
+        "views": 444,
+        "likes": 16,
         "comments": null,
         "data": "20261208"
       },
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1124,
-        "likes": 15,
+        "views": 1125,
+        "likes": 16,
         "comments": null,
         "data": "20261208"
       },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1318,
-        "likes": 46,
+        "views": 1323,
+        "likes": 47,
         "comments": null,
         "data": "20261208"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
-        "titulo": "Thor já se vestiu de noiva? O mito do martelo roubado 🔨 #Shorts",
-        "views": 113,
+        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
+        "views": 118,
         "likes": 13,
         "comments": null,
         "data": "20261208"
