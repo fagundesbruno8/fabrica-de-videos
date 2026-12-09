@@ -1,35 +1,43 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T16:12:23-03:00",
+  "checkedAt": "2026-12-09T17:12:49-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T16:12:23-03:00",
+    "lidoEm": "2026-12-09T17:12:49-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 15,
-        "views": 4027,
-        "views7": 3057,
-        "videos": 17
+        "inscritos": 14,
+        "views": 4049,
+        "views7": 3079,
+        "videos": 18
       },
       "multiverso": {
-        "inscritos": 64,
-        "views": 10837,
-        "views7": 7678,
+        "inscritos": 69,
+        "views": 10931,
+        "views7": 7772,
         "videos": 17
       },
       "genesis": {
         "inscritos": 9,
-        "views": 4443,
-        "views7": 4443,
+        "views": 4475,
+        "views7": 4475,
         "videos": 7
       },
       "mitologico": {
-        "inscritos": 8,
-        "views": 225,
-        "views7": 225,
+        "inscritos": 9,
+        "views": 233,
+        "views7": 233,
         "videos": 2
       }
     },
     "videos": {
+      "7I8TfU9cGY8": {
+        "canal": "arquivo",
+        "titulo": "O sinal do espaço que nunca mais voltou",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261209"
+      },
       "eXRc_tIlYAQ": {
         "canal": "arquivo",
         "titulo": "Por que Hitler não deixou seu exército fugir?",
@@ -89,8 +97,8 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 576,
-        "likes": 28,
+        "views": 598,
+        "likes": 27,
         "comments": 2,
         "data": "20261209"
       },
@@ -169,7 +177,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 1552,
+        "views": 1560,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -225,16 +233,16 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 710,
-        "likes": 31,
+        "views": 782,
+        "likes": 33,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 751,
-        "likes": 28,
+        "views": 765,
+        "likes": 33,
         "comments": null,
         "data": "20261208"
       },
@@ -305,7 +313,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 41,
+        "views": 42,
         "likes": 2,
         "comments": null,
         "data": "20261209"
@@ -313,7 +321,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 24,
+        "views": 29,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -329,7 +337,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1252,
+        "views": 1272,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -337,8 +345,8 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 608,
-        "likes": 26,
+        "views": 609,
+        "likes": 25,
         "comments": 1,
         "data": "20261208"
       },
@@ -353,7 +361,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1330,
+        "views": 1335,
         "likes": 48,
         "comments": null,
         "data": "20261208"
@@ -361,7 +369,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 26,
+        "views": 33,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -369,7 +377,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 199,
+        "views": 200,
         "likes": 16,
         "comments": null,
         "data": "20261208"
