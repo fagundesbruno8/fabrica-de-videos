@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T22:15:32-03:00",
+  "checkedAt": "2026-12-08T22:49:12-03:00",
   "metricas": {
     "lidoEm": "2026-12-08T22:15:32-03:00",
     "canais": {
@@ -89,6 +89,34 @@ window.PAUTA = {
       "url": "https://www.youtube.com/shorts/hLe52izvDE8"
     },
     {
+      "id": "genesis_02_short_altura",
+      "channel": "genesis",
+      "title": "Golias tinha 2,90 m… ou 2 m?",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-08T22:50:00-03:00",
+      "image": "assets/genesis_02_short_altura.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
+    },
+    {
+      "id": "genesis_02_short_quem_matou",
+      "channel": "genesis",
+      "title": "Quem matou Golias? A Bíblia cita dois nomes",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-09T12:00:00-03:00",
+      "image": "assets/genesis_02_short_quem_matou.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/glm8WtWC73A"
+    },
+    {
       "id": "mitos_01_thor",
       "channel": "mitologico",
       "title": "Thor já se vestiu de noiva? O mito do martelo roubado",
@@ -163,13 +191,13 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "Ficha 02 · Davi e Golias: quão grande era o gigante?",
       "format": "Episódio",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "publicado",
+      "stage": "publicado",
       "serie": "Fichas do Gênesis",
-      "date": "2026-12-08T21:00:00-03:00",
+      "date": "2026-12-08T22:45:00-03:00",
       "image": "assets/genesis.webp",
       "note": "Longo ≈ 8 min · esteira de hoje à noite. Shorts: altura 2,90 × 2 m; quem matou Golias.",
-      "url": null,
+      "url": "https://youtu.be/94HqA5sOpPE",
       "roteiro": [
         {
           "id": "00",
@@ -674,11 +702,11 @@ window.PAUTA = {
       "roteiro": [
         {
           "id": "00",
-          "fala": "O Uólverin dos quadrinhos tem um metro e sessenta de altura. E na primeira aparição, nem era um Éks-Men!"
+          "fala": "O Vôlverine dos quadrinhos tem um metro e sessenta de altura. E na primeira aparição, nem era um Éks-Men!"
         },
         {
           "id": "01",
-          "fala": "Arquivo Multiverso. Origens, número três: Uólverin."
+          "fala": "Arquivo Multiverso. Origens, número três: Vôlverine."
         },
         {
           "id": "02",
@@ -702,7 +730,7 @@ window.PAUTA = {
         },
         {
           "id": "07",
-          "fala": "No cinema, o Hiu Djékman fez o Uólverin por mais de vinte anos. Com quase um metro e noventa. Trinta centímetros mais alto que o original!"
+          "fala": "No cinema, o Hiu Djékman fez o Vôlverine por mais de vinte anos. Com quase um metro e noventa. Trinta centímetros mais alto que o original!"
         },
         {
           "id": "08",
