@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T13:11:11-03:00",
+  "checkedAt": "2026-12-09T14:11:34-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T13:11:10-03:00",
+    "lidoEm": "2026-12-09T14:11:34-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 3957,
-        "views7": 2988,
+        "views": 3969,
+        "views7": 3000,
         "videos": 17
       },
       "multiverso": {
-        "inscritos": 66,
-        "views": 10607,
-        "views7": 7448,
+        "inscritos": 67,
+        "views": 10659,
+        "views7": 7500,
         "videos": 17
       },
       "genesis": {
         "inscritos": 9,
-        "views": 4250,
-        "views7": 4250,
+        "views": 4399,
+        "views7": 4399,
         "videos": 7
       },
       "mitologico": {
@@ -89,15 +89,15 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 519,
+        "views": 526,
         "likes": 24,
-        "comments": 1,
+        "comments": 2,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 183,
+        "views": 188,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "HDTbG1SdUPA": {
         "canal": "multiverso",
         "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 34,
+        "views": 35,
         "likes": 1,
         "comments": null,
         "data": "20261206"
@@ -225,8 +225,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 561,
-        "likes": 23,
+        "views": 612,
+        "likes": 27,
         "comments": null,
         "data": "20261208"
       },
@@ -305,7 +305,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 35,
+        "views": 41,
         "likes": 2,
         "comments": null,
         "data": "20261209"
@@ -321,15 +321,15 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 38,
-        "likes": 3,
+        "views": 52,
+        "likes": 4,
         "comments": null,
         "data": "20261209"
       },
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1220,
+        "views": 1252,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -337,15 +337,15 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 476,
-        "likes": 25,
+        "views": 579,
+        "likes": 26,
         "comments": 1,
         "data": "20261208"
       },
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1127,
+        "views": 1121,
         "likes": 17,
         "comments": null,
         "data": "20261208"
@@ -502,6 +502,20 @@ window.PAUTA = {
       "image": "assets/origens_03_wolverine_short.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/2icKI2ixKd0"
+    },
+    {
+      "id": "arquivo_dossie_completo_wow",
+      "channel": "arquivo",
+      "title": "O sinal do espaço que nunca mais voltou",
+      "format": "Episódio",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Dossiês Inexplicados",
+      "date": "2026-12-09T17:00:00-03:00",
+      "image": "assets/arquivo_dossie_completo_wow.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/watch?v=7I8TfU9cGY8"
     },
     {
       "id": "multiverso_hqxfilme_thanos",
@@ -995,7 +1009,7 @@ window.PAUTA = {
         },
         {
           "id": "03",
-          "fala": "O lugar: o interior de Ohaio, nos Estados Unidos. Ali ficava o Big Íer, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Ohaio. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
+          "fala": "O lugar: o interior de Orráiou, nos Estados Unidos. Ali ficava o Big Íer, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Orráiou. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
         },
         {
           "id": "04",
