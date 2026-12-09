@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T15:11:56-03:00",
+  "checkedAt": "2026-12-09T16:12:23-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T15:11:56-03:00",
+    "lidoEm": "2026-12-09T16:12:23-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 15,
-        "views": 3998,
-        "views7": 3028,
+        "views": 4027,
+        "views7": 3057,
         "videos": 17
       },
       "multiverso": {
         "inscritos": 64,
-        "views": 10686,
-        "views7": 7527,
+        "views": 10837,
+        "views7": 7678,
         "videos": 17
       },
       "genesis": {
         "inscritos": 9,
-        "views": 4427,
-        "views7": 4427,
+        "views": 4443,
+        "views7": 4443,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 8,
-        "views": 230,
-        "views7": 230,
+        "views": 225,
+        "views7": 225,
         "videos": 2
       }
     },
@@ -89,15 +89,15 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 553,
-        "likes": 26,
+        "views": 576,
+        "likes": 28,
         "comments": 2,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 188,
+        "views": 194,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 1473,
+        "views": 1552,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -225,8 +225,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 638,
-        "likes": 28,
+        "views": 710,
+        "likes": 31,
         "comments": null,
         "data": "20261208"
       },
@@ -305,7 +305,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 42,
+        "views": 41,
         "likes": 2,
         "comments": null,
         "data": "20261209"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 29,
+        "views": 24,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 50,
+        "views": 67,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 603,
+        "views": 608,
         "likes": 26,
         "comments": 1,
         "data": "20261208"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 31,
+        "views": 26,
         "likes": 4,
         "comments": null,
         "data": "20261209"
