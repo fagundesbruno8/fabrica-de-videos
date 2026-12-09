@@ -1,332 +1,35 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T20:47:52-03:00",
+  "checkedAt": "2026-12-08T21:14:15-03:00",
   "metricas": {
-    "lidoEm": "2026-12-08T20:12:48-03:00",
+    "lidoEm": "2026-12-08T21:14:15-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 9,
-        "views": 3357,
-        "views7": 3357,
-        "videos": 16
+        "views": 0,
+        "views7": 0,
+        "videos": 0
       },
       "multiverso": {
         "inscritos": 53,
-        "views": 8748,
-        "views7": 5589,
-        "videos": 16
+        "views": 0,
+        "views7": 0,
+        "videos": 0
       },
       "genesis": {
         "inscritos": 8,
-        "views": 2849,
-        "views7": 2849,
-        "videos": 4
+        "views": 0,
+        "views7": 0,
+        "videos": 0
       },
       "mitologico": {
         "inscritos": 7,
-        "views": 100,
-        "views7": 100,
-        "videos": 1
+        "views": 0,
+        "views7": 0,
+        "videos": 0
       }
     },
-    "videos": {
-      "eXRc_tIlYAQ": {
-        "canal": "arquivo",
-        "titulo": "Stalingrado: Por Que Hitler Não Deixou o 6º Exército Fugir",
-        "views": 6,
-        "likes": 2,
-        "comments": 1,
-        "data": "20261205"
-      },
-      "XhmZLcot6-4": {
-        "canal": "arquivo",
-        "titulo": "A Curva Errada Que Começou a Primeira Guerra Mundial",
-        "views": 29,
-        "likes": 3,
-        "comments": 1,
-        "data": "20261205"
-      },
-      "Tq0qVi0OIXQ": {
-        "canal": "arquivo",
-        "titulo": "A Cidade Que Escapou da Bomba Atômica Por Causa das Nuvens",
-        "views": 8,
-        "likes": 2,
-        "comments": null,
-        "data": "20261203"
-      },
-      "BTq1MxeAGtg": {
-        "canal": "arquivo",
-        "titulo": "25 Mil Brasileiros Contra os Nazistas: A História da FEB",
-        "views": 12,
-        "likes": 1,
-        "comments": null,
-        "data": "20261203"
-      },
-      "HncQwOSIMU0": {
-        "canal": "arquivo",
-        "titulo": "A Falha Que Destruiu a Máquina 'Inquebrável' de Hitler",
-        "views": 10,
-        "likes": 2,
-        "comments": null,
-        "data": "20261202"
-      },
-      "vTBlML_iFGo": {
-        "canal": "arquivo",
-        "titulo": "O Exército Que Nunca Existiu e Enganou Hitler no Dia D",
-        "views": 11,
-        "likes": 2,
-        "comments": null,
-        "data": "20261202"
-      },
-      "3_aG0i4NW-U": {
-        "canal": "arquivo",
-        "titulo": "Faltava Uma Assinatura Para a Terceira Guerra Mundial",
-        "views": 11,
-        "likes": 2,
-        "comments": null,
-        "data": "20261201"
-      },
-      "FRSAQAkiI2s": {
-        "canal": "arquivo",
-        "titulo": "O homem que pulou de um avião com 200 mil dólares e sumiu 🪂 #DBCooper #Shorts",
-        "views": 109,
-        "likes": 4,
-        "comments": null,
-        "data": "20261208"
-      },
-      "JP27vQEgWeE": {
-        "canal": "arquivo",
-        "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1177,
-        "likes": 29,
-        "comments": null,
-        "data": "20261203"
-      },
-      "ZUhr67zbhoo": {
-        "canal": "arquivo",
-        "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
-        "views": 64,
-        "likes": 6,
-        "comments": null,
-        "data": "20261203"
-      },
-      "yRyzrYIe1a0": {
-        "canal": "arquivo",
-        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
-        "views": 147,
-        "likes": 11,
-        "comments": null,
-        "data": "20261203"
-      },
-      "lm5bsDYCkTY": {
-        "canal": "arquivo",
-        "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
-        "views": 581,
-        "likes": 9,
-        "comments": null,
-        "data": "20261202"
-      },
-      "_oTP1-hTnEo": {
-        "canal": "arquivo",
-        "titulo": "O exército feito de balões 🎈 #ExércitoFantasma",
-        "views": 143,
-        "likes": 5,
-        "comments": null,
-        "data": "20261202"
-      },
-      "RAPs854YFzM": {
-        "canal": "arquivo",
-        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
-        "views": 91,
-        "likes": 7,
-        "comments": null,
-        "data": "20261202"
-      },
-      "oEPMUfK6x4M": {
-        "canal": "arquivo",
-        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 713,
-        "likes": 29,
-        "comments": null,
-        "data": "20261201"
-      },
-      "y8brxGT1FBw": {
-        "canal": "arquivo",
-        "titulo": "O submarino que quase lançou um torpedo nuclear",
-        "views": 245,
-        "likes": 19,
-        "comments": null,
-        "data": "20261201"
-      },
-      "0T-4nePUW74": {
-        "canal": "multiverso",
-        "titulo": "Cavaleiro da Lua — a origem que a série mudou | Origens 01",
-        "views": 324,
-        "likes": 6,
-        "comments": null,
-        "data": "20261207"
-      },
-      "dJ2ZwOdnngY": {
-        "canal": "multiverso",
-        "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 544,
-        "likes": 10,
-        "comments": null,
-        "data": "20261206"
-      },
-      "HDTbG1SdUPA": {
-        "canal": "multiverso",
-        "titulo": "Guerras Secretas 1984 - O torneio que o Destino hackeou",
-        "views": 29,
-        "likes": 1,
-        "comments": null,
-        "data": "20261206"
-      },
-      "26yDgPt8uAY": {
-        "canal": "multiverso",
-        "titulo": "Galactus chegou à Terra. Por que ele aceitou ir embora?",
-        "views": 133,
-        "likes": 8,
-        "comments": null,
-        "data": "20261205"
-      },
-      "PeDxWHF0MRw": {
-        "canal": "multiverso",
-        "titulo": "Guerras Secretas 2015 - Como o Destino virou Deus Imperador",
-        "views": 29,
-        "likes": 6,
-        "comments": null,
-        "data": "20261130"
-      },
-      "9IVcf8WoGCE": {
-        "canal": "multiverso",
-        "titulo": "Triunfo e Tormento - O favor que levou o Estranho ao inferno",
-        "views": 19,
-        "likes": 5,
-        "comments": 1,
-        "data": "20261130"
-      },
-      "IpWUnLCSkyw": {
-        "canal": "multiverso",
-        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 188,
-        "likes": 9,
-        "comments": null,
-        "data": "20261208"
-      },
-      "5oLCR4DJN-M": {
-        "canal": "multiverso",
-        "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 484,
-        "likes": 10,
-        "comments": null,
-        "data": "20261208"
-      },
-      "7akbqXP9X7Y": {
-        "canal": "multiverso",
-        "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1139,
-        "likes": 32,
-        "comments": null,
-        "data": "20261206"
-      },
-      "SE9GACSPe6k": {
-        "canal": "multiverso",
-        "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1101,
-        "likes": 30,
-        "comments": null,
-        "data": "20261206"
-      },
-      "IO5LqVjhlPo": {
-        "canal": "multiverso",
-        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 576,
-        "likes": 23,
-        "comments": 1,
-        "data": "20261204"
-      },
-      "aC_OtQft6Sc": {
-        "canal": "multiverso",
-        "titulo": "O pacto que transformou Norrin no Surfista Prateado #Shorts",
-        "views": 469,
-        "likes": 14,
-        "comments": null,
-        "data": "20261203"
-      },
-      "w-pk-fV_rg4": {
-        "canal": "multiverso",
-        "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 602,
-        "likes": 26,
-        "comments": null,
-        "data": "20261202"
-      },
-      "8CJQ7ADjXV8": {
-        "canal": "multiverso",
-        "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1177,
-        "likes": 36,
-        "comments": null,
-        "data": "20261130"
-      },
-      "JN9Pff5xVvk": {
-        "canal": "multiverso",
-        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 705,
-        "likes": 20,
-        "comments": null,
-        "data": "20261130"
-      },
-      "vFS80Fn_64A": {
-        "canal": "multiverso",
-        "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1229,
-        "likes": 32,
-        "comments": null,
-        "data": "20261130"
-      },
-      "-b_ify7pTBM": {
-        "canal": "genesis",
-        "titulo": "A Arca de Noé existiu? O que a Bíblia, o cinema e a arqueologia dizem",
-        "views": 22,
-        "likes": 2,
-        "comments": null,
-        "data": "20261208"
-      },
-      "hLe52izvDE8": {
-        "canal": "genesis",
-        "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 405,
-        "likes": 15,
-        "comments": null,
-        "data": "20261208"
-      },
-      "L2_cHwYtQo0": {
-        "canal": "genesis",
-        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1124,
-        "likes": 15,
-        "comments": null,
-        "data": "20261208"
-      },
-      "y_LrzbubXmo": {
-        "canal": "genesis",
-        "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1298,
-        "likes": 45,
-        "comments": null,
-        "data": "20261208"
-      },
-      "mnhZ0zx8mIM": {
-        "canal": "mitologico",
-        "titulo": "Thor já se vestiu de noiva? O mito do martelo roubado 🔨 #Shorts",
-        "views": 100,
-        "likes": 13,
-        "comments": null,
-        "data": "20261208"
-      }
-    }
+    "videos": {}
   },
   "cards": [
     {
