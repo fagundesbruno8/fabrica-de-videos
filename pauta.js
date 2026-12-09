@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-08",
-  "checkedAt": "2026-12-08T22:58:52-03:00",
+  "checkedAt": "2026-12-08T23:09:28-03:00",
   "metricas": {
     "lidoEm": "2026-12-08T22:15:32-03:00",
     "canais": {
@@ -143,6 +143,20 @@ window.PAUTA = {
       "image": "assets/mitos_02_atena.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/8h5qML1QFd4"
+    },
+    {
+      "id": "origens_03_wolverine_short",
+      "channel": "multiverso",
+      "title": "O Wolverine dos quadrinhos tem 1,60 m? Origens 03",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Origens",
+      "date": "2026-12-08T23:05:00-03:00",
+      "image": "assets/origens_03_wolverine_short.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/2icKI2ixKd0"
     },
     {
       "id": "mitos_01_thor",
@@ -594,57 +608,6 @@ window.PAUTA = {
       "note": "Grego.",
       "url": null,
       "roteiro": null
-    },
-    {
-      "id": "pauta-d48134672f044ed8838d7feea75e2be0",
-      "channel": "multiverso",
-      "title": "Origens 03 · Wolverine: o baixinho que estreou contra o Hulk",
-      "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
-      "serie": "Origens",
-      "date": "2026-12-08T21:00:00-03:00",
-      "image": "assets/multiverso.webp",
-      "note": "Voz do Will. Esteira de hoje à noite.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "O Vôlverine dos quadrinhos tem um metro e sessenta de altura. E na primeira aparição, nem era um Éks-Men!"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Origens, número três: Vôlverine."
-        },
-        {
-          "id": "02",
-          "fala": "Outubro de mil novecentos e setenta e quatro. O Incrível Râlk, número cento e oitenta. Na última página, aparece um baixinho canadense de uniforme amarelo e azul, com bigodes na máscara."
-        },
-        {
-          "id": "03",
-          "fala": "Na edição seguinte, ele luta contra o Râlk. Era um agente do governo do Canadá, criado por Rói Tômas, Len Uáin e Djón Romíta pai."
-        },
-        {
-          "id": "04",
-          "fala": "As garras? No começo, a ideia era que elas saíssem das luvas. Só depois viraram parte do próprio corpo."
-        },
-        {
-          "id": "05",
-          "fala": "E o passado dele ficou um mistério por vinte e sete anos. Só em dois mil e um a série Origem contou quem ele era: Djeimes Ráulet, um menino doente nascido no Canadá no século dezenove."
-        },
-        {
-          "id": "06",
-          "fala": "O esqueleto de adamântium veio do programa Arma X, numa história clássica de mil novecentos e noventa e um."
-        },
-        {
-          "id": "07",
-          "fala": "No cinema, o Hiu Djékman fez o Vôlverine por mais de vinte anos. Com quase um metro e noventa. Trinta centímetros mais alto que o original!"
-        },
-        {
-          "id": "08",
-          "fala": "Qual herói você quer no próximo Origens? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
     },
     {
       "id": "pauta-f39bd5bd4e594a9fa5355a417493aecb",
