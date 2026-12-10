@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T01:19:09-03:00",
+  "checkedAt": "2026-12-10T01:22:27-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T01:19:09-03:00",
+    "lidoEm": "2026-12-10T01:22:27-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
@@ -12,8 +12,8 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 71,
-        "views": 11766,
-        "views7": 8002,
+        "views": 11753,
+        "views7": 7989,
         "videos": 18
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 15,
-        "views": 468,
-        "views7": 468,
+        "views": 469,
+        "views7": 469,
         "videos": 3
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 815,
+        "views": 809,
         "likes": 31,
         "comments": 2,
         "data": "20261209"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 204,
+        "views": 210,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 1831,
+        "views": 1818,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -322,7 +322,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
         "views": 111,
-        "likes": 4,
+        "likes": 3,
         "comments": null,
         "data": "20261209"
       },
@@ -377,8 +377,8 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 1,
-        "likes": 1,
+        "views": 2,
+        "likes": 3,
         "comments": null,
         "data": "20261210"
       },
