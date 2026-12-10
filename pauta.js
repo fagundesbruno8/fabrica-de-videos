@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T13:46:27-03:00",
+  "checkedAt": "2026-12-10T14:46:51-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T13:46:27-03:00",
+    "lidoEm": "2026-12-10T14:46:51-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4023,
-        "views7": 2459,
-        "videos": 15
+        "views": 4434,
+        "views7": 2625,
+        "videos": 19
       },
       "multiverso": {
-        "inscritos": 82,
-        "views": 12887,
-        "views7": 9123,
-        "videos": 18
+        "inscritos": 86,
+        "views": 11267,
+        "views7": 7503,
+        "videos": 17
       },
       "genesis": {
-        "inscritos": 13,
-        "views": 2447,
-        "views7": 2447,
-        "videos": 6
+        "inscritos": 14,
+        "views": 4810,
+        "views7": 4810,
+        "videos": 7
       },
       "mitologico": {
-        "inscritos": 16,
-        "views": 628,
-        "views7": 628,
+        "inscritos": 20,
+        "views": 742,
+        "views7": 742,
         "videos": 3
       }
     },
@@ -38,6 +38,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261209"
       },
+      "eXRc_tIlYAQ": {
+        "canal": "arquivo",
+        "titulo": "Por que Hitler não deixou seu exército fugir?",
+        "views": 8,
+        "likes": 2,
+        "comments": 1,
+        "data": "20261205"
+      },
       "XhmZLcot6-4": {
         "canal": "arquivo",
         "titulo": "Uma curva errada começou a Primeira Guerra",
@@ -45,6 +53,14 @@ window.PAUTA = {
         "likes": 3,
         "comments": 1,
         "data": "20261205"
+      },
+      "Tq0qVi0OIXQ": {
+        "canal": "arquivo",
+        "titulo": "As nuvens que salvaram uma cidade da bomba",
+        "views": 8,
+        "likes": 2,
+        "comments": null,
+        "data": "20261203"
       },
       "BTq1MxeAGtg": {
         "canal": "arquivo",
@@ -81,15 +97,15 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 34,
-        "likes": 2,
+        "views": 36,
+        "likes": 3,
         "comments": null,
         "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 923,
+        "views": 924,
         "likes": 33,
         "comments": 2,
         "data": "20261209"
@@ -115,6 +131,14 @@ window.PAUTA = {
         "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
         "views": 66,
         "likes": 6,
+        "comments": null,
+        "data": "20261203"
+      },
+      "yRyzrYIe1a0": {
+        "canal": "arquivo",
+        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
+        "views": 147,
+        "likes": 11,
         "comments": null,
         "data": "20261203"
       },
@@ -150,21 +174,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
-      "GVIUX0-UXvo": {
-        "canal": "multiverso",
-        "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 48,
-        "likes": 6,
+      "y8brxGT1FBw": {
+        "canal": "arquivo",
+        "titulo": "O submarino que quase lançou um torpedo nuclear",
+        "views": 245,
+        "likes": 19,
         "comments": null,
-        "data": "20261210"
-      },
-      "0T-4nePUW74": {
-        "canal": "multiverso",
-        "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 2135,
-        "likes": 6,
-        "comments": null,
-        "data": "20261207"
+        "data": "20261201"
       },
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
@@ -209,15 +225,23 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 484,
-        "likes": 27,
+        "views": 838,
+        "likes": 55,
         "comments": null,
         "data": "20261210"
+      },
+      "2icKI2ixKd0": {
+        "canal": "multiverso",
+        "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
+        "views": 40,
+        "likes": 4,
+        "comments": null,
+        "data": "20261209"
       },
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1160,
+        "views": 1114,
         "likes": 44,
         "comments": null,
         "data": "20261208"
@@ -225,15 +249,15 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1275,
-        "likes": 62,
+        "views": 1488,
+        "likes": 64,
         "comments": null,
         "data": "20261208"
       },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1144,
+        "views": 1145,
         "likes": 32,
         "comments": null,
         "data": "20261206"
@@ -241,7 +265,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1105,
+        "views": 1106,
         "likes": 30,
         "comments": null,
         "data": "20261206"
@@ -297,7 +321,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 166,
+        "views": 167,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -313,23 +337,15 @@ window.PAUTA = {
       "JDlg4f8A7qA": {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
-        "views": 140,
+        "views": 141,
         "likes": 7,
         "comments": null,
         "data": "20261210"
       },
-      "glm8WtWC73A": {
-        "canal": "genesis",
-        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 93,
-        "likes": 5,
-        "comments": null,
-        "data": "20261209"
-      },
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1343,
+        "views": 1341,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -342,27 +358,43 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
-      "3_dMvL47mWA": {
-        "canal": "mitologico",
-        "titulo": "O Thor de verdade não era loiro",
-        "views": 26,
-        "likes": 5,
+      "L2_cHwYtQo0": {
+        "canal": "genesis",
+        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
+        "views": 1121,
+        "likes": 17,
         "comments": null,
-        "data": "20261210"
+        "data": "20261208"
+      },
+      "y_LrzbubXmo": {
+        "canal": "genesis",
+        "titulo": "Noé não levou só um casal de cada animal? #Shorts",
+        "views": 1335,
+        "likes": 48,
+        "comments": null,
+        "data": "20261208"
       },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 16,
+        "views": 13,
         "likes": 1,
         "comments": null,
         "data": "20261210"
       },
+      "8h5qML1QFd4": {
+        "canal": "mitologico",
+        "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
+        "views": 133,
+        "likes": 8,
+        "comments": null,
+        "data": "20261209"
+      },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 586,
-        "likes": 33,
+        "views": 596,
+        "likes": 37,
         "comments": null,
         "data": "20261208"
       }
