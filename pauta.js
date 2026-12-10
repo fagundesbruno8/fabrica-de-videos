@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T16:47:33-03:00",
+  "checkedAt": "2026-12-10T17:47:54-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T16:47:33-03:00",
+    "lidoEm": "2026-12-10T17:47:54-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 15,
-        "views": 4435,
-        "views7": 2626,
-        "videos": 19
+        "views": 3690,
+        "views7": 2594,
+        "videos": 17
       },
       "multiverso": {
-        "inscritos": 91,
-        "views": 11273,
-        "views7": 7509,
-        "videos": 16
+        "inscritos": 92,
+        "views": 12329,
+        "views7": 10447,
+        "videos": 17
       },
       "genesis": {
         "inscritos": 15,
-        "views": 2160,
-        "views7": 2160,
-        "videos": 5
+        "views": 3735,
+        "views7": 3735,
+        "videos": 6
       },
       "mitologico": {
         "inscritos": 23,
-        "views": 805,
-        "views7": 805,
+        "views": 809,
+        "views7": 809,
         "videos": 4
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 36,
+        "views": 48,
         "likes": 3,
         "comments": null,
         "data": "20261210"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 924,
+        "views": 946,
         "likes": 33,
         "comments": 2,
         "data": "20261209"
@@ -123,14 +123,6 @@ window.PAUTA = {
         "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
         "views": 1179,
         "likes": 29,
-        "comments": null,
-        "data": "20261203"
-      },
-      "ZUhr67zbhoo": {
-        "canal": "arquivo",
-        "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
-        "views": 66,
-        "likes": 6,
         "comments": null,
         "data": "20261203"
       },
@@ -165,14 +157,6 @@ window.PAUTA = {
         "likes": 7,
         "comments": null,
         "data": "20261202"
-      },
-      "oEPMUfK6x4M": {
-        "canal": "arquivo",
-        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 713,
-        "likes": 29,
-        "comments": null,
-        "data": "20261201"
       },
       "y8brxGT1FBw": {
         "canal": "arquivo",
@@ -249,18 +233,34 @@ window.PAUTA = {
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 40,
+        "views": 41,
         "likes": 4,
         "comments": null,
         "data": "20261209"
       },
+      "IpWUnLCSkyw": {
+        "canal": "multiverso",
+        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
+        "views": 1159,
+        "likes": 44,
+        "comments": null,
+        "data": "20261208"
+      },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1606,
-        "likes": 70,
+        "views": 1662,
+        "likes": 71,
         "comments": null,
         "data": "20261208"
+      },
+      "7akbqXP9X7Y": {
+        "canal": "multiverso",
+        "titulo": "As fronteiras do Mundo Bélico",
+        "views": 1145,
+        "likes": 32,
+        "comments": null,
+        "data": "20261206"
       },
       "SE9GACSPe6k": {
         "canal": "multiverso",
@@ -269,6 +269,14 @@ window.PAUTA = {
         "likes": 30,
         "comments": null,
         "data": "20261206"
+      },
+      "IO5LqVjhlPo": {
+        "canal": "multiverso",
+        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
+        "views": 577,
+        "likes": 23,
+        "comments": 1,
+        "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
@@ -286,22 +294,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
-      "8CJQ7ADjXV8": {
-        "canal": "multiverso",
-        "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1177,
-        "likes": 36,
-        "comments": null,
-        "data": "20261130"
-      },
-      "JN9Pff5xVvk": {
-        "canal": "multiverso",
-        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 705,
-        "likes": 20,
-        "comments": null,
-        "data": "20261130"
-      },
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
@@ -313,7 +305,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 167,
+        "views": 185,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -334,6 +326,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "CsOkI4wGFYM": {
+        "canal": "genesis",
+        "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
+        "views": 1343,
+        "likes": 54,
+        "comments": 1,
+        "data": "20261209"
+      },
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
@@ -342,18 +342,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
-      "L2_cHwYtQo0": {
+      "y_LrzbubXmo": {
         "canal": "genesis",
-        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1121,
-        "likes": 17,
+        "titulo": "Noé não levou só um casal de cada animal? #Shorts",
+        "views": 1335,
+        "likes": 48,
         "comments": null,
         "data": "20261208"
       },
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 26,
+        "views": 30,
         "likes": 5,
         "comments": null,
         "data": "20261210"
