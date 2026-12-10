@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T00:59:06-03:00",
+  "checkedAt": "2026-12-10T01:19:09-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T00:59:06-03:00",
+    "lidoEm": "2026-12-10T01:19:09-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4251,
-        "views7": 2442,
+        "views": 4277,
+        "views7": 2468,
         "videos": 18
       },
       "multiverso": {
         "inscritos": 71,
-        "views": 11752,
-        "views7": 7988,
+        "views": 11766,
+        "views7": 8002,
         "videos": 18
       },
       "genesis": {
         "inscritos": 11,
-        "views": 4616,
-        "views7": 4616,
+        "views": 4665,
+        "views7": 4665,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 15,
-        "views": 446,
-        "views7": 446,
+        "views": 468,
+        "views7": 468,
         "videos": 3
       }
     },
@@ -97,8 +97,8 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 789,
-        "likes": 30,
+        "views": 815,
+        "likes": 31,
         "comments": 2,
         "data": "20261209"
       },
@@ -177,7 +177,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 1,
+        "views": 2,
         "likes": 2,
         "comments": null,
         "data": "20261210"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 1818,
+        "views": 1831,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -321,8 +321,8 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 102,
-        "likes": 3,
+        "views": 111,
+        "likes": 4,
         "comments": null,
         "data": "20261209"
       },
@@ -345,7 +345,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1290,
+        "views": 1330,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -377,8 +377,8 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 0,
-        "likes": null,
+        "views": 1,
+        "likes": 1,
         "comments": null,
         "data": "20261210"
       },
@@ -393,7 +393,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 393,
+        "views": 414,
         "likes": 31,
         "comments": null,
         "data": "20261208"
@@ -1576,14 +1576,43 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
       "format": "Short",
-      "status": "ideias",
-      "stage": "ideias",
+      "status": "producao",
+      "stage": "roteiro",
       "serie": "HQ × Filme",
       "date": "2026-12-11T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": null,
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Teoria de fã, número um."
+        },
+        {
+          "id": "02",
+          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
+        },
+        {
+          "id": "03",
+          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
+        },
+        {
+          "id": "04",
+          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
+        },
+        {
+          "id": "05",
+          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
+        },
+        {
+          "id": "06",
+          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
+        }
+      ]
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
@@ -1604,14 +1633,43 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "O mar Vermelho se abriu mesmo?",
       "format": "Short",
-      "status": "ideias",
-      "stage": "ideias",
+      "status": "producao",
+      "stage": "roteiro",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-12T12:00:00-03:00",
       "image": "assets/genesis.webp",
       "note": "Short de Moisés (hipóteses: mar de Juncos, vento leste). Gancho forte.",
       "url": null,
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "O mar se abriu em dois, e um povo inteiro atravessou a pé. Mas será que foi assim mesmo?"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Gênesis. Ficha rápida!"
+        },
+        {
+          "id": "02",
+          "fala": "Primeiro detalhe: no hebraico, o nome do lugar é Yam Suf. Muitos estudiosos traduzem como mar de Juncos, e não mar Vermelho. Juncos crescem em água rasa, perto da costa."
+        },
+        {
+          "id": "03",
+          "fala": "Segundo detalhe: o próprio texto, em Êxodo catorze, diz que um forte vento leste soprou a noite inteira e secou o mar."
+        },
+        {
+          "id": "04",
+          "fala": "Em dois mil e dez, cientistas dos Estados Unidos simularam isso num computador. Um vento forte, soprando por doze horas sobre uma lagoa rasa no delta do Nilo, conseguiria abrir uma passagem de terra por algumas horas."
+        },
+        {
+          "id": "05",
+          "fala": "Mas atenção: isso mostra que é possível, não que aconteceu. A arqueologia ainda não achou nenhum vestígio da travessia."
+        },
+        {
+          "id": "06",
+          "fala": "Arquivo fechado. Curtiu? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente."
+        }
+      ]
     },
     {
       "id": "pauta-6451086654284505bd3e22743549ec6b",
@@ -1632,14 +1690,47 @@ window.PAUTA = {
       "channel": "arquivo",
       "title": "O voo que sumiu no Triângulo das Bermudas",
       "format": "Short",
-      "status": "ideias",
-      "stage": "ideias",
+      "status": "producao",
+      "stage": "roteiro",
       "serie": "Dossiês Inexplicados",
       "date": "2026-12-11T12:00:00-03:00",
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": null,
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
+        },
+        {
+          "id": "02",
+          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
+        },
+        {
+          "id": "03",
+          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
+        },
+        {
+          "id": "04",
+          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
+        },
+        {
+          "id": "05",
+          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
+        },
+        {
+          "id": "06",
+          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
+        },
+        {
+          "id": "07",
+          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
+        }
+      ]
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
@@ -1660,14 +1751,47 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Anúbis pesava o seu coração contra uma pena",
       "format": "Short",
-      "status": "ideias",
-      "stage": "ideias",
+      "status": "producao",
+      "stage": "roteiro",
       "serie": "Mitos em 1 minuto",
       "date": "2026-12-11T12:00:00-03:00",
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": null,
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
+        },
+        {
+          "id": "02",
+          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
+        },
+        {
+          "id": "03",
+          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
+        },
+        {
+          "id": "04",
+          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
+        },
+        {
+          "id": "05",
+          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
+        },
+        {
+          "id": "06",
+          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
+        },
+        {
+          "id": "07",
+          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
+        }
+      ]
     }
   ]
 };
