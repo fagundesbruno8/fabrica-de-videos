@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T11:24:53-03:00",
+  "checkedAt": "2026-12-10T11:45:40-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T11:24:53-03:00",
+    "lidoEm": "2026-12-10T11:45:40-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
@@ -12,14 +12,14 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 80,
-        "views": 12103,
-        "views7": 8339,
+        "views": 12160,
+        "views7": 8396,
         "videos": 18
       },
       "genesis": {
         "inscritos": 11,
-        "views": 4716,
-        "views7": 4716,
+        "views": 4738,
+        "views7": 4738,
         "videos": 7
       },
       "mitologico": {
@@ -177,7 +177,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 37,
+        "views": 38,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -249,8 +249,8 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1120,
-        "likes": 45,
+        "views": 1176,
+        "likes": 46,
         "comments": null,
         "data": "20261208"
       },
@@ -321,7 +321,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 130,
+        "views": 148,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 70,
+        "views": 72,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -353,8 +353,8 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 628,
-        "likes": 25,
+        "views": 630,
+        "likes": 26,
         "comments": 1,
         "data": "20261208"
       },
