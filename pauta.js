@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T15:47:14-03:00",
+  "checkedAt": "2026-12-10T16:47:33-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T15:47:14-03:00",
+    "lidoEm": "2026-12-10T16:47:33-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 15,
-        "views": 4244,
-        "views7": 2590,
-        "videos": 16
+        "views": 4435,
+        "views7": 2626,
+        "videos": 19
       },
       "multiverso": {
-        "inscritos": 88,
-        "views": 13735,
-        "views7": 9971,
-        "videos": 19
+        "inscritos": 91,
+        "views": 11273,
+        "views7": 7509,
+        "videos": 16
       },
       "genesis": {
         "inscritos": 15,
-        "views": 4907,
-        "views7": 4907,
-        "videos": 8
+        "views": 2160,
+        "views7": 2160,
+        "videos": 5
       },
       "mitologico": {
-        "inscritos": 22,
-        "views": 784,
-        "views7": 784,
+        "inscritos": 23,
+        "views": 805,
+        "views7": 805,
         "videos": 4
       }
     },
@@ -78,6 +78,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "vTBlML_iFGo": {
+        "canal": "arquivo",
+        "titulo": "O exército inflável que enganou Hitler",
+        "views": 12,
+        "likes": 2,
+        "comments": null,
+        "data": "20261202"
+      },
       "3_aG0i4NW-U": {
         "canal": "arquivo",
         "titulo": "Só faltou uma assinatura para a 3ª Guerra",
@@ -85,6 +93,14 @@ window.PAUTA = {
         "likes": 2,
         "comments": null,
         "data": "20261201"
+      },
+      "iq-VZuGsO7U": {
+        "canal": "arquivo",
+        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
+        "views": 36,
+        "likes": 3,
+        "comments": null,
+        "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
@@ -134,6 +150,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "_oTP1-hTnEo": {
+        "canal": "arquivo",
+        "titulo": "O exército feito de balões 🎈 #ExércitoFantasma",
+        "views": 143,
+        "likes": 5,
+        "comments": null,
+        "data": "20261202"
+      },
       "RAPs854YFzM": {
         "canal": "arquivo",
         "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
@@ -161,8 +185,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 48,
-        "likes": 7,
+        "views": 66,
+        "likes": 8,
         "comments": null,
         "data": "20261210"
       },
@@ -217,8 +241,8 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 843,
-        "likes": 53,
+        "views": 1239,
+        "likes": 50,
         "comments": null,
         "data": "20261210"
       },
@@ -230,29 +254,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261209"
       },
-      "IpWUnLCSkyw": {
-        "canal": "multiverso",
-        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1158,
-        "likes": 44,
-        "comments": null,
-        "data": "20261208"
-      },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1603,
-        "likes": 67,
+        "views": 1606,
+        "likes": 70,
         "comments": null,
         "data": "20261208"
-      },
-      "7akbqXP9X7Y": {
-        "canal": "multiverso",
-        "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1145,
-        "likes": 32,
-        "comments": null,
-        "data": "20261206"
       },
       "SE9GACSPe6k": {
         "canal": "multiverso",
@@ -261,14 +269,6 @@ window.PAUTA = {
         "likes": 30,
         "comments": null,
         "data": "20261206"
-      },
-      "IO5LqVjhlPo": {
-        "canal": "multiverso",
-        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 576,
-        "likes": 23,
-        "comments": 1,
-        "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
@@ -321,7 +321,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 75,
+        "views": 76,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -329,26 +329,10 @@ window.PAUTA = {
       "JDlg4f8A7qA": {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
-        "views": 141,
+        "views": 165,
         "likes": 7,
         "comments": null,
         "data": "20261210"
-      },
-      "glm8WtWC73A": {
-        "canal": "genesis",
-        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 94,
-        "likes": 5,
-        "comments": null,
-        "data": "20261209"
-      },
-      "CsOkI4wGFYM": {
-        "canal": "genesis",
-        "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1343,
-        "likes": 54,
-        "comments": 1,
-        "data": "20261209"
       },
       "hLe52izvDE8": {
         "canal": "genesis",
@@ -366,14 +350,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
-      "y_LrzbubXmo": {
-        "canal": "genesis",
-        "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1335,
-        "likes": 48,
-        "comments": null,
-        "data": "20261208"
-      },
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
@@ -385,15 +361,15 @@ window.PAUTA = {
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 13,
-        "likes": 1,
+        "views": 25,
+        "likes": 2,
         "comments": null,
         "data": "20261210"
       },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 140,
+        "views": 138,
         "likes": 9,
         "comments": null,
         "data": "20261209"
@@ -401,8 +377,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 605,
-        "likes": 39,
+        "views": 616,
+        "likes": 42,
         "comments": null,
         "data": "20261208"
       }
