@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T11:45:40-03:00",
+  "checkedAt": "2026-12-10T12:01:47-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T11:45:40-03:00",
+    "lidoEm": "2026-12-10T12:01:47-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4374,
-        "views7": 2565,
+        "views": 3199,
+        "views7": 1390,
         "videos": 18
       },
       "multiverso": {
         "inscritos": 80,
-        "views": 12160,
-        "views7": 8396,
-        "videos": 18
+        "views": 11076,
+        "views7": 8541,
+        "videos": 17
       },
       "genesis": {
         "inscritos": 11,
-        "views": 4738,
-        "views7": 4738,
+        "views": 4720,
+        "views7": 4720,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 15,
-        "views": 684,
-        "views7": 684,
-        "videos": 3
+        "views": 694,
+        "views7": 694,
+        "videos": 4
       }
     },
     "videos": {
@@ -94,6 +94,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "iq-VZuGsO7U": {
+        "canal": "arquivo",
+        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
+        "views": 4,
+        "likes": null,
+        "comments": null,
+        "data": "20261210"
+      },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
@@ -109,14 +117,6 @@ window.PAUTA = {
         "likes": 8,
         "comments": null,
         "data": "20261208"
-      },
-      "JP27vQEgWeE": {
-        "canal": "arquivo",
-        "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1179,
-        "likes": 29,
-        "comments": null,
-        "data": "20261203"
       },
       "ZUhr67zbhoo": {
         "canal": "arquivo",
@@ -177,7 +177,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 38,
+        "views": 37,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -195,14 +195,6 @@ window.PAUTA = {
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
         "views": 559,
         "likes": 10,
-        "comments": null,
-        "data": "20261206"
-      },
-      "HDTbG1SdUPA": {
-        "canal": "multiverso",
-        "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 35,
-        "likes": 1,
         "comments": null,
         "data": "20261206"
       },
@@ -230,6 +222,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "CpeMAUkNG9I": {
+        "canal": "multiverso",
+        "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
+        "views": 123,
+        "likes": 6,
+        "comments": null,
+        "data": "20261210"
+      },
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
@@ -241,7 +241,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1114,
+        "views": 1128,
         "likes": 44,
         "comments": null,
         "data": "20261208"
@@ -249,8 +249,8 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1176,
-        "likes": 46,
+        "views": 1220,
+        "likes": 47,
         "comments": null,
         "data": "20261208"
       },
@@ -310,18 +310,10 @@ window.PAUTA = {
         "comments": null,
         "data": "20261130"
       },
-      "vFS80Fn_64A": {
-        "canal": "multiverso",
-        "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1229,
-        "likes": 32,
-        "comments": null,
-        "data": "20261130"
-      },
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 148,
+        "views": 130,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -382,6 +374,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "3WL90MqSpSQ": {
+        "canal": "mitologico",
+        "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
+        "views": 3,
+        "likes": null,
+        "comments": null,
+        "data": "20261210"
+      },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
@@ -393,8 +393,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 574,
-        "likes": 32,
+        "views": 581,
+        "likes": 31,
         "comments": null,
         "data": "20261208"
       }
@@ -540,6 +540,118 @@ window.PAUTA = {
       "image": "assets/arquivo_dossie_completo_wow.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=7I8TfU9cGY8"
+    },
+    {
+      "id": "multiverso_short_joias",
+      "channel": "multiverso",
+      "title": "As Joias do Infinito mudaram de cor no cinema",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Origens",
+      "date": "2026-12-10T11:55:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/CpeMAUkNG9I"
+    },
+    {
+      "id": "arquivo_short_cyclops",
+      "channel": "arquivo",
+      "title": "306 pessoas sumiram sem pedir socorro: o USS Cyclops",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Dossiês Inexplicados",
+      "date": "2026-12-10T11:55:00-03:00",
+      "image": "assets/arquivo.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/iq-VZuGsO7U"
+    },
+    {
+      "id": "genesis_short_sargao",
+      "channel": "genesis",
+      "title": "Um bebê no cesto, no rio, antes de Moisés",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-10T11:50:00-03:00",
+      "image": "assets/genesis.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/JDlg4f8A7qA"
+    },
+    {
+      "id": "mitologico_short_bodes",
+      "channel": "mitologico",
+      "title": "Thor comia os próprios bodes, e eles voltavam a viver",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-10T11:52:00-03:00",
+      "image": "assets/mitologico.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/3WL90MqSpSQ"
+    },
+    {
+      "id": "genesis_short_israel",
+      "channel": "genesis",
+      "title": "A primeira vez que o nome Israel aparece na história",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-11T12:00:00-03:00",
+      "image": "assets/genesis.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/pPSXmj1fqu8"
+    },
+    {
+      "id": "arquivo_short_bermudas",
+      "channel": "arquivo",
+      "title": "O Triângulo das Bermudas é mesmo mais perigoso?",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Dossiês Inexplicados",
+      "date": "2026-12-12T12:00:00-03:00",
+      "image": "assets/arquivo.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/yrX52YyWyO0"
+    },
+    {
+      "id": "multiverso_short_destino",
+      "channel": "multiverso",
+      "title": "O Doutor Destino estreou em 1962",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Origens",
+      "date": "2026-12-12T12:00:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/a6lT75udLzY"
+    },
+    {
+      "id": "mitologico_short_chacal",
+      "channel": "mitologico",
+      "title": "Por que Anúbis tem cabeça de chacal?",
+      "format": "Short",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-12T12:00:00-03:00",
+      "image": "assets/mitologico.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/shorts/M-JvTKPKnOY"
     },
     {
       "id": "genesis_03_moises",
