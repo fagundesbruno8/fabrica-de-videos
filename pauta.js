@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T17:12:49-03:00",
+  "checkedAt": "2026-12-09T23:17:17-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T17:12:49-03:00",
+    "lidoEm": "2026-12-09T23:17:17-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4049,
-        "views7": 3079,
+        "views": 4206,
+        "views7": 2397,
         "videos": 18
       },
       "multiverso": {
-        "inscritos": 69,
-        "views": 10931,
-        "views7": 7772,
-        "videos": 17
+        "inscritos": 70,
+        "views": 11735,
+        "views7": 7971,
+        "videos": 18
       },
       "genesis": {
         "inscritos": 9,
-        "views": 4475,
-        "views7": 4475,
+        "views": 4606,
+        "views7": 4606,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 9,
-        "views": 233,
-        "views7": 233,
+        "views": 321,
+        "views7": 321,
         "videos": 2
       }
     },
@@ -73,7 +73,7 @@ window.PAUTA = {
       "HncQwOSIMU0": {
         "canal": "arquivo",
         "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
-        "views": 10,
+        "views": 11,
         "likes": 2,
         "comments": null,
         "data": "20261202"
@@ -97,15 +97,15 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 598,
-        "likes": 27,
+        "views": 744,
+        "likes": 28,
         "comments": 2,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 194,
+        "views": 204,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -174,10 +174,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "gE9POXKsoDE": {
+        "canal": "multiverso",
+        "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261209"
+      },
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 1560,
+        "views": 1818,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -233,16 +241,16 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 782,
-        "likes": 33,
+        "views": 1098,
+        "likes": 42,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 765,
-        "likes": 33,
+        "views": 994,
+        "likes": 39,
         "comments": null,
         "data": "20261208"
       },
@@ -265,7 +273,7 @@ window.PAUTA = {
       "IO5LqVjhlPo": {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 577,
+        "views": 576,
         "likes": 23,
         "comments": 1,
         "data": "20261204"
@@ -281,7 +289,7 @@ window.PAUTA = {
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 603,
+        "views": 605,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -313,15 +321,15 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 42,
-        "likes": 2,
+        "views": 102,
+        "likes": 3,
         "comments": null,
         "data": "20261209"
       },
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 29,
+        "views": 49,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -329,7 +337,7 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 67,
+        "views": 85,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -337,7 +345,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1272,
+        "views": 1290,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -345,7 +353,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 609,
+        "views": 625,
         "likes": 25,
         "comments": 1,
         "data": "20261208"
@@ -361,7 +369,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1335,
+        "views": 1334,
         "likes": 48,
         "comments": null,
         "data": "20261208"
@@ -369,16 +377,16 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 33,
-        "likes": 4,
+        "views": 53,
+        "likes": 5,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 200,
-        "likes": 16,
+        "views": 268,
+        "likes": 17,
         "comments": null,
         "data": "20261208"
       }
@@ -1360,7 +1368,172 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Longo ≥ 8 min (nórdico). Voz na madrugada.",
       "url": null,
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Barba ruiva, apetite de gigante, uma carruagem puxada por bodes e um martelo com o cabo curto demais. Esse é o Thor de verdade, o deus que os vikings adoravam. E ele é bem diferente do Thor que você conhece do cinema."
+        },
+        {
+          "id": "01",
+          "fala": "Hoje a gente vai abrir o arquivo completo do deus do trovão: de onde ele vem, as histórias mais loucas, e o que a Marvel mudou."
+        },
+        {
+          "id": "02",
+          "fala": "Arquivo Mitológico. Arquivo completo número um: o Thor de verdade."
+        },
+        {
+          "id": "03",
+          "fala": "Primeiro, as fontes. Quase tudo o que a gente sabe da mitologia nórdica vem de dois livros escritos na Islândia no século treze: a Edda poética, uma coleção de poemas antigos, e a Edda em prosa, escrita pelo historiador Snórri Stúrlusson."
+        },
+        {
+          "id": "04",
+          "fala": "Detalhe importante: quando esses livros foram escritos, a Islândia já era cristã havia mais de duzentos anos. Então o que chegou até nós é uma memória das histórias antigas, contada por cristãos. Por isso existem lacunas e versões diferentes."
+        },
+        {
+          "id": "05",
+          "fala": "Agora, o Thor. Ele é filho de Odin, o pai dos deuses, e de Iord, uma giganta cujo nome significa Terra. Ou seja: o deus do trovão é filho do céu com o chão."
+        },
+        {
+          "id": "05b",
+          "fala": "E ele não era só dos vikings. Os povos germânicos chamavam o mesmo deus de Donar, e os anglo-saxões, de Tunor. Até hoje, em alemão, trovão se diz Dôner. O nome do deus virou a palavra do barulho que ele fazia."
+        },
+        {
+          "id": "06",
+          "fala": "Na aparência, nada de loiro arrumadinho. As fontes descrevem o Thor com barba ruiva, olhos ferozes e uma força absurda. Ele é o protetor dos humanos e dos deuses contra os gigantes, e por isso era o deus mais popular entre o povo comum."
+        },
+        {
+          "id": "07",
+          "fala": "E o martelo? Ele se chama Miôlnir, e tem uma origem hilária. Tudo começa com o Loki cortando, de pura maldade, os cabelos dourados de Sif, a esposa do Thor."
+        },
+        {
+          "id": "08",
+          "fala": "Pra se salvar da fúria do Thor, o Loki vai até os anões e encomenda um cabelo novo, feito de ouro de verdade. E, de quebra, aposta a própria cabeça com outros dois anões irmãos, dizendo que eles não conseguiriam fazer presentes melhores."
+        },
+        {
+          "id": "09",
+          "fala": "Os anões começam a forjar. E o Loki, pra sabotar, se transforma numa mosca e pica o ferreiro sem parar. Na última peça, a mosca pica bem na pálpebra, o ferreiro solta o fole por um instante… e o martelo sai com o cabo curto."
+        },
+        {
+          "id": "10",
+          "fala": "Mesmo assim, os deuses decidem que o martelo é o melhor presente de todos. Ele nunca erra o alvo, sempre volta pra mão do Thor e pode até encolher pra caber escondido na roupa."
+        },
+        {
+          "id": "11",
+          "fala": "E o Loki perdeu a aposta. Os anões queriam a cabeça dele. O Loki escapou com uma desculpa de advogado: a cabeça era deles, mas o pescoço não. Então eles se contentaram em costurar a boca dele."
+        },
+        {
+          "id": "12",
+          "fala": "O Thor ainda tinha um equipamento completo. Um cinto mágico que dobrava a força dele, e luvas de ferro, porque o cabo curto do martelo esquentava demais pra segurar."
+        },
+        {
+          "id": "13",
+          "fala": "E os bodes! O Thor andava numa carruagem puxada por dois bodes. Quando batia a fome numa viagem, ele matava os dois, comia… e no dia seguinte erguia o martelo sobre os ossos e os bodes voltavam à vida."
+        },
+        {
+          "id": "13b",
+          "fala": "E o trovão, pra quem acreditava, era justamente o barulho das rodas dessa carruagem rolando pelo céu, e os raios eram as faíscas do martelo."
+        },
+        {
+          "id": "14",
+          "fala": "Numa dessas viagens, um menino quebrou um osso pra comer o tutano. No dia seguinte, um dos bodes ressuscitou mancando. O Thor ficou tão furioso que a família do menino teve que entregar os filhos como servos pra compensar."
+        },
+        {
+          "id": "15",
+          "fala": "Antes de continuar: se você curte abrir esses arquivos comigo, se inscreve no canal. Tem mito novo por aqui todo dia."
+        },
+        {
+          "id": "16",
+          "fala": "Agora, a história mais famosa do Thor nos livros antigos: a viagem até a fortaleza do gigante Útgarda Loki. É um gigante, não o Loki que você conhece."
+        },
+        {
+          "id": "17",
+          "fala": "O gigante desafia os deuses com provas. Primeira: o Thor tem que esvaziar um chifre de bebida. Ele bebe três goles enormes, e o nível mal baixa."
+        },
+        {
+          "id": "18",
+          "fala": "Segunda: levantar o gato do gigante. O Thor empurra com toda a força e só consegue tirar uma pata do chão."
+        },
+        {
+          "id": "19",
+          "fala": "Terceira: lutar com uma velha babá chamada Elli. E o Thor, o deus mais forte de todos, cai de joelho."
+        },
+        {
+          "id": "20",
+          "fala": "Humilhado, o Thor vai embora. E aí o gigante revela tudo. O chifre estava ligado ao oceano: os goles do Thor foram tão grandes que criaram as marés. O gato era a Serpente do Mundo disfarçada, tão grande que dá a volta na Terra. E a velha Elli era a própria velhice, que ninguém consegue vencer."
+        },
+        {
+          "id": "21",
+          "fala": "Ou seja: o Thor perdeu as provas, mas fez coisas impossíveis. Os vikings contavam essa história rindo, e ao mesmo tempo admirando o deus deles."
+        },
+        {
+          "id": "22",
+          "fala": "E a Serpente do Mundo é o grande inimigo do Thor. Em outra história, ele sai pra pescar com um gigante, usa a cabeça de um boi como isca e fisga a serpente. Ele puxa com tanta força que os pés atravessam o fundo do barco. O gigante, apavorado, corta a linha."
+        },
+        {
+          "id": "23",
+          "fala": "Essa cena era tão famosa que aparece esculpida em pedras de mais de mil anos atrás, na Suécia, na Dinamarca e na Inglaterra."
+        },
+        {
+          "id": "24",
+          "fala": "E a história com o Miôlnir mais engraçada você já viu aqui no canal: quando o martelo foi roubado, e o Thor teve que se vestir de noiva pra recuperar."
+        },
+        {
+          "id": "25",
+          "fala": "Agora, a fé de verdade. O Thor não era só personagem de história. Era adorado. Arqueólogos acharam centenas de pequenos martelos de metal usados como colar pelos vikings, como amuleto de proteção."
+        },
+        {
+          "id": "25b",
+          "fala": "Tem até pedras rúnicas com inscrições pedindo a proteção dele. Em algumas aparece a frase: que Thor consagre estas runas. Era como assinar um contrato com o deus do trovão."
+        },
+        {
+          "id": "26",
+          "fala": "Quando o cristianismo chegou à Escandinávia, muita gente usava os dois símbolos. Foi achado até um molde de joalheiro que fazia, na mesma peça, cruzes e martelos de Thor. O artesão atendia os dois públicos."
+        },
+        {
+          "id": "27",
+          "fala": "E o nome do Thor está até hoje no calendário. Em inglês, quinta-feira é Tórsdei, o dia de Thor. Nas línguas escandinavas também. Em português, a quinta-feira ficou sem deus nenhum."
+        },
+        {
+          "id": "28",
+          "fala": "E o fim do Thor? No Ragnarök, a batalha do fim do mundo, ele enfrenta finalmente a Serpente do Mundo. Ele mata o monstro, dá nove passos… e cai morto, envenenado pelo veneno da serpente."
+        },
+        {
+          "id": "29",
+          "fala": "Mas a história não acaba aí. Depois do Ragnarök, o mundo renasce, e os filhos do Thor, Módi e Magni, herdam o martelo."
+        },
+        {
+          "id": "30",
+          "fala": "Agora, a Marvel. O Thor estreou nos quadrinhos em mil novecentos e sessenta e dois, criado por Stén Li, Lári Líber e Djék Kãrbi. E já chegou bem diferente: loiro, sem barba, com capa vermelha e capacete com asas."
+        },
+        {
+          "id": "31",
+          "fala": "A Marvel também inventou a frase do martelo: quem empunhar este martelo, se for digno, possuirá o poder de Thor. Nos mitos, ninguém precisa ser digno. O problema do martelo é só ser pesado e ter o cabo curto."
+        },
+        {
+          "id": "32",
+          "fala": "E o Loki? Na Marvel, ele é irmão adotivo do Thor. Nos mitos, ele é irmão de sangue do Odin, por um juramento. Ou seja, seria mais um tio do que um irmão. E nos mitos o Loki é o pai de monstros, inclusive da própria Serpente do Mundo que mata o Thor."
+        },
+        {
+          "id": "33",
+          "fala": "No cinema, o Chris Hémsuorth deu ao Thor algo que tem muito a ver com o original: o humor. O Thor dos vikings também era bruto, comilão, meio desastrado e muito engraçado."
+        },
+        {
+          "id": "34",
+          "fala": "Então, qual Thor é o verdadeiro? O do mito é mais estranho, mais bruto e mais divertido do que muita gente imagina. A Marvel pegou o nome, o martelo e a força, e criou outro personagem."
+        },
+        {
+          "id": "34x",
+          "fala": "E se você curte a versão dos quadrinhos, o Arquivo Multiverso, nosso canal irmão, conta a origem dos heróis da Marvel, HQ contra filme."
+        },
+        {
+          "id": "35",
+          "fala": "Quer ler na fonte? Procure a Edda em prosa, de Snórri Stúrlusson. A viagem do Thor até o gigante Útgarda Loki está lá, e é uma das histórias mais divertidas da mitologia."
+        },
+        {
+          "id": "36",
+          "fala": "E você, qual mito quer que eu abra no próximo arquivo completo? Comenta aí! Curte, se inscreve e ativa o sininho!"
+        }
+      ]
     }
   ]
 };
