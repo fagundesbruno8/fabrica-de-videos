@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T01:25:11-03:00",
+  "checkedAt": "2026-12-10T09:44:45-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T01:25:11-03:00",
+    "lidoEm": "2026-12-10T09:44:45-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4278,
-        "views7": 2469,
+        "views": 4347,
+        "views7": 2538,
         "videos": 18
       },
       "multiverso": {
-        "inscritos": 71,
-        "views": 11754,
-        "views7": 7990,
+        "inscritos": 75,
+        "views": 11922,
+        "views7": 8158,
         "videos": 18
       },
       "genesis": {
         "inscritos": 11,
-        "views": 4665,
-        "views7": 4665,
+        "views": 4716,
+        "views7": 4716,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 15,
-        "views": 471,
-        "views7": 471,
+        "views": 654,
+        "views7": 654,
         "videos": 3
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "7I8TfU9cGY8": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261209"
@@ -65,7 +65,7 @@ window.PAUTA = {
       "BTq1MxeAGtg": {
         "canal": "arquivo",
         "titulo": "Por que o Brasil mandou 25 mil soldados à guerra?",
-        "views": 12,
+        "views": 13,
         "likes": 1,
         "comments": null,
         "data": "20261203"
@@ -97,15 +97,15 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 816,
-        "likes": 31,
+        "views": 873,
+        "likes": 33,
         "comments": 2,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 204,
+        "views": 212,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "JP27vQEgWeE": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1178,
+        "views": 1179,
         "likes": 29,
         "comments": null,
         "data": "20261203"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "ZUhr67zbhoo": {
         "canal": "arquivo",
         "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
-        "views": 65,
+        "views": 66,
         "likes": 6,
         "comments": null,
         "data": "20261203"
@@ -177,15 +177,15 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 3,
-        "likes": 2,
+        "views": 24,
+        "likes": 5,
         "comments": null,
         "data": "20261210"
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 1818,
+        "views": 1941,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -241,16 +241,16 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1099,
-        "likes": 41,
+        "views": 1102,
+        "likes": 42,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1009,
-        "likes": 39,
+        "views": 1030,
+        "likes": 45,
         "comments": null,
         "data": "20261208"
       },
@@ -321,15 +321,15 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 111,
-        "likes": 3,
+        "views": 130,
+        "likes": 4,
         "comments": null,
         "data": "20261209"
       },
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 59,
+        "views": 70,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -337,15 +337,15 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 85,
-        "likes": 4,
+        "views": 91,
+        "likes": 5,
         "comments": null,
         "data": "20261209"
       },
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1330,
+        "views": 1341,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 625,
+        "views": 628,
         "likes": 25,
         "comments": 1,
         "data": "20261208"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1334,
+        "views": 1335,
         "likes": 48,
         "comments": null,
         "data": "20261208"
@@ -377,24 +377,24 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 4,
-        "likes": 3,
+        "views": 9,
+        "likes": 4,
         "comments": null,
         "data": "20261210"
       },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 53,
-        "likes": 5,
+        "views": 87,
+        "likes": 6,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 414,
-        "likes": 31,
+        "views": 558,
+        "likes": 33,
         "comments": null,
         "data": "20261208"
       }
@@ -467,7 +467,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis_02_short_altura.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -565,7 +565,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-10T00:40:00-03:00",
-      "image": "assets/multiverso_hqxfilme_thanos.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=GVIUX0-UXvo"
     },
@@ -593,7 +593,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Dossiês Inexplicados",
       "date": "2026-12-08T00:05:00-03:00",
-      "image": "assets/dossie_001_db_cooper.webp",
+      "image": "assets/arquivo.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/FRSAQAkiI2s"
     },
@@ -621,7 +621,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
@@ -1046,36 +1046,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
@@ -1103,36 +1074,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short de Moisés (hipóteses: mar de Juncos, vento leste). Gancho forte.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "O mar se abriu em dois, e um povo inteiro atravessou a pé. Mas será que foi assim mesmo?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Gênesis. Ficha rápida!"
-        },
-        {
-          "id": "02",
-          "fala": "Primeiro detalhe: no hebraico, o nome do lugar é Yam Suf. Muitos estudiosos traduzem como mar de Juncos, e não mar Vermelho. Juncos crescem em água rasa, perto da costa."
-        },
-        {
-          "id": "03",
-          "fala": "Segundo detalhe: o próprio texto, em Êxodo catorze, diz que um forte vento leste soprou a noite inteira e secou o mar."
-        },
-        {
-          "id": "04",
-          "fala": "Em dois mil e dez, cientistas dos Estados Unidos simularam isso num computador. Um vento forte, soprando por doze horas sobre uma lagoa rasa no delta do Nilo, conseguiria abrir uma passagem de terra por algumas horas."
-        },
-        {
-          "id": "05",
-          "fala": "Mas atenção: isso mostra que é possível, não que aconteceu. A arqueologia ainda não achou nenhum vestígio da travessia."
-        },
-        {
-          "id": "06",
-          "fala": "Arquivo fechado. Curtiu? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-6451086654284505bd3e22743549ec6b",
@@ -1160,40 +1102,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
@@ -1221,40 +1130,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
-        },
-        {
-          "id": "02",
-          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
-        },
-        {
-          "id": "03",
-          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
-        },
-        {
-          "id": "04",
-          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
-        },
-        {
-          "id": "05",
-          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
-        },
-        {
-          "id": "06",
-          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
-        },
-        {
-          "id": "07",
-          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
+      "roteiro": null
     }
   ]
 };
