@@ -1,31 +1,31 @@
 window.PAUTA = {
-  "snapshot": "2026-12-09",
-  "checkedAt": "2026-12-09T23:17:17-03:00",
+  "snapshot": "2026-12-10",
+  "checkedAt": "2026-12-10T00:17:41-03:00",
   "metricas": {
-    "lidoEm": "2026-12-09T23:17:17-03:00",
+    "lidoEm": "2026-12-10T00:17:41-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4206,
-        "views7": 2397,
+        "views": 4251,
+        "views7": 2442,
         "videos": 18
       },
       "multiverso": {
         "inscritos": 70,
-        "views": 11735,
-        "views7": 7971,
-        "videos": 18
+        "views": 11750,
+        "views7": 7986,
+        "videos": 17
       },
       "genesis": {
-        "inscritos": 9,
-        "views": 4606,
-        "views7": 4606,
+        "inscritos": 11,
+        "views": 4625,
+        "views7": 4625,
         "videos": 7
       },
       "mitologico": {
-        "inscritos": 9,
-        "views": 321,
-        "views7": 321,
+        "inscritos": 12,
+        "views": 363,
+        "views7": 363,
         "videos": 2
       }
     },
@@ -97,8 +97,8 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 744,
-        "likes": 28,
+        "views": 789,
+        "likes": 30,
         "comments": 2,
         "data": "20261209"
       },
@@ -174,14 +174,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
-      "gE9POXKsoDE": {
-        "canal": "multiverso",
-        "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 0,
-        "likes": null,
-        "comments": null,
-        "data": "20261209"
-      },
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
@@ -249,7 +241,7 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 994,
+        "views": 1009,
         "likes": 39,
         "comments": null,
         "data": "20261208"
@@ -321,7 +313,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 102,
+        "views": 111,
         "likes": 3,
         "comments": null,
         "data": "20261209"
@@ -329,7 +321,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 49,
+        "views": 59,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -385,8 +377,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 268,
-        "likes": 17,
+        "views": 310,
+        "likes": 21,
         "comments": null,
         "data": "20261208"
       }
