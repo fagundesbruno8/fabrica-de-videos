@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T00:17:41-03:00",
+  "checkedAt": "2026-12-10T00:59:06-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T00:17:41-03:00",
+    "lidoEm": "2026-12-10T00:59:06-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
@@ -11,22 +11,22 @@ window.PAUTA = {
         "videos": 18
       },
       "multiverso": {
-        "inscritos": 70,
-        "views": 11750,
-        "views7": 7986,
-        "videos": 17
+        "inscritos": 71,
+        "views": 11752,
+        "views7": 7988,
+        "videos": 18
       },
       "genesis": {
         "inscritos": 11,
-        "views": 4625,
-        "views7": 4625,
+        "views": 4616,
+        "views7": 4616,
         "videos": 7
       },
       "mitologico": {
-        "inscritos": 12,
-        "views": 363,
-        "views7": 363,
-        "videos": 2
+        "inscritos": 15,
+        "views": 446,
+        "views7": 446,
+        "videos": 3
       }
     },
     "videos": {
@@ -174,6 +174,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "GVIUX0-UXvo": {
+        "canal": "multiverso",
+        "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
+        "views": 1,
+        "likes": 2,
+        "comments": null,
+        "data": "20261210"
+      },
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
@@ -233,8 +241,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1098,
-        "likes": 42,
+        "views": 1099,
+        "likes": 41,
         "comments": null,
         "data": "20261208"
       },
@@ -313,7 +321,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 111,
+        "views": 102,
         "likes": 3,
         "comments": null,
         "data": "20261209"
@@ -366,6 +374,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "3_dMvL47mWA": {
+        "canal": "mitologico",
+        "titulo": "O Thor de verdade não era loiro",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261210"
+      },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
@@ -377,8 +393,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 310,
-        "likes": 21,
+        "views": 393,
+        "likes": 31,
         "comments": null,
         "data": "20261208"
       }
@@ -451,7 +467,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis.webp",
+      "image": "assets/genesis_02_short_altura.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -526,6 +542,20 @@ window.PAUTA = {
       "url": "https://www.youtube.com/watch?v=7I8TfU9cGY8"
     },
     {
+      "id": "mitologico_longo_01_thor",
+      "channel": "mitologico",
+      "title": "O Thor de verdade não era loiro",
+      "format": "Episódio",
+      "status": "publicado",
+      "studio": "publicado",
+      "stage": "publicado",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-10T00:45:00-03:00",
+      "image": "assets/mitologico_longo_01_thor.webp",
+      "note": "Enviado e conferido no YouTube Studio.",
+      "url": "https://www.youtube.com/watch?v=3_dMvL47mWA"
+    },
+    {
       "id": "multiverso_hqxfilme_thanos",
       "channel": "multiverso",
       "title": "Por que o Thanos estalou os dedos? HQ × filme",
@@ -534,10 +564,10 @@ window.PAUTA = {
       "studio": "publicado",
       "stage": "publicado",
       "serie": "Origens",
-      "date": "2026-12-09T19:00:00-03:00",
+      "date": "2026-12-10T00:40:00-03:00",
       "image": "assets/multiverso_hqxfilme_thanos.webp",
       "note": "Enviado e conferido no YouTube Studio.",
-      "url": "https://www.youtube.com/watch?v=gE9POXKsoDE"
+      "url": "https://www.youtube.com/watch?v=GVIUX0-UXvo"
     },
     {
       "id": "mitos_01_thor",
@@ -591,7 +621,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/multiverso.webp",
+      "image": "assets/origens_01_cavaleiro_short.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
@@ -1526,6 +1556,118 @@ window.PAUTA = {
           "fala": "E você, qual mito quer que eu abra no próximo arquivo completo? Comenta aí! Curte, se inscreve e ativa o sininho!"
         }
       ]
+    },
+    {
+      "id": "pauta-dd45b6551c0942a79306b1e3ad499e39",
+      "channel": "multiverso",
+      "title": "A teoria do Tony Stark que nunca existiu: ele seria Victor Von Doom, adotado da Latvéria",
+      "format": "Episódio",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "HQ × Filme",
+      "date": "2026-12-13T19:00:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Teoria dos fãs (RDJ como Doutor Destino em Doomsday): Tony adotado da Latvéria = Victor Von Doom no MCU; e a teoria de que não existe nenhuma outra variante do Tony no multiverso do MCU. Longo ≥ 8 min, voz do Narrador. Deixar claro o que é teoria × o que é fato.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-7fc92a9c5bb341bb8ba5374913528866",
+      "channel": "multiverso",
+      "title": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "HQ × Filme",
+      "date": "2026-12-11T12:00:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
+      "channel": "genesis",
+      "title": "Moisés existiu? O que a Bíblia, o cinema e a arqueologia dizem",
+      "format": "Episódio",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-11T19:00:00-03:00",
+      "image": "assets/genesis.webp",
+      "note": "Ficha 03 · Moisés: Êxodo, cesto no Nilo, pragas, mar Vermelho, Sinai; filmes (Os Dez Mandamentos, O Príncipe do Egito, Êxodo: Deuses e Reis); arqueologia (Ramsés, Merneptah, falta de evidência do êxodo). Longo ≥ 8 min.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-a73b54f4850b4cc288a1b90cc7ef0beb",
+      "channel": "genesis",
+      "title": "O mar Vermelho se abriu mesmo?",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Fichas do Gênesis",
+      "date": "2026-12-12T12:00:00-03:00",
+      "image": "assets/genesis.webp",
+      "note": "Short de Moisés (hipóteses: mar de Juncos, vento leste). Gancho forte.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-6451086654284505bd3e22743549ec6b",
+      "channel": "arquivo",
+      "title": "Dossiê completo: o Triângulo das Bermudas",
+      "format": "Episódio",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Dossiês Inexplicados",
+      "date": "2026-12-13T19:00:00-03:00",
+      "image": "assets/arquivo.webp",
+      "note": "Voo 19, USS Cyclops, Charles Berlitz (1974), o que as estatísticas dizem (Lloyd’s, Guarda Costeira), hipóteses (metano, ondas gigantes, Corrente do Golfo). Longo ≥ 8 min. Veredito do Arquivo.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-801c5ae52324438fae3d10b1c34b99cc",
+      "channel": "arquivo",
+      "title": "O voo que sumiu no Triângulo das Bermudas",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Dossiês Inexplicados",
+      "date": "2026-12-11T12:00:00-03:00",
+      "image": "assets/arquivo.webp",
+      "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
+      "channel": "mitologico",
+      "title": "Anúbis: o deus que pesava o seu coração",
+      "format": "Episódio",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-14T19:00:00-03:00",
+      "image": "assets/mitologico.webp",
+      "note": "Arquivo completo #2 (egípcio, segue a rotação nórdico → grego → egípcio): Anúbis, mumificação, pesagem do coração (Livro dos Mortos), chacal, Osíris; o que o cinema mudou (A Múmia etc.). Longo ≥ 8 min, voz do Narrador.",
+      "url": null,
+      "roteiro": null
+    },
+    {
+      "id": "pauta-660d66a0c45845d0963fc53fbb213823",
+      "channel": "mitologico",
+      "title": "Anúbis pesava o seu coração contra uma pena",
+      "format": "Short",
+      "status": "ideias",
+      "stage": "ideias",
+      "serie": "Mitos em 1 minuto",
+      "date": "2026-12-11T12:00:00-03:00",
+      "image": "assets/mitologico.webp",
+      "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
+      "url": null,
+      "roteiro": null
     }
   ]
 };
