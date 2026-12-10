@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T01:22:27-03:00",
+  "checkedAt": "2026-12-10T01:25:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T01:22:27-03:00",
+    "lidoEm": "2026-12-10T01:25:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4277,
-        "views7": 2468,
+        "views": 4278,
+        "views7": 2469,
         "videos": 18
       },
       "multiverso": {
         "inscritos": 71,
-        "views": 11753,
-        "views7": 7989,
+        "views": 11754,
+        "views7": 7990,
         "videos": 18
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 15,
-        "views": 469,
-        "views7": 469,
+        "views": 471,
+        "views7": 471,
         "videos": 3
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 809,
+        "views": 816,
         "likes": 31,
         "comments": 2,
         "data": "20261209"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 210,
+        "views": 204,
         "likes": 8,
         "comments": null,
         "data": "20261208"
@@ -177,7 +177,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 2,
+        "views": 3,
         "likes": 2,
         "comments": null,
         "data": "20261210"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 2,
+        "views": 4,
         "likes": 3,
         "comments": null,
         "data": "20261210"
@@ -1019,543 +1019,6 @@ window.PAUTA = {
       "note": "Grego.",
       "url": null,
       "roteiro": null
-    },
-    {
-      "id": "pauta-f39bd5bd4e594a9fa5355a417493aecb",
-      "channel": "arquivo",
-      "title": "Dossiê completo · O Sinal Wow!",
-      "format": "Episódio",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "Dossiês Inexplicados",
-      "date": "2026-12-09T19:00:00-03:00",
-      "image": "assets/arquivo.webp",
-      "note": "Longo ≥ 8 min, aprofunda o Short mais visto (Sinal Wow). Voz na madrugada.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Em mil novecentos e setenta e sete, um radiotelescópio nos Estados Unidos captou um sinal vindo do espaço. Durou setenta e dois segundos. Foi forte demais pra ser ruído. E nunca mais apareceu."
-        },
-        {
-          "id": "01",
-          "fala": "O cientista que achou o registro escreveu uma palavra só na margem do papel: Uau! E esse virou o nome do maior mistério da busca por vida fora da Terra."
-        },
-        {
-          "id": "02",
-          "fala": "Arquivo Inexplicado. Dossiê completo: o Sinal Uau. Hoje a gente abre a pasta inteira."
-        },
-        {
-          "id": "03",
-          "fala": "O lugar: o interior de Orráiou, nos Estados Unidos. Ali ficava o Big Íer, o Grande Ouvido, um radiotelescópio da Universidade Estadual de Orráiou. Não era uma antena redonda como as dos filmes. Era um campo enorme, do tamanho de três campos de futebol, com refletores de metal apontados pro céu."
-        },
-        {
-          "id": "04",
-          "fala": "O Big Íer não se mexia. Quem se mexia era a Terra. Conforme o planeta girava, o telescópio varria uma faixa do céu, como um farol ao contrário, escutando."
-        },
-        {
-          "id": "05",
-          "fala": "E desde mil novecentos e setenta e três ele fazia uma coisa diferente: procurava sinais de rádio que pudessem ter sido enviados por alguma civilização."
-        },
-        {
-          "id": "05b",
-          "fala": "Essa ideia já existia fazia tempo. Em mil novecentos e sessenta, o cientista Frénk Dreik fez a primeira busca organizada por sinais de outras civilizações. Apontou uma antena pra duas estrelas parecidas com o Sol e escutou por semanas. O projeto se chamou Ozma. E não ouviu nada além de ruído."
-        },
-        {
-          "id": "06",
-          "fala": "Os dados saíam num papel contínuo de computador, cheio de números e letras. Cada caractere mostrava a força do sinal naquele momento. Espaço em branco era silêncio. Números baixos eram o ruído normal do universo."
-        },
-        {
-          "id": "07",
-          "fala": "Quinze de agosto de mil novecentos e setenta e sete, dez e dezesseis da noite. O computador registra uma sequência estranha: seis, E, Q, U, J, cinco."
-        },
-        {
-          "id": "08",
-          "fala": "Pra entender: depois do nove, o programa usava letras pra sinais ainda mais fortes. A letra U significa um sinal uns trinta vezes acima do ruído de fundo. No meio de uma noite de silêncio, aquilo era um grito."
-        },
-        {
-          "id": "09",
-          "fala": "Só que ninguém viu na hora. Dias depois, um voluntário do projeto, o pesquisador Djéri Íman, estava revisando as folhas na mesa da cozinha de casa. Ele encontrou a sequência, pegou uma caneta vermelha, fez um círculo e escreveu ao lado: Uau!"
-        },
-        {
-          "id": "10",
-          "fala": "E por que tanta empolgação? Por três detalhes que fazem esse sinal ser tão difícil de explicar."
-        },
-        {
-          "id": "11",
-          "fala": "Primeiro detalhe: a duração. Setenta e dois segundos é exatamente o tempo que um ponto fixo do céu levava pra atravessar o campo de visão do Big Íer. Ou seja: o sinal se comportou como algo que vinha de longe, lá do espaço, e não de um avião ou de um satélite passando."
-        },
-        {
-          "id": "11b",
-          "fala": "E tem uma conta bonita escondida aí. Cada letra ou número do papel correspondia a doze segundos de escuta. Seis caracteres, seis vezes doze: setenta e dois segundos. O sinal subiu, chegou no pico na letra U, e desceu, exatamente como um objeto distante cruzando o campo de visão do telescópio."
-        },
-        {
-          "id": "12",
-          "fala": "Segundo detalhe: a frequência. O sinal estava pertinho de mil quatrocentos e vinte mega-hértz. Essa é a frequência natural do hidrogênio, o elemento mais comum do universo."
-        },
-        {
-          "id": "13",
-          "fala": "Em mil novecentos e cinquenta e nove, dois físicos sugeriram que, se uma civilização quisesse ser ouvida, usaria justamente essa frequência. Seria como um canal universal, que qualquer cientista do cosmos conheceria."
-        },
-        {
-          "id": "13b",
-          "fala": "Mais tarde, os cientistas apelidaram essa região do rádio de buraco d'água, porque fica entre as frequências do hidrogênio e da hidroxila, os dois pedaços da molécula de água. A lógica era poética: quem procura vida, procura água."
-        },
-        {
-          "id": "14",
-          "fala": "Terceiro detalhe: era um sinal estreito, concentrado numa faixa pequena de frequência. Fenômenos naturais costumam espalhar energia por muitas frequências. Sinal estreito assim lembra transmissão artificial."
-        },
-        {
-          "id": "15",
-          "fala": "Antes de continuar: se você está curtindo abrir esse dossiê comigo, inscreva-se no canal. Todo dia tem dossiê novo por aqui."
-        },
-        {
-          "id": "16",
-          "fala": "De onde ele veio? Da direção da constelação de Sagitário, perto de um grupo de estrelas chamado Qui Sagitário. Uma região do céu, não uma estrela específica."
-        },
-        {
-          "id": "17",
-          "fala": "E aqui tem um enigma técnico. O Big Íer tinha duas cornetas de recepção, olhando pro mesmo ponto com alguns minutos de diferença. O sinal apareceu em uma só. Quando a segunda passou pelo mesmo lugar do céu, não tinha mais nada."
-        },
-        {
-          "id": "18",
-          "fala": "Ou seja: em poucos minutos, a fonte se apagou. Ou nunca esteve ali do jeito que a gente imagina."
-        },
-        {
-          "id": "18b",
-          "fala": "Se fosse uma transmissão de outra civilização, por que apareceu uma vez só? Uma hipótese é que fosse um feixe girando, como um farol. Ele passou pela Terra por acaso, uma única vez, e nunca mais apontou pra cá."
-        },
-        {
-          "id": "19",
-          "fala": "Então começou a caça. O próprio Íman apontou o telescópio pra mesma região dezenas de vezes nos meses seguintes. Nada."
-        },
-        {
-          "id": "20",
-          "fala": "Anos depois, o pesquisador Róbert Grêi passou décadas atrás do sinal. Usou radiotelescópios muito mais sensíveis, nos Estados Unidos e na Austrália. Ouviu a mesma região por horas. Silêncio."
-        },
-        {
-          "id": "21",
-          "fala": "Em dois mil e doze, nos trinta e cinco anos do sinal, o radiotelescópio de Aressíbo, em Porto Rico, chegou a mandar uma resposta pra aquela região do céu, com milhares de mensagens de pessoas do mundo inteiro. Se alguém mandou o sinal, a resposta ainda está viajando."
-        },
-        {
-          "id": "21b",
-          "fala": "Em dois mil e vinte e dois, o pesquisador amador Alberto Cabaiêro analisou catálogos de estrelas daquela região e apontou uma candidata: uma estrela muito parecida com o Sol, a uns mil e oitocentos anos-luz de distância. É só um palpite estatístico, mas deu um alvo concreto pra quem quer continuar ouvindo."
-        },
-        {
-          "id": "22",
-          "fala": "E o Big Íer? Foi desmontado em mil novecentos e noventa e oito. O terreno virou parte de um campo de golfe."
-        },
-        {
-          "id": "23",
-          "fala": "Agora, as explicações. Em dois mil e dezessete, um pesquisador sugeriu que o sinal teria vindo de cometas que passavam por aquela região, cercados de hidrogênio. A ideia ganhou manchete no mundo inteiro."
-        },
-        {
-          "id": "24",
-          "fala": "Mas outros cientistas apontaram problemas: os cometas não estavam no lugar certo na hora certa, e cometas não costumam emitir um sinal tão forte e tão estreito. A teoria dos cometas perdeu força."
-        },
-        {
-          "id": "25",
-          "fala": "Também se pensou em satélites, aviões, reflexos de lixo espacial e interferência aqui da Terra. Só que aquela frequência era protegida, reservada pra astronomia. E o padrão de setenta e dois segundos combina com algo muito distante."
-        },
-        {
-          "id": "26",
-          "fala": "Até que, em dois mil e vinte e quatro, apareceu a pista mais forte até agora. Um grupo liderado pelo astrobiólogo Ábel Méndez, de Porto Rico, vasculhou dados antigos de Aressíbo e encontrou sinais parecidos, só que bem mais fracos, vindos de nuvens frias de hidrogênio no espaço."
-        },
-        {
-          "id": "27",
-          "fala": "A hipótese deles: uma nuvem de hidrogênio, normalmente quietinha, foi iluminada de repente por uma explosão muito forte de rádio vinda de trás, talvez de uma estrela de nêutrons. Por alguns instantes, a nuvem brilhou naquela frequência, como um espelho que reflete um flash."
-        },
-        {
-          "id": "28",
-          "fala": "Isso explicaria um sinal forte, estreito, na frequência do hidrogênio… e que não se repete, porque o flash não se repete. É uma ideia elegante, mas ainda precisa ser confirmada."
-        },
-        {
-          "id": "29",
-          "fala": "E fica a pergunta que ninguém consegue fechar: se não foi nada disso, o que foi? Quarenta e nove anos depois, o papel com a palavra Uau continua sendo guardado como um dos documentos mais famosos da astronomia."
-        },
-        {
-          "id": "29b",
-          "fala": "E o próprio Djéri Íman sempre foi cauteloso. Ele disse em entrevistas que, se fosse mesmo uma mensagem, a gente deveria ter ouvido de novo. Pra ele, o sinal é sugestivo, mas não prova nada."
-        },
-        {
-          "id": "29c",
-          "fala": "É o velho paradoxo de Férmi: o universo é tão grande e tão antigo que deveria estar cheio de vida. Então, onde está todo mundo? O Sinal Uau é, até hoje, o mais perto que a gente chegou de uma resposta."
-        },
-        {
-          "id": "30",
-          "fala": "Veredito do Arquivo: sem explicação. Mas, pela primeira vez, com uma pista natural forte."
-        },
-        {
-          "id": "31",
-          "fala": "Quer ir além? Procure a imagem original do papel com o círculo vermelho. Ela está disponível na internet. Repare como o sinal sobe, chega no U e desce. São setenta e dois segundos que ninguém conseguiu repetir."
-        },
-        {
-          "id": "31x",
-          "fala": "E se você curte mistérios antigos, o Arquivo Gênesis, nosso canal irmão, investiga o que a arqueologia encontrou por trás das histórias da Bíblia."
-        },
-        {
-          "id": "32",
-          "fala": "E você? Acha que foi uma mensagem, ou um flash da natureza? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho pra receber um aviso quando sair um dossiê novo."
-        }
-      ]
-    },
-    {
-      "id": "pauta-0da970122f5b422e96612d5768548000",
-      "channel": "multiverso",
-      "title": "HQ × Filme · Por que Thanos estalou os dedos?",
-      "format": "Episódio",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "Origens",
-      "date": "2026-12-09T19:00:00-03:00",
-      "image": "assets/multiverso.webp",
-      "note": "Longo ≥ 8 min, aprofunda o Short mais visto (Thanos). Voz na madrugada.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Um estalar de dedos, e metade de todos os seres vivos do universo vira pó. A cena mais famosa da Marvel no cinema. Só que, nos quadrinhos, o Tânos estalou os dedos por um motivo completamente diferente."
-        },
-        {
-          "id": "01",
-          "fala": "No filme, era sobre recursos. Na HQ, era sobre amor. E a história de como uma virou a outra é muito mais estranha do que parece."
-        },
-        {
-          "id": "02",
-          "fala": "Arquivo Multiverso. Hoje: por que o Tânos estalou os dedos? A HQ contra o filme."
-        },
-        {
-          "id": "03",
-          "fala": "Começando pela origem. O Tânos foi criado pelo desenhista e roteirista Djim Stárlin, e estreou em mil novecentos e setenta e três, na revista do Homem de Ferro, número cinquenta e cinco."
-        },
-        {
-          "id": "04",
-          "fala": "O Stárlin tinha acabado de fazer uma aula de psicologia na faculdade e conheceu a ideia de Tânatos, o impulso de morte descrito por Fróid. Daí veio o nome. E daí veio a obsessão do personagem: a Morte."
-        },
-        {
-          "id": "05",
-          "fala": "O visual tem outra história. O Stárlin se inspirou no Dárksaid, o grande vilão da DC criado pelo Djék Kãrbi. O editor da Marvel na época, Rói Tômas, olhou o primeiro desenho e pediu: deixa ele mais parrudo. O Tânos ficou enorme."
-        },
-        {
-          "id": "06",
-          "fala": "Nos quadrinhos, o Tânos nasceu em Titã, uma lua de Saturno, numa raça chamada Eternos. Só que ele nasceu diferente, com a pele roxa e cheia de sulcos. A própria mãe tentou matá-lo quando viu o bebê."
-        },
-        {
-          "id": "06b",
-          "fala": "E a família é curiosa. O pai dele, Á Lars, conhecido como Mentor, é um sábio pacífico. O irmão, Eros, é um conquistador charmoso que depois vira o herói Estelar. Ninguém ali tinha cara de futuro destruidor de universos."
-        },
-        {
-          "id": "07",
-          "fala": "Ele cresceu fascinado pela morte. E não estamos falando de uma ideia. Na Marvel, a Morte é uma personagem de verdade: uma figura encapuzada, silenciosa, que aparece às vezes como uma mulher."
-        },
-        {
-          "id": "08",
-          "fala": "E o Tânos se apaixona por ela. Tudo o que ele faz nos quadrinhos, as guerras, as joias, o massacre, é uma tentativa de impressionar a Morte e conquistar o amor dela."
-        },
-        {
-          "id": "09",
-          "fala": "Agora, as joias. Nas HQs, elas nem começaram como Joias do Infinito. Eram as Joias da Alma, e só em mil novecentos e noventa, na história A Busca de Tânos, ganharam o nome que todo mundo conhece."
-        },
-        {
-          "id": "09b",
-          "fala": "E repara nas cores. Nos quadrinhos, a Joia do Poder era vermelha, a do Tempo laranja, a da Alma verde, a do Espaço roxa, a da Mente azul e a da Realidade amarela. No cinema, quase todas trocaram de cor: o Espaço virou azul, o Poder virou roxo, a Mente virou amarela, o Tempo virou verde e a Alma virou laranja."
-        },
-        {
-          "id": "09c",
-          "fala": "E pra conseguir as joias nos quadrinhos, o Tânos não invadiu planetas. Ele enganou e venceu os Anciões do Universo, seres antiquíssimos como o Colecionador e o Grão-Mestre. O Colecionador, aliás, aparece no cinema guardando uma das joias em Guardiões da Galáxia."
-        },
-        {
-          "id": "10",
-          "fala": "Nesse ano saiu a saga A Manopla do Infinito, escrita pelo próprio Djim Stárlin, com desenhos de Djórdj Pérez e Ron Lim. O Tânos junta as seis joias numa luva dourada e vira, literalmente, um deus."
-        },
-        {
-          "id": "11",
-          "fala": "E aí vem a cena. Logo no primeiro número, a Morte continua ignorando o Tânos. Pra agradar a amada, ele estala os dedos. E metade do universo desaparece."
-        },
-        {
-          "id": "11b",
-          "fala": "E quem está do lado dele nessa saga, sussurrando conselhos no ouvido? O Mefisto, o demônio da Marvel, que finge ser servo do Tânos só esperando a chance de roubar a manopla."
-        },
-        {
-          "id": "12",
-          "fala": "Repara na diferença: nos quadrinhos não tem nenhum discurso sobre superpopulação. É um presente. Um gesto de amor doentio pra uma mulher que nem olha pra ele."
-        },
-        {
-          "id": "13",
-          "fala": "E mesmo assim a Morte continua indiferente. Não adiantou nada. O vilão mais poderoso do universo levou um fora cósmico."
-        },
-        {
-          "id": "14",
-          "fala": "Agora o cinema. Em dois mil e dezoito, Vingadores: Guerra Infinita trouxe o Tânos interpretado pelo Djósh Brólin, com captura de movimento. E os roteiristas fizeram uma escolha enorme: tiraram a Morte da história."
-        },
-        {
-          "id": "14b",
-          "fala": "Mas a primeira aparição do Tânos no cinema foi bem antes, em dois mil e doze, numa cena depois dos créditos de Os Vingadores. Ele só vira pra câmera e sorri. Foram seis anos de espera até o estalo."
-        },
-        {
-          "id": "14c",
-          "fala": "E os diretores, os irmãos Rússo, disseram que Guerra Infinita é, na prática, um filme contado do ponto de vista do vilão. O Tânos é quase o protagonista."
-        },
-        {
-          "id": "15",
-          "fala": "No filme, o Tânos viu o próprio planeta, Titã, entrar em colapso por falta de recursos. A conclusão dele: se metade da população desaparecer, a outra metade vai viver melhor. Ele vira um vilão que acredita estar salvando o universo."
-        },
-        {
-          "id": "16",
-          "fala": "Por que mudar? Os próprios roteiristas explicaram que uma história de amor com a Morte seria difícil de levar a sério no cinema, sem anos de preparação. Um vilão com uma ideia que parece lógica é mais assustador pro público."
-        },
-        {
-          "id": "17",
-          "fala": "E deu certo. Muita gente saiu do cinema discutindo se o Tânos tinha um pouco de razão. Isso é raro pra um vilão de filme de super-herói."
-        },
-        {
-          "id": "18",
-          "fala": "Antes de continuar: se você curte ver o que os quadrinhos contaram antes do cinema, se inscreve no canal. Toda semana tem análise nova por aqui."
-        },
-        {
-          "id": "19",
-          "fala": "Outra mudança grande é a Gamora. Nos quadrinhos, ela também é filha adotiva do Tânos e vira uma das maiores assassinas da galáxia. Mas a cena de Vormir não existe nas HQs."
-        },
-        {
-          "id": "20",
-          "fala": "No filme, pra pegar a Joia da Alma, o Tânos precisa sacrificar quem ele ama. E ele sacrifica a Gamora. Essa cena foi criada pro cinema, e virou uma das mais comentadas da saga, porque mostra que o vilão também sente alguma coisa."
-        },
-        {
-          "id": "20b",
-          "fala": "Nos quadrinhos, aliás, a Gamora tem outro papel na saga da Manopla: ela está do lado dos heróis, ajudando a enfrentar o pai. E a relação dos dois é de ódio puro, bem diferente do carinho estranho que o filme mostra."
-        },
-        {
-          "id": "21",
-          "fala": "E sabe quem guarda a joia em Vormir no filme? O Caveira Vermelha, vilão do primeiro Capitão América. Uma conexão que também não está nas HQs."
-        },
-        {
-          "id": "22",
-          "fala": "E o final? Nos quadrinhos, quem derrota o Tânos não são exatamente os heróis. A neta dele, a Nebulosa, rouba a Manopla. Depois, o herói cósmico Ádam Uórlock consegue ficar com ela e desfaz o estalo."
-        },
-        {
-          "id": "23",
-          "fala": "Nos cinemas, em Vingadores: Ultimato, de dois mil e dezenove, os heróis viajam no tempo pra recuperar as joias. E quem dá o estalo final é o Tôni Stárk, o Homem de Ferro, que se sacrifica."
-        },
-        {
-          "id": "24",
-          "fala": "Curioso: o Tânos estreou nas HQs justamente numa revista do Homem de Ferro. Quarenta e seis anos depois, foi o Homem de Ferro que acabou com ele nas telonas."
-        },
-        {
-          "id": "25",
-          "fala": "Os números do cinema impressionam. Guerra Infinita passou dos dois bilhões de dólares de bilheteria. Ultimato passou dos dois bilhões e setecentos milhões, e por um tempo foi o filme de maior bilheteria da história."
-        },
-        {
-          "id": "25b",
-          "fala": "E se o estalo do filme valesse aqui na Terra de dois mil e dezoito, quando o mundo tinha uns sete bilhões e seiscentos milhões de pessoas? Seriam quase três bilhões e oitocentos milhões de pessoas virando pó num segundo. É mais do que toda a população da China e da Índia juntas."
-        },
-        {
-          "id": "26",
-          "fala": "E o estalo virou cultura pop. Teve até uma brincadeira do Gúgou: se você pesquisasse Tânos e clicasse na manopla, metade dos resultados da busca desaparecia na tela, virando pó."
-        },
-        {
-          "id": "27",
-          "fala": "Agora vem a pergunta que muita gente faz: qual versão é melhor? A do amor obsessivo pela Morte, ou a do vilão que acha que está fazendo o certo?"
-        },
-        {
-          "id": "28",
-          "fala": "A da HQ é mais louca, mais cósmica, mais de quadrinho. A do filme é mais humana, e por isso incomoda mais. As duas terminam do mesmo jeito: o Tânos perde, porque quem tenta controlar tudo acaba sem nada."
-        },
-        {
-          "id": "29",
-          "fala": "E a Marvel não para. Depois do Tânos, o próximo grande vilão do cinema é outro que você já viu por aqui no canal: o Doutor Destino, em Vingadores: Dúmsdei."
-        },
-        {
-          "id": "29x",
-          "fala": "E se você quer conhecer o Thor e o Loki de verdade, os dos mitos vikings, tem a história completa no Arquivo Mitológico, o nosso canal irmão."
-        },
-        {
-          "id": "30",
-          "fala": "Quer ler a versão original? Procure A Manopla do Infinito, de mil novecentos e noventa e um. São seis edições, e a cena do estalo está logo no comecinho."
-        },
-        {
-          "id": "31",
-          "fala": "E você, prefere o Tânos apaixonado pela Morte ou o Tânos do filme? Comenta aí! Deixa o like, se inscreve e ativa o sininho pra acompanhar as próximas."
-        }
-      ]
-    },
-    {
-      "id": "pauta-f8e303883d2244ed98433bed4a23eff7",
-      "channel": "mitologico",
-      "title": "Arquivo completo 01 · O Thor de verdade",
-      "format": "Episódio",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "Mitos em 1 minuto",
-      "date": "2026-12-09T19:00:00-03:00",
-      "image": "assets/mitologico.webp",
-      "note": "Longo ≥ 8 min (nórdico). Voz na madrugada.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Barba ruiva, apetite de gigante, uma carruagem puxada por bodes e um martelo com o cabo curto demais. Esse é o Thor de verdade, o deus que os vikings adoravam. E ele é bem diferente do Thor que você conhece do cinema."
-        },
-        {
-          "id": "01",
-          "fala": "Hoje a gente vai abrir o arquivo completo do deus do trovão: de onde ele vem, as histórias mais loucas, e o que a Marvel mudou."
-        },
-        {
-          "id": "02",
-          "fala": "Arquivo Mitológico. Arquivo completo número um: o Thor de verdade."
-        },
-        {
-          "id": "03",
-          "fala": "Primeiro, as fontes. Quase tudo o que a gente sabe da mitologia nórdica vem de dois livros escritos na Islândia no século treze: a Edda poética, uma coleção de poemas antigos, e a Edda em prosa, escrita pelo historiador Snórri Stúrlusson."
-        },
-        {
-          "id": "04",
-          "fala": "Detalhe importante: quando esses livros foram escritos, a Islândia já era cristã havia mais de duzentos anos. Então o que chegou até nós é uma memória das histórias antigas, contada por cristãos. Por isso existem lacunas e versões diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "Agora, o Thor. Ele é filho de Odin, o pai dos deuses, e de Iord, uma giganta cujo nome significa Terra. Ou seja: o deus do trovão é filho do céu com o chão."
-        },
-        {
-          "id": "05b",
-          "fala": "E ele não era só dos vikings. Os povos germânicos chamavam o mesmo deus de Donar, e os anglo-saxões, de Tunor. Até hoje, em alemão, trovão se diz Dôner. O nome do deus virou a palavra do barulho que ele fazia."
-        },
-        {
-          "id": "06",
-          "fala": "Na aparência, nada de loiro arrumadinho. As fontes descrevem o Thor com barba ruiva, olhos ferozes e uma força absurda. Ele é o protetor dos humanos e dos deuses contra os gigantes, e por isso era o deus mais popular entre o povo comum."
-        },
-        {
-          "id": "07",
-          "fala": "E o martelo? Ele se chama Miôlnir, e tem uma origem hilária. Tudo começa com o Loki cortando, de pura maldade, os cabelos dourados de Sif, a esposa do Thor."
-        },
-        {
-          "id": "08",
-          "fala": "Pra se salvar da fúria do Thor, o Loki vai até os anões e encomenda um cabelo novo, feito de ouro de verdade. E, de quebra, aposta a própria cabeça com outros dois anões irmãos, dizendo que eles não conseguiriam fazer presentes melhores."
-        },
-        {
-          "id": "09",
-          "fala": "Os anões começam a forjar. E o Loki, pra sabotar, se transforma numa mosca e pica o ferreiro sem parar. Na última peça, a mosca pica bem na pálpebra, o ferreiro solta o fole por um instante… e o martelo sai com o cabo curto."
-        },
-        {
-          "id": "10",
-          "fala": "Mesmo assim, os deuses decidem que o martelo é o melhor presente de todos. Ele nunca erra o alvo, sempre volta pra mão do Thor e pode até encolher pra caber escondido na roupa."
-        },
-        {
-          "id": "11",
-          "fala": "E o Loki perdeu a aposta. Os anões queriam a cabeça dele. O Loki escapou com uma desculpa de advogado: a cabeça era deles, mas o pescoço não. Então eles se contentaram em costurar a boca dele."
-        },
-        {
-          "id": "12",
-          "fala": "O Thor ainda tinha um equipamento completo. Um cinto mágico que dobrava a força dele, e luvas de ferro, porque o cabo curto do martelo esquentava demais pra segurar."
-        },
-        {
-          "id": "13",
-          "fala": "E os bodes! O Thor andava numa carruagem puxada por dois bodes. Quando batia a fome numa viagem, ele matava os dois, comia… e no dia seguinte erguia o martelo sobre os ossos e os bodes voltavam à vida."
-        },
-        {
-          "id": "13b",
-          "fala": "E o trovão, pra quem acreditava, era justamente o barulho das rodas dessa carruagem rolando pelo céu, e os raios eram as faíscas do martelo."
-        },
-        {
-          "id": "14",
-          "fala": "Numa dessas viagens, um menino quebrou um osso pra comer o tutano. No dia seguinte, um dos bodes ressuscitou mancando. O Thor ficou tão furioso que a família do menino teve que entregar os filhos como servos pra compensar."
-        },
-        {
-          "id": "15",
-          "fala": "Antes de continuar: se você curte abrir esses arquivos comigo, se inscreve no canal. Tem mito novo por aqui todo dia."
-        },
-        {
-          "id": "16",
-          "fala": "Agora, a história mais famosa do Thor nos livros antigos: a viagem até a fortaleza do gigante Útgarda Loki. É um gigante, não o Loki que você conhece."
-        },
-        {
-          "id": "17",
-          "fala": "O gigante desafia os deuses com provas. Primeira: o Thor tem que esvaziar um chifre de bebida. Ele bebe três goles enormes, e o nível mal baixa."
-        },
-        {
-          "id": "18",
-          "fala": "Segunda: levantar o gato do gigante. O Thor empurra com toda a força e só consegue tirar uma pata do chão."
-        },
-        {
-          "id": "19",
-          "fala": "Terceira: lutar com uma velha babá chamada Elli. E o Thor, o deus mais forte de todos, cai de joelho."
-        },
-        {
-          "id": "20",
-          "fala": "Humilhado, o Thor vai embora. E aí o gigante revela tudo. O chifre estava ligado ao oceano: os goles do Thor foram tão grandes que criaram as marés. O gato era a Serpente do Mundo disfarçada, tão grande que dá a volta na Terra. E a velha Elli era a própria velhice, que ninguém consegue vencer."
-        },
-        {
-          "id": "21",
-          "fala": "Ou seja: o Thor perdeu as provas, mas fez coisas impossíveis. Os vikings contavam essa história rindo, e ao mesmo tempo admirando o deus deles."
-        },
-        {
-          "id": "22",
-          "fala": "E a Serpente do Mundo é o grande inimigo do Thor. Em outra história, ele sai pra pescar com um gigante, usa a cabeça de um boi como isca e fisga a serpente. Ele puxa com tanta força que os pés atravessam o fundo do barco. O gigante, apavorado, corta a linha."
-        },
-        {
-          "id": "23",
-          "fala": "Essa cena era tão famosa que aparece esculpida em pedras de mais de mil anos atrás, na Suécia, na Dinamarca e na Inglaterra."
-        },
-        {
-          "id": "24",
-          "fala": "E a história com o Miôlnir mais engraçada você já viu aqui no canal: quando o martelo foi roubado, e o Thor teve que se vestir de noiva pra recuperar."
-        },
-        {
-          "id": "25",
-          "fala": "Agora, a fé de verdade. O Thor não era só personagem de história. Era adorado. Arqueólogos acharam centenas de pequenos martelos de metal usados como colar pelos vikings, como amuleto de proteção."
-        },
-        {
-          "id": "25b",
-          "fala": "Tem até pedras rúnicas com inscrições pedindo a proteção dele. Em algumas aparece a frase: que Thor consagre estas runas. Era como assinar um contrato com o deus do trovão."
-        },
-        {
-          "id": "26",
-          "fala": "Quando o cristianismo chegou à Escandinávia, muita gente usava os dois símbolos. Foi achado até um molde de joalheiro que fazia, na mesma peça, cruzes e martelos de Thor. O artesão atendia os dois públicos."
-        },
-        {
-          "id": "27",
-          "fala": "E o nome do Thor está até hoje no calendário. Em inglês, quinta-feira é Tórsdei, o dia de Thor. Nas línguas escandinavas também. Em português, a quinta-feira ficou sem deus nenhum."
-        },
-        {
-          "id": "28",
-          "fala": "E o fim do Thor? No Ragnarök, a batalha do fim do mundo, ele enfrenta finalmente a Serpente do Mundo. Ele mata o monstro, dá nove passos… e cai morto, envenenado pelo veneno da serpente."
-        },
-        {
-          "id": "29",
-          "fala": "Mas a história não acaba aí. Depois do Ragnarök, o mundo renasce, e os filhos do Thor, Módi e Magni, herdam o martelo."
-        },
-        {
-          "id": "30",
-          "fala": "Agora, a Marvel. O Thor estreou nos quadrinhos em mil novecentos e sessenta e dois, criado por Stén Li, Lári Líber e Djék Kãrbi. E já chegou bem diferente: loiro, sem barba, com capa vermelha e capacete com asas."
-        },
-        {
-          "id": "31",
-          "fala": "A Marvel também inventou a frase do martelo: quem empunhar este martelo, se for digno, possuirá o poder de Thor. Nos mitos, ninguém precisa ser digno. O problema do martelo é só ser pesado e ter o cabo curto."
-        },
-        {
-          "id": "32",
-          "fala": "E o Loki? Na Marvel, ele é irmão adotivo do Thor. Nos mitos, ele é irmão de sangue do Odin, por um juramento. Ou seja, seria mais um tio do que um irmão. E nos mitos o Loki é o pai de monstros, inclusive da própria Serpente do Mundo que mata o Thor."
-        },
-        {
-          "id": "33",
-          "fala": "No cinema, o Chris Hémsuorth deu ao Thor algo que tem muito a ver com o original: o humor. O Thor dos vikings também era bruto, comilão, meio desastrado e muito engraçado."
-        },
-        {
-          "id": "34",
-          "fala": "Então, qual Thor é o verdadeiro? O do mito é mais estranho, mais bruto e mais divertido do que muita gente imagina. A Marvel pegou o nome, o martelo e a força, e criou outro personagem."
-        },
-        {
-          "id": "34x",
-          "fala": "E se você curte a versão dos quadrinhos, o Arquivo Multiverso, nosso canal irmão, conta a origem dos heróis da Marvel, HQ contra filme."
-        },
-        {
-          "id": "35",
-          "fala": "Quer ler na fonte? Procure a Edda em prosa, de Snórri Stúrlusson. A viagem do Thor até o gigante Útgarda Loki está lá, e é uma das histórias mais divertidas da mitologia."
-        },
-        {
-          "id": "36",
-          "fala": "E você, qual mito quer que eu abra no próximo arquivo completo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
     },
     {
       "id": "pauta-dd45b6551c0942a79306b1e3ad499e39",
