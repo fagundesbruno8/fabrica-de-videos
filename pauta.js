@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T09:45:18-03:00",
+  "checkedAt": "2026-12-10T10:45:07-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T09:45:18-03:00",
+    "lidoEm": "2026-12-10T10:45:07-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 14,
-        "views": 4347,
-        "views7": 2538,
+        "views": 4374,
+        "views7": 2565,
         "videos": 18
       },
       "multiverso": {
-        "inscritos": 75,
-        "views": 11922,
-        "views7": 8158,
+        "inscritos": 79,
+        "views": 11982,
+        "views7": 8218,
         "videos": 18
       },
       "genesis": {
         "inscritos": 11,
-        "views": 4713,
-        "views7": 4713,
+        "views": 4716,
+        "views7": 4716,
         "videos": 7
       },
       "mitologico": {
         "inscritos": 15,
-        "views": 654,
-        "views7": 654,
+        "views": 665,
+        "views7": 665,
         "videos": 3
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 873,
+        "views": 900,
         "likes": 33,
         "comments": 2,
         "data": "20261209"
@@ -177,8 +177,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 24,
-        "likes": 5,
+        "views": 33,
+        "likes": 6,
         "comments": null,
         "data": "20261210"
       },
@@ -242,15 +242,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
         "views": 1102,
-        "likes": 42,
+        "likes": 44,
         "comments": null,
         "data": "20261208"
       },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1030,
-        "likes": 45,
+        "views": 1081,
+        "likes": 47,
         "comments": null,
         "data": "20261208"
       },
@@ -345,7 +345,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1338,
+        "views": 1341,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -385,8 +385,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 87,
-        "likes": 6,
+        "views": 98,
+        "likes": 7,
         "comments": null,
         "data": "20261209"
       },
