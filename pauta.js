@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-11",
-  "checkedAt": "2026-12-11T14:32:15-03:00",
+  "checkedAt": "2026-12-11T15:26:39-03:00",
   "metricas": {
-    "lidoEm": "2026-12-11T14:32:15-03:00",
+    "lidoEm": "2026-12-11T15:26:39-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 25,
-        "views": 4966,
-        "views7": 1740,
-        "videos": 20
+        "inscritos": 24,
+        "views": 4515,
+        "views7": 1289,
+        "videos": 19
       },
       "multiverso": {
-        "inscritos": 102,
-        "views": 9444,
-        "views7": 7091,
-        "videos": 16
+        "inscritos": 104,
+        "views": 16675,
+        "views7": 12440,
+        "videos": 20
       },
       "genesis": {
         "inscritos": 21,
-        "views": 5165,
-        "views7": 5165,
-        "videos": 9
+        "views": 5260,
+        "views7": 5260,
+        "videos": 8
       },
       "mitologico": {
-        "inscritos": 33,
-        "views": 1076,
-        "views7": 1076,
+        "inscritos": 38,
+        "views": 1099,
+        "views7": 1099,
         "videos": 5
       }
     },
@@ -97,18 +97,10 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 59,
+        "views": 62,
         "likes": 7,
         "comments": null,
         "data": "20261211"
-      },
-      "iq-VZuGsO7U": {
-        "canal": "arquivo",
-        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 454,
-        "likes": 26,
-        "comments": null,
-        "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
@@ -193,10 +185,18 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 133,
+        "views": 141,
         "likes": 9,
         "comments": null,
         "data": "20261210"
+      },
+      "0T-4nePUW74": {
+        "canal": "multiverso",
+        "titulo": "O que a série mudou no Cavaleiro da Lua",
+        "views": 4046,
+        "likes": 6,
+        "comments": null,
+        "data": "20261207"
       },
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
@@ -241,15 +241,15 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 209,
-        "likes": 10,
+        "views": 388,
+        "likes": 20,
         "comments": null,
         "data": "20261211"
       },
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1272,
+        "views": 1278,
         "likes": 49,
         "comments": null,
         "data": "20261210"
@@ -286,6 +286,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
+      "SE9GACSPe6k": {
+        "canal": "multiverso",
+        "titulo": "Como nasceu o Mundo Bélico",
+        "views": 1110,
+        "likes": 30,
+        "comments": null,
+        "data": "20261206"
+      },
       "IO5LqVjhlPo": {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
@@ -310,6 +318,22 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "8CJQ7ADjXV8": {
+        "canal": "multiverso",
+        "titulo": "O Destino roubou o poder do dono da partida #Shorts",
+        "views": 1177,
+        "likes": 36,
+        "comments": null,
+        "data": "20261130"
+      },
+      "JN9Pff5xVvk": {
+        "canal": "multiverso",
+        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
+        "views": 705,
+        "likes": 20,
+        "comments": null,
+        "data": "20261130"
+      },
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
@@ -321,7 +345,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 243,
+        "views": 242,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -337,26 +361,18 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 110,
-        "likes": 8,
+        "views": 307,
+        "likes": 18,
         "comments": null,
         "data": "20261211"
       },
       "JDlg4f8A7qA": {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
-        "views": 167,
+        "views": 168,
         "likes": 6,
         "comments": null,
         "data": "20261210"
-      },
-      "glm8WtWC73A": {
-        "canal": "genesis",
-        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 102,
-        "likes": 5,
-        "comments": null,
-        "data": "20261209"
       },
       "CsOkI4wGFYM": {
         "canal": "genesis",
@@ -409,24 +425,24 @@ window.PAUTA = {
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 61,
-        "likes": 4,
+        "views": 68,
+        "likes": 3,
         "comments": null,
         "data": "20261210"
       },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 210,
-        "likes": 17,
+        "views": 214,
+        "likes": 26,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 704,
-        "likes": 62,
+        "views": 716,
+        "likes": 63,
         "comments": null,
         "data": "20261208"
       }
