@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-11",
-  "checkedAt": "2026-12-11T10:06:47-03:00",
+  "checkedAt": "2026-12-11T11:07:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-11T10:06:47-03:00",
+    "lidoEm": "2026-12-11T11:07:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 20,
-        "views": 3541,
-        "views7": 1653,
-        "videos": 16
+        "views": 4898,
+        "views7": 1672,
+        "videos": 19
       },
       "multiverso": {
-        "inscritos": 97,
-        "views": 15869,
-        "views7": 11634,
+        "inscritos": 98,
+        "views": 15870,
+        "views7": 11635,
         "videos": 19
       },
       "genesis": {
         "inscritos": 20,
-        "views": 5051,
-        "views7": 5051,
-        "videos": 8
+        "views": 3932,
+        "views7": 3932,
+        "videos": 7
       },
       "mitologico": {
         "inscritos": 29,
-        "views": 952,
-        "views7": 952,
-        "videos": 3
+        "views": 991,
+        "views7": 991,
+        "videos": 4
       }
     },
     "videos": {
@@ -70,6 +70,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
+      "HncQwOSIMU0": {
+        "canal": "arquivo",
+        "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
+        "views": 11,
+        "likes": 2,
+        "comments": null,
+        "data": "20261202"
+      },
       "vTBlML_iFGo": {
         "canal": "arquivo",
         "titulo": "O exército inflável que enganou Hitler",
@@ -89,8 +97,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 426,
-        "likes": 25,
+        "views": 445,
+        "likes": 26,
         "comments": null,
         "data": "20261210"
       },
@@ -110,11 +118,27 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "JP27vQEgWeE": {
+        "canal": "arquivo",
+        "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
+        "views": 1180,
+        "likes": 29,
+        "comments": null,
+        "data": "20261203"
+      },
       "ZUhr67zbhoo": {
         "canal": "arquivo",
         "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
         "views": 66,
         "likes": 6,
+        "comments": null,
+        "data": "20261203"
+      },
+      "yRyzrYIe1a0": {
+        "canal": "arquivo",
+        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
+        "views": 147,
+        "likes": 11,
         "comments": null,
         "data": "20261203"
       },
@@ -161,7 +185,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 130,
+        "views": 131,
         "likes": 9,
         "comments": null,
         "data": "20261210"
@@ -218,7 +242,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
         "views": 1270,
-        "likes": 50,
+        "likes": 49,
         "comments": null,
         "data": "20261210"
       },
@@ -330,7 +354,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
         "views": 168,
-        "likes": 7,
+        "likes": 6,
         "comments": null,
         "data": "20261210"
       },
@@ -358,14 +382,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
-      "L2_cHwYtQo0": {
-        "canal": "genesis",
-        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1119,
-        "likes": 17,
-        "comments": null,
-        "data": "20261208"
-      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -373,6 +389,14 @@ window.PAUTA = {
         "likes": 48,
         "comments": null,
         "data": "20261208"
+      },
+      "3_dMvL47mWA": {
+        "canal": "mitologico",
+        "titulo": "O Thor de verdade não era loiro",
+        "views": 43,
+        "likes": 5,
+        "comments": null,
+        "data": "20261210"
       },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
@@ -385,7 +409,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 200,
+        "views": 196,
         "likes": 10,
         "comments": null,
         "data": "20261209"
