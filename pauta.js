@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-11",
-  "checkedAt": "2026-12-11T11:07:11-03:00",
+  "checkedAt": "2026-12-11T12:07:40-03:00",
   "metricas": {
-    "lidoEm": "2026-12-11T11:07:11-03:00",
+    "lidoEm": "2026-12-11T12:07:40-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 20,
-        "views": 4898,
-        "views7": 1672,
+        "views": 4890,
+        "views7": 1676,
         "videos": 19
       },
       "multiverso": {
-        "inscritos": 98,
-        "views": 15870,
-        "views7": 11635,
-        "videos": 19
+        "inscritos": 99,
+        "views": 15950,
+        "views7": 11715,
+        "videos": 20
       },
       "genesis": {
         "inscritos": 20,
-        "views": 3932,
-        "views7": 3932,
-        "videos": 7
+        "views": 5056,
+        "views7": 5056,
+        "videos": 9
       },
       "mitologico": {
         "inscritos": 29,
-        "views": 991,
-        "views7": 991,
-        "videos": 4
+        "views": 1009,
+        "views7": 1009,
+        "videos": 5
       }
     },
     "videos": {
@@ -78,14 +78,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
-      "vTBlML_iFGo": {
-        "canal": "arquivo",
-        "titulo": "O exército inflável que enganou Hitler",
-        "views": 12,
-        "likes": 2,
-        "comments": null,
-        "data": "20261202"
-      },
       "3_aG0i4NW-U": {
         "canal": "arquivo",
         "titulo": "Só faltou uma assinatura para a 3ª Guerra",
@@ -94,11 +86,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "9MX02ez-h0I": {
+        "canal": "arquivo",
+        "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261211"
+      },
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 445,
-        "likes": 26,
+        "views": 449,
+        "likes": 25,
         "comments": null,
         "data": "20261210"
       },
@@ -193,7 +193,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 3622,
+        "views": 3694,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -238,10 +238,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "efmeSGBwVuQ": {
+        "canal": "multiverso",
+        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
+        "views": 6,
+        "likes": 1,
+        "comments": null,
+        "data": "20261211"
+      },
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1270,
+        "views": 1272,
         "likes": 49,
         "comments": null,
         "data": "20261210"
@@ -350,6 +358,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "pPSXmj1fqu8": {
+        "canal": "genesis",
+        "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
+        "views": 5,
+        "likes": null,
+        "comments": null,
+        "data": "20261211"
+      },
       "JDlg4f8A7qA": {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
@@ -362,7 +378,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
         "views": 102,
-        "likes": 5,
+        "likes": 6,
         "comments": null,
         "data": "20261209"
       },
@@ -382,6 +398,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "L2_cHwYtQo0": {
+        "canal": "genesis",
+        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
+        "views": 1119,
+        "likes": 17,
+        "comments": null,
+        "data": "20261208"
+      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -398,18 +422,26 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "Ogjv3FkjsWY": {
+        "canal": "mitologico",
+        "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
+        "views": 6,
+        "likes": null,
+        "comments": null,
+        "data": "20261211"
+      },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 59,
-        "likes": 3,
+        "views": 60,
+        "likes": 4,
         "comments": null,
         "data": "20261210"
       },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 196,
+        "views": 200,
         "likes": 10,
         "comments": null,
         "data": "20261209"
@@ -417,8 +449,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 693,
-        "likes": 58,
+        "views": 700,
+        "likes": 59,
         "comments": null,
         "data": "20261208"
       }
