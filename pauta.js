@@ -1,31 +1,31 @@
 window.PAUTA = {
-  "snapshot": "2026-12-10",
-  "checkedAt": "2026-12-10T22:43:48-03:00",
+  "snapshot": "2026-12-11",
+  "checkedAt": "2026-12-11T00:34:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-10T22:43:48-03:00",
+    "lidoEm": "2026-12-11T00:34:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 15,
-        "views": 4513,
-        "views7": 1290,
+        "views": 4618,
+        "views7": 1395,
         "videos": 19
       },
       "multiverso": {
-        "inscritos": 92,
-        "views": 15787,
-        "views7": 11552,
+        "inscritos": 98,
+        "views": 15817,
+        "views7": 11582,
         "videos": 19
       },
       "genesis": {
         "inscritos": 18,
-        "views": 4994,
-        "views7": 4994,
+        "views": 5009,
+        "views7": 5009,
         "videos": 8
       },
       "mitologico": {
         "inscritos": 28,
-        "views": 902,
-        "views7": 902,
+        "views": 942,
+        "views7": 942,
         "videos": 4
       }
     },
@@ -97,15 +97,15 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 84,
-        "likes": 5,
+        "views": 170,
+        "likes": 8,
         "comments": null,
         "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 953,
+        "views": 972,
         "likes": 33,
         "comments": 2,
         "data": "20261209"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 79,
+        "views": 96,
         "likes": 8,
         "comments": null,
         "data": "20261210"
@@ -201,7 +201,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 559,
+        "views": 560,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -241,8 +241,8 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1252,
-        "likes": 51,
+        "views": 1264,
+        "likes": 50,
         "comments": null,
         "data": "20261210"
       },
@@ -337,7 +337,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 200,
+        "views": 208,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 97,
+        "views": 102,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 100,
+        "views": 101,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1341,
+        "views": 1342,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1121,
+        "views": 1119,
         "likes": 17,
         "comments": null,
         "data": "20261208"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1339,
+        "views": 1341,
         "likes": 48,
         "comments": null,
         "data": "20261208"
@@ -425,8 +425,8 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 635,
-        "likes": 56,
+        "views": 675,
+        "likes": 55,
         "comments": null,
         "data": "20261208"
       }
