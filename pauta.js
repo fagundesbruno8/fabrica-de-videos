@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-11",
-  "checkedAt": "2026-12-11T12:07:40-03:00",
+  "checkedAt": "2026-12-11T13:08:07-03:00",
   "metricas": {
-    "lidoEm": "2026-12-11T12:07:40-03:00",
+    "lidoEm": "2026-12-11T13:08:07-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 20,
-        "views": 4890,
-        "views7": 1676,
-        "videos": 19
+        "inscritos": 24,
+        "views": 4936,
+        "views7": 1710,
+        "videos": 20
       },
       "multiverso": {
-        "inscritos": 99,
-        "views": 15950,
-        "views7": 11715,
+        "inscritos": 101,
+        "views": 16117,
+        "views7": 11882,
         "videos": 20
       },
       "genesis": {
         "inscritos": 20,
-        "views": 5056,
-        "views7": 5056,
+        "views": 5098,
+        "views7": 5098,
         "videos": 9
       },
       "mitologico": {
-        "inscritos": 29,
-        "views": 1009,
-        "views7": 1009,
+        "inscritos": 31,
+        "views": 1049,
+        "views7": 1049,
         "videos": 5
       }
     },
@@ -78,6 +78,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "vTBlML_iFGo": {
+        "canal": "arquivo",
+        "titulo": "O exército inflável que enganou Hitler",
+        "views": 12,
+        "likes": 2,
+        "comments": null,
+        "data": "20261202"
+      },
       "3_aG0i4NW-U": {
         "canal": "arquivo",
         "titulo": "Só faltou uma assinatura para a 3ª Guerra",
@@ -89,16 +97,16 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 0,
-        "likes": null,
+        "views": 29,
+        "likes": 6,
         "comments": null,
         "data": "20261211"
       },
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 449,
-        "likes": 25,
+        "views": 454,
+        "likes": 26,
         "comments": null,
         "data": "20261210"
       },
@@ -241,8 +249,8 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 6,
-        "likes": 1,
+        "views": 173,
+        "likes": 10,
         "comments": null,
         "data": "20261211"
       },
@@ -361,8 +369,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 5,
-        "likes": null,
+        "views": 47,
+        "likes": 6,
         "comments": null,
         "data": "20261211"
       },
@@ -378,7 +386,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
         "views": 102,
-        "likes": 6,
+        "likes": 5,
         "comments": null,
         "data": "20261209"
       },
@@ -425,15 +433,15 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 6,
-        "likes": null,
+        "views": 37,
+        "likes": 2,
         "comments": null,
         "data": "20261211"
       },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 60,
+        "views": 61,
         "likes": 4,
         "comments": null,
         "data": "20261210"
@@ -441,8 +449,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 200,
-        "likes": 10,
+        "views": 208,
+        "likes": 11,
         "comments": null,
         "data": "20261209"
       },
@@ -450,7 +458,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
         "views": 700,
-        "likes": 59,
+        "likes": 60,
         "comments": null,
         "data": "20261208"
       }
