@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-11",
-  "checkedAt": "2026-12-11T15:26:39-03:00",
+  "checkedAt": "2026-12-11T16:27:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-11T15:26:39-03:00",
+    "lidoEm": "2026-12-11T16:27:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 24,
-        "views": 4515,
-        "views7": 1289,
-        "videos": 19
+        "views": 4110,
+        "views7": 1745,
+        "videos": 18
       },
       "multiverso": {
         "inscritos": 104,
-        "views": 16675,
-        "views7": 12440,
+        "views": 17079,
+        "views7": 12844,
         "videos": 20
       },
       "genesis": {
-        "inscritos": 21,
-        "views": 5260,
-        "views7": 5260,
-        "videos": 8
+        "inscritos": 28,
+        "views": 5701,
+        "views7": 5701,
+        "videos": 9
       },
       "mitologico": {
-        "inscritos": 38,
-        "views": 1099,
-        "views7": 1099,
-        "videos": 5
+        "inscritos": 39,
+        "views": 888,
+        "views7": 888,
+        "videos": 4
       }
     },
     "videos": {
@@ -102,6 +102,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261211"
       },
+      "iq-VZuGsO7U": {
+        "canal": "arquivo",
+        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
+        "views": 456,
+        "likes": 28,
+        "comments": null,
+        "data": "20261210"
+      },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
@@ -134,14 +142,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
-      "yRyzrYIe1a0": {
-        "canal": "arquivo",
-        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
-        "views": 147,
-        "likes": 11,
-        "comments": null,
-        "data": "20261203"
-      },
       "lm5bsDYCkTY": {
         "canal": "arquivo",
         "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
@@ -165,14 +165,6 @@ window.PAUTA = {
         "likes": 7,
         "comments": null,
         "data": "20261202"
-      },
-      "oEPMUfK6x4M": {
-        "canal": "arquivo",
-        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 714,
-        "likes": 29,
-        "comments": null,
-        "data": "20261201"
       },
       "y8brxGT1FBw": {
         "canal": "arquivo",
@@ -241,8 +233,8 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 388,
-        "likes": 20,
+        "views": 789,
+        "likes": 35,
         "comments": null,
         "data": "20261211"
       },
@@ -257,7 +249,7 @@ window.PAUTA = {
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 41,
+        "views": 42,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -265,7 +257,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1162,
+        "views": 1164,
         "likes": 44,
         "comments": null,
         "data": "20261208"
@@ -361,24 +353,32 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 307,
-        "likes": 18,
+        "views": 646,
+        "likes": 42,
         "comments": null,
         "data": "20261211"
       },
       "JDlg4f8A7qA": {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
-        "views": 168,
-        "likes": 6,
+        "views": 167,
+        "likes": 7,
         "comments": null,
         "data": "20261210"
+      },
+      "glm8WtWC73A": {
+        "canal": "genesis",
+        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
+        "views": 103,
+        "likes": 5,
+        "comments": null,
+        "data": "20261209"
       },
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
         "views": 1345,
-        "likes": 54,
+        "likes": 55,
         "comments": 1,
         "data": "20261209"
       },
@@ -386,7 +386,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
         "views": 629,
-        "likes": 26,
+        "likes": 27,
         "comments": 1,
         "data": "20261208"
       },
@@ -425,18 +425,10 @@ window.PAUTA = {
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 68,
+        "views": 71,
         "likes": 3,
         "comments": null,
         "data": "20261210"
-      },
-      "8h5qML1QFd4": {
-        "canal": "mitologico",
-        "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 214,
-        "likes": 26,
-        "comments": null,
-        "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
