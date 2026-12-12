@@ -1,31 +1,31 @@
 window.PAUTA = {
-  "snapshot": "2026-12-11",
-  "checkedAt": "2026-12-11T17:27:35-03:00",
+  "snapshot": "2026-12-12",
+  "checkedAt": "2026-12-12T00:45:23-03:00",
   "metricas": {
-    "lidoEm": "2026-12-11T17:27:35-03:00",
+    "lidoEm": "2026-12-12T00:45:23-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 25,
-        "views": 4974,
-        "views7": 1748,
+        "inscritos": 29,
+        "views": 5046,
+        "views7": 1819,
         "videos": 20
       },
       "multiverso": {
-        "inscritos": 109,
-        "views": 17607,
-        "views7": 13372,
+        "inscritos": 116,
+        "views": 19636,
+        "views7": 14823,
         "videos": 20
       },
       "genesis": {
-        "inscritos": 29,
-        "views": 5962,
-        "views7": 5962,
-        "videos": 9
+        "inscritos": 28,
+        "views": 6445,
+        "views7": 6445,
+        "videos": 10
       },
       "mitologico": {
-        "inscritos": 39,
-        "views": 1113,
-        "views7": 1113,
+        "inscritos": 54,
+        "views": 1284,
+        "views7": 1284,
         "videos": 5
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 62,
+        "views": 96,
         "likes": 7,
         "comments": null,
         "data": "20261211"
@@ -105,15 +105,15 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 459,
-        "likes": 30,
+        "views": 495,
+        "likes": 37,
         "comments": null,
         "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 974,
+        "views": 975,
         "likes": 33,
         "comments": 2,
         "data": "20261209"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "y8brxGT1FBw": {
         "canal": "arquivo",
         "titulo": "O submarino que quase lançou um torpedo nuclear",
-        "views": 245,
+        "views": 246,
         "likes": 19,
         "comments": null,
         "data": "20261201"
@@ -193,15 +193,15 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 159,
-        "likes": 9,
+        "views": 176,
+        "likes": 13,
         "comments": null,
         "data": "20261210"
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 4046,
+        "views": 4320,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -209,7 +209,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 560,
+        "views": 562,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "26yDgPt8uAY": {
         "canal": "multiverso",
         "titulo": "Por que Galactus desistiu de devorar a Terra?",
-        "views": 133,
+        "views": 134,
         "likes": 8,
         "comments": null,
         "data": "20261205"
@@ -241,7 +241,7 @@ window.PAUTA = {
       "9IVcf8WoGCE": {
         "canal": "multiverso",
         "titulo": "Por que o Doutor Estranho desceu ao inferno?",
-        "views": 18,
+        "views": 19,
         "likes": 5,
         "comments": 1,
         "data": "20261130"
@@ -249,15 +249,15 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 1300,
-        "likes": 57,
+        "views": 3023,
+        "likes": 80,
         "comments": null,
         "data": "20261211"
       },
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1278,
+        "views": 1284,
         "likes": 49,
         "comments": null,
         "data": "20261210"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 41,
+        "views": 42,
         "likes": 4,
         "comments": null,
         "data": "20261209"
@@ -273,7 +273,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1164,
+        "views": 1167,
         "likes": 44,
         "comments": null,
         "data": "20261208"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1110,
+        "views": 1111,
         "likes": 30,
         "comments": null,
         "data": "20261206"
@@ -350,18 +350,26 @@ window.PAUTA = {
         "comments": null,
         "data": "20261130"
       },
+      "fUFb_DkUcJ0": {
+        "canal": "genesis",
+        "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
+        "views": 1,
+        "likes": 1,
+        "comments": null,
+        "data": "20261211"
+      },
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 247,
-        "likes": 4,
+        "views": 267,
+        "likes": 5,
         "comments": null,
         "data": "20261209"
       },
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 109,
+        "views": 110,
         "likes": 2,
         "comments": null,
         "data": "20261208"
@@ -369,7 +377,7 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 903,
+        "views": 1356,
         "likes": 59,
         "comments": null,
         "data": "20261211"
@@ -377,7 +385,7 @@ window.PAUTA = {
       "JDlg4f8A7qA": {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
-        "views": 167,
+        "views": 168,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -385,7 +393,7 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 102,
+        "views": 104,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -393,7 +401,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1345,
+        "views": 1347,
         "likes": 54,
         "comments": 1,
         "data": "20261209"
@@ -401,7 +409,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 629,
+        "views": 630,
         "likes": 26,
         "comments": 1,
         "data": "20261208"
@@ -409,7 +417,7 @@ window.PAUTA = {
       "L2_cHwYtQo0": {
         "canal": "genesis",
         "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1119,
+        "views": 1120,
         "likes": 17,
         "comments": null,
         "data": "20261208"
@@ -417,7 +425,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1341,
+        "views": 1342,
         "likes": 48,
         "comments": null,
         "data": "20261208"
@@ -425,7 +433,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 43,
+        "views": 44,
         "likes": 5,
         "comments": null,
         "data": "20261210"
@@ -433,15 +441,15 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 58,
-        "likes": 1,
+        "views": 139,
+        "likes": 4,
         "comments": null,
         "data": "20261211"
       },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 74,
+        "views": 81,
         "likes": 3,
         "comments": null,
         "data": "20261210"
@@ -449,16 +457,16 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 218,
-        "likes": 27,
+        "views": 290,
+        "likes": 46,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 720,
-        "likes": 63,
+        "views": 730,
+        "likes": 64,
         "comments": null,
         "data": "20261208"
       }
