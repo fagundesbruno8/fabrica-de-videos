@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T16:15:37-03:00",
+  "checkedAt": "2026-12-13T17:16:06-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T16:15:37-03:00",
+    "lidoEm": "2026-12-13T17:16:06-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 68,
-        "views": 5701,
-        "views7": 2434,
+        "views": 5731,
+        "views7": 2464,
         "videos": 22
       },
       "multiverso": {
-        "inscritos": 141,
-        "views": 22124,
-        "views7": 17173,
+        "inscritos": 143,
+        "views": 22158,
+        "views7": 17207,
         "videos": 22
       },
       "genesis": {
-        "inscritos": 51,
-        "views": 7845,
-        "views7": 7845,
+        "inscritos": 53,
+        "views": 7926,
+        "views7": 7926,
         "videos": 12
       },
       "mitologico": {
-        "inscritos": 122,
-        "views": 3130,
-        "views7": 3130,
+        "inscritos": 125,
+        "views": 3132,
+        "views7": 3132,
         "videos": 7
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 43,
+        "views": 72,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 271,
+        "views": 272,
         "likes": 8,
         "comments": null,
         "data": "20261212"
@@ -265,8 +265,8 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 422,
-        "likes": 11,
+        "views": 456,
+        "likes": 12,
         "comments": 1,
         "data": "20261213"
       },
@@ -385,7 +385,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 2,
+        "views": 3,
         "likes": 1,
         "comments": null,
         "data": "20261211"
@@ -409,8 +409,8 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 900,
-        "likes": 31,
+        "views": 976,
+        "likes": 28,
         "comments": null,
         "data": "20261213"
       },
@@ -425,8 +425,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1764,
-        "likes": 106,
+        "views": 1768,
+        "likes": 109,
         "comments": 1,
         "data": "20261211"
       },
@@ -434,7 +434,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
         "views": 171,
-        "likes": 6,
+        "likes": 7,
         "comments": 1,
         "data": "20261210"
       },
@@ -442,7 +442,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
         "views": 104,
-        "likes": 5,
+        "likes": 6,
         "comments": 1,
         "data": "20261209"
       },
@@ -489,7 +489,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 152,
+        "views": 155,
         "likes": 5,
         "comments": null,
         "data": "20261213"
@@ -498,7 +498,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
         "views": 1106,
-        "likes": 22,
+        "likes": 21,
         "comments": null,
         "data": "20261212"
       },
@@ -521,15 +521,15 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 465,
-        "likes": 110,
+        "views": 466,
+        "likes": 114,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 749,
+        "views": 747,
         "likes": 70,
         "comments": 1,
         "data": "20261208"
