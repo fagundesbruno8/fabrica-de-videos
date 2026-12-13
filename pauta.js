@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T12:13:31-03:00",
+  "checkedAt": "2026-12-13T13:14:03-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T12:13:31-03:00",
+    "lidoEm": "2026-12-13T13:14:03-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 66,
-        "views": 5595,
-        "views7": 2328,
-        "videos": 21
+        "inscritos": 67,
+        "views": 5596,
+        "views7": 2329,
+        "videos": 22
       },
       "multiverso": {
-        "inscritos": 136,
-        "views": 21669,
-        "views7": 16718,
-        "videos": 21
+        "inscritos": 139,
+        "views": 21801,
+        "views7": 16850,
+        "videos": 22
       },
       "genesis": {
-        "inscritos": 47,
-        "views": 6898,
-        "views7": 6898,
-        "videos": 11
+        "inscritos": 50,
+        "views": 6980,
+        "views7": 6980,
+        "videos": 12
       },
       "mitologico": {
         "inscritos": 114,
-        "views": 2941,
-        "views7": 2941,
-        "videos": 6
+        "views": 3010,
+        "views7": 3010,
+        "videos": 7
       }
     },
     "videos": {
@@ -94,6 +94,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "rkKITe5wR38": {
+        "canal": "arquivo",
+        "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261213"
+      },
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
@@ -113,8 +121,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 744,
-        "likes": 93,
+        "views": 745,
+        "likes": 92,
         "comments": null,
         "data": "20261210"
       },
@@ -201,8 +209,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 356,
-        "likes": 19,
+        "views": 361,
+        "likes": 20,
         "comments": null,
         "data": "20261210"
       },
@@ -253,6 +261,14 @@ window.PAUTA = {
         "likes": 5,
         "comments": 1,
         "data": "20261130"
+      },
+      "Wpgr5K3VRK0": {
+        "canal": "multiverso",
+        "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
+        "views": 127,
+        "likes": 8,
+        "comments": null,
+        "data": "20261213"
       },
       "a6lT75udLzY": {
         "canal": "multiverso",
@@ -390,6 +406,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "E1xLrwxDHas": {
+        "canal": "genesis",
+        "titulo": "O Hércules aparece na Bíblia? #Shorts",
+        "views": 78,
+        "likes": 1,
+        "comments": null,
+        "data": "20261213"
+      },
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
@@ -401,8 +425,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1725,
-        "likes": 103,
+        "views": 1729,
+        "likes": 105,
         "comments": null,
         "data": "20261211"
       },
@@ -461,6 +485,14 @@ window.PAUTA = {
         "likes": 5,
         "comments": null,
         "data": "20261210"
+      },
+      "fK8utK8NYaA": {
+        "canal": "mitologico",
+        "titulo": "O sacerdote que virava Anúbis #Shorts",
+        "views": 69,
+        "likes": 1,
+        "comments": null,
+        "data": "20261213"
       },
       "M-JvTKPKnOY": {
         "canal": "mitologico",
