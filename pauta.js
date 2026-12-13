@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T14:14:32-03:00",
+  "checkedAt": "2026-12-13T15:15:01-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T14:14:32-03:00",
+    "lidoEm": "2026-12-13T15:15:01-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 68,
-        "views": 5662,
-        "views7": 2395,
+        "views": 5678,
+        "views7": 2411,
         "videos": 22
       },
       "multiverso": {
         "inscritos": 139,
-        "views": 21998,
-        "views7": 17047,
+        "views": 22012,
+        "views7": 17061,
         "videos": 22
       },
       "genesis": {
         "inscritos": 50,
-        "views": 7194,
-        "views7": 7194,
+        "views": 7498,
+        "views7": 7498,
         "videos": 12
       },
       "mitologico": {
         "inscritos": 121,
-        "views": 3080,
-        "views7": 3080,
+        "views": 3097,
+        "views7": 3097,
         "videos": 7
       }
     },
@@ -97,15 +97,15 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 14,
-        "likes": null,
+        "views": 20,
+        "likes": 1,
         "comments": null,
         "data": "20261213"
       },
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 265,
+        "views": 269,
         "likes": 8,
         "comments": null,
         "data": "20261212"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 147,
+        "views": 152,
         "likes": 9,
         "comments": null,
         "data": "20261211"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 779,
+        "views": 780,
         "likes": 93,
         "comments": null,
         "data": "20261210"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 324,
+        "views": 335,
         "likes": 13,
         "comments": null,
         "data": "20261213"
@@ -273,7 +273,7 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1156,
+        "views": 1159,
         "likes": 43,
         "comments": null,
         "data": "20261212"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 291,
+        "views": 292,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -409,15 +409,15 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 285,
-        "likes": 7,
+        "views": 563,
+        "likes": 17,
         "comments": null,
         "data": "20261213"
       },
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 52,
+        "views": 55,
         "likes": 3,
         "comments": null,
         "data": "20261212"
@@ -425,8 +425,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1736,
-        "likes": 104,
+        "views": 1758,
+        "likes": 106,
         "comments": null,
         "data": "20261211"
       },
@@ -489,7 +489,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 126,
+        "views": 132,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 513,
+        "views": 523,
         "likes": 15,
         "comments": null,
         "data": "20261211"
@@ -521,7 +521,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 451,
+        "views": 452,
         "likes": 108,
         "comments": null,
         "data": "20261209"
