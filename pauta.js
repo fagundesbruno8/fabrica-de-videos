@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T11:13:03-03:00",
+  "checkedAt": "2026-12-13T12:13:31-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T11:13:03-03:00",
+    "lidoEm": "2026-12-13T12:13:31-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 62,
+        "inscritos": 66,
         "views": 5595,
         "views7": 2328,
         "videos": 21
       },
       "multiverso": {
         "inscritos": 136,
-        "views": 21664,
-        "views7": 16713,
+        "views": 21669,
+        "views7": 16718,
         "videos": 21
       },
       "genesis": {
-        "inscritos": 44,
-        "views": 6889,
-        "views7": 6889,
+        "inscritos": 47,
+        "views": 6898,
+        "views7": 6898,
         "videos": 11
       },
       "mitologico": {
-        "inscritos": 109,
-        "views": 2922,
-        "views7": 2922,
+        "inscritos": 114,
+        "views": 2941,
+        "views7": 2941,
         "videos": 6
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 249,
+        "views": 247,
         "likes": 8,
         "comments": null,
         "data": "20261212"
@@ -105,8 +105,8 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 145,
-        "likes": 8,
+        "views": 147,
+        "likes": 9,
         "comments": null,
         "data": "20261211"
       },
@@ -114,7 +114,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
         "views": 744,
-        "likes": 86,
+        "likes": 93,
         "comments": null,
         "data": "20261210"
       },
@@ -201,7 +201,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 352,
+        "views": 356,
         "likes": 19,
         "comments": null,
         "data": "20261210"
@@ -273,7 +273,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1294,
+        "views": 1295,
         "likes": 51,
         "comments": null,
         "data": "20261210"
@@ -401,8 +401,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1716,
-        "likes": 98,
+        "views": 1725,
+        "likes": 103,
         "comments": null,
         "data": "20261211"
       },
@@ -489,8 +489,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 419,
-        "likes": 93,
+        "views": 438,
+        "likes": 100,
         "comments": null,
         "data": "20261209"
       },
