@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T17:16:06-03:00",
+  "checkedAt": "2026-12-13T18:16:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T17:16:06-03:00",
+    "lidoEm": "2026-12-13T18:16:35-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 68,
-        "views": 5731,
-        "views7": 2464,
+        "inscritos": 71,
+        "views": 5753,
+        "views7": 2486,
         "videos": 22
       },
       "multiverso": {
-        "inscritos": 143,
-        "views": 22158,
-        "views7": 17207,
+        "inscritos": 144,
+        "views": 22195,
+        "views7": 17243,
         "videos": 22
       },
       "genesis": {
-        "inscritos": 53,
-        "views": 7926,
-        "views7": 7926,
+        "inscritos": 52,
+        "views": 8278,
+        "views7": 8278,
         "videos": 12
       },
       "mitologico": {
-        "inscritos": 125,
-        "views": 3132,
-        "views7": 3132,
+        "inscritos": 129,
+        "views": 3305,
+        "views7": 3305,
         "videos": 7
       }
     },
@@ -97,8 +97,8 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 72,
-        "likes": 3,
+        "views": 91,
+        "likes": 4,
         "comments": null,
         "data": "20261213"
       },
@@ -122,14 +122,14 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
         "views": 778,
-        "likes": 93,
+        "likes": 95,
         "comments": null,
         "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 976,
+        "views": 979,
         "likes": 34,
         "comments": 3,
         "data": "20261209"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 456,
+        "views": 482,
         "likes": 12,
         "comments": 1,
         "data": "20261213"
@@ -273,9 +273,9 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1159,
+        "views": 1166,
         "likes": 43,
-        "comments": null,
+        "comments": 1,
         "data": "20261212"
       },
       "efmeSGBwVuQ": {
@@ -289,7 +289,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1295,
+        "views": 1296,
         "likes": 51,
         "comments": 1,
         "data": "20261210"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1826,
+        "views": 1827,
         "likes": 67,
         "comments": 1,
         "data": "20261208"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1118,
+        "views": 1119,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "JN9Pff5xVvk": {
         "canal": "multiverso",
         "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 705,
+        "views": 706,
         "likes": 20,
         "comments": 1,
         "data": "20261130"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 3,
+        "views": 2,
         "likes": 1,
         "comments": null,
         "data": "20261211"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 976,
+        "views": 1326,
         "likes": 28,
         "comments": null,
         "data": "20261213"
@@ -426,7 +426,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
         "views": 1768,
-        "likes": 109,
+        "likes": 110,
         "comments": 1,
         "data": "20261211"
       },
@@ -441,7 +441,7 @@ window.PAUTA = {
       "glm8WtWC73A": {
         "canal": "genesis",
         "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 104,
+        "views": 105,
         "likes": 6,
         "comments": 1,
         "data": "20261209"
@@ -449,7 +449,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1349,
+        "views": 1350,
         "likes": 54,
         "comments": 2,
         "data": "20261209"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
-        "views": 1342,
+        "views": 1343,
         "likes": 48,
         "comments": 1,
         "data": "20261208"
@@ -489,16 +489,16 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 155,
-        "likes": 5,
-        "comments": null,
+        "views": 319,
+        "likes": 10,
+        "comments": 1,
         "data": "20261213"
       },
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1106,
-        "likes": 21,
+        "views": 1104,
+        "likes": 22,
         "comments": null,
         "data": "20261212"
       },
@@ -513,7 +513,7 @@ window.PAUTA = {
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 94,
+        "views": 96,
         "likes": 4,
         "comments": 1,
         "data": "20261210"
@@ -521,15 +521,15 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 466,
-        "likes": 114,
+        "views": 469,
+        "likes": 117,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 747,
+        "views": 753,
         "likes": 70,
         "comments": 1,
         "data": "20261208"
