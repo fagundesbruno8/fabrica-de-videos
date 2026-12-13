@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T13:14:03-03:00",
+  "checkedAt": "2026-12-13T14:14:32-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T13:14:03-03:00",
+    "lidoEm": "2026-12-13T14:14:32-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 67,
-        "views": 5596,
-        "views7": 2329,
+        "inscritos": 68,
+        "views": 5662,
+        "views7": 2395,
         "videos": 22
       },
       "multiverso": {
         "inscritos": 139,
-        "views": 21801,
-        "views7": 16850,
+        "views": 21998,
+        "views7": 17047,
         "videos": 22
       },
       "genesis": {
         "inscritos": 50,
-        "views": 6980,
-        "views7": 6980,
+        "views": 7194,
+        "views7": 7194,
         "videos": 12
       },
       "mitologico": {
-        "inscritos": 114,
-        "views": 3010,
-        "views7": 3010,
+        "inscritos": 121,
+        "views": 3080,
+        "views7": 3080,
         "videos": 7
       }
     },
@@ -97,7 +97,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 0,
+        "views": 14,
         "likes": null,
         "comments": null,
         "data": "20261213"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 247,
+        "views": 265,
         "likes": 8,
         "comments": null,
         "data": "20261212"
@@ -121,8 +121,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 745,
-        "likes": 92,
+        "views": 779,
+        "likes": 93,
         "comments": null,
         "data": "20261210"
       },
@@ -265,8 +265,8 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 127,
-        "likes": 8,
+        "views": 324,
+        "likes": 13,
         "comments": null,
         "data": "20261213"
       },
@@ -409,8 +409,8 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 78,
-        "likes": 1,
+        "views": 285,
+        "likes": 7,
         "comments": null,
         "data": "20261213"
       },
@@ -425,8 +425,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1729,
-        "likes": 105,
+        "views": 1736,
+        "likes": 104,
         "comments": null,
         "data": "20261211"
       },
@@ -489,8 +489,8 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 69,
-        "likes": 1,
+        "views": 126,
+        "likes": 3,
         "comments": null,
         "data": "20261213"
       },
@@ -521,8 +521,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 438,
-        "likes": 100,
+        "views": 451,
+        "likes": 108,
         "comments": null,
         "data": "20261209"
       },
