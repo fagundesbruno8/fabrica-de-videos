@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T01:08:06-03:00",
+  "checkedAt": "2026-12-14T02:08:32-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T01:08:06-03:00",
+    "lidoEm": "2026-12-14T02:08:32-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 75,
-        "views": 5963,
-        "views7": 2688,
+        "views": 6068,
+        "views7": 2793,
         "videos": 23
       },
       "multiverso": {
         "inscritos": 152,
-        "views": 22326,
-        "views7": 14498,
+        "views": 22355,
+        "views7": 14525,
         "videos": 23
       },
       "genesis": {
         "inscritos": 53,
-        "views": 8339,
-        "views7": 8339,
+        "views": 8340,
+        "views7": 8340,
         "videos": 12
       },
       "mitologico": {
         "inscritos": 146,
-        "views": 4212,
-        "views7": 4212,
+        "views": 4223,
+        "views7": 4223,
         "videos": 7
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 4,
+        "views": 3,
         "likes": 1,
         "comments": null,
         "data": "20261213"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 166,
+        "views": 223,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 320,
+        "views": 348,
         "likes": 9,
         "comments": null,
         "data": "20261212"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 847,
+        "views": 868,
         "likes": 106,
         "comments": null,
         "data": "20261210"
@@ -217,7 +217,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 6,
+        "views": 11,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 447,
+        "views": 468,
         "likes": 20,
         "comments": null,
         "data": "20261210"
@@ -233,7 +233,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 4946,
+        "views": 4947,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1120,
+        "views": 1122,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -433,7 +433,7 @@ window.PAUTA = {
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 67,
+        "views": 68,
         "likes": 3,
         "comments": 1,
         "data": "20261212"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1107,
+        "views": 1118,
         "likes": 24,
         "comments": null,
         "data": "20261212"
@@ -605,7 +605,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-13T19:00:00-03:00",
-      "image": "assets/multiverso_teoria_01_tony_longo.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=Tu7SicBJ-t4"
     },
@@ -633,7 +633,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-07T22:50:00-03:00",
-      "image": "assets/genesis_01_arca.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=-b_ify7pTBM"
     },
@@ -647,7 +647,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-07T22:55:00-03:00",
-      "image": "assets/genesis_01_short_sete_pares.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/y_LrzbubXmo"
     },
@@ -661,7 +661,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-07T23:00:00-03:00",
-      "image": "assets/genesis_01_short_tabua.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/L2_cHwYtQo0"
     },
@@ -703,7 +703,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-09T12:00:00-03:00",
-      "image": "assets/genesis_02_short_quem_matou.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/glm8WtWC73A"
     },
@@ -717,7 +717,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Dossiês Inexplicados",
       "date": "2026-12-08T22:58:00-03:00",
-      "image": "assets/dossie_002_dyatlov.webp",
+      "image": "assets/arquivo.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/_oN3Qy4tIJk"
     },
@@ -731,7 +731,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Mitos em 1 minuto",
       "date": "2026-12-09T12:00:00-03:00",
-      "image": "assets/mitos_02_atena.webp",
+      "image": "assets/mitologico.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/8h5qML1QFd4"
     },
@@ -759,7 +759,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Dossiês Inexplicados",
       "date": "2026-12-09T17:00:00-03:00",
-      "image": "assets/arquivo_dossie_completo_wow.webp",
+      "image": "assets/arquivo.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=7I8TfU9cGY8"
     },
@@ -955,7 +955,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Mitos em 1 minuto",
       "date": "2026-12-10T00:45:00-03:00",
-      "image": "assets/mitologico_longo_01_thor.webp",
+      "image": "assets/mitologico.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=3_dMvL47mWA"
     },
@@ -969,7 +969,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-10T00:40:00-03:00",
-      "image": "assets/multiverso_hqxfilme_thanos.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=GVIUX0-UXvo"
     },
@@ -983,7 +983,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Mitos em 1 minuto",
       "date": "2026-12-08T12:20:00-03:00",
-      "image": "assets/mitos_01_thor.webp",
+      "image": "assets/mitologico.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/mnhZ0zx8mIM"
     },
@@ -997,7 +997,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Dossiês Inexplicados",
       "date": "2026-12-08T00:05:00-03:00",
-      "image": "assets/dossie_001_db_cooper.webp",
+      "image": "assets/arquivo.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/FRSAQAkiI2s"
     },
@@ -1025,7 +1025,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
@@ -1055,192 +1055,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo ≈ 8 min · esteira de hoje à noite. Shorts: altura 2,90 × 2 m; quem matou Golias.",
       "url": "https://youtu.be/94HqA5sOpPE",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Um pastor adolescente, uma funda e cinco pedras contra um guerreiro gigante. Você conhece essa história. Mas qual era o tamanho do gigante, de verdade?"
-        },
-        {
-          "id": "01",
-          "fala": "Porque a resposta muda dependendo do manuscrito que você abre. E é aí que essa ficha fica boa."
-        },
-        {
-          "id": "01b",
-          "fala": "Arquivo Gênesis, ficha número dois. Vamos abrir!"
-        },
-        {
-          "id": "02",
-          "fala": "Começando pelo texto. Primeiro Samuel, capítulo dezessete. Os filisteus estão acampados de um lado, Israel do outro, e no meio fica o vale de Elá."
-        },
-        {
-          "id": "02b",
-          "fala": "Mas quem eram os filisteus? Eram um dos chamados povos do mar, que chegaram ao litoral de Canaã vindos da região do mar Egeu, mais de mil anos antes de Cristo. Tinham cidades fortes, armas de ferro e uma cerâmica bem diferente da dos vizinhos."
-        },
-        {
-          "id": "03",
-          "fala": "Desse acampamento sai um campeão chamado Golias, da cidade de Gate. E o texto capricha na descrição. Capacete de bronze, couraça de escamas, proteção nas pernas e uma lança com a haste grossa como o cilindro de um tear."
-        },
-        {
-          "id": "04",
-          "fala": "A couraça pesava cinco mil siclos de bronze. A ponta da lança, seiscentos siclos de ferro. E na frente dele ainda ia um escudeiro carregando o escudo."
-        },
-        {
-          "id": "05",
-          "fala": "Por quarenta dias, de manhã e de tarde, Golias desafia Israel: mandem um homem lutar comigo. Se ele vencer, nós seremos seus servos. E ninguém aparece."
-        },
-        {
-          "id": "05b",
-          "fala": "Esse tipo de desafio tinha nome: combate de campeões. Em vez de dois exércitos inteiros se matarem, cada lado mandava o seu melhor guerreiro. Na Ilíada, o poema grego, Páris e Menelau fazem a mesma coisa diante de Troia."
-        },
-        {
-          "id": "06",
-          "fala": "Aí entra o Davi. O caçula de oito irmãos, que nem estava no exército. Ele só foi levar comida pros irmãos mais velhos: grão tostado, dez pães e uns queijos pro comandante."
-        },
-        {
-          "id": "07",
-          "fala": "Ele escuta o desafio e pergunta: quem é esse filisteu pra afrontar os exércitos do Deus vivo? O irmão mais velho fica furioso. Acha que o Davi só veio ver a guerra."
-        },
-        {
-          "id": "08",
-          "fala": "O rei Saul chama o menino e diz: você é um rapaz, ele é guerreiro desde a juventude. E o Davi responde que, cuidando das ovelhas, já tinha enfrentado um leão e um urso."
-        },
-        {
-          "id": "09",
-          "fala": "Saul empresta a própria armadura. O Davi veste, tenta andar… e desiste. Não estava acostumado. Tira tudo, pega o cajado, escolhe cinco pedras lisas no ribeiro e leva a funda na mão."
-        },
-        {
-          "id": "10",
-          "fala": "Golias olha pra ele e debocha: por acaso eu sou um cachorro, pra você vir contra mim com pedaços de pau?"
-        },
-        {
-          "id": "11",
-          "fala": "E o Davi responde com a frase mais famosa da história: você vem com espada, lança e escudo. Eu vou em nome do Senhor dos Exércitos."
-        },
-        {
-          "id": "11b",
-          "fala": "Repara que o texto faz questão desse contraste: o gigante confia no tamanho e nas armas. O menino confia em outra coisa. É esse o centro da história, muito mais que a pedrada."
-        },
-        {
-          "id": "12",
-          "fala": "Ele corre na direção do gigante, coloca uma pedra na funda e atira. A pedra acerta a testa do Golias, que cai de cara no chão. E o Davi termina a luta com a espada do próprio gigante."
-        },
-        {
-          "id": "12b",
-          "fala": "Os filisteus fogem, Israel persegue até as portas de Gate. E aí vem uma cena estranha: o Saul pergunta ao comandante, de quem é filho esse jovem? Só que no capítulo anterior o Davi já tocava harpa pro próprio Saul! É um dos enigmas que os estudiosos adoram discutir."
-        },
-        {
-          "id": "13",
-          "fala": "Agora, o detalhe que quase ninguém conta. Qual era a altura do Golias? Na tradução que a maioria lê, ele tinha seis côvados e um palmo."
-        },
-        {
-          "id": "13b",
-          "fala": "Agora, a Conta do Arquivo! Seis côvados e um palmo dá uns dois metros e noventa. Mais alto que o homem mais alto já medido na história, que tinha dois metros e setenta e dois. Um gigante mesmo!"
-        },
-        {
-          "id": "14",
-          "fala": "Só que tem um porém. Nos Manuscritos do Mar Morto, numa cópia de Samuel com mais de dois mil anos, e na tradução grega antiga, a Septuaginta, ele tem quatro côvados e um palmo."
-        },
-        {
-          "id": "14b",
-          "fala": "Quatro côvados e um palmo dá mais ou menos dois metros. Altíssimo pra época, quando um homem comum tinha um metro e sessenta. Mas ainda caberia num time de basquete hoje em dia."
-        },
-        {
-          "id": "15",
-          "fala": "E o peso do equipamento? Cinco mil siclos dá uns cinquenta e sete quilos de couraça. É mais que um saco de cimento. Só a ponta da lança pesava uns sete quilos, o peso de uma bola de boliche das mais pesadas."
-        },
-        {
-          "id": "16",
-          "fala": "E a funda? Não era brinquedo de criança. Era arma de guerra. O livro de Juízes fala de setecentos guerreiros canhotos de Benjamim que atiravam pedras num fio de cabelo sem errar."
-        },
-        {
-          "id": "16a",
-          "fala": "Uma funda é simples: duas cordas com uma bolsinha de couro no meio. Você gira, solta uma das pontas no momento certo, e a pedra sai voando. Pastor passava o dia inteiro treinando isso pra espantar lobo e leão do rebanho."
-        },
-        {
-          "id": "16b",
-          "fala": "Pesquisadores estimam que uma pedra de funda podia passar dos cem quilômetros por hora. A velocidade de um chute forte de futebol, só que com uma pedra do tamanho de uma bola de tênis."
-        },
-        {
-          "id": "17",
-          "fala": "Antes de continuar: se você está curtindo abrir essas fichas comigo, se inscreve no canal. Toda semana tem ficha nova por aqui."
-        },
-        {
-          "id": "18",
-          "fala": "E tem mais um mistério no texto. Em Segundo Samuel, capítulo vinte e um, quem mata Golias, o geteu, é um guerreiro chamado Elanã. Não o Davi!"
-        },
-        {
-          "id": "19",
-          "fala": "O livro de Primeiro Crônicas conta essa mesma passagem dizendo que Elanã matou Lami, o irmão de Golias. Os estudiosos discutem até hoje se é um erro de cópia, outro gigante com o mesmo nome, ou duas tradições diferentes."
-        },
-        {
-          "id": "20",
-          "fala": "Agora, o cinema. Em mil novecentos e sessenta, o filme Davi e Golias teve até o Órson Uéls no papel do rei Saul."
-        },
-        {
-          "id": "21",
-          "fala": "E em dois mil e vinte e cinco, a série Ráuss of Deivid colocou o Golias como um guerreiro enorme e assustador, bem mais pro lado dos dois metros e noventa. Tamanho de gigante sempre rende mais na tela."
-        },
-        {
-          "id": "21c",
-          "fala": "E no fim de dois mil e vinte e cinco chegou aos cinemas uma animação musical chamada Davi, contando a vida dele desde pastor. O Golias, claro, aparece como o grande vilão."
-        },
-        {
-          "id": "22",
-          "fala": "Nos desenhos, a história já virou de tudo. Num episódio clássico de Végui Teils, o Golias é um pepino gigante. E a moral continua a mesma: o tamanho do problema não decide o final."
-        },
-        {
-          "id": "23",
-          "fala": "E a arqueologia? Aqui tem coisa de verdade pra mostrar."
-        },
-        {
-          "id": "24",
-          "fala": "A cidade de Gate, terra do Golias, existiu. Ela fica no sítio de Tel es-Safi, em Israel, escavado há décadas pela equipe do arqueólogo Arén Maier. Era uma das maiores cidades filisteias, com muralhas e um portão enormes."
-        },
-        {
-          "id": "25",
-          "fala": "Em dois mil e cinco, lá mesmo em Gate, apareceu um caco de cerâmica com dois nomes escritos, parecidos com o nome Golias. Não é o Golias da Bíblia, mas mostra que nomes assim existiam entre os filisteus daquela época."
-        },
-        {
-          "id": "25b",
-          "fala": "E tem uma pista curiosa pra saber quem morava onde. Nas cidades filisteias, os arqueólogos acharam muitos ossos de porco. Nas aldeias israelitas da mesma época, quase nenhum. A comida separava os dois povos."
-        },
-        {
-          "id": "26",
-          "fala": "E o vale de Elá é real. Em cima dele, os arqueólogos escavaram Quirbet Queiafa, uma cidade fortificada de uns três mil anos atrás, bem no período em que o texto coloca o Davi."
-        },
-        {
-          "id": "26c",
-          "fala": "E tem um final dramático pra Gate. O livro de Segundo Reis conta que o rei arameu Hazael atacou a cidade. E em Tel es-Safi os arqueólogos acharam uma trincheira de cerco enorme, de mais de dois quilômetros, cavada em volta da cidade no século nove antes de Cristo."
-        },
-        {
-          "id": "27",
-          "fala": "Tem até uma teoria moderna, popularizada por um livro de dois mil e treze: o Golias talvez tivesse gigantismo, uma condição que faz crescer demais e pode prejudicar a visão. Isso explicaria o escudeiro na frente e o andar lento. É só uma hipótese, mas é curiosa."
-        },
-        {
-          "id": "27b",
-          "fala": "Veredito do Arquivo!"
-        },
-        {
-          "id": "28",
-          "fala": "Então, quão grande era o gigante? Depende do manuscrito: dois metros e noventa, ou uns dois metros. Mas a cidade dele existiu, o vale existe, e os filisteus estavam lá. O resto, cada um lê com a sua fé."
-        },
-        {
-          "id": "28b",
-          "fala": "E a história ficou tão forte que virou expressão. Quando um time pequeno enfrenta um gigante, ou uma empresa nova desafia uma gigante, todo mundo fala: é Davi contra Golias."
-        },
-        {
-          "id": "29",
-          "fala": "Quer ir direto na fonte? Lê Primeiro Samuel dezessete. Leva uns dez minutos, e agora você vai reparar no escudeiro e nas cinco pedras."
-        },
-        {
-          "id": "30",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        },
-        {
-          "id": "30b",
-          "fala": "Arquivo fechado. Até a próxima ficha!"
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-e6e7197fdb6d4e2ca2c0733c5b177afd",
@@ -1450,36 +1265,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
@@ -1507,36 +1293,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short de Moisés (hipóteses: mar de Juncos, vento leste). Gancho forte.",
       "url": "https://www.youtube.com/shorts/x7heShw12DY",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "O mar se abriu em dois, e um povo inteiro atravessou a pé. Mas será que foi assim mesmo?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Gênesis. Ficha rápida!"
-        },
-        {
-          "id": "02",
-          "fala": "Primeiro detalhe: no hebraico, o nome do lugar é Yam Suf. Muitos estudiosos traduzem como mar de Juncos, e não mar Vermelho. Juncos crescem em água rasa, perto da costa."
-        },
-        {
-          "id": "03",
-          "fala": "Segundo detalhe: o próprio texto, em Êxodo catorze, diz que um forte vento leste soprou a noite inteira e secou o mar."
-        },
-        {
-          "id": "04",
-          "fala": "Em dois mil e dez, cientistas dos Estados Unidos simularam isso num computador. Um vento forte, soprando por doze horas sobre uma lagoa rasa no delta do Nilo, conseguiria abrir uma passagem de terra por algumas horas."
-        },
-        {
-          "id": "05",
-          "fala": "Mas atenção: isso mostra que é possível, não que aconteceu. A arqueologia ainda não achou nenhum vestígio da travessia."
-        },
-        {
-          "id": "06",
-          "fala": "Arquivo fechado. Curtiu? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-6451086654284505bd3e22743549ec6b",
@@ -1564,40 +1321,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": "https://www.youtube.com/shorts/9MX02ez-h0I",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
