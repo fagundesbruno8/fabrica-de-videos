@@ -1,35 +1,43 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T16:37:12-03:00",
+  "checkedAt": "2026-12-14T17:37:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T16:37:12-03:00",
+    "lidoEm": "2026-12-14T17:37:48-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 86,
-        "views": 5339,
-        "views7": 2790,
-        "videos": 20
+        "inscritos": 87,
+        "views": 6200,
+        "views7": 2922,
+        "videos": 23
       },
       "multiverso": {
-        "inscritos": 158,
-        "views": 20835,
-        "views7": 13033,
-        "videos": 21
+        "inscritos": 164,
+        "views": 17694,
+        "views7": 10581,
+        "videos": 19
       },
       "genesis": {
         "inscritos": 58,
-        "views": 8544,
-        "views7": 8544,
-        "videos": 13
+        "views": 8265,
+        "views7": 8265,
+        "videos": 12
       },
       "mitologico": {
-        "inscritos": 167,
-        "views": 3846,
-        "views7": 3846,
-        "videos": 7
+        "inscritos": 168,
+        "views": 4506,
+        "views7": 4506,
+        "videos": 8
       }
     },
     "videos": {
+      "QngZCU3P7Lo": {
+        "canal": "arquivo",
+        "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
+        "views": 13,
+        "likes": 2,
+        "comments": null,
+        "data": "20261213"
+      },
       "7I8TfU9cGY8": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou",
@@ -49,7 +57,7 @@ window.PAUTA = {
       "XhmZLcot6-4": {
         "canal": "arquivo",
         "titulo": "Uma curva errada começou a Primeira Guerra",
-        "views": 32,
+        "views": 31,
         "likes": 4,
         "comments": 1,
         "data": "20261205"
@@ -86,6 +94,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "3_aG0i4NW-U": {
+        "canal": "arquivo",
+        "titulo": "Só faltou uma assinatura para a 3ª Guerra",
+        "views": 12,
+        "likes": 3,
+        "comments": null,
+        "data": "20261201"
+      },
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
@@ -93,6 +109,14 @@ window.PAUTA = {
         "likes": 4,
         "comments": null,
         "data": "20261214"
+      },
+      "rkKITe5wR38": {
+        "canal": "arquivo",
+        "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
+        "views": 274,
+        "likes": 7,
+        "comments": null,
+        "data": "20261213"
       },
       "yrX52YyWyO0": {
         "canal": "arquivo",
@@ -102,19 +126,11 @@ window.PAUTA = {
         "comments": null,
         "data": "20261212"
       },
-      "9MX02ez-h0I": {
-        "canal": "arquivo",
-        "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 157,
-        "likes": 10,
-        "comments": null,
-        "data": "20261211"
-      },
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 907,
-        "likes": 116,
+        "views": 909,
+        "likes": 117,
         "comments": null,
         "data": "20261210"
       },
@@ -182,6 +198,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "oEPMUfK6x4M": {
+        "canal": "arquivo",
+        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
+        "views": 718,
+        "likes": 30,
+        "comments": 1,
+        "data": "20261201"
+      },
       "y8brxGT1FBw": {
         "canal": "arquivo",
         "titulo": "O submarino que quase lançou um torpedo nuclear",
@@ -189,6 +213,14 @@ window.PAUTA = {
         "likes": 19,
         "comments": null,
         "data": "20261201"
+      },
+      "Tu7SicBJ-t4": {
+        "canal": "multiverso",
+        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
+        "views": 39,
+        "likes": 3,
+        "comments": null,
+        "data": "20261213"
       },
       "GVIUX0-UXvo": {
         "canal": "multiverso",
@@ -214,6 +246,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
+      "HDTbG1SdUPA": {
+        "canal": "multiverso",
+        "titulo": "O torneio cósmico que o Doutor Destino roubou",
+        "views": 37,
+        "likes": 2,
+        "comments": null,
+        "data": "20261206"
+      },
       "26yDgPt8uAY": {
         "canal": "multiverso",
         "titulo": "Por que Galactus desistiu de devorar a Terra?",
@@ -225,24 +265,16 @@ window.PAUTA = {
       "PeDxWHF0MRw": {
         "canal": "multiverso",
         "titulo": "Como o Doutor Destino virou Deus",
-        "views": 31,
+        "views": 32,
         "likes": 7,
         "comments": null,
-        "data": "20261130"
-      },
-      "9IVcf8WoGCE": {
-        "canal": "multiverso",
-        "titulo": "Por que o Doutor Estranho desceu ao inferno?",
-        "views": 21,
-        "likes": 6,
-        "comments": 1,
         "data": "20261130"
       },
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 244,
-        "likes": 8,
+        "views": 327,
+        "likes": 10,
         "comments": null,
         "data": "20261214"
       },
@@ -262,35 +294,19 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261212"
       },
-      "efmeSGBwVuQ": {
-        "canal": "multiverso",
-        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3057,
-        "likes": 82,
-        "comments": null,
-        "data": "20261211"
-      },
-      "CpeMAUkNG9I": {
-        "canal": "multiverso",
-        "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1300,
-        "likes": 51,
-        "comments": 1,
-        "data": "20261210"
-      },
-      "2icKI2ixKd0": {
-        "canal": "multiverso",
-        "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 45,
-        "likes": 4,
-        "comments": null,
-        "data": "20261209"
-      },
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
         "views": 1170,
         "likes": 44,
+        "comments": 1,
+        "data": "20261208"
+      },
+      "5oLCR4DJN-M": {
+        "canal": "multiverso",
+        "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
+        "views": 1828,
+        "likes": 67,
         "comments": 1,
         "data": "20261208"
       },
@@ -342,14 +358,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
-      "JN9Pff5xVvk": {
-        "canal": "multiverso",
-        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 706,
-        "likes": 20,
-        "comments": 1,
-        "data": "20261130"
-      },
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
@@ -366,14 +374,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261211"
       },
-      "94HqA5sOpPE": {
-        "canal": "genesis",
-        "titulo": "Qual era o tamanho real de Golias?",
-        "views": 297,
-        "likes": 5,
-        "comments": null,
-        "data": "20261209"
-      },
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
@@ -385,15 +385,15 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 60,
-        "likes": 1,
+        "views": 77,
+        "likes": null,
         "comments": null,
         "data": "20261214"
       },
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1345,
+        "views": 1346,
         "likes": 29,
         "comments": null,
         "data": "20261213"
@@ -473,15 +473,15 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 44,
-        "likes": null,
+        "views": 61,
+        "likes": 1,
         "comments": null,
         "data": "20261214"
       },
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1205,
+        "views": 1207,
         "likes": 25,
         "comments": 1,
         "data": "20261213"
@@ -489,7 +489,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1180,
+        "views": 1194,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -509,6 +509,14 @@ window.PAUTA = {
         "likes": 4,
         "comments": 1,
         "data": "20261210"
+      },
+      "8h5qML1QFd4": {
+        "canal": "mitologico",
+        "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
+        "views": 627,
+        "likes": 161,
+        "comments": null,
+        "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
@@ -1604,7 +1612,36 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short de Moisés (hipóteses: mar de Juncos, vento leste). Gancho forte.",
       "url": "https://www.youtube.com/shorts/x7heShw12DY",
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "O mar se abriu em dois, e um povo inteiro atravessou a pé. Mas será que foi assim mesmo?"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Gênesis. Ficha rápida!"
+        },
+        {
+          "id": "02",
+          "fala": "Primeiro detalhe: no hebraico, o nome do lugar é Yam Suf. Muitos estudiosos traduzem como mar de Juncos, e não mar Vermelho. Juncos crescem em água rasa, perto da costa."
+        },
+        {
+          "id": "03",
+          "fala": "Segundo detalhe: o próprio texto, em Êxodo catorze, diz que um forte vento leste soprou a noite inteira e secou o mar."
+        },
+        {
+          "id": "04",
+          "fala": "Em dois mil e dez, cientistas dos Estados Unidos simularam isso num computador. Um vento forte, soprando por doze horas sobre uma lagoa rasa no delta do Nilo, conseguiria abrir uma passagem de terra por algumas horas."
+        },
+        {
+          "id": "05",
+          "fala": "Mas atenção: isso mostra que é possível, não que aconteceu. A arqueologia ainda não achou nenhum vestígio da travessia."
+        },
+        {
+          "id": "06",
+          "fala": "Arquivo fechado. Curtiu? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente."
+        }
+      ]
     },
     {
       "id": "pauta-6451086654284505bd3e22743549ec6b",
@@ -1693,7 +1730,40 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/Ogjv3FkjsWY",
-      "roteiro": null
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
+        },
+        {
+          "id": "02",
+          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
+        },
+        {
+          "id": "03",
+          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
+        },
+        {
+          "id": "04",
+          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
+        },
+        {
+          "id": "05",
+          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
+        },
+        {
+          "id": "06",
+          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
+        },
+        {
+          "id": "07",
+          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
+        }
+      ]
     }
   ]
 };
