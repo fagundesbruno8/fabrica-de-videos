@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T04:09:18-03:00",
+  "checkedAt": "2026-12-14T05:09:41-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T04:09:18-03:00",
+    "lidoEm": "2026-12-14T05:09:41-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 76,
-        "views": 6077,
-        "views7": 2801,
+        "views": 6096,
+        "views7": 2818,
         "videos": 23
       },
       "multiverso": {
-        "inscritos": 153,
+        "inscritos": 154,
         "views": 22362,
-        "views7": 14531,
+        "views7": 14530,
         "videos": 23
       },
       "genesis": {
-        "inscritos": 53,
+        "inscritos": 54,
         "views": 8368,
         "views7": 8368,
         "videos": 12
       },
       "mitologico": {
         "inscritos": 146,
-        "views": 4270,
-        "views7": 4270,
+        "views": 4271,
+        "views7": 4271,
         "videos": 7
       }
     },
@@ -113,8 +113,8 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 348,
-        "likes": 9,
+        "views": 363,
+        "likes": 10,
         "comments": null,
         "data": "20261212"
       },
@@ -129,7 +129,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 871,
+        "views": 872,
         "likes": 106,
         "comments": null,
         "data": "20261210"
@@ -138,14 +138,14 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
         "views": 983,
-        "likes": 34,
+        "likes": 35,
         "comments": 3,
         "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 214,
+        "views": 215,
         "likes": 8,
         "comments": 1,
         "data": "20261208"
@@ -201,7 +201,7 @@ window.PAUTA = {
       "oEPMUfK6x4M": {
         "canal": "arquivo",
         "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 716,
+        "views": 718,
         "likes": 30,
         "comments": 1,
         "data": "20261201"
@@ -225,8 +225,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 469,
-        "likes": 21,
+        "views": 468,
+        "likes": 20,
         "comments": null,
         "data": "20261210"
       },
@@ -273,7 +273,7 @@ window.PAUTA = {
       "9IVcf8WoGCE": {
         "canal": "multiverso",
         "titulo": "Por que o Doutor Estranho desceu ao inferno?",
-        "views": 20,
+        "views": 21,
         "likes": 6,
         "comments": 1,
         "data": "20261130"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1121,
+        "views": 1122,
         "likes": 24,
         "comments": null,
         "data": "20261212"
