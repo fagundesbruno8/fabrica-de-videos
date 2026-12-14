@@ -1,56 +1,56 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T11:31:10-03:00",
+  "checkedAt": "2026-12-14T12:31:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T11:31:10-03:00",
+    "lidoEm": "2026-12-14T12:31:35-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 76,
-        "views": 3387,
-        "views7": 852,
-        "videos": 16
+        "inscritos": 78,
+        "views": 6154,
+        "views7": 2920,
+        "videos": 21
       },
       "multiverso": {
-        "inscritos": 153,
-        "views": 20632,
-        "views7": 13398,
-        "videos": 19
+        "inscritos": 156,
+        "views": 17569,
+        "views7": 12991,
+        "videos": 18
       },
       "genesis": {
-        "inscritos": 54,
-        "views": 7287,
-        "views7": 7287,
-        "videos": 11
+        "inscritos": 56,
+        "views": 8462,
+        "views7": 8462,
+        "videos": 13
       },
       "mitologico": {
-        "inscritos": 157,
-        "views": 3057,
-        "views7": 3057,
-        "videos": 5
+        "inscritos": 163,
+        "views": 4345,
+        "views7": 4345,
+        "videos": 8
       }
     },
     "videos": {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 11,
-        "likes": 1,
+        "views": 13,
+        "likes": 2,
         "comments": null,
         "data": "20261213"
+      },
+      "7I8TfU9cGY8": {
+        "canal": "arquivo",
+        "titulo": "O sinal do espaço que nunca mais voltou",
+        "views": 2,
+        "likes": null,
+        "comments": null,
+        "data": "20261209"
       },
       "eXRc_tIlYAQ": {
         "canal": "arquivo",
         "titulo": "Por que Hitler não deixou seu exército fugir?",
         "views": 8,
         "likes": 2,
-        "comments": 1,
-        "data": "20261205"
-      },
-      "XhmZLcot6-4": {
-        "canal": "arquivo",
-        "titulo": "Uma curva errada começou a Primeira Guerra",
-        "views": 31,
-        "likes": 3,
         "comments": 1,
         "data": "20261205"
       },
@@ -66,6 +66,14 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
         "views": 11,
+        "likes": 2,
+        "comments": null,
+        "data": "20261202"
+      },
+      "vTBlML_iFGo": {
+        "canal": "arquivo",
+        "titulo": "O exército inflável que enganou Hitler",
+        "views": 12,
         "likes": 2,
         "comments": null,
         "data": "20261202"
@@ -89,10 +97,34 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 379,
+        "views": 400,
         "likes": 11,
         "comments": null,
         "data": "20261212"
+      },
+      "9MX02ez-h0I": {
+        "canal": "arquivo",
+        "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
+        "views": 157,
+        "likes": 10,
+        "comments": null,
+        "data": "20261211"
+      },
+      "iq-VZuGsO7U": {
+        "canal": "arquivo",
+        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
+        "views": 901,
+        "likes": 109,
+        "comments": null,
+        "data": "20261210"
+      },
+      "_oN3Qy4tIJk": {
+        "canal": "arquivo",
+        "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
+        "views": 985,
+        "likes": 35,
+        "comments": 3,
+        "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
@@ -150,6 +182,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "oEPMUfK6x4M": {
+        "canal": "arquivo",
+        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
+        "views": 718,
+        "likes": 30,
+        "comments": 1,
+        "data": "20261201"
+      },
       "y8brxGT1FBw": {
         "canal": "arquivo",
         "titulo": "O submarino que quase lançou um torpedo nuclear",
@@ -169,15 +209,15 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 476,
-        "likes": 21,
+        "views": 479,
+        "likes": 22,
         "comments": null,
         "data": "20261210"
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 4947,
+        "views": 4946,
         "likes": 6,
         "comments": null,
         "data": "20261207"
@@ -194,25 +234,33 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O torneio cósmico que o Doutor Destino roubou",
         "views": 37,
-        "likes": 1,
+        "likes": 2,
         "comments": null,
         "data": "20261206"
-      },
-      "26yDgPt8uAY": {
-        "canal": "multiverso",
-        "titulo": "Por que Galactus desistiu de devorar a Terra?",
-        "views": 135,
-        "likes": 8,
-        "comments": null,
-        "data": "20261205"
       },
       "PeDxWHF0MRw": {
         "canal": "multiverso",
         "titulo": "Como o Doutor Destino virou Deus",
         "views": 31,
-        "likes": 6,
+        "likes": 7,
         "comments": null,
         "data": "20261130"
+      },
+      "9IVcf8WoGCE": {
+        "canal": "multiverso",
+        "titulo": "Por que o Doutor Estranho desceu ao inferno?",
+        "views": 21,
+        "likes": 6,
+        "comments": 1,
+        "data": "20261130"
+      },
+      "-pO7ZGkVw4A": {
+        "canal": "multiverso",
+        "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
+        "views": 204,
+        "likes": 8,
+        "comments": null,
+        "data": "20261214"
       },
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
@@ -246,11 +294,19 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261210"
       },
-      "5oLCR4DJN-M": {
+      "2icKI2ixKd0": {
         "canal": "multiverso",
-        "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1828,
-        "likes": 67,
+        "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
+        "views": 45,
+        "likes": 4,
+        "comments": null,
+        "data": "20261209"
+      },
+      "IpWUnLCSkyw": {
+        "canal": "multiverso",
+        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
+        "views": 1170,
+        "likes": 44,
         "comments": 1,
         "data": "20261208"
       },
@@ -278,35 +334,11 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261203"
       },
-      "w-pk-fV_rg4": {
-        "canal": "multiverso",
-        "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 606,
-        "likes": 26,
-        "comments": null,
-        "data": "20261202"
-      },
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
         "views": 1178,
         "likes": 36,
-        "comments": 1,
-        "data": "20261130"
-      },
-      "JN9Pff5xVvk": {
-        "canal": "multiverso",
-        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 706,
-        "likes": 20,
-        "comments": 1,
-        "data": "20261130"
-      },
-      "vFS80Fn_64A": {
-        "canal": "multiverso",
-        "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1230,
-        "likes": 32,
         "comments": 1,
         "data": "20261130"
       },
@@ -334,6 +366,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "SJmOrkh5OSQ": {
+        "canal": "genesis",
+        "titulo": "O nome de Moisés é egípcio? #Shorts",
+        "views": 32,
+        "likes": 1,
+        "comments": null,
+        "data": "20261214"
+      },
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
@@ -353,8 +393,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1853,
-        "likes": 118,
+        "views": 1875,
+        "likes": 124,
         "comments": 1,
         "data": "20261211"
       },
@@ -390,6 +430,14 @@ window.PAUTA = {
         "comments": 2,
         "data": "20261208"
       },
+      "L2_cHwYtQo0": {
+        "canal": "genesis",
+        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
+        "views": 1121,
+        "likes": 17,
+        "comments": 1,
+        "data": "20261208"
+      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -402,9 +450,17 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
         "views": 40,
-        "likes": 5,
+        "likes": 6,
         "comments": null,
         "data": "20261210"
+      },
+      "znJ-qyfeCIM": {
+        "canal": "mitologico",
+        "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
+        "views": 8,
+        "likes": 1,
+        "comments": null,
+        "data": "20261214"
       },
       "fK8utK8NYaA": {
         "canal": "mitologico",
@@ -422,6 +478,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261212"
       },
+      "Ogjv3FkjsWY": {
+        "canal": "mitologico",
+        "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
+        "views": 524,
+        "likes": 16,
+        "comments": null,
+        "data": "20261211"
+      },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
@@ -433,10 +497,18 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 562,
-        "likes": 150,
+        "views": 563,
+        "likes": 155,
         "comments": null,
         "data": "20261209"
+      },
+      "mnhZ0zx8mIM": {
+        "canal": "mitologico",
+        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
+        "views": 755,
+        "likes": 70,
+        "comments": 1,
+        "data": "20261208"
       }
     }
   },
