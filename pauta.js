@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T02:08:32-03:00",
+  "checkedAt": "2026-12-14T03:08:55-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T02:08:32-03:00",
+    "lidoEm": "2026-12-14T03:08:55-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 75,
-        "views": 6068,
-        "views7": 2793,
+        "inscritos": 76,
+        "views": 6071,
+        "views7": 2796,
         "videos": 23
       },
       "multiverso": {
-        "inscritos": 152,
-        "views": 22355,
-        "views7": 14525,
+        "inscritos": 153,
+        "views": 22357,
+        "views7": 14526,
         "videos": 23
       },
       "genesis": {
         "inscritos": 53,
-        "views": 8340,
-        "views7": 8340,
+        "views": 8348,
+        "views7": 8348,
         "videos": 12
       },
       "mitologico": {
         "inscritos": 146,
-        "views": 4223,
-        "views7": 4223,
+        "views": 4194,
+        "views7": 4194,
         "videos": 7
       }
     },
@@ -129,7 +129,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 868,
+        "views": 871,
         "likes": 106,
         "comments": null,
         "data": "20261210"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 468,
+        "views": 469,
         "likes": 20,
         "comments": null,
         "data": "20261210"
@@ -241,7 +241,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 564,
+        "views": 565,
         "likes": 10,
         "comments": null,
         "data": "20261206"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 295,
+        "views": 296,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1341,
+        "views": 1348,
         "likes": 29,
         "comments": null,
         "data": "20261213"
@@ -497,7 +497,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 39,
+        "views": 40,
         "likes": 5,
         "comments": null,
         "data": "20261210"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1174,
+        "views": 1123,
         "likes": 24,
         "comments": 1,
         "data": "20261213"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1118,
+        "views": 1121,
         "likes": 24,
         "comments": null,
         "data": "20261212"
@@ -537,8 +537,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 520,
-        "likes": 133,
+        "views": 538,
+        "likes": 134,
         "comments": null,
         "data": "20261209"
       },
