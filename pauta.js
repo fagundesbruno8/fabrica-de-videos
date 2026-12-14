@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T05:09:41-03:00",
+  "checkedAt": "2026-12-14T06:10:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T05:09:41-03:00",
+    "lidoEm": "2026-12-14T06:10:04-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 76,
-        "views": 6096,
-        "views7": 2818,
+        "views": 6117,
+        "views7": 2839,
         "videos": 23
       },
       "multiverso": {
-        "inscritos": 154,
-        "views": 22362,
-        "views7": 14530,
+        "inscritos": 153,
+        "views": 22373,
+        "views7": 14541,
         "videos": 23
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 146,
-        "views": 4271,
-        "views7": 4271,
+        "views": 4287,
+        "views7": 4287,
         "videos": 7
       }
     },
@@ -105,7 +105,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 223,
+        "views": 236,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -113,15 +113,15 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 363,
-        "likes": 10,
+        "views": 364,
+        "likes": 11,
         "comments": null,
         "data": "20261212"
       },
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 152,
+        "views": 157,
         "likes": 10,
         "comments": null,
         "data": "20261211"
@@ -137,7 +137,7 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 983,
+        "views": 985,
         "likes": 35,
         "comments": 3,
         "data": "20261209"
@@ -217,7 +217,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 11,
+        "views": 13,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -225,8 +225,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 468,
-        "likes": 20,
+        "views": 476,
+        "likes": 21,
         "comments": null,
         "data": "20261210"
       },
@@ -290,7 +290,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
         "views": 1168,
-        "likes": 45,
+        "likes": 44,
         "comments": 1,
         "data": "20261212"
       },
@@ -321,7 +321,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1169,
+        "views": 1170,
         "likes": 44,
         "comments": 1,
         "data": "20261208"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1122,
+        "views": 1138,
         "likes": 24,
         "comments": null,
         "data": "20261212"
