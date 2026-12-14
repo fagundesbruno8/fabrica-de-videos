@@ -1,13 +1,13 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T00:05:55-03:00",
+  "checkedAt": "2026-12-14T01:08:06-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T00:05:55-03:00",
+    "lidoEm": "2026-12-14T01:08:06-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 74,
-        "views": 5985,
-        "views7": 2710,
+        "inscritos": 75,
+        "views": 5963,
+        "views7": 2688,
         "videos": 23
       },
       "multiverso": {
@@ -23,9 +23,9 @@ window.PAUTA = {
         "videos": 12
       },
       "mitologico": {
-        "inscritos": 144,
-        "views": 4158,
-        "views7": 4158,
+        "inscritos": 146,
+        "views": 4212,
+        "views7": 4212,
         "videos": 7
       }
     },
@@ -33,8 +33,8 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 2,
-        "likes": null,
+        "views": 4,
+        "likes": 1,
         "comments": null,
         "data": "20261213"
       },
@@ -105,7 +105,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 196,
+        "views": 166,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 318,
+        "views": 320,
         "likes": 9,
         "comments": null,
         "data": "20261212"
@@ -129,8 +129,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 843,
-        "likes": 105,
+        "views": 847,
+        "likes": 106,
         "comments": null,
         "data": "20261210"
       },
@@ -497,7 +497,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 38,
+        "views": 39,
         "likes": 5,
         "comments": null,
         "data": "20261210"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1123,
+        "views": 1174,
         "likes": 24,
         "comments": 1,
         "data": "20261213"
@@ -514,7 +514,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
         "views": 1107,
-        "likes": 23,
+        "likes": 24,
         "comments": null,
         "data": "20261212"
       },
@@ -537,8 +537,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 518,
-        "likes": 130,
+        "views": 520,
+        "likes": 133,
         "comments": null,
         "data": "20261209"
       },
