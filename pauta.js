@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T03:08:55-03:00",
+  "checkedAt": "2026-12-14T04:09:18-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T03:08:55-03:00",
+    "lidoEm": "2026-12-14T04:09:18-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 76,
-        "views": 6071,
-        "views7": 2796,
+        "views": 6077,
+        "views7": 2801,
         "videos": 23
       },
       "multiverso": {
         "inscritos": 153,
-        "views": 22357,
-        "views7": 14526,
+        "views": 22362,
+        "views7": 14531,
         "videos": 23
       },
       "genesis": {
         "inscritos": 53,
-        "views": 8348,
-        "views7": 8348,
+        "views": 8368,
+        "views7": 8368,
         "videos": 12
       },
       "mitologico": {
         "inscritos": 146,
-        "views": 4194,
-        "views7": 4194,
+        "views": 4270,
+        "views7": 4270,
         "videos": 7
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 3,
+        "views": 8,
         "likes": 1,
         "comments": null,
         "data": "20261213"
@@ -138,7 +138,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
         "views": 983,
-        "likes": 35,
+        "likes": 34,
         "comments": 3,
         "data": "20261209"
       },
@@ -153,7 +153,7 @@ window.PAUTA = {
       "JP27vQEgWeE": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1183,
+        "views": 1184,
         "likes": 29,
         "comments": 1,
         "data": "20261203"
@@ -226,7 +226,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
         "views": 469,
-        "likes": 20,
+        "likes": 21,
         "comments": null,
         "data": "20261210"
       },
@@ -281,7 +281,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 538,
+        "views": 542,
         "likes": 12,
         "comments": 1,
         "data": "20261213"
@@ -289,8 +289,8 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1167,
-        "likes": 43,
+        "views": 1168,
+        "likes": 45,
         "comments": 1,
         "data": "20261212"
       },
@@ -433,7 +433,7 @@ window.PAUTA = {
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 68,
+        "views": 72,
         "likes": 3,
         "comments": 1,
         "data": "20261212"
@@ -441,8 +441,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1799,
-        "likes": 112,
+        "views": 1814,
+        "likes": 113,
         "comments": 1,
         "data": "20261211"
       },
@@ -465,7 +465,7 @@ window.PAUTA = {
       "CsOkI4wGFYM": {
         "canal": "genesis",
         "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1350,
+        "views": 1351,
         "likes": 54,
         "comments": 2,
         "data": "20261209"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1123,
+        "views": 1199,
         "likes": 24,
         "comments": 1,
         "data": "20261213"
