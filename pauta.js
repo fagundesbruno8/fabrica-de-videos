@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T12:31:35-03:00",
+  "checkedAt": "2026-12-14T13:35:27-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T12:31:35-03:00",
+    "lidoEm": "2026-12-14T13:35:27-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 78,
-        "views": 6154,
-        "views7": 2920,
-        "videos": 21
+        "inscritos": 82,
+        "views": 6243,
+        "views7": 3007,
+        "videos": 22
       },
       "multiverso": {
-        "inscritos": 156,
-        "views": 17569,
-        "views7": 12991,
-        "videos": 18
+        "inscritos": 157,
+        "views": 22703,
+        "views7": 14870,
+        "videos": 24
       },
       "genesis": {
-        "inscritos": 56,
-        "views": 8462,
-        "views7": 8462,
-        "videos": 13
+        "inscritos": 57,
+        "views": 6994,
+        "views7": 6994,
+        "videos": 11
       },
       "mitologico": {
-        "inscritos": 163,
-        "views": 4345,
-        "views7": 4345,
-        "videos": 8
+        "inscritos": 165,
+        "views": 4311,
+        "views7": 4311,
+        "videos": 7
       }
     },
     "videos": {
@@ -62,13 +62,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
-      "HncQwOSIMU0": {
+      "BTq1MxeAGtg": {
         "canal": "arquivo",
-        "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
-        "views": 11,
-        "likes": 2,
+        "titulo": "Por que o Brasil mandou 25 mil soldados à guerra?",
+        "views": 13,
+        "likes": 1,
         "comments": null,
-        "data": "20261202"
+        "data": "20261203"
       },
       "vTBlML_iFGo": {
         "canal": "arquivo",
@@ -82,14 +82,22 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "Só faltou uma assinatura para a 3ª Guerra",
         "views": 12,
-        "likes": 2,
+        "likes": 3,
         "comments": null,
         "data": "20261201"
+      },
+      "Po_Qh6JEji0": {
+        "canal": "arquivo",
+        "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
+        "views": 73,
+        "likes": 4,
+        "comments": null,
+        "data": "20261214"
       },
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 247,
+        "views": 254,
         "likes": 7,
         "comments": null,
         "data": "20261213"
@@ -113,8 +121,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 901,
-        "likes": 109,
+        "views": 908,
+        "likes": 114,
         "comments": null,
         "data": "20261210"
       },
@@ -201,7 +209,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 21,
+        "views": 30,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -218,7 +226,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
         "views": 4946,
-        "likes": 6,
+        "likes": 7,
         "comments": null,
         "data": "20261207"
       },
@@ -226,7 +234,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
         "views": 565,
-        "likes": 10,
+        "likes": 11,
         "comments": null,
         "data": "20261206"
       },
@@ -237,6 +245,14 @@ window.PAUTA = {
         "likes": 2,
         "comments": null,
         "data": "20261206"
+      },
+      "26yDgPt8uAY": {
+        "canal": "multiverso",
+        "titulo": "Por que Galactus desistiu de devorar a Terra?",
+        "views": 135,
+        "likes": 9,
+        "comments": null,
+        "data": "20261205"
       },
       "PeDxWHF0MRw": {
         "canal": "multiverso",
@@ -257,7 +273,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 204,
+        "views": 244,
         "likes": 8,
         "comments": null,
         "data": "20261214"
@@ -265,7 +281,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 545,
+        "views": 547,
         "likes": 12,
         "comments": 1,
         "data": "20261213"
@@ -310,6 +326,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "5oLCR4DJN-M": {
+        "canal": "multiverso",
+        "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
+        "views": 1828,
+        "likes": 67,
+        "comments": 1,
+        "data": "20261208"
+      },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
@@ -321,10 +345,18 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1122,
+        "views": 1123,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
+      },
+      "IO5LqVjhlPo": {
+        "canal": "multiverso",
+        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
+        "views": 577,
+        "likes": 23,
+        "comments": 1,
+        "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
@@ -334,11 +366,35 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261203"
       },
+      "w-pk-fV_rg4": {
+        "canal": "multiverso",
+        "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
+        "views": 606,
+        "likes": 26,
+        "comments": null,
+        "data": "20261202"
+      },
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
         "views": 1178,
         "likes": 36,
+        "comments": 1,
+        "data": "20261130"
+      },
+      "JN9Pff5xVvk": {
+        "canal": "multiverso",
+        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
+        "views": 706,
+        "likes": 20,
+        "comments": 1,
+        "data": "20261130"
+      },
+      "vFS80Fn_64A": {
+        "canal": "multiverso",
+        "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
+        "views": 1230,
+        "likes": 32,
         "comments": 1,
         "data": "20261130"
       },
@@ -369,18 +425,10 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 32,
+        "views": 60,
         "likes": 1,
         "comments": null,
         "data": "20261214"
-      },
-      "E1xLrwxDHas": {
-        "canal": "genesis",
-        "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1348,
-        "likes": 29,
-        "comments": null,
-        "data": "20261213"
       },
       "x7heShw12DY": {
         "canal": "genesis",
@@ -393,18 +441,10 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1875,
-        "likes": 124,
+        "views": 1899,
+        "likes": 125,
         "comments": 1,
         "data": "20261211"
-      },
-      "JDlg4f8A7qA": {
-        "canal": "genesis",
-        "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
-        "views": 172,
-        "likes": 7,
-        "comments": 1,
-        "data": "20261210"
       },
       "glm8WtWC73A": {
         "canal": "genesis",
@@ -457,7 +497,7 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 8,
+        "views": 20,
         "likes": 1,
         "comments": null,
         "data": "20261214"
@@ -465,7 +505,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1207,
+        "views": 1205,
         "likes": 25,
         "comments": 1,
         "data": "20261213"
@@ -473,7 +513,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1151,
+        "views": 1194,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -486,19 +526,11 @@ window.PAUTA = {
         "comments": null,
         "data": "20261211"
       },
-      "3WL90MqSpSQ": {
-        "canal": "mitologico",
-        "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 97,
-        "likes": 4,
-        "comments": 1,
-        "data": "20261210"
-      },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 563,
-        "likes": 155,
+        "views": 573,
+        "likes": 156,
         "comments": null,
         "data": "20261209"
       },
