@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T13:35:27-03:00",
+  "checkedAt": "2026-12-14T14:35:52-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T13:35:27-03:00",
+    "lidoEm": "2026-12-14T14:35:52-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 82,
-        "views": 6243,
-        "views7": 3007,
-        "videos": 22
+        "views": 3672,
+        "views7": 1670,
+        "videos": 19
       },
       "multiverso": {
-        "inscritos": 157,
-        "views": 22703,
+        "inscritos": 158,
+        "views": 22709,
         "views7": 14870,
         "videos": 24
       },
       "genesis": {
         "inscritos": 57,
-        "views": 6994,
-        "views7": 6994,
+        "views": 8141,
+        "views7": 8141,
         "videos": 11
       },
       "mitologico": {
         "inscritos": 165,
-        "views": 4311,
-        "views7": 4311,
-        "videos": 7
+        "views": 2357,
+        "views7": 2357,
+        "videos": 5
       }
     },
     "videos": {
@@ -42,7 +42,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou",
         "views": 2,
-        "likes": null,
+        "likes": 1,
         "comments": null,
         "data": "20261209"
       },
@@ -51,6 +51,14 @@ window.PAUTA = {
         "titulo": "Por que Hitler não deixou seu exército fugir?",
         "views": 8,
         "likes": 2,
+        "comments": 1,
+        "data": "20261205"
+      },
+      "XhmZLcot6-4": {
+        "canal": "arquivo",
+        "titulo": "Uma curva errada começou a Primeira Guerra",
+        "views": 31,
+        "likes": 4,
         "comments": 1,
         "data": "20261205"
       },
@@ -69,6 +77,14 @@ window.PAUTA = {
         "likes": 1,
         "comments": null,
         "data": "20261203"
+      },
+      "HncQwOSIMU0": {
+        "canal": "arquivo",
+        "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
+        "views": 11,
+        "likes": 2,
+        "comments": null,
+        "data": "20261202"
       },
       "vTBlML_iFGo": {
         "canal": "arquivo",
@@ -89,7 +105,7 @@ window.PAUTA = {
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
-        "views": 73,
+        "views": 112,
         "likes": 4,
         "comments": null,
         "data": "20261214"
@@ -110,45 +126,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261212"
       },
-      "9MX02ez-h0I": {
-        "canal": "arquivo",
-        "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 157,
-        "likes": 10,
-        "comments": null,
-        "data": "20261211"
-      },
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 908,
-        "likes": 114,
+        "views": 889,
+        "likes": 115,
         "comments": null,
         "data": "20261210"
-      },
-      "_oN3Qy4tIJk": {
-        "canal": "arquivo",
-        "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 985,
-        "likes": 35,
-        "comments": 3,
-        "data": "20261209"
-      },
-      "FRSAQAkiI2s": {
-        "canal": "arquivo",
-        "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 215,
-        "likes": 8,
-        "comments": 1,
-        "data": "20261208"
-      },
-      "JP27vQEgWeE": {
-        "canal": "arquivo",
-        "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1184,
-        "likes": 29,
-        "comments": 1,
-        "data": "20261203"
       },
       "ZUhr67zbhoo": {
         "canal": "arquivo",
@@ -180,14 +164,6 @@ window.PAUTA = {
         "views": 145,
         "likes": 5,
         "comments": 1,
-        "data": "20261202"
-      },
-      "RAPs854YFzM": {
-        "canal": "arquivo",
-        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
-        "views": 92,
-        "likes": 7,
-        "comments": null,
         "data": "20261202"
       },
       "oEPMUfK6x4M": {
@@ -249,7 +225,7 @@ window.PAUTA = {
       "26yDgPt8uAY": {
         "canal": "multiverso",
         "titulo": "Por que Galactus desistiu de devorar a Terra?",
-        "views": 135,
+        "views": 139,
         "likes": 9,
         "comments": null,
         "data": "20261205"
@@ -337,7 +313,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1152,
+        "views": 1153,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -369,7 +345,7 @@ window.PAUTA = {
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 606,
+        "views": 607,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -406,14 +382,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261211"
       },
-      "94HqA5sOpPE": {
-        "canal": "genesis",
-        "titulo": "Qual era o tamanho real de Golias?",
-        "views": 297,
-        "likes": 5,
-        "comments": null,
-        "data": "20261209"
-      },
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
@@ -430,21 +398,29 @@ window.PAUTA = {
         "comments": null,
         "data": "20261214"
       },
-      "x7heShw12DY": {
+      "E1xLrwxDHas": {
         "canal": "genesis",
-        "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 72,
-        "likes": 3,
-        "comments": 1,
-        "data": "20261212"
+        "titulo": "O Hércules aparece na Bíblia? #Shorts",
+        "views": 1345,
+        "likes": 29,
+        "comments": null,
+        "data": "20261213"
       },
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1899,
+        "views": 1898,
         "likes": 125,
         "comments": 1,
         "data": "20261211"
+      },
+      "JDlg4f8A7qA": {
+        "canal": "genesis",
+        "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
+        "views": 172,
+        "likes": 7,
+        "comments": 1,
+        "data": "20261210"
       },
       "glm8WtWC73A": {
         "canal": "genesis",
@@ -497,7 +473,7 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 20,
+        "views": 15,
         "likes": 1,
         "comments": null,
         "data": "20261214"
@@ -509,14 +485,6 @@ window.PAUTA = {
         "likes": 25,
         "comments": 1,
         "data": "20261213"
-      },
-      "M-JvTKPKnOY": {
-        "canal": "mitologico",
-        "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1194,
-        "likes": 26,
-        "comments": null,
-        "data": "20261212"
       },
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
@@ -533,14 +501,6 @@ window.PAUTA = {
         "likes": 156,
         "comments": null,
         "data": "20261209"
-      },
-      "mnhZ0zx8mIM": {
-        "canal": "mitologico",
-        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 755,
-        "likes": 70,
-        "comments": 1,
-        "data": "20261208"
       }
     }
   },
