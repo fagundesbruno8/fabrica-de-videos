@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T06:10:04-03:00",
+  "checkedAt": "2026-12-14T10:30:46-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T06:10:04-03:00",
+    "lidoEm": "2026-12-14T10:30:46-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 76,
-        "views": 6117,
-        "views7": 2839,
-        "videos": 23
+        "views": 5919,
+        "views7": 2880,
+        "videos": 21
       },
       "multiverso": {
-        "inscritos": 153,
-        "views": 22373,
-        "views7": 14541,
-        "videos": 23
+        "inscritos": 154,
+        "views": 21863,
+        "views7": 14068,
+        "videos": 21
       },
       "genesis": {
         "inscritos": 54,
-        "views": 8368,
-        "views7": 8368,
+        "views": 8397,
+        "views7": 8397,
         "videos": 12
       },
       "mitologico": {
-        "inscritos": 146,
-        "views": 4287,
-        "views7": 4287,
+        "inscritos": 157,
+        "views": 4328,
+        "views7": 4328,
         "videos": 7
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 8,
+        "views": 11,
         "likes": 1,
         "comments": null,
         "data": "20261213"
@@ -105,15 +105,15 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 236,
-        "likes": 6,
+        "views": 247,
+        "likes": 7,
         "comments": null,
         "data": "20261213"
       },
       "yrX52YyWyO0": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 364,
+        "views": 379,
         "likes": 11,
         "comments": null,
         "data": "20261212"
@@ -129,8 +129,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 872,
-        "likes": 106,
+        "views": 884,
+        "likes": 108,
         "comments": null,
         "data": "20261210"
       },
@@ -166,14 +166,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
-      "yRyzrYIe1a0": {
-        "canal": "arquivo",
-        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
-        "views": 147,
-        "likes": 11,
-        "comments": null,
-        "data": "20261203"
-      },
       "lm5bsDYCkTY": {
         "canal": "arquivo",
         "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
@@ -188,14 +180,6 @@ window.PAUTA = {
         "views": 145,
         "likes": 5,
         "comments": 1,
-        "data": "20261202"
-      },
-      "RAPs854YFzM": {
-        "canal": "arquivo",
-        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
-        "views": 92,
-        "likes": 7,
-        "comments": null,
         "data": "20261202"
       },
       "oEPMUfK6x4M": {
@@ -217,8 +201,8 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 13,
-        "likes": 2,
+        "views": 21,
+        "likes": 3,
         "comments": null,
         "data": "20261213"
       },
@@ -246,14 +230,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
-      "HDTbG1SdUPA": {
-        "canal": "multiverso",
-        "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 37,
-        "likes": 1,
-        "comments": null,
-        "data": "20261206"
-      },
       "26yDgPt8uAY": {
         "canal": "multiverso",
         "titulo": "Por que Galactus desistiu de devorar a Terra?",
@@ -278,18 +254,10 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
-      "Wpgr5K3VRK0": {
-        "canal": "multiverso",
-        "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 542,
-        "likes": 12,
-        "comments": 1,
-        "data": "20261213"
-      },
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1168,
+        "views": 1229,
         "likes": 44,
         "comments": 1,
         "data": "20261212"
@@ -441,8 +409,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1814,
-        "likes": 113,
+        "views": 1843,
+        "likes": 117,
         "comments": 1,
         "data": "20261211"
       },
@@ -505,23 +473,23 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1199,
-        "likes": 24,
+        "views": 1207,
+        "likes": 25,
         "comments": 1,
         "data": "20261213"
       },
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1138,
-        "likes": 24,
+        "views": 1151,
+        "likes": 26,
         "comments": null,
         "data": "20261212"
       },
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 523,
+        "views": 524,
         "likes": 16,
         "comments": null,
         "data": "20261211"
@@ -537,15 +505,15 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 538,
-        "likes": 134,
+        "views": 555,
+        "likes": 145,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 753,
+        "views": 755,
         "likes": 70,
         "comments": 1,
         "data": "20261208"
