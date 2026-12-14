@@ -1,31 +1,31 @@
 window.PAUTA = {
-  "snapshot": "2026-12-13",
-  "checkedAt": "2026-12-13T23:03:40-03:00",
+  "snapshot": "2026-12-14",
+  "checkedAt": "2026-12-14T00:05:55-03:00",
   "metricas": {
-    "lidoEm": "2026-12-13T23:03:40-03:00",
+    "lidoEm": "2026-12-14T00:05:55-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 72,
-        "views": 5949,
-        "views7": 2674,
+        "inscritos": 74,
+        "views": 5985,
+        "views7": 2710,
         "videos": 23
       },
       "multiverso": {
-        "inscritos": 150,
-        "views": 22308,
-        "views7": 14480,
+        "inscritos": 152,
+        "views": 22326,
+        "views7": 14498,
         "videos": 23
       },
       "genesis": {
-        "inscritos": 52,
-        "views": 8338,
-        "views7": 8338,
+        "inscritos": 53,
+        "views": 8339,
+        "views7": 8339,
         "videos": 12
       },
       "mitologico": {
-        "inscritos": 138,
-        "views": 3961,
-        "views7": 3961,
+        "inscritos": 144,
+        "views": 4158,
+        "views7": 4158,
         "videos": 7
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 0,
+        "views": 2,
         "likes": null,
         "comments": null,
         "data": "20261213"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 166,
+        "views": 196,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -122,15 +122,15 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
         "views": 152,
-        "likes": 9,
+        "likes": 10,
         "comments": null,
         "data": "20261211"
       },
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 839,
-        "likes": 102,
+        "views": 843,
+        "likes": 105,
         "comments": null,
         "data": "20261210"
       },
@@ -138,7 +138,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
         "views": 983,
-        "likes": 34,
+        "likes": 35,
         "comments": 3,
         "data": "20261209"
       },
@@ -202,7 +202,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
         "views": 716,
-        "likes": 29,
+        "likes": 30,
         "comments": 1,
         "data": "20261201"
       },
@@ -274,14 +274,14 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que o Doutor Estranho desceu ao inferno?",
         "views": 20,
-        "likes": 5,
+        "likes": 6,
         "comments": 1,
         "data": "20261130"
       },
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 521,
+        "views": 538,
         "likes": 12,
         "comments": 1,
         "data": "20261213"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1166,
+        "views": 1167,
         "likes": 43,
         "comments": 1,
         "data": "20261212"
@@ -433,7 +433,7 @@ window.PAUTA = {
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 66,
+        "views": 67,
         "likes": 3,
         "comments": 1,
         "data": "20261212"
@@ -442,7 +442,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
         "views": 1799,
-        "likes": 111,
+        "likes": 112,
         "comments": 1,
         "data": "20261211"
       },
@@ -497,7 +497,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 39,
+        "views": 38,
         "likes": 5,
         "comments": null,
         "data": "20261210"
@@ -505,8 +505,8 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 931,
-        "likes": 25,
+        "views": 1123,
+        "likes": 24,
         "comments": 1,
         "data": "20261213"
       },
@@ -537,8 +537,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 512,
-        "likes": 124,
+        "views": 518,
+        "likes": 130,
         "comments": null,
         "data": "20261209"
       },
