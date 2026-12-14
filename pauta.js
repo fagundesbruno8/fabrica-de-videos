@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T10:30:46-03:00",
+  "checkedAt": "2026-12-14T11:31:10-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T10:30:46-03:00",
+    "lidoEm": "2026-12-14T11:31:10-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 76,
-        "views": 5919,
-        "views7": 2880,
-        "videos": 21
+        "views": 3387,
+        "views7": 852,
+        "videos": 16
       },
       "multiverso": {
-        "inscritos": 154,
-        "views": 21863,
-        "views7": 14068,
-        "videos": 21
+        "inscritos": 153,
+        "views": 20632,
+        "views7": 13398,
+        "videos": 19
       },
       "genesis": {
         "inscritos": 54,
-        "views": 8397,
-        "views7": 8397,
-        "videos": 12
+        "views": 7287,
+        "views7": 7287,
+        "videos": 11
       },
       "mitologico": {
         "inscritos": 157,
-        "views": 4328,
-        "views7": 4328,
-        "videos": 7
+        "views": 3057,
+        "views7": 3057,
+        "videos": 5
       }
     },
     "videos": {
@@ -37,14 +37,6 @@ window.PAUTA = {
         "likes": 1,
         "comments": null,
         "data": "20261213"
-      },
-      "7I8TfU9cGY8": {
-        "canal": "arquivo",
-        "titulo": "O sinal do espaço que nunca mais voltou",
-        "views": 2,
-        "likes": null,
-        "comments": null,
-        "data": "20261209"
       },
       "eXRc_tIlYAQ": {
         "canal": "arquivo",
@@ -70,26 +62,10 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
-      "BTq1MxeAGtg": {
-        "canal": "arquivo",
-        "titulo": "Por que o Brasil mandou 25 mil soldados à guerra?",
-        "views": 13,
-        "likes": 1,
-        "comments": null,
-        "data": "20261203"
-      },
       "HncQwOSIMU0": {
         "canal": "arquivo",
         "titulo": "A máquina \"inquebrável\" de Hitler tinha uma falha",
         "views": 11,
-        "likes": 2,
-        "comments": null,
-        "data": "20261202"
-      },
-      "vTBlML_iFGo": {
-        "canal": "arquivo",
-        "titulo": "O exército inflável que enganou Hitler",
-        "views": 12,
         "likes": 2,
         "comments": null,
         "data": "20261202"
@@ -118,30 +94,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261212"
       },
-      "9MX02ez-h0I": {
-        "canal": "arquivo",
-        "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 157,
-        "likes": 10,
-        "comments": null,
-        "data": "20261211"
-      },
-      "iq-VZuGsO7U": {
-        "canal": "arquivo",
-        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 884,
-        "likes": 108,
-        "comments": null,
-        "data": "20261210"
-      },
-      "_oN3Qy4tIJk": {
-        "canal": "arquivo",
-        "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 985,
-        "likes": 35,
-        "comments": 3,
-        "data": "20261209"
-      },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
@@ -166,6 +118,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
+      "yRyzrYIe1a0": {
+        "canal": "arquivo",
+        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
+        "views": 147,
+        "likes": 11,
+        "comments": null,
+        "data": "20261203"
+      },
       "lm5bsDYCkTY": {
         "canal": "arquivo",
         "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
@@ -182,13 +142,13 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261202"
       },
-      "oEPMUfK6x4M": {
+      "RAPs854YFzM": {
         "canal": "arquivo",
-        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 718,
-        "likes": 30,
-        "comments": 1,
-        "data": "20261201"
+        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
+        "views": 92,
+        "likes": 7,
+        "comments": null,
+        "data": "20261202"
       },
       "y8brxGT1FBw": {
         "canal": "arquivo",
@@ -230,6 +190,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
+      "HDTbG1SdUPA": {
+        "canal": "multiverso",
+        "titulo": "O torneio cósmico que o Doutor Destino roubou",
+        "views": 37,
+        "likes": 1,
+        "comments": null,
+        "data": "20261206"
+      },
       "26yDgPt8uAY": {
         "canal": "multiverso",
         "titulo": "Por que Galactus desistiu de devorar a Terra?",
@@ -246,13 +214,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261130"
       },
-      "9IVcf8WoGCE": {
+      "Wpgr5K3VRK0": {
         "canal": "multiverso",
-        "titulo": "Por que o Doutor Estranho desceu ao inferno?",
-        "views": 21,
-        "likes": 6,
+        "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
+        "views": 545,
+        "likes": 12,
         "comments": 1,
-        "data": "20261130"
+        "data": "20261213"
       },
       "a6lT75udLzY": {
         "canal": "multiverso",
@@ -278,22 +246,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261210"
       },
-      "2icKI2ixKd0": {
-        "canal": "multiverso",
-        "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 45,
-        "likes": 4,
-        "comments": null,
-        "data": "20261209"
-      },
-      "IpWUnLCSkyw": {
-        "canal": "multiverso",
-        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1170,
-        "likes": 44,
-        "comments": 1,
-        "data": "20261208"
-      },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
@@ -317,14 +269,6 @@ window.PAUTA = {
         "likes": 30,
         "comments": 1,
         "data": "20261206"
-      },
-      "IO5LqVjhlPo": {
-        "canal": "multiverso",
-        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 577,
-        "likes": 23,
-        "comments": 1,
-        "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
@@ -377,7 +321,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 296,
+        "views": 297,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -409,8 +353,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1843,
-        "likes": 117,
+        "views": 1853,
+        "likes": 118,
         "comments": 1,
         "data": "20261211"
       },
@@ -446,14 +390,6 @@ window.PAUTA = {
         "comments": 2,
         "data": "20261208"
       },
-      "L2_cHwYtQo0": {
-        "canal": "genesis",
-        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1121,
-        "likes": 17,
-        "comments": 1,
-        "data": "20261208"
-      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -486,18 +422,10 @@ window.PAUTA = {
         "comments": null,
         "data": "20261212"
       },
-      "Ogjv3FkjsWY": {
-        "canal": "mitologico",
-        "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 524,
-        "likes": 16,
-        "comments": null,
-        "data": "20261211"
-      },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 96,
+        "views": 97,
         "likes": 4,
         "comments": 1,
         "data": "20261210"
@@ -505,18 +433,10 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 555,
-        "likes": 145,
+        "views": 562,
+        "likes": 150,
         "comments": null,
         "data": "20261209"
-      },
-      "mnhZ0zx8mIM": {
-        "canal": "mitologico",
-        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 755,
-        "likes": 70,
-        "comments": 1,
-        "data": "20261208"
       }
     }
   },
