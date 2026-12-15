@@ -1,31 +1,31 @@
 window.PAUTA = {
-  "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T22:34:27-03:00",
+  "snapshot": "2026-12-15",
+  "checkedAt": "2026-12-15T03:17:10-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T22:34:26-03:00",
+    "lidoEm": "2026-12-15T03:17:10-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 93,
-        "views": 6567,
-        "views7": 3287,
-        "videos": 24
+        "views": 6550,
+        "views7": 3362,
+        "videos": 23
       },
       "multiverso": {
-        "inscritos": 170,
-        "views": 22947,
-        "views7": 10154,
+        "inscritos": 171,
+        "views": 23002,
+        "views7": 10208,
         "videos": 24
       },
       "genesis": {
         "inscritos": 62,
-        "views": 8815,
-        "views7": 8815,
+        "views": 8883,
+        "views7": 8883,
         "videos": 13
       },
       "mitologico": {
-        "inscritos": 180,
-        "views": 4607,
-        "views7": 4607,
+        "inscritos": 179,
+        "views": 4695,
+        "views7": 4695,
         "videos": 9
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 16,
+        "views": 23,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
-        "views": 225,
+        "views": 255,
         "likes": 5,
         "comments": null,
         "data": "20261214"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 290,
+        "views": 295,
         "likes": 7,
         "comments": null,
         "data": "20261213"
@@ -137,8 +137,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 986,
-        "likes": 127,
+        "views": 1019,
+        "likes": 126,
         "comments": null,
         "data": "20261210"
       },
@@ -196,14 +196,6 @@ window.PAUTA = {
         "views": 145,
         "likes": 5,
         "comments": 1,
-        "data": "20261202"
-      },
-      "RAPs854YFzM": {
-        "canal": "arquivo",
-        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
-        "views": 92,
-        "likes": 7,
-        "comments": null,
         "data": "20261202"
       },
       "oEPMUfK6x4M": {
@@ -289,7 +281,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 390,
+        "views": 439,
         "likes": 11,
         "comments": null,
         "data": "20261214"
@@ -297,7 +289,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 555,
+        "views": 560,
         "likes": 13,
         "comments": 1,
         "data": "20261213"
@@ -361,7 +353,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1126,
+        "views": 1127,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -441,7 +433,7 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 241,
+        "views": 297,
         "likes": 4,
         "comments": null,
         "data": "20261214"
@@ -465,7 +457,7 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 2013,
+        "views": 2025,
         "likes": 137,
         "comments": 1,
         "data": "20261211"
@@ -529,7 +521,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 47,
+        "views": 51,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -537,7 +529,7 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 88,
+        "views": 126,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -545,7 +537,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1211,
+        "views": 1232,
         "likes": 25,
         "comments": 1,
         "data": "20261213"
@@ -577,8 +569,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 687,
-        "likes": 179,
+        "views": 712,
+        "likes": 177,
         "comments": null,
         "data": "20261209"
       },
@@ -1009,7 +1001,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-10T00:40:00-03:00",
-      "image": "assets/multiverso_hqxfilme_thanos.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=GVIUX0-UXvo"
     },
@@ -1490,36 +1482,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
@@ -1547,36 +1510,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short de Moisés (hipóteses: mar de Juncos, vento leste). Gancho forte.",
       "url": "https://www.youtube.com/shorts/x7heShw12DY",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "O mar se abriu em dois, e um povo inteiro atravessou a pé. Mas será que foi assim mesmo?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Gênesis. Ficha rápida!"
-        },
-        {
-          "id": "02",
-          "fala": "Primeiro detalhe: no hebraico, o nome do lugar é Yam Suf. Muitos estudiosos traduzem como mar de Juncos, e não mar Vermelho. Juncos crescem em água rasa, perto da costa."
-        },
-        {
-          "id": "03",
-          "fala": "Segundo detalhe: o próprio texto, em Êxodo catorze, diz que um forte vento leste soprou a noite inteira e secou o mar."
-        },
-        {
-          "id": "04",
-          "fala": "Em dois mil e dez, cientistas dos Estados Unidos simularam isso num computador. Um vento forte, soprando por doze horas sobre uma lagoa rasa no delta do Nilo, conseguiria abrir uma passagem de terra por algumas horas."
-        },
-        {
-          "id": "05",
-          "fala": "Mas atenção: isso mostra que é possível, não que aconteceu. A arqueologia ainda não achou nenhum vestígio da travessia."
-        },
-        {
-          "id": "06",
-          "fala": "Arquivo fechado. Curtiu? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-6451086654284505bd3e22743549ec6b",
@@ -1604,40 +1538,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": "https://www.youtube.com/shorts/9MX02ez-h0I",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
@@ -1665,40 +1566,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/Ogjv3FkjsWY",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
-        },
-        {
-          "id": "02",
-          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
-        },
-        {
-          "id": "03",
-          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
-        },
-        {
-          "id": "04",
-          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
-        },
-        {
-          "id": "05",
-          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
-        },
-        {
-          "id": "06",
-          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
-        },
-        {
-          "id": "07",
-          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
+      "roteiro": null
     }
   ]
 };
