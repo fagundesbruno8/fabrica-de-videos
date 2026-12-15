@@ -1,43 +1,35 @@
 window.PAUTA = {
   "snapshot": "2026-12-15",
-  "checkedAt": "2026-12-15T09:51:46-03:00",
+  "checkedAt": "2026-12-15T10:42:03-03:00",
   "metricas": {
-    "lidoEm": "2026-12-15T09:41:32-03:00",
+    "lidoEm": "2026-12-15T10:42:03-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 92,
-        "views": 5750,
-        "views7": 3188,
-        "videos": 22
+        "views": 6423,
+        "views7": 3422,
+        "videos": 19
       },
       "multiverso": {
-        "inscritos": 174,
-        "views": 15173,
-        "views7": 6099,
-        "videos": 13
+        "inscritos": 176,
+        "views": 16952,
+        "views7": 4895,
+        "videos": 17
       },
       "genesis": {
         "inscritos": 61,
-        "views": 8701,
-        "views7": 8701,
-        "videos": 11
+        "views": 6864,
+        "views7": 6864,
+        "videos": 12
       },
       "mitologico": {
         "inscritos": 178,
-        "views": 3471,
-        "views7": 3471,
-        "videos": 7
+        "views": 2751,
+        "views7": 2751,
+        "videos": 6
       }
     },
     "videos": {
-      "QngZCU3P7Lo": {
-        "canal": "arquivo",
-        "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 23,
-        "likes": 2,
-        "comments": null,
-        "data": "20261213"
-      },
       "7I8TfU9cGY8": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou",
@@ -45,22 +37,6 @@ window.PAUTA = {
         "likes": 1,
         "comments": null,
         "data": "20261209"
-      },
-      "eXRc_tIlYAQ": {
-        "canal": "arquivo",
-        "titulo": "Por que Hitler não deixou seu exército fugir?",
-        "views": 8,
-        "likes": 2,
-        "comments": 1,
-        "data": "20261205"
-      },
-      "XhmZLcot6-4": {
-        "canal": "arquivo",
-        "titulo": "Uma curva errada começou a Primeira Guerra",
-        "views": 32,
-        "likes": 4,
-        "comments": 1,
-        "data": "20261205"
       },
       "Tq0qVi0OIXQ": {
         "canal": "arquivo",
@@ -102,6 +78,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "Po_Qh6JEji0": {
+        "canal": "arquivo",
+        "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
+        "views": 256,
+        "likes": 5,
+        "comments": null,
+        "data": "20261214"
+      },
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
@@ -129,8 +113,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1091,
-        "likes": 127,
+        "views": 1092,
+        "likes": 129,
         "comments": null,
         "data": "20261210"
       },
@@ -166,14 +150,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261203"
       },
-      "yRyzrYIe1a0": {
-        "canal": "arquivo",
-        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
-        "views": 147,
-        "likes": 11,
-        "comments": null,
-        "data": "20261203"
-      },
       "lm5bsDYCkTY": {
         "canal": "arquivo",
         "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
@@ -190,13 +166,13 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261202"
       },
-      "RAPs854YFzM": {
+      "oEPMUfK6x4M": {
         "canal": "arquivo",
-        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
-        "views": 92,
-        "likes": 7,
-        "comments": null,
-        "data": "20261202"
+        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
+        "views": 718,
+        "likes": 30,
+        "comments": 1,
+        "data": "20261201"
       },
       "y8brxGT1FBw": {
         "canal": "arquivo",
@@ -205,6 +181,14 @@ window.PAUTA = {
         "likes": 19,
         "comments": null,
         "data": "20261201"
+      },
+      "Tu7SicBJ-t4": {
+        "canal": "multiverso",
+        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
+        "views": 92,
+        "likes": 4,
+        "comments": null,
+        "data": "20261213"
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
@@ -222,6 +206,22 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
+      "HDTbG1SdUPA": {
+        "canal": "multiverso",
+        "titulo": "O torneio cósmico que o Doutor Destino roubou",
+        "views": 38,
+        "likes": 2,
+        "comments": null,
+        "data": "20261206"
+      },
+      "26yDgPt8uAY": {
+        "canal": "multiverso",
+        "titulo": "Por que Galactus desistiu de devorar a Terra?",
+        "views": 139,
+        "likes": 9,
+        "comments": null,
+        "data": "20261205"
+      },
       "9IVcf8WoGCE": {
         "canal": "multiverso",
         "titulo": "Por que o Doutor Estranho desceu ao inferno?",
@@ -233,7 +233,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 467,
+        "views": 471,
         "likes": 11,
         "comments": null,
         "data": "20261214"
@@ -241,7 +241,7 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1231,
+        "views": 1232,
         "likes": 44,
         "comments": 1,
         "data": "20261212"
@@ -254,14 +254,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261211"
       },
-      "CpeMAUkNG9I": {
-        "canal": "multiverso",
-        "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1301,
-        "likes": 51,
-        "comments": 1,
-        "data": "20261210"
-      },
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
@@ -269,6 +261,22 @@ window.PAUTA = {
         "likes": 4,
         "comments": null,
         "data": "20261209"
+      },
+      "7akbqXP9X7Y": {
+        "canal": "multiverso",
+        "titulo": "As fronteiras do Mundo Bélico",
+        "views": 1153,
+        "likes": 32,
+        "comments": 1,
+        "data": "20261206"
+      },
+      "SE9GACSPe6k": {
+        "canal": "multiverso",
+        "titulo": "Como nasceu o Mundo Bélico",
+        "views": 1128,
+        "likes": 30,
+        "comments": 1,
+        "data": "20261206"
       },
       "IO5LqVjhlPo": {
         "canal": "multiverso",
@@ -302,13 +310,29 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
-      "JN9Pff5xVvk": {
+      "vFS80Fn_64A": {
         "canal": "multiverso",
-        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 706,
-        "likes": 20,
+        "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
+        "views": 1231,
+        "likes": 32,
         "comments": 1,
         "data": "20261130"
+      },
+      "fUFb_DkUcJ0": {
+        "canal": "genesis",
+        "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
+        "views": 3,
+        "likes": 2,
+        "comments": null,
+        "data": "20261211"
+      },
+      "94HqA5sOpPE": {
+        "canal": "genesis",
+        "titulo": "Qual era o tamanho real de Golias?",
+        "views": 304,
+        "likes": 5,
+        "comments": null,
+        "data": "20261209"
       },
       "-b_ify7pTBM": {
         "canal": "genesis",
@@ -341,14 +365,6 @@ window.PAUTA = {
         "likes": 3,
         "comments": 1,
         "data": "20261212"
-      },
-      "pPSXmj1fqu8": {
-        "canal": "genesis",
-        "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 2144,
-        "likes": 138,
-        "comments": 1,
-        "data": "20261211"
       },
       "JDlg4f8A7qA": {
         "canal": "genesis",
@@ -406,19 +422,11 @@ window.PAUTA = {
         "comments": null,
         "data": "20261214"
       },
-      "3_dMvL47mWA": {
-        "canal": "mitologico",
-        "titulo": "O Thor de verdade não era loiro",
-        "views": 51,
-        "likes": 6,
-        "comments": null,
-        "data": "20261210"
-      },
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 130,
-        "likes": 4,
+        "views": 137,
+        "likes": 3,
         "comments": null,
         "data": "20261214"
       },
@@ -430,13 +438,13 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261213"
       },
-      "M-JvTKPKnOY": {
+      "Ogjv3FkjsWY": {
         "canal": "mitologico",
-        "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1199,
-        "likes": 26,
+        "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
+        "views": 523,
+        "likes": 16,
         "comments": null,
-        "data": "20261212"
+        "data": "20261211"
       },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
