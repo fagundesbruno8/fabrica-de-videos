@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-15",
-  "checkedAt": "2026-12-15T10:42:03-03:00",
+  "checkedAt": "2026-12-15T11:44:39-03:00",
   "metricas": {
-    "lidoEm": "2026-12-15T10:42:03-03:00",
+    "lidoEm": "2026-12-15T11:44:39-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 92,
-        "views": 6423,
-        "views7": 3422,
-        "videos": 19
+        "views": 5436,
+        "views7": 2222,
+        "videos": 20
       },
       "multiverso": {
         "inscritos": 176,
-        "views": 16952,
-        "views7": 4895,
-        "videos": 17
+        "views": 19058,
+        "views7": 7146,
+        "videos": 19
       },
       "genesis": {
         "inscritos": 61,
-        "views": 6864,
-        "views7": 6864,
-        "videos": 12
+        "views": 7619,
+        "views7": 7619,
+        "videos": 11
       },
       "mitologico": {
         "inscritos": 178,
-        "views": 2751,
-        "views7": 2751,
-        "videos": 6
+        "views": 3479,
+        "views7": 3479,
+        "videos": 8
       }
     },
     "videos": {
@@ -37,6 +37,22 @@ window.PAUTA = {
         "likes": 1,
         "comments": null,
         "data": "20261209"
+      },
+      "eXRc_tIlYAQ": {
+        "canal": "arquivo",
+        "titulo": "Por que Hitler não deixou seu exército fugir?",
+        "views": 8,
+        "likes": 2,
+        "comments": 1,
+        "data": "20261205"
+      },
+      "XhmZLcot6-4": {
+        "canal": "arquivo",
+        "titulo": "Uma curva errada começou a Primeira Guerra",
+        "views": 32,
+        "likes": 4,
+        "comments": 1,
+        "data": "20261205"
       },
       "Tq0qVi0OIXQ": {
         "canal": "arquivo",
@@ -118,22 +134,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
-      "_oN3Qy4tIJk": {
-        "canal": "arquivo",
-        "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 985,
-        "likes": 35,
-        "comments": 3,
-        "data": "20261209"
-      },
-      "FRSAQAkiI2s": {
-        "canal": "arquivo",
-        "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 215,
-        "likes": 8,
-        "comments": 1,
-        "data": "20261208"
-      },
       "JP27vQEgWeE": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
@@ -142,11 +142,11 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261203"
       },
-      "ZUhr67zbhoo": {
+      "yRyzrYIe1a0": {
         "canal": "arquivo",
-        "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
-        "views": 66,
-        "likes": 6,
+        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
+        "views": 147,
+        "likes": 11,
         "comments": null,
         "data": "20261203"
       },
@@ -164,6 +164,14 @@ window.PAUTA = {
         "views": 145,
         "likes": 5,
         "comments": 1,
+        "data": "20261202"
+      },
+      "RAPs854YFzM": {
+        "canal": "arquivo",
+        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
+        "views": 92,
+        "likes": 7,
+        "comments": null,
         "data": "20261202"
       },
       "oEPMUfK6x4M": {
@@ -185,10 +193,18 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 92,
+        "views": 99,
         "likes": 4,
         "comments": null,
         "data": "20261213"
+      },
+      "GVIUX0-UXvo": {
+        "canal": "multiverso",
+        "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
+        "views": 508,
+        "likes": 22,
+        "comments": null,
+        "data": "20261210"
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
@@ -206,21 +222,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
-      "HDTbG1SdUPA": {
+      "PeDxWHF0MRw": {
         "canal": "multiverso",
-        "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 38,
-        "likes": 2,
+        "titulo": "Como o Doutor Destino virou Deus",
+        "views": 32,
+        "likes": 7,
         "comments": null,
-        "data": "20261206"
-      },
-      "26yDgPt8uAY": {
-        "canal": "multiverso",
-        "titulo": "Por que Galactus desistiu de devorar a Terra?",
-        "views": 139,
-        "likes": 9,
-        "comments": null,
-        "data": "20261205"
+        "data": "20261130"
       },
       "9IVcf8WoGCE": {
         "canal": "multiverso",
@@ -233,10 +241,18 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 471,
-        "likes": 11,
+        "views": 477,
+        "likes": 12,
         "comments": null,
         "data": "20261214"
+      },
+      "Wpgr5K3VRK0": {
+        "canal": "multiverso",
+        "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
+        "views": 560,
+        "likes": 13,
+        "comments": 1,
+        "data": "20261213"
       },
       "a6lT75udLzY": {
         "canal": "multiverso",
@@ -261,6 +277,14 @@ window.PAUTA = {
         "likes": 4,
         "comments": null,
         "data": "20261209"
+      },
+      "IpWUnLCSkyw": {
+        "canal": "multiverso",
+        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
+        "views": 1170,
+        "likes": 44,
+        "comments": 1,
+        "data": "20261208"
       },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
@@ -342,14 +366,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
-      "SJmOrkh5OSQ": {
-        "canal": "genesis",
-        "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 300,
-        "likes": 4,
-        "comments": null,
-        "data": "20261214"
-      },
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
@@ -365,6 +381,14 @@ window.PAUTA = {
         "likes": 3,
         "comments": 1,
         "data": "20261212"
+      },
+      "pPSXmj1fqu8": {
+        "canal": "genesis",
+        "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
+        "views": 2176,
+        "likes": 139,
+        "comments": 1,
+        "data": "20261211"
       },
       "JDlg4f8A7qA": {
         "canal": "genesis",
@@ -398,14 +422,6 @@ window.PAUTA = {
         "comments": 2,
         "data": "20261208"
       },
-      "L2_cHwYtQo0": {
-        "canal": "genesis",
-        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1121,
-        "likes": 17,
-        "comments": 1,
-        "data": "20261208"
-      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -422,21 +438,29 @@ window.PAUTA = {
         "comments": null,
         "data": "20261214"
       },
+      "3_dMvL47mWA": {
+        "canal": "mitologico",
+        "titulo": "O Thor de verdade não era loiro",
+        "views": 51,
+        "likes": 6,
+        "comments": null,
+        "data": "20261210"
+      },
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 137,
+        "views": 139,
         "likes": 3,
         "comments": null,
         "data": "20261214"
       },
-      "fK8utK8NYaA": {
+      "M-JvTKPKnOY": {
         "canal": "mitologico",
-        "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1236,
-        "likes": 25,
-        "comments": 1,
-        "data": "20261213"
+        "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
+        "views": 1199,
+        "likes": 26,
+        "comments": null,
+        "data": "20261212"
       },
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
@@ -453,6 +477,14 @@ window.PAUTA = {
         "likes": 4,
         "comments": 1,
         "data": "20261210"
+      },
+      "8h5qML1QFd4": {
+        "canal": "mitologico",
+        "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
+        "views": 712,
+        "likes": 177,
+        "comments": null,
+        "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
