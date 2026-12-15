@@ -1,0 +1,172 @@
+"""Painel da Fábrica (GitHub Pages): gera pauta.js e revisao.js a partir do Kanban da fábrica e publica.
+Uso: ~/FabricaYouTube/.venv/bin/python atualizar.py   (gera, faz commit e push se mudou)"""
+import json, shutil, sqlite3
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent; DIST = ROOT; ASSETS = DIST/'assets'
+KANBAN = Path('/Users/fagundes/FabricaYouTube/output/kanban.sqlite3')
+OUT = Path('/Users/fagundes/Documents/Codex/2026-11-23/realtime-voice-chat/outputs')
+ETAPA = {'ideias': 'ideias', 'roteiro': 'producao', 'assets': 'producao', 'narracao': 'producao', 'animacao': 'producao',
+         'render': 'producao', 'revisao': 'em_revisao', 'aprovado': 'fila', 'agendado': 'agendado', 'publicado': 'publicado'}
+# Publicados da era nova (fora do Kanban porque foram enviados antes da limpeza)
+PUBLICADOS = [
+ ('mitologico_longo_02_anubis', 'mitologico', 'Anúbis: o deus que pesava o seu coração', 'Episódio', '2026-12-14T19:00:00-03:00',
+  'https://www.youtube.com/watch?v=ZzuuZnTqhTw', OUT/'Arquivo Mitológico/Longo 02 - Anúbis/Miniatura.jpg'),
+ ('mitologico_longo_03_hercules', 'mitologico', 'O Hércules de verdade: os 12 trabalhos foram um castigo', 'Episódio', '2026-12-17T19:00:00-03:00',
+  'https://www.youtube.com/watch?v=N3pIfGMN6tI', OUT/'Arquivo Mitológico/Longo 03 - Hércules/Miniatura.jpg'),
+ ('genesis_04_hercules_sansao', 'genesis', 'Hércules está na Bíblia? Sansão, o herói parecido', 'Episódio', '2026-12-18T19:00:00-03:00',
+  'https://www.youtube.com/watch?v=XYNTwtqe518', OUT/'Arquivo Gênesis/04 - Hércules e Sansão/Miniatura.jpg'),
+ ('multiverso_teoria_01_tony_longo', 'multiverso', 'O Tony Stark nunca existiu? A teoria do Doutor Destino', 'Episódio', '2026-12-13T19:00:00-03:00',
+  'https://www.youtube.com/watch?v=Tu7SicBJ-t4', OUT/'Arquivo Multiverso/Teorias 01 - Longo - O Tony Stark nunca existiu/Miniatura.jpg'),
+ ('arquivo_dossie_completo_02_bermudas', 'arquivo', 'O Triângulo das Bermudas é mesmo perigoso? Dossiê completo', 'Episódio', '2026-12-13T19:00:00-03:00',
+  'https://www.youtube.com/watch?v=QngZCU3P7Lo', OUT/'Arquivo Inexplicado/Dossiê Completo 02 - O Triângulo das Bermudas/Miniatura.jpg'),
+ ('genesis_01_arca', 'genesis', 'A Arca de Noé existiu? O que a Bíblia, o cinema e a arqueologia dizem', 'Episódio', '2026-12-07T22:50:00-03:00',
+  'https://www.youtube.com/watch?v=-b_ify7pTBM', OUT/'Arquivo Gênesis/01 - A Arca de Noé existiu/Miniatura - Ficha.jpg'),
+ ('genesis_01_short_sete_pares', 'genesis', 'Noé não levou só um casal de cada animal?', 'Short', '2026-12-07T22:55:00-03:00',
+  'https://www.youtube.com/shorts/y_LrzbubXmo', OUT/'Arquivo Gênesis/01 - A Arca de Noé existiu/Short 1 - Sete pares - capa.jpg'),
+ ('genesis_01_short_tabua', 'genesis', 'A tábua de argila que conta um dilúvio antes de Noé', 'Short', '2026-12-07T23:00:00-03:00',
+  'https://www.youtube.com/shorts/L2_cHwYtQo0', OUT/'Arquivo Gênesis/01 - A Arca de Noé existiu/Short 2 - A tábua do dilúvio - capa.jpg'),
+ ('genesis_01_short_piscinas', 'genesis', 'Quantas piscinas olímpicas cabem na Arca de Noé?', 'Short', '2026-12-08T12:00:00-03:00',
+  'https://www.youtube.com/shorts/hLe52izvDE8', OUT/'Arquivo Gênesis/01 - A Arca de Noé existiu/Short 3 - Quantas piscinas cabem na arca - capa.jpg'),
+ ('genesis_02_short_altura', 'genesis', 'Golias tinha 2,90 m… ou 2 m?', 'Short', '2026-12-08T22:50:00-03:00',
+  'https://www.youtube.com/shorts/CsOkI4wGFYM', OUT/'Arquivo Gênesis/02 - Davi e Golias/Short 1 - Golias tinha 2,90 m ou 2 m - capa.jpg'),
+ ('genesis_02_short_quem_matou', 'genesis', 'Quem matou Golias? A Bíblia cita dois nomes', 'Short', '2026-12-09T12:00:00-03:00',
+  'https://www.youtube.com/shorts/glm8WtWC73A', OUT/'Arquivo Gênesis/02 - Davi e Golias/Short 2 - Quem matou Golias - capa.jpg'),
+ ('dossie_002_dyatlov', 'arquivo', 'Dossiê 002 · Nove jovens cortaram a barraca por dentro e fugiram na neve', 'Short', '2026-12-08T22:58:00-03:00',
+  'https://www.youtube.com/shorts/_oN3Qy4tIJk', OUT/'Arquivo Inexplicado/Dossiê 002 - Passo Dyatlov/Capa - Dossiê 002 (vertical).jpg'),
+ ('mitos_02_atena', 'mitologico', 'Atenas quase se chamou Poseidônia? Atena × Poseidon', 'Short', '2026-12-09T12:00:00-03:00',
+  'https://www.youtube.com/shorts/8h5qML1QFd4', OUT/'Arquivo Mitológico/Mitos 02 - Atena x Poseidon/Capa - Mitos 02.jpg'),
+ ('origens_03_wolverine_short', 'multiverso', 'O Wolverine dos quadrinhos tem 1,60 m? Origens 03', 'Short', '2026-12-08T23:05:00-03:00',
+  'https://www.youtube.com/shorts/2icKI2ixKd0', OUT/'Arquivo Multiverso/Origens 03 - Wolverine/Capa - Origens 03 (vertical).jpg'),
+ ('arquivo_dossie_completo_wow', 'arquivo', 'O sinal do espaço que nunca mais voltou', 'Episódio', '2026-12-09T17:00:00-03:00',
+  'https://www.youtube.com/watch?v=7I8TfU9cGY8', OUT/'Arquivo Inexplicado/Dossiê Completo 01 - O Sinal Wow/Miniatura.jpg'),
+ ('multiverso_short_joias', 'multiverso', 'As Joias do Infinito mudaram de cor no cinema', 'Short', '2026-12-10T11:55:00-03:00',
+  'https://www.youtube.com/shorts/CpeMAUkNG9I', OUT/'_sem_capa.jpg'),
+ ('arquivo_short_cyclops', 'arquivo', '306 pessoas sumiram sem pedir socorro: o USS Cyclops', 'Short', '2026-12-10T11:55:00-03:00',
+  'https://www.youtube.com/shorts/iq-VZuGsO7U', OUT/'_sem_capa.jpg'),
+ ('genesis_short_sargao', 'genesis', 'Um bebê no cesto, no rio, antes de Moisés', 'Short', '2026-12-10T11:50:00-03:00',
+  'https://www.youtube.com/shorts/JDlg4f8A7qA', OUT/'_sem_capa.jpg'),
+ ('mitologico_short_bodes', 'mitologico', 'Thor comia os próprios bodes, e eles voltavam a viver', 'Short', '2026-12-10T11:52:00-03:00',
+  'https://www.youtube.com/shorts/3WL90MqSpSQ', OUT/'_sem_capa.jpg'),
+ ('genesis_short_israel', 'genesis', 'A primeira vez que o nome Israel aparece na história', 'Short', '2026-12-11T12:00:00-03:00',
+  'https://www.youtube.com/shorts/pPSXmj1fqu8', OUT/'_sem_capa.jpg'),
+ ('arquivo_short_bermudas', 'arquivo', 'O Triângulo das Bermudas é mesmo mais perigoso?', 'Short', '2026-12-12T12:00:00-03:00',
+  'https://www.youtube.com/shorts/yrX52YyWyO0', OUT/'_sem_capa.jpg'),
+ ('multiverso_short_destino', 'multiverso', 'O Doutor Destino estreou em 1962', 'Short', '2026-12-12T12:00:00-03:00',
+  'https://www.youtube.com/shorts/a6lT75udLzY', OUT/'_sem_capa.jpg'),
+ ('mitologico_short_chacal', 'mitologico', 'Por que Anúbis tem cabeça de chacal?', 'Short', '2026-12-12T12:00:00-03:00',
+  'https://www.youtube.com/shorts/M-JvTKPKnOY', OUT/'_sem_capa.jpg'),
+ ('genesis_03_moises', 'genesis', 'Moisés existiu? A Bíblia, o cinema e a arqueologia', 'Episódio', '2026-12-11T19:00:00-03:00',
+  'https://www.youtube.com/watch?v=fUFb_DkUcJ0', OUT/'Arquivo Gênesis/03 - Moisés/Miniatura.jpg'),
+ ('mitologico_short_anubis', 'mitologico', 'Anúbis pesava o seu coração contra uma pena', 'Short', '2026-12-11T12:00:00-03:00',
+  'https://www.youtube.com/shorts/Ogjv3FkjsWY', OUT/'Arquivo Mitológico/Mitos 03 - Anúbis/Anúbis - Mitos 03.mp4'),
+ ('arquivo_short_voo19', 'arquivo', '5 aviões sumiram, e o resgate também: o Voo 19', 'Short', '2026-12-11T12:00:00-03:00',
+  'https://www.youtube.com/shorts/9MX02ez-h0I', OUT/'Arquivo Inexplicado/Dossiê 003 - Voo 19/Voo 19 - Dossiê 003.mp4'),
+ ('multiverso_short_tony', 'multiverso', 'O Tony Stark nunca existiu? A teoria do Doutor Destino', 'Short', '2026-12-11T12:00:00-03:00',
+  'https://www.youtube.com/shorts/efmeSGBwVuQ', OUT/'Arquivo Multiverso/Teorias 01 - O Tony Stark nunca existiu/O Tony Stark nunca existiu - Teorias 01.mp4'),
+ ('genesis_short_mar', 'genesis', 'O mar Vermelho se abriu mesmo?', 'Short', '2026-12-12T12:00:00-03:00',
+  'https://www.youtube.com/shorts/x7heShw12DY', OUT/'Arquivo Gênesis/03 - Moisés/Short 1 - O mar Vermelho se abriu/O mar Vermelho se abriu mesmo - Gênesis Short.mp4'),
+ ('mitologico_longo_01_thor', 'mitologico', 'O Thor de verdade não era loiro', 'Episódio', '2026-12-10T00:45:00-03:00',
+  'https://www.youtube.com/watch?v=3_dMvL47mWA', OUT/'Arquivo Mitológico/Longo 01 - O Thor de verdade/Miniatura.jpg'),
+ ('multiverso_hqxfilme_thanos', 'multiverso', 'Por que o Thanos estalou os dedos? HQ × filme', 'Episódio', '2026-12-10T00:40:00-03:00',
+  'https://www.youtube.com/watch?v=GVIUX0-UXvo', OUT/'Arquivo Multiverso/HQ x Filme - Por que Thanos estalou os dedos/Miniatura.jpg'),
+ ('mitos_01_thor', 'mitologico', 'Thor já se vestiu de noiva? O mito do martelo roubado', 'Short', '2026-12-08T12:20:00-03:00',
+  'https://www.youtube.com/shorts/mnhZ0zx8mIM', OUT/'Arquivo Mitológico/Mitos 01 - Thor e o martelo roubado/Capa - Mitos 01.jpg'),
+ ('dossie_001_db_cooper', 'arquivo', 'Dossiê 001 · O homem que pulou de um avião com 200 mil dólares e sumiu', 'Short', '2026-12-08T00:05:00-03:00',
+  'https://www.youtube.com/shorts/FRSAQAkiI2s', OUT/'Arquivo Inexplicado/Dossiê 001 - D. B. Cooper/Capa - Dossiê 001 (vertical).jpg'),
+ ('origens_01_cavaleiro', 'multiverso', 'Origens 01 · Cavaleiro da Lua — a origem que a série mudou', 'Episódio', '2026-12-06T22:00:00-03:00',
+  'https://www.youtube.com/watch?v=0T-4nePUW74', OUT/'Arquivo Multiverso/Origens 01 - Cavaleiro da Lua/Thumb do episódio - aprovada.jpg'),
+ ('origens_01_cavaleiro_short', 'multiverso', 'Cavaleiro da Lua: o pacto com Khonshu tinha um preço', 'Short', '2026-12-07T22:00:00-03:00',
+  'https://www.youtube.com/shorts/5oLCR4DJN-M', OUT/'Arquivo Multiverso/Origens 01 - Cavaleiro da Lua/Short - Chamada/Thumb vertical.jpg'),
+]
+
+def thumb(src, key):
+    dst = f'assets/{key}.webp'
+    try:
+        with Image.open(src) as im:
+            im = im.convert('RGB'); im.thumbnail((760, 760)); im.save(DIST/dst, 'WEBP', quality=78)
+    except Exception:
+        return None
+    return dst
+
+cards = []
+for key, canal, titulo, fmt, data, url, img in PUBLICADOS:
+    cards.append({'id': key, 'channel': canal, 'title': titulo, 'format': fmt, 'status': 'publicado', 'studio': 'publicado', 'stage': 'publicado', 'serie': {'genesis': 'Fichas do Gênesis', 'arquivo': 'Dossiês Inexplicados', 'multiverso': 'Origens', 'mitologico': 'Mitos em 1 minuto'}[canal],
+                  'date': data, 'image': thumb(img, key) or f'assets/{canal}.webp', 'note': 'Enviado e conferido no YouTube Studio.', 'url': url})
+def ler_roteiro(caminho):
+    """Falas do roteiro_voz.json (lista de blocos {id, fala}) para aparecer no detalhe do cartão."""
+    try:
+        return [{'id': b['id'], 'fala': b['fala']} for b in json.loads(Path(caminho).read_text())] if caminho else None
+    except Exception:
+        return None
+c = sqlite3.connect(KANBAN)
+for cid, etapa, dados in c.execute("select id, etapa, dados from cartoes where quadro='editorial' and arquivado=0"):
+    d = json.loads(dados); canal = d.get('canal')
+    if canal not in ('arquivo', 'multiverso', 'genesis', 'mitologico'):
+        continue
+    data = d.get('prazo') or None
+    if data and d.get('hora'):
+        data = f"{data}T{d['hora']}:00-03:00"
+    cards.append({'id': cid, 'channel': canal, 'title': d.get('titulo', ''), 'format': 'Short' if d.get('formato') == 'short' else 'Episódio',
+                  'status': ETAPA.get(etapa, 'ideias'), 'stage': etapa, 'serie': d.get('serie', ''), 'date': data, 'image': f'assets/{canal}.webp',
+                  'note': d.get('descricao', ''), 'url': d.get('publicado_url') or None, 'roteiro': ler_roteiro(d.get('roteiro'))})
+import subprocess, sys
+from datetime import datetime, timedelta, timezone
+from concurrent.futures import ThreadPoolExecutor
+
+# ---- números públicos do YouTube (sem chave de API: yt-dlp lê as páginas públicas) ----
+YTDLP = '/Users/fagundes/FabricaYouTube/.venv/bin/yt-dlp'
+HANDLES = {'arquivo': 'OArquivoInexplicado', 'multiverso': 'ArquivoMultiversoBR', 'genesis': 'ArquivoGenesisBR', 'mitologico': 'ArquivoMitologicoBR'}
+CACHE = ROOT/'metricas.json'
+def ytj(*a):
+    r = subprocess.run([YTDLP, '-J', '--no-warnings', *a], capture_output=True, text=True, timeout=120)
+    return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+def metricas():
+    ids = {}
+    for canal, h in HANDLES.items():
+        for aba in ('videos', 'shorts'):
+            d = ytj('--flat-playlist', f'https://www.youtube.com/@{h}/{aba}')
+            for e in (d or {}).get('entries') or []:
+                ids[e['id']] = canal
+    def um(vid):
+        d = ytj('--skip-download', f'https://www.youtube.com/watch?v={vid}')
+        return vid, d
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(um, ids))
+    videos, canais = {}, {k: {'inscritos': None, 'views': 0, 'views7': 0, 'videos': 0} for k in HANDLES}
+    limite = (datetime.now(timezone.utc) - timedelta(days=7)).strftime('%Y%m%d')
+    for vid, d in res:
+        if not d: continue
+        c = canais[ids[vid]]
+        videos[vid] = {'canal': ids[vid], 'titulo': d.get('title'), 'views': d.get('view_count'), 'likes': d.get('like_count'), 'comments': d.get('comment_count'), 'data': d.get('upload_date')}
+        c['views'] += d.get('view_count') or 0; c['videos'] += 1
+        if (d.get('upload_date') or '0') >= limite: c['views7'] += d.get('view_count') or 0
+        if d.get('channel_follower_count') is not None: c['inscritos'] = max(c['inscritos'] or 0, d['channel_follower_count'])
+    antigo = json.loads(CACHE.read_text()) if CACHE.exists() else {'canais': {}}
+    for k, c in canais.items():   # canal sem vídeo público não informa inscritos: mantém o último valor
+        if c['inscritos'] is None: c['inscritos'] = (antigo['canais'].get(k) or {}).get('inscritos')
+    m = {'lidoEm': datetime.now().astimezone().isoformat(timespec='seconds'), 'canais': canais, 'videos': videos}
+    CACHE.write_text(json.dumps(m, ensure_ascii=False, indent=1))
+    return m
+MET = None
+if '--sem-metricas' not in sys.argv:
+    try: MET = metricas()
+    except Exception as e: print('métricas falharam:', e)
+if MET is None and CACHE.exists(): MET = json.loads(CACHE.read_text())
+agora = datetime.now().astimezone().isoformat(timespec='seconds')
+(DIST/'pauta.js').write_text('window.PAUTA = ' + json.dumps({'snapshot': agora[:10], 'checkedAt': agora, 'metricas': MET, 'cards': cards}, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
+(DIST/'revisao.js').write_text('window.REVISAO = ' + json.dumps({'cards': []}, ensure_ascii=False) + ';\n', encoding='utf-8')
+print(len(cards), 'cards no painel')
+
+# publica no GitHub Pages se algo mudou (use --sem-push para só gerar e testar localmente)
+if '--sem-push' in sys.argv:
+    raise SystemExit('gerado sem publicar')
+def git(*a): return subprocess.run(['git', '-C', str(ROOT), *a], capture_output=True, text=True)
+git('add', '-A')
+if git('diff', '--cached', '--quiet').returncode:
+    git('commit', '-m', f'Atualiza painel ({agora})')
+    r = git('push', '-q')
+    print('publicado' if r.returncode == 0 else 'falha no push: ' + r.stderr[-300:])
+else:
+    print('sem mudanças')
