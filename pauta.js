@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T20:32:11-03:00",
+  "checkedAt": "2026-12-14T21:32:50-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T20:32:11-03:00",
+    "lidoEm": "2026-12-14T21:32:50-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 93,
-        "views": 6489,
-        "views7": 3209,
+        "inscritos": 92,
+        "views": 6547,
+        "views7": 3267,
         "videos": 24
       },
       "multiverso": {
-        "inscritos": 166,
-        "views": 22919,
-        "views7": 15075,
+        "inscritos": 168,
+        "views": 22922,
+        "views7": 10131,
         "videos": 24
       },
       "genesis": {
-        "inscritos": 60,
-        "views": 8608,
-        "views7": 8608,
+        "inscritos": 61,
+        "views": 8786,
+        "views7": 8786,
         "videos": 13
       },
       "mitologico": {
-        "inscritos": 179,
-        "views": 4562,
-        "views7": 4562,
+        "inscritos": 180,
+        "views": 4607,
+        "views7": 4607,
         "videos": 9
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 21,
+        "views": 22,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -105,8 +105,8 @@ window.PAUTA = {
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
-        "views": 185,
-        "likes": 4,
+        "views": 219,
+        "likes": 5,
         "comments": null,
         "data": "20261214"
       },
@@ -137,8 +137,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 943,
-        "likes": 125,
+        "views": 966,
+        "likes": 126,
         "comments": null,
         "data": "20261210"
       },
@@ -290,14 +290,14 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
         "views": 390,
-        "likes": 13,
+        "likes": 11,
         "comments": null,
         "data": "20261214"
       },
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 555,
+        "views": 556,
         "likes": 13,
         "comments": 1,
         "data": "20261213"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1830,
+        "views": 1832,
         "likes": 67,
         "comments": 1,
         "data": "20261208"
@@ -441,8 +441,8 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 79,
-        "likes": null,
+        "views": 241,
+        "likes": 4,
         "comments": null,
         "data": "20261214"
       },
@@ -465,8 +465,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1970,
-        "likes": 134,
+        "views": 1986,
+        "likes": 135,
         "comments": 1,
         "data": "20261211"
       },
@@ -529,7 +529,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 41,
+        "views": 47,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -537,8 +537,8 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 83,
-        "likes": 3,
+        "views": 88,
+        "likes": 2,
         "comments": null,
         "data": "20261214"
       },
@@ -577,8 +577,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 653,
-        "likes": 177,
+        "views": 687,
+        "likes": 179,
         "comments": null,
         "data": "20261209"
       },
@@ -1009,7 +1009,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Origens",
       "date": "2026-12-10T00:40:00-03:00",
-      "image": "assets/multiverso.webp",
+      "image": "assets/multiverso_hqxfilme_thanos.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=GVIUX0-UXvo"
     },
