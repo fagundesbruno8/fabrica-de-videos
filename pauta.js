@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-14",
-  "checkedAt": "2026-12-14T21:32:50-03:00",
+  "checkedAt": "2026-12-14T22:34:27-03:00",
   "metricas": {
-    "lidoEm": "2026-12-14T21:32:50-03:00",
+    "lidoEm": "2026-12-14T22:34:26-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 92,
-        "views": 6547,
-        "views7": 3267,
+        "inscritos": 93,
+        "views": 6567,
+        "views7": 3287,
         "videos": 24
       },
       "multiverso": {
-        "inscritos": 168,
-        "views": 22922,
-        "views7": 10131,
+        "inscritos": 170,
+        "views": 22947,
+        "views7": 10154,
         "videos": 24
       },
       "genesis": {
-        "inscritos": 61,
-        "views": 8786,
-        "views7": 8786,
+        "inscritos": 62,
+        "views": 8815,
+        "views7": 8815,
         "videos": 13
       },
       "mitologico": {
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 22,
+        "views": 16,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -105,7 +105,7 @@ window.PAUTA = {
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
-        "views": 219,
+        "views": 225,
         "likes": 5,
         "comments": null,
         "data": "20261214"
@@ -137,8 +137,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 966,
-        "likes": 126,
+        "views": 986,
+        "likes": 127,
         "comments": null,
         "data": "20261210"
       },
@@ -225,7 +225,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 56,
+        "views": 73,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -233,7 +233,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 497,
+        "views": 504,
         "likes": 22,
         "comments": null,
         "data": "20261210"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 556,
+        "views": 555,
         "likes": 13,
         "comments": 1,
         "data": "20261213"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1124,
+        "views": 1126,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 300,
+        "views": 302,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -465,8 +465,8 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 1986,
-        "likes": 135,
+        "views": 2013,
+        "likes": 137,
         "comments": 1,
         "data": "20261211"
       },
@@ -1533,136 +1533,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Ficha 03 · Moisés: Êxodo, cesto no Nilo, pragas, mar Vermelho, Sinai; filmes (Os Dez Mandamentos, O Príncipe do Egito, Êxodo: Deuses e Reis); arqueologia (Ramsés, Merneptah, falta de evidência do êxodo). Longo ≥ 8 min.",
       "url": "https://www.youtube.com/watch?v=fUFb_DkUcJ0",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Um bebê num cesto, descendo o rio Nilo. Dez pragas sobre o Egito. Um mar que se abre ao meio. A história de Moisés é uma das mais contadas do mundo. Mas o que dela dá pra comprovar?"
-        },
-        {
-          "id": "01",
-          "fala": "Porque a Bíblia conta uma coisa, o cinema conta outra, e a arqueologia… a arqueologia tem a resposta mais surpreendente de todas."
-        },
-        {
-          "id": "01b",
-          "fala": "Arquivo Gênesis, ficha número três: Moisés. Vamos abrir!"
-        },
-        {
-          "id": "02",
-          "fala": "Primeiro, o texto. A história está no livro do Êxodo. Os hebreus vivem como escravos no Egito, e o faraó, com medo de que eles se multipliquem, manda matar todos os meninos recém-nascidos."
-        },
-        {
-          "id": "03",
-          "fala": "Uma mãe esconde o filho por três meses. Depois, coloca o bebê num cesto de juncos, vedado com betume, e deixa nas margens do Nilo. Quem encontra o cesto é a própria filha do faraó. Ela adota o menino e dá a ele o nome de Moisés."
-        },
-        {
-          "id": "03b",
-          "fala": "E o nome guarda uma pista. Em egípcio, a palavra mose quer dizer filho, ou nascido de. Ela aparece em nomes de faraós, como Tutmés e Ramsés. Ou seja: Moisés tem um nome com cara de nome egípcio."
-        },
-        {
-          "id": "04",
-          "fala": "Adulto, Moisés mata um capataz egípcio que espancava um hebreu e foge para o deserto de Midiã. Lá, vira pastor, casa e, um dia, vê uma sarça que pega fogo, mas não se consome. É ali que Deus o manda voltar ao Egito e libertar o seu povo."
-        },
-        {
-          "id": "05",
-          "fala": "O faraó diz não. E vêm as dez pragas: a água do Nilo vira sangue, depois rãs, piolhos, moscas, a morte do gado, úlceras, granizo, gafanhotos, escuridão… e, por último, a morte dos primogênitos."
-        },
-        {
-          "id": "06",
-          "fala": "Na noite da última praga, os hebreus marcam as portas com sangue de cordeiro, e a morte passa por cima das suas casas. Essa é a origem da Páscoa judaica, que é celebrada até hoje."
-        },
-        {
-          "id": "07",
-          "fala": "Então vem a saída. E o texto dá um número enorme: seiscentos mil homens a pé, sem contar mulheres e crianças. Isso daria uns dois milhões de pessoas atravessando o deserto."
-        },
-        {
-          "id": "08",
-          "fala": "O mar se abre, o povo passa e o exército do faraó é engolido pelas águas. Depois, no monte Sinai, Moisés recebe as tábuas da lei, com os dez mandamentos. E o povo vaga quarenta anos pelo deserto."
-        },
-        {
-          "id": "09",
-          "fala": "E o final é surpreendente: Moisés nunca entra na terra prometida. Ele sobe o monte Nebo, olha a terra de longe, e morre ali. A Bíblia diz que ninguém sabe onde ele foi enterrado."
-        },
-        {
-          "id": "10",
-          "fala": "Antes de continuar: se você curte abrir essas fichas comigo, se inscreve no canal. Toda semana tem ficha nova por aqui."
-        },
-        {
-          "id": "11",
-          "fala": "Agora, um detalhe que pouca gente conhece. Na Mesopotâmia, circulava a lenda de Sargão, rei da Acádia. E ela começa assim: a mãe coloca o bebê num cesto de juncos, vedado com betume, e solta no rio."
-        },
-        {
-          "id": "11b",
-          "fala": "Igualzinho. Isso não prova que uma história copiou a outra, mas mostra que o bebê salvo das águas era um tema conhecido no mundo antigo, usado pra contar a origem de grandes líderes."
-        },
-        {
-          "id": "12",
-          "fala": "Agora, a tela. Em mil novecentos e cinquenta e seis, Os Dez Mandamentos, de Cecil B. DeMille, com Charlton Heston como Moisés, criou a imagem que todo mundo tem na cabeça: o mar se abrindo em duas paredes de água. A cena ganhou o Oscar de efeitos especiais."
-        },
-        {
-          "id": "13",
-          "fala": "Em mil novecentos e noventa e oito, a animação O Príncipe do Egito mudou o foco: Moisés e o futuro faraó crescem juntos, como irmãos. Isso não está na Bíblia, mas virou o coração do filme."
-        },
-        {
-          "id": "14",
-          "fala": "Em dois mil e catorze, Êxodo: Deuses e Reis, de Ridley Scott, foi pelo caminho oposto. As pragas aparecem como uma reação em cadeia natural: crocodilos atacam, a água fica vermelha, as rãs fogem, vêm moscas e doenças. E o mar não se abre de repente: ele recua, como antes de um tsunami."
-        },
-        {
-          "id": "15",
-          "fala": "E aqui no Brasil teve um fenômeno. A novela Os Dez Mandamentos, da Record, em dois mil e quinze, virou filme no ano seguinte e anunciou um recorde de público, num caso cercado de polêmica sobre ingressos comprados em grandes lotes por igrejas."
-        },
-        {
-          "id": "16",
-          "fala": "Agora, a parte mais delicada: a terra. O que a arqueologia encontrou?"
-        },
-        {
-          "id": "17",
-          "fala": "Primeiro, o que bate. A Bíblia diz que os hebreus construíram uma cidade-armazém chamada Ramsés. E essa cidade existiu: Pi-Ramessés, a capital do faraó Ramsés segundo, no delta do Nilo. Hoje, as ruínas ficam perto da cidade de Qantir."
-        },
-        {
-          "id": "18",
-          "fala": "Também é certo que povos semitas, vindos de Canaã, viveram no delta do Nilo por séculos. E um documento egípcio, o Papiro de Leiden, fala de trabalhadores estrangeiros carregando pedras para uma obra de Ramsés."
-        },
-        {
-          "id": "19",
-          "fala": "E tem a Estela de Merneptah, de mais ou menos mil duzentos e oito antes de Cristo. Nela, um faraó se gaba de ter vencido povos em Canaã. E aparece um nome: Israel. É a primeira vez que essa palavra aparece na história, e ela já está em Canaã, não no Egito."
-        },
-        {
-          "id": "20",
-          "fala": "Agora, o que não bate. Não existe nenhum registro egípcio de Moisés, das pragas ou da fuga de um povo inteiro. Nenhum."
-        },
-        {
-          "id": "21",
-          "fala": "E dois milhões de pessoas por quarenta anos no deserto deixariam rastros: acampamentos, cerâmica, túmulos. Arqueólogos escavaram Cades-Barneia, onde o povo teria passado a maior parte desse tempo, e não acharam sinais de ocupação da época."
-        },
-        {
-          "id": "22",
-          "fala": "Muitos pesquisadores hoje acham que a história pode guardar a memória de um grupo pequeno que saiu do Egito, e que foi crescendo ao ser contada por gerações. Mas é uma hipótese."
-        },
-        {
-          "id": "23",
-          "fala": "E as pragas? Já tentaram explicar com uma erupção de vulcão na ilha de Santorini, com proliferação de algas vermelhas no Nilo, com um papiro egípcio que fala de um rio de sangue. Mas nenhuma explicação fecha as datas ao mesmo tempo."
-        },
-        {
-          "id": "24",
-          "fala": "Veredito do Arquivo. O texto: uma história completa, no Êxodo. A tela: cada época contou o seu Moisés. A terra: confirma o cenário, o Egito de Ramsés, os semitas no delta e Israel em Canaã. Mas não confirma o próprio Moisés, nem a saída de dois milhões de pessoas."
-        },
-        {
-          "id": "25",
-          "fala": "O que sobra é uma das histórias mais influentes da humanidade. Dela vieram a Páscoa, os dez mandamentos e a ideia de um povo que sai da escravidão para a liberdade. Seja qual for a origem, ela mudou o mundo."
-        },
-        {
-          "id": "25x",
-          "fala": "E se você curte os deuses do Egito que aparecem por trás dessas pragas, como Anúbis e Osíris, o Arquivo Mitológico, nosso canal irmão, conta essas histórias."
-        },
-        {
-          "id": "26",
-          "fala": "Pra ler na fonte: Êxodo, capítulos um a quinze. Repare no capítulo catorze, versículo vinte e um: o texto fala de um forte vento leste soprando a noite inteira."
-        },
-        {
-          "id": "27",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente. Arquivo fechado!"
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a73b54f4850b4cc288a1b90cc7ef0beb",
