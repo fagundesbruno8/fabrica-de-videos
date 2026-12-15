@@ -1,39 +1,39 @@
 window.PAUTA = {
   "snapshot": "2026-12-15",
-  "checkedAt": "2026-12-15T15:47:23-03:00",
+  "checkedAt": "2026-12-15T20:04:22-03:00",
   "metricas": {
-    "lidoEm": "2026-12-15T15:47:23-03:00",
+    "lidoEm": "2026-12-15T20:04:22-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 96,
-        "views": 5430,
-        "views7": 3013,
-        "videos": 21
+        "inscritos": 98,
+        "views": 7159,
+        "views7": 3879,
+        "videos": 25
       },
       "multiverso": {
-        "inscritos": 179,
-        "views": 11298,
-        "views7": 5334,
-        "videos": 18
+        "inscritos": 182,
+        "views": 23631,
+        "views7": 10831,
+        "videos": 25
       },
       "genesis": {
-        "inscritos": 63,
-        "views": 6071,
-        "views7": 6071,
-        "videos": 8
+        "inscritos": 64,
+        "views": 9225,
+        "views7": 9225,
+        "videos": 14
       },
       "mitologico": {
         "inscritos": 178,
-        "views": 3952,
-        "views7": 3952,
-        "videos": 8
+        "views": 4900,
+        "views7": 4900,
+        "videos": 10
       }
     },
     "videos": {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 23,
+        "views": 24,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -102,6 +102,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "-mzo-aRE0gI": {
+        "canal": "arquivo",
+        "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
+        "views": 361,
+        "likes": 5,
+        "comments": null,
+        "data": "20261215"
+      },
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
@@ -113,10 +121,18 @@ window.PAUTA = {
       "rkKITe5wR38": {
         "canal": "arquivo",
         "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 309,
+        "views": 311,
         "likes": 8,
         "comments": null,
         "data": "20261213"
+      },
+      "yrX52YyWyO0": {
+        "canal": "arquivo",
+        "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
+        "views": 410,
+        "likes": 11,
+        "comments": null,
+        "data": "20261212"
       },
       "9MX02ez-h0I": {
         "canal": "arquivo",
@@ -129,8 +145,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1068,
-        "likes": 134,
+        "views": 1160,
+        "likes": 145,
         "comments": null,
         "data": "20261210"
       },
@@ -182,6 +198,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261202"
       },
+      "_oTP1-hTnEo": {
+        "canal": "arquivo",
+        "titulo": "O exército feito de balões 🎈 #ExércitoFantasma",
+        "views": 145,
+        "likes": 5,
+        "comments": 1,
+        "data": "20261202"
+      },
       "RAPs854YFzM": {
         "canal": "arquivo",
         "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
@@ -189,6 +213,14 @@ window.PAUTA = {
         "likes": 7,
         "comments": null,
         "data": "20261202"
+      },
+      "oEPMUfK6x4M": {
+        "canal": "arquivo",
+        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
+        "views": 718,
+        "likes": 30,
+        "comments": 1,
+        "data": "20261201"
       },
       "y8brxGT1FBw": {
         "canal": "arquivo",
@@ -198,13 +230,29 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "Tu7SicBJ-t4": {
+        "canal": "multiverso",
+        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
+        "views": 135,
+        "likes": 4,
+        "comments": null,
+        "data": "20261213"
+      },
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 508,
+        "views": 515,
         "likes": 22,
         "comments": null,
         "data": "20261210"
+      },
+      "0T-4nePUW74": {
+        "canal": "multiverso",
+        "titulo": "O que a série mudou no Cavaleiro da Lua",
+        "views": 4949,
+        "likes": 7,
+        "comments": null,
+        "data": "20261207"
       },
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
@@ -246,10 +294,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "XeSZBCj61Wg": {
+        "canal": "multiverso",
+        "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
+        "views": 435,
+        "likes": 17,
+        "comments": null,
+        "data": "20261215"
+      },
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 512,
+        "views": 532,
         "likes": 14,
         "comments": null,
         "data": "20261214"
@@ -257,7 +313,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 566,
+        "views": 568,
         "likes": 13,
         "comments": 1,
         "data": "20261213"
@@ -265,15 +321,23 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1232,
+        "views": 1237,
         "likes": 45,
         "comments": 1,
         "data": "20261212"
       },
+      "efmeSGBwVuQ": {
+        "canal": "multiverso",
+        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
+        "views": 3058,
+        "likes": 83,
+        "comments": null,
+        "data": "20261211"
+      },
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1301,
+        "views": 1302,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -294,10 +358,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "5oLCR4DJN-M": {
+        "canal": "multiverso",
+        "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
+        "views": 1834,
+        "likes": 67,
+        "comments": 1,
+        "data": "20261208"
+      },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1153,
+        "views": 1154,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -305,7 +377,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1128,
+        "views": 1130,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -334,6 +406,22 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
+      "8CJQ7ADjXV8": {
+        "canal": "multiverso",
+        "titulo": "O Destino roubou o poder do dono da partida #Shorts",
+        "views": 1178,
+        "likes": 36,
+        "comments": 1,
+        "data": "20261130"
+      },
+      "JN9Pff5xVvk": {
+        "canal": "multiverso",
+        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
+        "views": 706,
+        "likes": 20,
+        "comments": 1,
+        "data": "20261130"
+      },
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
@@ -341,6 +429,14 @@ window.PAUTA = {
         "likes": 32,
         "comments": 1,
         "data": "20261130"
+      },
+      "fUFb_DkUcJ0": {
+        "canal": "genesis",
+        "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
+        "views": 3,
+        "likes": 2,
+        "comments": null,
+        "data": "20261211"
       },
       "94HqA5sOpPE": {
         "canal": "genesis",
@@ -350,10 +446,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261209"
       },
+      "-b_ify7pTBM": {
+        "canal": "genesis",
+        "titulo": "A Arca de Noé existiu de verdade?",
+        "views": 112,
+        "likes": 2,
+        "comments": null,
+        "data": "20261208"
+      },
       "Nt25P3jdSmc": {
         "canal": "genesis",
         "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
-        "views": 55,
+        "views": 93,
         "likes": 2,
         "comments": null,
         "data": "20261215"
@@ -361,16 +465,24 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 345,
-        "likes": 8,
+        "views": 369,
+        "likes": 12,
         "comments": null,
         "data": "20261214"
+      },
+      "E1xLrwxDHas": {
+        "canal": "genesis",
+        "titulo": "O Hércules aparece na Bíblia? #Shorts",
+        "views": 1356,
+        "likes": 30,
+        "comments": null,
+        "data": "20261213"
       },
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
         "views": 73,
-        "likes": 3,
+        "likes": 4,
         "comments": 1,
         "data": "20261212"
       },
@@ -381,6 +493,22 @@ window.PAUTA = {
         "likes": 139,
         "comments": 1,
         "data": "20261211"
+      },
+      "JDlg4f8A7qA": {
+        "canal": "genesis",
+        "titulo": "Um bebê no cesto, no rio, antes de Moisés #Shorts",
+        "views": 173,
+        "likes": 8,
+        "comments": 1,
+        "data": "20261210"
+      },
+      "glm8WtWC73A": {
+        "canal": "genesis",
+        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
+        "views": 105,
+        "likes": 6,
+        "comments": 1,
+        "data": "20261209"
       },
       "CsOkI4wGFYM": {
         "canal": "genesis",
@@ -406,6 +534,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "y_LrzbubXmo": {
+        "canal": "genesis",
+        "titulo": "Noé não levou só um casal de cada animal? #Shorts",
+        "views": 1343,
+        "likes": 48,
+        "comments": 1,
+        "data": "20261208"
+      },
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
@@ -417,7 +553,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 51,
+        "views": 52,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -425,15 +561,23 @@ window.PAUTA = {
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 140,
-        "likes": 2,
+        "views": 163,
+        "likes": 3,
         "comments": null,
         "data": "20261215"
+      },
+      "znJ-qyfeCIM": {
+        "canal": "mitologico",
+        "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
+        "views": 163,
+        "likes": 4,
+        "comments": null,
+        "data": "20261214"
       },
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1236,
+        "views": 1239,
         "likes": 25,
         "comments": 1,
         "data": "20261213"
@@ -441,7 +585,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1198,
+        "views": 1200,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -469,6 +613,14 @@ window.PAUTA = {
         "likes": 177,
         "comments": null,
         "data": "20261209"
+      },
+      "mnhZ0zx8mIM": {
+        "canal": "mitologico",
+        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
+        "views": 756,
+        "likes": 70,
+        "comments": 1,
+        "data": "20261208"
       }
     }
   },
