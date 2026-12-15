@@ -2,10 +2,10 @@
 /* Painel da Fábrica de Vídeos — somente leitura. Os dados vêm de pauta.js, gerado do Kanban por atualizar.py. */
 
 const CANAIS = {
-  arquivo:    { nome: "Arquivo Inexplicado", serie: "Dossiês Inexplicados · mistérios reais", cor: "var(--arquivo)", longo: "domingo" },
-  multiverso: { nome: "Arquivo Multiverso",  serie: "Série Origens · HQs, filmes e desenhos",  cor: "var(--multiverso)", longo: "domingo" },
-  genesis:    { nome: "Arquivo Gênesis",     serie: "Fichas · Bíblia × cinema × arqueologia",  cor: "var(--genesis)", longo: "a cada 2 dias" },
-  mitologico: { nome: "Arquivo Mitológico",  serie: "Mitos em 1 minuto · nórdico → grego → egípcio", cor: "var(--mitologico)", longo: null },
+  arquivo:    { nome: "Arquivo Inexplicado", serie: "Dossiês Inexplicados · mistérios reais", cor: "var(--arquivo)", longo: "agenda" },
+  multiverso: { nome: "Arquivo Multiverso",  serie: "HQ × Anime × Cinema",  cor: "var(--multiverso)", longo: "agenda" },
+  genesis:    { nome: "Arquivo Gênesis",     serie: "Fichas · Bíblia × cinema × arqueologia",  cor: "var(--genesis)", longo: "agenda" },
+  mitologico: { nome: "Arquivo Mitológico",  serie: "Mitos e deuses · nórdico, grego, egípcio, japonês", cor: "var(--mitologico)", longo: "agenda" },
 };
 const COLUNAS = [
   ["ideias", "Ideias", ["ideias"], "var(--fraco)"],
@@ -78,11 +78,7 @@ const ordemData = (a, b) => (a.date || "9999").localeCompare(b.date || "9999");
 /* ---------- agenda: horários que o plano exige ---------- */
 function esperados(canal, dia) {
   const s = [{ formato: "Short", hora: HORA_SHORT }];
-  if (!CANAIS[canal].longo) return s;            // canal só de Shorts por enquanto
-  const longo = canal === "genesis" ? (num(dia) - num(GENESIS_ANCORA)) % 2 === 0 && num(dia) >= num(GENESIS_ANCORA)
-                                    : diaSemana(dia) === 0;
-  if (longo) s.push({ formato: "Episódio", hora: HORA_LONGO });
-  return s;
+  return s;                                       // longos (19h) seguem a agenda semanal: aparecem quando agendados, sem slot fixo
 }
 function slotsDoDia(canal, dia) {
   const doDia = cards.filter(c => c.channel === canal && c.dia === dia);
