@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-15",
-  "checkedAt": "2026-12-15T20:04:22-03:00",
+  "checkedAt": "2026-12-15T21:04:55-03:00",
   "metricas": {
-    "lidoEm": "2026-12-15T20:04:22-03:00",
+    "lidoEm": "2026-12-15T21:04:55-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 98,
-        "views": 7159,
-        "views7": 3879,
+        "inscritos": 99,
+        "views": 7211,
+        "views7": 3716,
         "videos": 25
       },
       "multiverso": {
         "inscritos": 182,
-        "views": 23631,
-        "views7": 10831,
+        "views": 23714,
+        "views7": 7909,
         "videos": 25
       },
       "genesis": {
-        "inscritos": 64,
-        "views": 9225,
-        "views7": 9225,
+        "inscritos": 65,
+        "views": 9259,
+        "views7": 6052,
         "videos": 14
       },
       "mitologico": {
         "inscritos": 178,
-        "views": 4900,
-        "views7": 4900,
+        "views": 4937,
+        "views7": 4181,
         "videos": 10
       }
     },
@@ -145,8 +145,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1160,
-        "likes": 145,
+        "views": 1212,
+        "likes": 146,
         "comments": null,
         "data": "20261210"
       },
@@ -249,7 +249,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 4949,
+        "views": 4950,
         "likes": 7,
         "comments": null,
         "data": "20261207"
@@ -297,16 +297,16 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 435,
-        "likes": 17,
+        "views": 512,
+        "likes": 21,
         "comments": null,
         "data": "20261215"
       },
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 532,
-        "likes": 14,
+        "views": 537,
+        "likes": 13,
         "comments": null,
         "data": "20261214"
       },
@@ -354,7 +354,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
         "views": 1170,
-        "likes": 44,
+        "likes": 45,
         "comments": 1,
         "data": "20261208"
       },
@@ -465,8 +465,8 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 369,
-        "likes": 12,
+        "views": 401,
+        "likes": 18,
         "comments": null,
         "data": "20261214"
       },
@@ -481,7 +481,7 @@ window.PAUTA = {
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 73,
+        "views": 74,
         "likes": 4,
         "comments": 1,
         "data": "20261212"
@@ -489,7 +489,7 @@ window.PAUTA = {
       "pPSXmj1fqu8": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 2190,
+        "views": 2191,
         "likes": 139,
         "comments": 1,
         "data": "20261211"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 6,
+        "views": 16,
         "likes": 1,
         "comments": null,
         "data": "20261214"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 163,
+        "views": 190,
         "likes": 3,
         "comments": null,
         "data": "20261215"
