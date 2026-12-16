@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-16",
-  "checkedAt": "2026-12-16T13:24:34-03:00",
+  "checkedAt": "2026-12-16T14:25:12-03:00",
   "metricas": {
-    "lidoEm": "2026-12-16T13:24:34-03:00",
+    "lidoEm": "2026-12-16T14:25:12-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 112,
-        "views": 6957,
-        "views7": 3462,
-        "videos": 24
+        "inscritos": 115,
+        "views": 7667,
+        "views7": 4184,
+        "videos": 25
       },
       "multiverso": {
         "inscritos": 197,
-        "views": 21094,
-        "views7": 9070,
-        "videos": 20
+        "views": 22743,
+        "views7": 9214,
+        "videos": 24
       },
       "genesis": {
-        "inscritos": 67,
-        "views": 8930,
-        "views7": 5723,
-        "videos": 14
+        "inscritos": 68,
+        "views": 8034,
+        "views7": 4939,
+        "videos": 12
       },
       "mitologico": {
-        "inscritos": 190,
-        "views": 4704,
-        "views7": 4704,
-        "videos": 9
+        "inscritos": 191,
+        "views": 3854,
+        "views7": 3098,
+        "videos": 8
       }
     },
     "videos": {
@@ -86,14 +86,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261202"
       },
-      "vTBlML_iFGo": {
-        "canal": "arquivo",
-        "titulo": "O exército inflável que enganou Hitler",
-        "views": 12,
-        "likes": 2,
-        "comments": null,
-        "data": "20261202"
-      },
       "3_aG0i4NW-U": {
         "canal": "arquivo",
         "titulo": "Só faltou uma assinatura para a 3ª Guerra",
@@ -105,7 +97,7 @@ window.PAUTA = {
       "OH79ZrgcZyk": {
         "canal": "arquivo",
         "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
-        "views": 44,
+        "views": 48,
         "likes": 2,
         "comments": null,
         "data": "20261216"
@@ -126,6 +118,22 @@ window.PAUTA = {
         "comments": null,
         "data": "20261214"
       },
+      "rkKITe5wR38": {
+        "canal": "arquivo",
+        "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
+        "views": 311,
+        "likes": 8,
+        "comments": null,
+        "data": "20261213"
+      },
+      "yrX52YyWyO0": {
+        "canal": "arquivo",
+        "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
+        "views": 410,
+        "likes": 11,
+        "comments": null,
+        "data": "20261212"
+      },
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
@@ -137,8 +145,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1386,
-        "likes": 169,
+        "views": 1383,
+        "likes": 176,
         "comments": null,
         "data": "20261210"
       },
@@ -186,7 +194,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "O livro que ninguém no mundo consegue ler 📜 #Voynich",
         "views": 584,
-        "likes": 9,
+        "likes": 10,
         "comments": 1,
         "data": "20261202"
       },
@@ -202,7 +210,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
         "views": 92,
-        "likes": 7,
+        "likes": 8,
         "comments": null,
         "data": "20261202"
       },
@@ -254,6 +262,22 @@ window.PAUTA = {
         "comments": null,
         "data": "20261206"
       },
+      "HDTbG1SdUPA": {
+        "canal": "multiverso",
+        "titulo": "O torneio cósmico que o Doutor Destino roubou",
+        "views": 39,
+        "likes": 2,
+        "comments": null,
+        "data": "20261206"
+      },
+      "26yDgPt8uAY": {
+        "canal": "multiverso",
+        "titulo": "Por que Galactus desistiu de devorar a Terra?",
+        "views": 139,
+        "likes": 9,
+        "comments": null,
+        "data": "20261205"
+      },
       "PeDxWHF0MRw": {
         "canal": "multiverso",
         "titulo": "Como o Doutor Destino virou Deus",
@@ -273,8 +297,8 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 484,
-        "likes": 22,
+        "views": 594,
+        "likes": 28,
         "comments": null,
         "data": "20261216"
       },
@@ -289,7 +313,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 631,
+        "views": 665,
         "likes": 15,
         "comments": null,
         "data": "20261214"
@@ -334,6 +358,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261209"
       },
+      "IpWUnLCSkyw": {
+        "canal": "multiverso",
+        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
+        "views": 1171,
+        "likes": 45,
+        "comments": 1,
+        "data": "20261208"
+      },
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
@@ -342,21 +374,13 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
-      "7akbqXP9X7Y": {
+      "IO5LqVjhlPo": {
         "canal": "multiverso",
-        "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1159,
-        "likes": 32,
+        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
+        "views": 578,
+        "likes": 23,
         "comments": 1,
-        "data": "20261206"
-      },
-      "SE9GACSPe6k": {
-        "canal": "multiverso",
-        "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1148,
-        "likes": 30,
-        "comments": 1,
-        "data": "20261206"
+        "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
@@ -373,6 +397,22 @@ window.PAUTA = {
         "likes": 26,
         "comments": null,
         "data": "20261202"
+      },
+      "8CJQ7ADjXV8": {
+        "canal": "multiverso",
+        "titulo": "O Destino roubou o poder do dono da partida #Shorts",
+        "views": 1178,
+        "likes": 36,
+        "comments": 1,
+        "data": "20261130"
+      },
+      "JN9Pff5xVvk": {
+        "canal": "multiverso",
+        "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
+        "views": 707,
+        "likes": 20,
+        "comments": 1,
+        "data": "20261130"
       },
       "vFS80Fn_64A": {
         "canal": "multiverso",
@@ -393,24 +433,16 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 307,
-        "likes": 5,
+        "views": 308,
+        "likes": 6,
         "comments": null,
         "data": "20261209"
-      },
-      "-b_ify7pTBM": {
-        "canal": "genesis",
-        "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 112,
-        "likes": 2,
-        "comments": null,
-        "data": "20261208"
       },
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 64,
-        "likes": 3,
+        "views": 103,
+        "likes": 6,
         "comments": null,
         "data": "20261216"
       },
@@ -421,6 +453,14 @@ window.PAUTA = {
         "likes": 2,
         "comments": null,
         "data": "20261215"
+      },
+      "SJmOrkh5OSQ": {
+        "canal": "genesis",
+        "titulo": "O nome de Moisés é egípcio? #Shorts",
+        "views": 632,
+        "likes": 33,
+        "comments": null,
+        "data": "20261214"
       },
       "E1xLrwxDHas": {
         "canal": "genesis",
@@ -454,22 +494,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261210"
       },
-      "glm8WtWC73A": {
-        "canal": "genesis",
-        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 105,
-        "likes": 6,
-        "comments": 1,
-        "data": "20261209"
-      },
-      "CsOkI4wGFYM": {
-        "canal": "genesis",
-        "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
-        "views": 1351,
-        "likes": 54,
-        "comments": 2,
-        "data": "20261209"
-      },
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
@@ -494,6 +518,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "2xHUGVu3s18": {
+        "canal": "mitologico",
+        "titulo": "Anúbis: o deus que pesava o seu coração",
+        "views": 18,
+        "likes": 1,
+        "comments": null,
+        "data": "20261214"
+      },
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
@@ -502,29 +534,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
-      "kNYDMpnWSKc": {
-        "canal": "mitologico",
-        "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 15,
-        "likes": null,
-        "comments": null,
-        "data": "20261216"
-      },
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 467,
+        "views": 461,
         "likes": 7,
         "comments": null,
         "data": "20261215"
-      },
-      "znJ-qyfeCIM": {
-        "canal": "mitologico",
-        "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 404,
-        "likes": 18,
-        "comments": null,
-        "data": "20261214"
       },
       "fK8utK8NYaA": {
         "canal": "mitologico",
@@ -533,14 +549,6 @@ window.PAUTA = {
         "likes": 25,
         "comments": 1,
         "data": "20261213"
-      },
-      "M-JvTKPKnOY": {
-        "canal": "mitologico",
-        "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1199,
-        "likes": 26,
-        "comments": null,
-        "data": "20261212"
       },
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
@@ -565,6 +573,14 @@ window.PAUTA = {
         "likes": 177,
         "comments": null,
         "data": "20261209"
+      },
+      "mnhZ0zx8mIM": {
+        "canal": "mitologico",
+        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
+        "views": 756,
+        "likes": 70,
+        "comments": 1,
+        "data": "20261208"
       }
     }
   },
