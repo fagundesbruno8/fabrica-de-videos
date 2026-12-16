@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-15",
-  "checkedAt": "2026-12-15T21:04:55-03:00",
+  "checkedAt": "2026-12-15T22:05:31-03:00",
   "metricas": {
-    "lidoEm": "2026-12-15T21:04:55-03:00",
+    "lidoEm": "2026-12-15T22:05:31-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 99,
-        "views": 7211,
-        "views7": 3716,
+        "inscritos": 102,
+        "views": 7291,
+        "views7": 3796,
         "videos": 25
       },
       "multiverso": {
-        "inscritos": 182,
-        "views": 23714,
-        "views7": 7909,
+        "inscritos": 184,
+        "views": 23838,
+        "views7": 8030,
         "videos": 25
       },
       "genesis": {
         "inscritos": 65,
-        "views": 9259,
-        "views7": 6052,
+        "views": 9297,
+        "views7": 6090,
         "videos": 14
       },
       "mitologico": {
         "inscritos": 178,
-        "views": 4937,
-        "views7": 4181,
+        "views": 4970,
+        "views7": 4214,
         "videos": 10
       }
     },
@@ -105,8 +105,8 @@ window.PAUTA = {
       "-mzo-aRE0gI": {
         "canal": "arquivo",
         "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
-        "views": 361,
-        "likes": 5,
+        "views": 421,
+        "likes": 7,
         "comments": null,
         "data": "20261215"
       },
@@ -145,8 +145,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1212,
-        "likes": 146,
+        "views": 1232,
+        "likes": 153,
         "comments": null,
         "data": "20261210"
       },
@@ -233,7 +233,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 135,
+        "views": 146,
         "likes": 4,
         "comments": null,
         "data": "20261213"
@@ -297,16 +297,16 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 512,
-        "likes": 21,
+        "views": 609,
+        "likes": 22,
         "comments": null,
         "data": "20261215"
       },
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 537,
-        "likes": 13,
+        "views": 548,
+        "likes": 14,
         "comments": null,
         "data": "20261214"
       },
@@ -321,7 +321,7 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1237,
+        "views": 1239,
         "likes": 45,
         "comments": 1,
         "data": "20261212"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1130,
+        "views": 1133,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "Nt25P3jdSmc": {
         "canal": "genesis",
         "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
-        "views": 93,
+        "views": 94,
         "likes": 2,
         "comments": null,
         "data": "20261215"
@@ -465,7 +465,7 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 401,
+        "views": 438,
         "likes": 18,
         "comments": null,
         "data": "20261214"
@@ -561,8 +561,8 @@ window.PAUTA = {
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 190,
-        "likes": 3,
+        "views": 223,
+        "likes": 4,
         "comments": null,
         "data": "20261215"
       },
