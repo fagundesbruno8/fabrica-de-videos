@@ -1,43 +1,35 @@
 window.PAUTA = {
-  "snapshot": "2026-12-15",
-  "checkedAt": "2026-12-15T22:05:31-03:00",
+  "snapshot": "2026-12-16",
+  "checkedAt": "2026-12-16T10:22:58-03:00",
   "metricas": {
-    "lidoEm": "2026-12-15T22:05:31-03:00",
+    "lidoEm": "2026-12-16T10:22:58-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 102,
-        "views": 7291,
-        "views7": 3796,
-        "videos": 25
+        "inscritos": 109,
+        "views": 7488,
+        "views7": 4085,
+        "videos": 23
       },
       "multiverso": {
-        "inscritos": 184,
-        "views": 23838,
-        "views7": 8030,
-        "videos": 25
+        "inscritos": 191,
+        "views": 20445,
+        "views7": 5816,
+        "videos": 18
       },
       "genesis": {
-        "inscritos": 65,
-        "views": 9297,
-        "views7": 6090,
-        "videos": 14
+        "inscritos": 66,
+        "views": 5554,
+        "views7": 3468,
+        "videos": 11
       },
       "mitologico": {
-        "inscritos": 178,
-        "views": 4970,
-        "views7": 4214,
-        "videos": 10
+        "inscritos": 190,
+        "views": 4574,
+        "views7": 3818,
+        "videos": 7
       }
     },
     "videos": {
-      "QngZCU3P7Lo": {
-        "canal": "arquivo",
-        "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 24,
-        "likes": 2,
-        "comments": null,
-        "data": "20261213"
-      },
       "7I8TfU9cGY8": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou",
@@ -105,15 +97,15 @@ window.PAUTA = {
       "-mzo-aRE0gI": {
         "canal": "arquivo",
         "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
-        "views": 421,
-        "likes": 7,
+        "views": 590,
+        "likes": 11,
         "comments": null,
         "data": "20261215"
       },
       "Po_Qh6JEji0": {
         "canal": "arquivo",
         "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
-        "views": 253,
+        "views": 256,
         "likes": 5,
         "comments": null,
         "data": "20261214"
@@ -145,8 +137,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1232,
-        "likes": 153,
+        "views": 1373,
+        "likes": 166,
         "comments": null,
         "data": "20261210"
       },
@@ -206,14 +198,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261202"
       },
-      "RAPs854YFzM": {
-        "canal": "arquivo",
-        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
-        "views": 92,
-        "likes": 7,
-        "comments": null,
-        "data": "20261202"
-      },
       "oEPMUfK6x4M": {
         "canal": "arquivo",
         "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
@@ -233,18 +217,10 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 146,
+        "views": 167,
         "likes": 4,
         "comments": null,
         "data": "20261213"
-      },
-      "GVIUX0-UXvo": {
-        "canal": "multiverso",
-        "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 515,
-        "likes": 22,
-        "comments": null,
-        "data": "20261210"
       },
       "0T-4nePUW74": {
         "canal": "multiverso",
@@ -254,18 +230,10 @@ window.PAUTA = {
         "comments": null,
         "data": "20261207"
       },
-      "dJ2ZwOdnngY": {
-        "canal": "multiverso",
-        "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 566,
-        "likes": 11,
-        "comments": null,
-        "data": "20261206"
-      },
       "HDTbG1SdUPA": {
         "canal": "multiverso",
         "titulo": "O torneio cósmico que o Doutor Destino roubou",
-        "views": 38,
+        "views": 39,
         "likes": 2,
         "comments": null,
         "data": "20261206"
@@ -278,14 +246,6 @@ window.PAUTA = {
         "comments": null,
         "data": "20261205"
       },
-      "PeDxWHF0MRw": {
-        "canal": "multiverso",
-        "titulo": "Como o Doutor Destino virou Deus",
-        "views": 32,
-        "likes": 7,
-        "comments": null,
-        "data": "20261130"
-      },
       "9IVcf8WoGCE": {
         "canal": "multiverso",
         "titulo": "Por que o Doutor Estranho desceu ao inferno?",
@@ -294,34 +254,10 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
-      "XeSZBCj61Wg": {
-        "canal": "multiverso",
-        "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 609,
-        "likes": 22,
-        "comments": null,
-        "data": "20261215"
-      },
-      "-pO7ZGkVw4A": {
-        "canal": "multiverso",
-        "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 548,
-        "likes": 14,
-        "comments": null,
-        "data": "20261214"
-      },
-      "Wpgr5K3VRK0": {
-        "canal": "multiverso",
-        "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 568,
-        "likes": 13,
-        "comments": 1,
-        "data": "20261213"
-      },
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1239,
+        "views": 1244,
         "likes": 45,
         "comments": 1,
         "data": "20261212"
@@ -353,7 +289,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1170,
+        "views": 1171,
         "likes": 45,
         "comments": 1,
         "data": "20261208"
@@ -361,7 +297,7 @@ window.PAUTA = {
       "5oLCR4DJN-M": {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
-        "views": 1834,
+        "views": 1836,
         "likes": 67,
         "comments": 1,
         "data": "20261208"
@@ -369,7 +305,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1154,
+        "views": 1159,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -377,7 +313,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1133,
+        "views": 1148,
         "likes": 30,
         "comments": 1,
         "data": "20261206"
@@ -385,7 +321,7 @@ window.PAUTA = {
       "IO5LqVjhlPo": {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 577,
+        "views": 578,
         "likes": 23,
         "comments": 1,
         "data": "20261204"
@@ -398,14 +334,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261203"
       },
-      "w-pk-fV_rg4": {
-        "canal": "multiverso",
-        "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 607,
-        "likes": 26,
-        "comments": null,
-        "data": "20261202"
-      },
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
@@ -417,7 +345,7 @@ window.PAUTA = {
       "JN9Pff5xVvk": {
         "canal": "multiverso",
         "titulo": "O Destino chamou o Estranho pro inferno #Shorts",
-        "views": 706,
+        "views": 707,
         "likes": 20,
         "comments": 1,
         "data": "20261130"
@@ -441,7 +369,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 305,
+        "views": 307,
         "likes": 5,
         "comments": null,
         "data": "20261209"
@@ -457,23 +385,15 @@ window.PAUTA = {
       "Nt25P3jdSmc": {
         "canal": "genesis",
         "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
-        "views": 94,
+        "views": 97,
         "likes": 2,
         "comments": null,
         "data": "20261215"
       },
-      "SJmOrkh5OSQ": {
-        "canal": "genesis",
-        "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 438,
-        "likes": 18,
-        "comments": null,
-        "data": "20261214"
-      },
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1356,
+        "views": 1358,
         "likes": 30,
         "comments": null,
         "data": "20261213"
@@ -485,14 +405,6 @@ window.PAUTA = {
         "likes": 4,
         "comments": 1,
         "data": "20261212"
-      },
-      "pPSXmj1fqu8": {
-        "canal": "genesis",
-        "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
-        "views": 2191,
-        "likes": 139,
-        "comments": 1,
-        "data": "20261211"
       },
       "JDlg4f8A7qA": {
         "canal": "genesis",
@@ -526,14 +438,6 @@ window.PAUTA = {
         "comments": 2,
         "data": "20261208"
       },
-      "L2_cHwYtQo0": {
-        "canal": "genesis",
-        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
-        "views": 1121,
-        "likes": 17,
-        "comments": 1,
-        "data": "20261208"
-      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -542,42 +446,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
-      "2xHUGVu3s18": {
-        "canal": "mitologico",
-        "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 16,
-        "likes": 1,
-        "comments": null,
-        "data": "20261214"
-      },
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 52,
+        "views": 53,
         "likes": 6,
         "comments": null,
         "data": "20261210"
       },
-      "l7NZDDPQt8I": {
-        "canal": "mitologico",
-        "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 223,
-        "likes": 4,
-        "comments": null,
-        "data": "20261215"
-      },
-      "znJ-qyfeCIM": {
-        "canal": "mitologico",
-        "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 163,
-        "likes": 4,
-        "comments": null,
-        "data": "20261214"
-      },
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1239,
+        "views": 1241,
         "likes": 25,
         "comments": 1,
         "data": "20261213"
@@ -585,7 +465,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1200,
+        "views": 1199,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -609,7 +489,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 701,
+        "views": 705,
         "likes": 177,
         "comments": null,
         "data": "20261209"
