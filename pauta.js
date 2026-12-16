@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-16",
-  "checkedAt": "2026-12-16T11:23:31-03:00",
+  "checkedAt": "2026-12-16T12:24:02-03:00",
   "metricas": {
-    "lidoEm": "2026-12-16T11:23:31-03:00",
+    "lidoEm": "2026-12-16T12:24:02-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 110,
-        "views": 5143,
-        "views7": 3133,
+        "views": 4225,
+        "views7": 1619,
         "videos": 17
       },
       "multiverso": {
         "inscritos": 193,
-        "views": 21183,
-        "views7": 8532,
-        "videos": 20
+        "views": 17824,
+        "views7": 3305,
+        "videos": 18
       },
       "genesis": {
         "inscritos": 66,
-        "views": 5864,
-        "views7": 3778,
-        "videos": 9
+        "views": 8479,
+        "views7": 5384,
+        "videos": 10
       },
       "mitologico": {
         "inscritos": 190,
-        "views": 3741,
-        "views7": 2985,
-        "videos": 8
+        "views": 5446,
+        "views7": 4690,
+        "videos": 10
       }
     },
     "videos": {
@@ -54,6 +54,22 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261205"
       },
+      "XhmZLcot6-4": {
+        "canal": "arquivo",
+        "titulo": "Uma curva errada começou a Primeira Guerra",
+        "views": 32,
+        "likes": 4,
+        "comments": 1,
+        "data": "20261205"
+      },
+      "Tq0qVi0OIXQ": {
+        "canal": "arquivo",
+        "titulo": "As nuvens que salvaram uma cidade da bomba",
+        "views": 8,
+        "likes": 2,
+        "comments": null,
+        "data": "20261203"
+      },
       "vTBlML_iFGo": {
         "canal": "arquivo",
         "titulo": "O exército inflável que enganou Hitler",
@@ -70,6 +86,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "OH79ZrgcZyk": {
+        "canal": "arquivo",
+        "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
+        "views": 16,
+        "likes": null,
+        "comments": null,
+        "data": "20261216"
+      },
       "-mzo-aRE0gI": {
         "canal": "arquivo",
         "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
@@ -78,45 +102,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261215"
       },
-      "Po_Qh6JEji0": {
+      "_oN3Qy4tIJk": {
         "canal": "arquivo",
-        "titulo": "O navio fantasma que nem estava no Triângulo #Shorts",
-        "views": 256,
-        "likes": 5,
-        "comments": null,
-        "data": "20261214"
-      },
-      "rkKITe5wR38": {
-        "canal": "arquivo",
-        "titulo": "O iate que sumiu a 1,5 km de Miami #Shorts",
-        "views": 311,
-        "likes": 8,
-        "comments": null,
-        "data": "20261213"
-      },
-      "yrX52YyWyO0": {
-        "canal": "arquivo",
-        "titulo": "O Triângulo das Bermudas é mesmo mais perigoso? #Shorts",
-        "views": 410,
-        "likes": 11,
-        "comments": null,
-        "data": "20261212"
-      },
-      "9MX02ez-h0I": {
-        "canal": "arquivo",
-        "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 157,
-        "likes": 10,
-        "comments": null,
-        "data": "20261211"
-      },
-      "iq-VZuGsO7U": {
-        "canal": "arquivo",
-        "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1381,
-        "likes": 167,
-        "comments": null,
-        "data": "20261210"
+        "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
+        "views": 985,
+        "likes": 35,
+        "comments": 3,
+        "data": "20261209"
       },
       "FRSAQAkiI2s": {
         "canal": "arquivo",
@@ -126,19 +118,19 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "JP27vQEgWeE": {
+        "canal": "arquivo",
+        "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
+        "views": 1184,
+        "likes": 29,
+        "comments": 1,
+        "data": "20261203"
+      },
       "ZUhr67zbhoo": {
         "canal": "arquivo",
         "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
         "views": 66,
         "likes": 6,
-        "comments": null,
-        "data": "20261203"
-      },
-      "yRyzrYIe1a0": {
-        "canal": "arquivo",
-        "titulo": "O soldado que lutou 29 anos depois do fim da guerra 🪖 #HirooOnoda",
-        "views": 147,
-        "likes": 11,
         "comments": null,
         "data": "20261203"
       },
@@ -150,13 +142,21 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261202"
       },
-      "oEPMUfK6x4M": {
+      "_oTP1-hTnEo": {
         "canal": "arquivo",
-        "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 718,
-        "likes": 30,
+        "titulo": "O exército feito de balões 🎈 #ExércitoFantasma",
+        "views": 145,
+        "likes": 5,
         "comments": 1,
-        "data": "20261201"
+        "data": "20261202"
+      },
+      "RAPs854YFzM": {
+        "canal": "arquivo",
+        "titulo": "O urso que virou soldado na Segunda Guerra 🐻 #Wojtek",
+        "views": 92,
+        "likes": 7,
+        "comments": null,
+        "data": "20261202"
       },
       "y8brxGT1FBw": {
         "canal": "arquivo",
@@ -169,7 +169,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 167,
+        "views": 176,
         "likes": 4,
         "comments": null,
         "data": "20261213"
@@ -190,21 +190,13 @@ window.PAUTA = {
         "comments": null,
         "data": "20261207"
       },
-      "dJ2ZwOdnngY": {
+      "HDTbG1SdUPA": {
         "canal": "multiverso",
-        "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 568,
-        "likes": 11,
+        "titulo": "O torneio cósmico que o Doutor Destino roubou",
+        "views": 39,
+        "likes": 2,
         "comments": null,
         "data": "20261206"
-      },
-      "PeDxWHF0MRw": {
-        "canal": "multiverso",
-        "titulo": "Como o Doutor Destino virou Deus",
-        "views": 32,
-        "likes": 7,
-        "comments": null,
-        "data": "20261130"
       },
       "9IVcf8WoGCE": {
         "canal": "multiverso",
@@ -214,13 +206,13 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
-      "XeSZBCj61Wg": {
+      "JQBRHBI6ph0": {
         "canal": "multiverso",
-        "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1045,
-        "likes": 25,
+        "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
+        "views": 169,
+        "likes": 7,
         "comments": null,
-        "data": "20261215"
+        "data": "20261216"
       },
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
@@ -246,21 +238,21 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261212"
       },
-      "efmeSGBwVuQ": {
+      "IpWUnLCSkyw": {
         "canal": "multiverso",
-        "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3058,
-        "likes": 83,
-        "comments": null,
-        "data": "20261211"
-      },
-      "CpeMAUkNG9I": {
-        "canal": "multiverso",
-        "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1302,
-        "likes": 52,
+        "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
+        "views": 1171,
+        "likes": 45,
         "comments": 1,
-        "data": "20261210"
+        "data": "20261208"
+      },
+      "5oLCR4DJN-M": {
+        "canal": "multiverso",
+        "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
+        "views": 1836,
+        "likes": 67,
+        "comments": 1,
+        "data": "20261208"
       },
       "7akbqXP9X7Y": {
         "canal": "multiverso",
@@ -277,14 +269,6 @@ window.PAUTA = {
         "likes": 30,
         "comments": 1,
         "data": "20261206"
-      },
-      "IO5LqVjhlPo": {
-        "canal": "multiverso",
-        "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 578,
-        "likes": 23,
-        "comments": 1,
-        "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
@@ -334,21 +318,21 @@ window.PAUTA = {
         "comments": null,
         "data": "20261209"
       },
-      "-b_ify7pTBM": {
+      "VbJEe6q8VFk": {
         "canal": "genesis",
-        "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 112,
+        "titulo": "O que o cinema inventou na história de Moisés #Shorts",
+        "views": 6,
+        "likes": null,
+        "comments": null,
+        "data": "20261216"
+      },
+      "Nt25P3jdSmc": {
+        "canal": "genesis",
+        "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
+        "views": 97,
         "likes": 2,
         "comments": null,
-        "data": "20261208"
-      },
-      "SJmOrkh5OSQ": {
-        "canal": "genesis",
-        "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 583,
-        "likes": 26,
-        "comments": null,
-        "data": "20261214"
+        "data": "20261215"
       },
       "E1xLrwxDHas": {
         "canal": "genesis",
@@ -366,13 +350,13 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261212"
       },
-      "glm8WtWC73A": {
+      "pPSXmj1fqu8": {
         "canal": "genesis",
-        "titulo": "Quem matou Golias? A Bíblia cita dois nomes 🤔 #Shorts",
-        "views": 105,
-        "likes": 6,
+        "titulo": "A primeira vez que o nome Israel aparece na história #Shorts",
+        "views": 2191,
+        "likes": 139,
         "comments": 1,
-        "data": "20261209"
+        "data": "20261211"
       },
       "CsOkI4wGFYM": {
         "canal": "genesis",
@@ -390,6 +374,14 @@ window.PAUTA = {
         "comments": 2,
         "data": "20261208"
       },
+      "L2_cHwYtQo0": {
+        "canal": "genesis",
+        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
+        "views": 1121,
+        "likes": 17,
+        "comments": 1,
+        "data": "20261208"
+      },
       "y_LrzbubXmo": {
         "canal": "genesis",
         "titulo": "Noé não levou só um casal de cada animal? #Shorts",
@@ -398,14 +390,6 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
-      "2xHUGVu3s18": {
-        "canal": "mitologico",
-        "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 18,
-        "likes": 1,
-        "comments": null,
-        "data": "20261214"
-      },
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
@@ -413,6 +397,14 @@ window.PAUTA = {
         "likes": 6,
         "comments": null,
         "data": "20261210"
+      },
+      "kNYDMpnWSKc": {
+        "canal": "mitologico",
+        "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261216"
       },
       "l7NZDDPQt8I": {
         "canal": "mitologico",
@@ -437,6 +429,22 @@ window.PAUTA = {
         "likes": 25,
         "comments": 1,
         "data": "20261213"
+      },
+      "M-JvTKPKnOY": {
+        "canal": "mitologico",
+        "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
+        "views": 1199,
+        "likes": 26,
+        "comments": null,
+        "data": "20261212"
+      },
+      "Ogjv3FkjsWY": {
+        "canal": "mitologico",
+        "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
+        "views": 523,
+        "likes": 16,
+        "comments": null,
+        "data": "20261211"
       },
       "3WL90MqSpSQ": {
         "canal": "mitologico",
