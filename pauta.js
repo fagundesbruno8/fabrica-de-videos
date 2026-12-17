@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T12:30:31-03:00",
+  "checkedAt": "2026-12-17T13:31:08-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T12:30:31-03:00",
+    "lidoEm": "2026-12-17T13:31:08-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 130,
-        "views": 8217,
-        "views7": 3724,
+        "inscritos": 129,
+        "views": 8294,
+        "views7": 3801,
         "videos": 27
       },
       "multiverso": {
         "inscritos": 206,
-        "views": 26250,
-        "views7": 10036,
+        "views": 26299,
+        "views7": 10078,
         "videos": 27
       },
       "genesis": {
-        "inscritos": 73,
-        "views": 11292,
-        "views7": 6220,
+        "inscritos": 74,
+        "views": 11395,
+        "views7": 6323,
         "videos": 16
       },
       "mitologico": {
-        "inscritos": 219,
-        "views": 5699,
-        "views7": 4128,
+        "inscritos": 220,
+        "views": 5712,
+        "views7": 4140,
         "videos": 12
       }
     },
@@ -105,15 +105,15 @@ window.PAUTA = {
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
-        "views": 16,
-        "likes": 1,
+        "views": 100,
+        "likes": 2,
         "comments": null,
         "data": "20261217"
       },
       "OH79ZrgcZyk": {
         "canal": "arquivo",
         "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
-        "views": 188,
+        "views": 189,
         "likes": 2,
         "comments": null,
         "data": "20261216"
@@ -161,8 +161,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1684,
-        "likes": 195,
+        "views": 1676,
+        "likes": 198,
         "comments": null,
         "data": "20261210"
       },
@@ -249,7 +249,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 249,
+        "views": 254,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -257,7 +257,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 546,
+        "views": 552,
         "likes": 22,
         "comments": null,
         "data": "20261210"
@@ -273,7 +273,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 591,
+        "views": 592,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 26,
+        "views": 56,
         "likes": 2,
         "comments": null,
         "data": "20261217"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1122,
+        "views": 1123,
         "likes": 35,
         "comments": null,
         "data": "20261216"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1441,
+        "views": 1447,
         "likes": 31,
         "comments": 1,
         "data": "20261206"
@@ -489,15 +489,15 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 29,
-        "likes": null,
+        "views": 80,
+        "likes": 1,
         "comments": null,
         "data": "20261217"
       },
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1527,
+        "views": 1579,
         "likes": 43,
         "comments": null,
         "data": "20261216"
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 8,
-        "likes": null,
+        "views": 20,
+        "likes": 1,
         "comments": null,
         "data": "20261217"
       },
@@ -673,8 +673,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 819,
-        "likes": 211,
+        "views": 820,
+        "likes": 212,
         "comments": null,
         "data": "20261209"
       },
