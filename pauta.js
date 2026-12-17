@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T15:32:39-03:00",
+  "checkedAt": "2026-12-17T16:33:40-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T15:32:39-03:00",
+    "lidoEm": "2026-12-17T16:33:40-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 134,
-        "views": 8542,
-        "views7": 4049,
+        "views": 8587,
+        "views7": 4094,
         "videos": 27
       },
       "multiverso": {
         "inscritos": 207,
-        "views": 26622,
-        "views7": 10366,
+        "views": 26795,
+        "views7": 10537,
         "videos": 27
       },
       "genesis": {
         "inscritos": 73,
-        "views": 11622,
-        "views7": 6549,
+        "views": 11664,
+        "views7": 6591,
         "videos": 16
       },
       "mitologico": {
-        "inscritos": 229,
-        "views": 5760,
-        "views7": 4179,
+        "inscritos": 230,
+        "views": 5759,
+        "views7": 4178,
         "videos": 12
       }
     },
@@ -105,15 +105,15 @@ window.PAUTA = {
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
-        "views": 272,
-        "likes": 3,
+        "views": 296,
+        "likes": 5,
         "comments": null,
         "data": "20261217"
       },
       "OH79ZrgcZyk": {
         "canal": "arquivo",
         "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
-        "views": 191,
+        "views": 192,
         "likes": 2,
         "comments": null,
         "data": "20261216"
@@ -161,8 +161,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1740,
-        "likes": 205,
+        "views": 1760,
+        "likes": 206,
         "comments": null,
         "data": "20261210"
       },
@@ -249,7 +249,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 254,
+        "views": 257,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -257,7 +257,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 552,
+        "views": 558,
         "likes": 22,
         "comments": null,
         "data": "20261210"
@@ -273,7 +273,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 592,
+        "views": 594,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -313,15 +313,15 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 339,
-        "likes": 14,
+        "views": 506,
+        "likes": 21,
         "comments": null,
         "data": "20261217"
       },
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1123,
+        "views": 1121,
         "likes": 35,
         "comments": null,
         "data": "20261216"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 682,
+        "views": 679,
         "likes": 15,
         "comments": null,
         "data": "20261214"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1171,
+        "views": 1170,
         "likes": 45,
         "comments": 1,
         "data": "20261208"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1169,
+        "views": 1170,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -497,8 +497,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1602,
-        "likes": 47,
+        "views": 1644,
+        "likes": 48,
         "comments": null,
         "data": "20261216"
       },
@@ -617,8 +617,8 @@ window.PAUTA = {
       "kNYDMpnWSKc": {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 129,
-        "likes": 4,
+        "views": 128,
+        "likes": 5,
         "comments": null,
         "data": "20261216"
       },
