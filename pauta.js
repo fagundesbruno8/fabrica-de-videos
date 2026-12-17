@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T14:31:51-03:00",
+  "checkedAt": "2026-12-17T15:32:39-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T14:31:51-03:00",
+    "lidoEm": "2026-12-17T15:32:39-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 130,
-        "views": 8421,
-        "views7": 3928,
+        "inscritos": 134,
+        "views": 8542,
+        "views7": 4049,
         "videos": 27
       },
       "multiverso": {
         "inscritos": 207,
-        "views": 26470,
-        "views7": 10214,
+        "views": 26622,
+        "views7": 10366,
         "videos": 27
       },
       "genesis": {
-        "inscritos": 74,
-        "views": 11510,
-        "views7": 6438,
+        "inscritos": 73,
+        "views": 11622,
+        "views7": 6549,
         "videos": 16
       },
       "mitologico": {
-        "inscritos": 227,
-        "views": 5719,
-        "views7": 4144,
+        "inscritos": 229,
+        "views": 5760,
+        "views7": 4179,
         "videos": 12
       }
     },
@@ -105,7 +105,7 @@ window.PAUTA = {
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
-        "views": 184,
+        "views": 272,
         "likes": 3,
         "comments": null,
         "data": "20261217"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "OH79ZrgcZyk": {
         "canal": "arquivo",
         "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
-        "views": 189,
+        "views": 191,
         "likes": 2,
         "comments": null,
         "data": "20261216"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "-mzo-aRE0gI": {
         "canal": "arquivo",
         "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
-        "views": 675,
+        "views": 685,
         "likes": 12,
         "comments": null,
         "data": "20261215"
@@ -161,8 +161,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1719,
-        "likes": 202,
+        "views": 1740,
+        "likes": 205,
         "comments": null,
         "data": "20261210"
       },
@@ -265,7 +265,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 4951,
+        "views": 4950,
         "likes": 7,
         "comments": null,
         "data": "20261207"
@@ -313,15 +313,15 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 193,
-        "likes": 5,
+        "views": 339,
+        "likes": 14,
         "comments": null,
         "data": "20261217"
       },
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1122,
+        "views": 1123,
         "likes": 35,
         "comments": null,
         "data": "20261216"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1236,
+        "views": 1238,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 679,
+        "views": 682,
         "likes": 15,
         "comments": null,
         "data": "20261214"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1170,
+        "views": 1171,
         "likes": 45,
         "comments": 1,
         "data": "20261208"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 407,
+        "views": 408,
         "likes": 6,
         "comments": null,
         "data": "20261209"
@@ -489,15 +489,15 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 197,
-        "likes": 6,
+        "views": 293,
+        "likes": 7,
         "comments": null,
         "data": "20261217"
       },
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1575,
+        "views": 1602,
         "likes": 47,
         "comments": null,
         "data": "20261216"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 758,
+        "views": 746,
         "likes": 34,
         "comments": null,
         "data": "20261214"
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 24,
-        "likes": 2,
+        "views": 59,
+        "likes": 4,
         "comments": null,
         "data": "20261217"
       },
@@ -673,8 +673,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 823,
-        "likes": 220,
+        "views": 829,
+        "likes": 223,
         "comments": null,
         "data": "20261209"
       },
