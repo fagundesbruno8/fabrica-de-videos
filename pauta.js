@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T13:31:08-03:00",
+  "checkedAt": "2026-12-17T14:31:51-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T13:31:08-03:00",
+    "lidoEm": "2026-12-17T14:31:51-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 129,
-        "views": 8294,
-        "views7": 3801,
+        "inscritos": 130,
+        "views": 8421,
+        "views7": 3928,
         "videos": 27
       },
       "multiverso": {
-        "inscritos": 206,
-        "views": 26299,
-        "views7": 10078,
+        "inscritos": 207,
+        "views": 26470,
+        "views7": 10214,
         "videos": 27
       },
       "genesis": {
         "inscritos": 74,
-        "views": 11395,
-        "views7": 6323,
+        "views": 11510,
+        "views7": 6438,
         "videos": 16
       },
       "mitologico": {
-        "inscritos": 220,
-        "views": 5712,
-        "views7": 4140,
+        "inscritos": 227,
+        "views": 5719,
+        "views7": 4144,
         "videos": 12
       }
     },
@@ -105,8 +105,8 @@ window.PAUTA = {
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
-        "views": 100,
-        "likes": 2,
+        "views": 184,
+        "likes": 3,
         "comments": null,
         "data": "20261217"
       },
@@ -161,8 +161,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1676,
-        "likes": 198,
+        "views": 1719,
+        "likes": 202,
         "comments": null,
         "data": "20261210"
       },
@@ -313,15 +313,15 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 56,
-        "likes": 2,
+        "views": 193,
+        "likes": 5,
         "comments": null,
         "data": "20261217"
       },
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1123,
+        "views": 1122,
         "likes": 35,
         "comments": null,
         "data": "20261216"
@@ -409,15 +409,15 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1447,
-        "likes": 31,
+        "views": 1479,
+        "likes": 32,
         "comments": 1,
         "data": "20261206"
       },
       "IO5LqVjhlPo": {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 578,
+        "views": 581,
         "likes": 23,
         "comments": 1,
         "data": "20261204"
@@ -489,16 +489,16 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 80,
-        "likes": 1,
+        "views": 197,
+        "likes": 6,
         "comments": null,
         "data": "20261217"
       },
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1579,
-        "likes": 43,
+        "views": 1575,
+        "likes": 47,
         "comments": null,
         "data": "20261216"
       },
@@ -521,7 +521,7 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1364,
+        "views": 1366,
         "likes": 31,
         "comments": null,
         "data": "20261213"
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 20,
-        "likes": 1,
+        "views": 24,
+        "likes": 2,
         "comments": null,
         "data": "20261217"
       },
@@ -673,8 +673,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 820,
-        "likes": 212,
+        "views": 823,
+        "likes": 220,
         "comments": null,
         "data": "20261209"
       },
