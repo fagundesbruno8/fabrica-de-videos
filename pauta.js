@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T10:29:20-03:00",
+  "checkedAt": "2026-12-17T11:29:56-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T10:29:20-03:00",
+    "lidoEm": "2026-12-17T11:29:56-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 125,
-        "views": 8178,
-        "views7": 3685,
+        "inscritos": 126,
+        "views": 8192,
+        "views7": 3699,
         "videos": 26
       },
       "multiverso": {
         "inscritos": 206,
-        "views": 26183,
-        "views7": 10007,
+        "views": 26192,
+        "views7": 10013,
         "videos": 26
       },
       "genesis": {
         "inscritos": 72,
-        "views": 11203,
-        "views7": 6138,
+        "views": 11230,
+        "views7": 6158,
         "videos": 15
       },
       "mitologico": {
-        "inscritos": 213,
-        "views": 5671,
+        "inscritos": 219,
+        "views": 5691,
         "views7": 4120,
         "videos": 11
       }
@@ -153,8 +153,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1661,
-        "likes": 188,
+        "views": 1675,
+        "likes": 191,
         "comments": null,
         "data": "20261210"
       },
@@ -249,7 +249,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 543,
+        "views": 546,
         "likes": 22,
         "comments": null,
         "data": "20261210"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 587,
+        "views": 590,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3061,
+        "views": 3064,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 400,
+        "views": 407,
         "likes": 6,
         "comments": null,
         "data": "20261209"
@@ -473,8 +473,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1474,
-        "likes": 40,
+        "views": 1494,
+        "likes": 41,
         "comments": null,
         "data": "20261216"
       },
@@ -641,8 +641,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 799,
-        "likes": 205,
+        "views": 819,
+        "likes": 211,
         "comments": null,
         "data": "20261209"
       },
