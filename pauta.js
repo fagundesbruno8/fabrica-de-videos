@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T11:29:56-03:00",
+  "checkedAt": "2026-12-17T12:30:31-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T11:29:56-03:00",
+    "lidoEm": "2026-12-17T12:30:31-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 126,
-        "views": 8192,
-        "views7": 3699,
-        "videos": 26
+        "inscritos": 130,
+        "views": 8217,
+        "views7": 3724,
+        "videos": 27
       },
       "multiverso": {
         "inscritos": 206,
-        "views": 26192,
-        "views7": 10013,
-        "videos": 26
+        "views": 26250,
+        "views7": 10036,
+        "videos": 27
       },
       "genesis": {
-        "inscritos": 72,
-        "views": 11230,
-        "views7": 6158,
-        "videos": 15
+        "inscritos": 73,
+        "views": 11292,
+        "views7": 6220,
+        "videos": 16
       },
       "mitologico": {
         "inscritos": 219,
-        "views": 5691,
-        "views7": 4120,
-        "videos": 11
+        "views": 5699,
+        "views7": 4128,
+        "videos": 12
       }
     },
     "videos": {
@@ -102,6 +102,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "Of4w8iWd51w": {
+        "canal": "arquivo",
+        "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
+        "views": 16,
+        "likes": 1,
+        "comments": null,
+        "data": "20261217"
+      },
       "OH79ZrgcZyk": {
         "canal": "arquivo",
         "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
@@ -153,8 +161,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1675,
-        "likes": 191,
+        "views": 1684,
+        "likes": 195,
         "comments": null,
         "data": "20261210"
       },
@@ -265,7 +273,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 590,
+        "views": 591,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -302,6 +310,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "-UB6t4ttVMs": {
+        "canal": "multiverso",
+        "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
+        "views": 26,
+        "likes": 2,
+        "comments": null,
+        "data": "20261217"
+      },
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
@@ -321,7 +337,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 682,
+        "views": 679,
         "likes": 15,
         "comments": null,
         "data": "20261214"
@@ -369,7 +385,7 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1171,
+        "views": 1170,
         "likes": 45,
         "comments": 1,
         "data": "20261208"
@@ -393,7 +409,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1406,
+        "views": 1441,
         "likes": 31,
         "comments": 1,
         "data": "20261206"
@@ -470,11 +486,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "_1BNqvq4_c4": {
+        "canal": "genesis",
+        "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
+        "views": 29,
+        "likes": null,
+        "comments": null,
+        "data": "20261217"
+      },
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1494,
-        "likes": 41,
+        "views": 1527,
+        "likes": 43,
         "comments": null,
         "data": "20261216"
       },
@@ -581,6 +605,14 @@ window.PAUTA = {
         "likes": 6,
         "comments": null,
         "data": "20261210"
+      },
+      "VcTADBch4Is": {
+        "canal": "mitologico",
+        "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
+        "views": 8,
+        "likes": null,
+        "comments": null,
+        "data": "20261217"
       },
       "kNYDMpnWSKc": {
         "canal": "mitologico",
