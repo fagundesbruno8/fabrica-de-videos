@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-17",
-  "checkedAt": "2026-12-17T16:33:40-03:00",
+  "checkedAt": "2026-12-17T17:34:58-03:00",
   "metricas": {
-    "lidoEm": "2026-12-17T16:33:40-03:00",
+    "lidoEm": "2026-12-17T17:34:58-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 134,
-        "views": 8587,
-        "views7": 4094,
+        "views": 8684,
+        "views7": 4191,
         "videos": 27
       },
       "multiverso": {
-        "inscritos": 207,
-        "views": 26795,
-        "views7": 10537,
+        "inscritos": 210,
+        "views": 26934,
+        "views7": 10675,
         "videos": 27
       },
       "genesis": {
-        "inscritos": 73,
-        "views": 11664,
-        "views7": 6591,
+        "inscritos": 74,
+        "views": 11787,
+        "views7": 6714,
         "videos": 16
       },
       "mitologico": {
-        "inscritos": 230,
-        "views": 5759,
-        "views7": 4178,
+        "inscritos": 234,
+        "views": 5795,
+        "views7": 4177,
         "videos": 12
       }
     },
@@ -105,7 +105,7 @@ window.PAUTA = {
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
-        "views": 296,
+        "views": 355,
         "likes": 5,
         "comments": null,
         "data": "20261217"
@@ -161,8 +161,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1760,
-        "likes": 206,
+        "views": 1798,
+        "likes": 209,
         "comments": null,
         "data": "20261210"
       },
@@ -313,8 +313,8 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 506,
-        "likes": 21,
+        "views": 644,
+        "likes": 27,
         "comments": null,
         "data": "20261217"
       },
@@ -401,7 +401,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1170,
+        "views": 1171,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -489,7 +489,7 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 293,
+        "views": 385,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -497,8 +497,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1644,
-        "likes": 48,
+        "views": 1675,
+        "likes": 50,
         "comments": null,
         "data": "20261216"
       },
@@ -633,7 +633,7 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 391,
+        "views": 390,
         "likes": 18,
         "comments": null,
         "data": "20261214"
@@ -673,8 +673,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 829,
-        "likes": 223,
+        "views": 866,
+        "likes": 230,
         "comments": null,
         "data": "20261209"
       },
