@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T11:39:11-03:00",
+  "checkedAt": "2026-12-18T12:39:53-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T11:39:11-03:00",
+    "lidoEm": "2026-12-18T12:39:53-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 138,
-        "views": 8971,
-        "views7": 2478,
-        "videos": 27
+        "views": 8961,
+        "views7": 2479,
+        "videos": 28
       },
       "multiverso": {
-        "inscritos": 219,
-        "views": 27762,
-        "views7": 9428,
-        "videos": 27
+        "inscritos": 220,
+        "views": 27951,
+        "views7": 9616,
+        "videos": 28
       },
       "genesis": {
-        "inscritos": 75,
-        "views": 12098,
-        "views7": 6844,
-        "videos": 16
+        "inscritos": 77,
+        "views": 12117,
+        "views7": 6862,
+        "videos": 17
       },
       "mitologico": {
-        "inscritos": 254,
-        "views": 5954,
-        "views7": 4073,
-        "videos": 13
+        "inscritos": 263,
+        "views": 5965,
+        "views7": 4074,
+        "videos": 14
       }
     },
     "videos": {
@@ -102,6 +102,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "cRuHR5Vm2Jg": {
+        "canal": "arquivo",
+        "titulo": "As 3 teorias científicas do Triângulo das Bermudas #Shorts",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261218"
+      },
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
@@ -161,8 +169,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1999,
-        "likes": 220,
+        "views": 1988,
+        "likes": 221,
         "comments": null,
         "data": "20261210"
       },
@@ -249,7 +257,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 278,
+        "views": 279,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -257,7 +265,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 599,
+        "views": 600,
         "likes": 23,
         "comments": null,
         "data": "20261210"
@@ -309,6 +317,14 @@ window.PAUTA = {
         "likes": 6,
         "comments": 1,
         "data": "20261130"
+      },
+      "ZT5CeCjSQSI": {
+        "canal": "multiverso",
+        "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
+        "views": 187,
+        "likes": 5,
+        "comments": null,
+        "data": "20261218"
       },
       "-UB6t4ttVMs": {
         "canal": "multiverso",
@@ -481,10 +497,18 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 119,
+        "views": 120,
         "likes": 2,
         "comments": null,
         "data": "20261208"
+      },
+      "qm95zF9iY1Q": {
+        "canal": "genesis",
+        "titulo": "Qual era o segredo da força de Sansão? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261218"
       },
       "_1BNqvq4_c4": {
         "canal": "genesis",
@@ -497,8 +521,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1938,
-        "likes": 56,
+        "views": 1956,
+        "likes": 60,
         "comments": null,
         "data": "20261216"
       },
@@ -614,6 +638,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "srGHWoSdpVE": {
+        "canal": "mitologico",
+        "titulo": "Como Hércules enganou o titã Atlas #Shorts",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261218"
+      },
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
@@ -681,8 +713,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 972,
-        "likes": 260,
+        "views": 982,
+        "likes": 271,
         "comments": null,
         "data": "20261209"
       },
