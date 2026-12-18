@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T16:42:23-03:00",
+  "checkedAt": "2026-12-18T17:43:06-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T16:42:23-03:00",
+    "lidoEm": "2026-12-18T17:43:06-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 143,
-        "views": 9025,
-        "views7": 2483,
+        "inscritos": 147,
+        "views": 9045,
+        "views7": 2484,
         "videos": 28
       },
       "multiverso": {
-        "inscritos": 223,
-        "views": 28474,
-        "views7": 10102,
+        "inscritos": 225,
+        "views": 28631,
+        "views7": 10260,
         "videos": 28
       },
       "genesis": {
-        "inscritos": 80,
-        "views": 12323,
-        "views7": 7067,
+        "inscritos": 78,
+        "views": 12359,
+        "views7": 7103,
         "videos": 17
       },
       "mitologico": {
-        "inscritos": 271,
-        "views": 6009,
-        "views7": 4083,
+        "inscritos": 274,
+        "views": 6044,
+        "views7": 4081,
         "videos": 14
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 27,
+        "views": 28,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -169,8 +169,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2048,
-        "likes": 226,
+        "views": 2067,
+        "likes": 231,
         "comments": null,
         "data": "20261210"
       },
@@ -257,7 +257,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 282,
+        "views": 284,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 613,
+        "views": 608,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -321,8 +321,8 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 670,
-        "likes": 23,
+        "views": 826,
+        "likes": 22,
         "comments": null,
         "data": "20261218"
       },
@@ -425,7 +425,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1628,
+        "views": 1632,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 429,
+        "views": 426,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -521,8 +521,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 2157,
-        "likes": 71,
+        "views": 2196,
+        "likes": 69,
         "comments": null,
         "data": "20261216"
       },
@@ -625,7 +625,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 20,
+        "views": 21,
         "likes": 1,
         "comments": null,
         "data": "20261214"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 56,
+        "views": 57,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -641,7 +641,7 @@ window.PAUTA = {
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 4,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -713,8 +713,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1017,
-        "likes": 282,
+        "views": 1053,
+        "likes": 285,
         "comments": null,
         "data": "20261209"
       },
