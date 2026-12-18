@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T13:40:32-03:00",
+  "checkedAt": "2026-12-18T14:41:15-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T13:40:32-03:00",
+    "lidoEm": "2026-12-18T14:41:15-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 140,
-        "views": 8973,
-        "views7": 2480,
+        "views": 8987,
+        "views7": 2482,
         "videos": 28
       },
       "multiverso": {
-        "inscritos": 220,
-        "views": 28090,
-        "views7": 9747,
+        "inscritos": 221,
+        "views": 28181,
+        "views7": 9840,
         "videos": 28
       },
       "genesis": {
-        "inscritos": 77,
-        "views": 12195,
-        "views7": 6940,
+        "inscritos": 79,
+        "views": 12221,
+        "views7": 6965,
         "videos": 17
       },
       "mitologico": {
-        "inscritos": 263,
-        "views": 5966,
-        "views7": 4075,
+        "inscritos": 264,
+        "views": 5994,
+        "views7": 4076,
         "videos": 14
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 24,
+        "views": 26,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -169,7 +169,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1999,
+        "views": 2011,
         "likes": 222,
         "comments": null,
         "data": "20261210"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 601,
+        "views": 600,
         "likes": 23,
         "comments": null,
         "data": "20261210"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 609,
+        "views": 608,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -321,8 +321,8 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 319,
-        "likes": 11,
+        "views": 411,
+        "likes": 15,
         "comments": null,
         "data": "20261218"
       },
@@ -377,7 +377,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3065,
+        "views": 3066,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -497,7 +497,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 120,
+        "views": 121,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -521,8 +521,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 2033,
-        "likes": 61,
+        "views": 2058,
+        "likes": 63,
         "comments": null,
         "data": "20261216"
       },
@@ -689,7 +689,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1201,
+        "views": 1202,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -713,8 +713,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 982,
-        "likes": 271,
+        "views": 1009,
+        "likes": 272,
         "comments": null,
         "data": "20261209"
       },
