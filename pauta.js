@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T12:39:53-03:00",
+  "checkedAt": "2026-12-18T13:40:32-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T12:39:53-03:00",
+    "lidoEm": "2026-12-18T13:40:32-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 138,
-        "views": 8961,
-        "views7": 2479,
+        "inscritos": 140,
+        "views": 8973,
+        "views7": 2480,
         "videos": 28
       },
       "multiverso": {
         "inscritos": 220,
-        "views": 27951,
-        "views7": 9616,
+        "views": 28090,
+        "views7": 9747,
         "videos": 28
       },
       "genesis": {
         "inscritos": 77,
-        "views": 12117,
-        "views7": 6862,
+        "views": 12195,
+        "views7": 6940,
         "videos": 17
       },
       "mitologico": {
         "inscritos": 263,
-        "views": 5965,
-        "views7": 4074,
+        "views": 5966,
+        "views7": 4075,
         "videos": 14
       }
     },
@@ -105,8 +105,8 @@ window.PAUTA = {
       "cRuHR5Vm2Jg": {
         "canal": "arquivo",
         "titulo": "As 3 teorias científicas do Triângulo das Bermudas #Shorts",
-        "views": 1,
-        "likes": null,
+        "views": 2,
+        "likes": 1,
         "comments": null,
         "data": "20261218"
       },
@@ -169,8 +169,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 1988,
-        "likes": 221,
+        "views": 1999,
+        "likes": 222,
         "comments": null,
         "data": "20261210"
       },
@@ -265,7 +265,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 600,
+        "views": 601,
         "likes": 23,
         "comments": null,
         "data": "20261210"
@@ -321,15 +321,15 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 187,
-        "likes": 5,
+        "views": 319,
+        "likes": 11,
         "comments": null,
         "data": "20261218"
       },
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1155,
+        "views": 1154,
         "likes": 32,
         "comments": null,
         "data": "20261217"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1616,
+        "views": 1623,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -498,7 +498,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
         "views": 120,
-        "likes": 2,
+        "likes": 3,
         "comments": null,
         "data": "20261208"
       },
@@ -513,7 +513,7 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 425,
+        "views": 426,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -521,8 +521,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1956,
-        "likes": 60,
+        "views": 2033,
+        "likes": 61,
         "comments": null,
         "data": "20261216"
       },
@@ -649,7 +649,7 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 97,
+        "views": 98,
         "likes": 4,
         "comments": null,
         "data": "20261217"
