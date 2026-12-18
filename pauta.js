@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T15:41:50-03:00",
+  "checkedAt": "2026-12-18T16:42:23-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T15:41:50-03:00",
+    "lidoEm": "2026-12-18T16:42:23-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 141,
-        "views": 9009,
-        "views7": 2482,
+        "inscritos": 143,
+        "views": 9025,
+        "views7": 2483,
         "videos": 28
       },
       "multiverso": {
-        "inscritos": 221,
-        "views": 28344,
-        "views7": 9989,
+        "inscritos": 223,
+        "views": 28474,
+        "views7": 10102,
         "videos": 28
       },
       "genesis": {
-        "inscritos": 79,
-        "views": 12240,
-        "views7": 6984,
+        "inscritos": 80,
+        "views": 12323,
+        "views7": 7067,
         "videos": 17
       },
       "mitologico": {
-        "inscritos": 269,
-        "views": 6003,
-        "views7": 4080,
+        "inscritos": 271,
+        "views": 6009,
+        "views7": 4083,
         "videos": 14
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 26,
+        "views": 27,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -169,8 +169,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2033,
-        "likes": 223,
+        "views": 2048,
+        "likes": 226,
         "comments": null,
         "data": "20261210"
       },
@@ -257,7 +257,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 284,
+        "views": 282,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 600,
+        "views": 616,
         "likes": 23,
         "comments": null,
         "data": "20261210"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 611,
+        "views": 613,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -321,8 +321,8 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 556,
-        "likes": 20,
+        "views": 670,
+        "likes": 23,
         "comments": null,
         "data": "20261218"
       },
@@ -377,7 +377,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3067,
+        "views": 3068,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -417,7 +417,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1185,
+        "views": 1188,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1632,
+        "views": 1628,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 426,
+        "views": 429,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -521,8 +521,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 2077,
-        "likes": 62,
+        "views": 2157,
+        "likes": 71,
         "comments": null,
         "data": "20261216"
       },
@@ -641,7 +641,7 @@ window.PAUTA = {
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 1,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -713,8 +713,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1014,
-        "likes": 280,
+        "views": 1017,
+        "likes": 282,
         "comments": null,
         "data": "20261209"
       },
