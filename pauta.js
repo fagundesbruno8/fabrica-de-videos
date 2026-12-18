@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T10:36:51-03:00",
+  "checkedAt": "2026-12-18T11:39:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T10:36:51-03:00",
+    "lidoEm": "2026-12-18T11:39:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 138,
@@ -11,20 +11,20 @@ window.PAUTA = {
         "videos": 27
       },
       "multiverso": {
-        "inscritos": 216,
-        "views": 27758,
+        "inscritos": 219,
+        "views": 27762,
         "views7": 9428,
         "videos": 27
       },
       "genesis": {
         "inscritos": 75,
-        "views": 12094,
-        "views7": 6840,
+        "views": 12098,
+        "views7": 6844,
         "videos": 16
       },
       "mitologico": {
-        "inscritos": 250,
-        "views": 5947,
+        "inscritos": 254,
+        "views": 5954,
         "views7": 4073,
         "videos": 13
       }
@@ -162,7 +162,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
         "views": 1999,
-        "likes": 219,
+        "likes": 220,
         "comments": null,
         "data": "20261210"
       },
@@ -273,7 +273,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 606,
+        "views": 609,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -441,7 +441,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1179,
+        "views": 1180,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -497,8 +497,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 1934,
-        "likes": 54,
+        "views": 1938,
+        "likes": 56,
         "comments": null,
         "data": "20261216"
       },
@@ -681,8 +681,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 965,
-        "likes": 255,
+        "views": 972,
+        "likes": 260,
         "comments": null,
         "data": "20261209"
       },
