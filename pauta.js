@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T14:41:15-03:00",
+  "checkedAt": "2026-12-18T15:41:50-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T14:41:15-03:00",
+    "lidoEm": "2026-12-18T15:41:50-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 140,
-        "views": 8987,
+        "inscritos": 141,
+        "views": 9009,
         "views7": 2482,
         "videos": 28
       },
       "multiverso": {
         "inscritos": 221,
-        "views": 28181,
-        "views7": 9840,
+        "views": 28344,
+        "views7": 9989,
         "videos": 28
       },
       "genesis": {
         "inscritos": 79,
-        "views": 12221,
-        "views7": 6965,
+        "views": 12240,
+        "views7": 6984,
         "videos": 17
       },
       "mitologico": {
-        "inscritos": 264,
-        "views": 5994,
-        "views7": 4076,
+        "inscritos": 269,
+        "views": 6003,
+        "views7": 4080,
         "videos": 14
       }
     },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "Of4w8iWd51w": {
         "canal": "arquivo",
         "titulo": "Dois aviões iguais sumiram no mesmo lugar #Shorts",
-        "views": 425,
+        "views": 426,
         "likes": 5,
         "comments": null,
         "data": "20261217"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "OH79ZrgcZyk": {
         "canal": "arquivo",
         "titulo": "O bibliotecário que desmontou a lenda do Triângulo #Shorts",
-        "views": 206,
+        "views": 205,
         "likes": 2,
         "comments": null,
         "data": "20261216"
@@ -169,8 +169,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2011,
-        "likes": 222,
+        "views": 2033,
+        "likes": 223,
         "comments": null,
         "data": "20261210"
       },
@@ -257,7 +257,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 279,
+        "views": 284,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 608,
+        "views": 611,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -321,8 +321,8 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 411,
-        "likes": 15,
+        "views": 556,
+        "likes": 20,
         "comments": null,
         "data": "20261218"
       },
@@ -337,7 +337,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1200,
+        "views": 1198,
         "likes": 36,
         "comments": null,
         "data": "20261216"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3066,
+        "views": 3067,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1303,
+        "views": 1305,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1623,
+        "views": 1632,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -521,8 +521,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 2058,
-        "likes": 63,
+        "views": 2077,
+        "likes": 62,
         "comments": null,
         "data": "20261216"
       },
@@ -681,7 +681,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1243,
+        "views": 1247,
         "likes": 25,
         "comments": 1,
         "data": "20261213"
@@ -713,8 +713,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1009,
-        "likes": 272,
+        "views": 1014,
+        "likes": 280,
         "comments": null,
         "data": "20261209"
       },
