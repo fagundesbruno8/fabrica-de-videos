@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-18",
-  "checkedAt": "2026-12-18T17:43:06-03:00",
+  "checkedAt": "2026-12-18T21:39:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-18T17:43:06-03:00",
+    "lidoEm": "2026-12-18T21:39:48-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 147,
-        "views": 9045,
-        "views7": 2484,
+        "inscritos": 148,
+        "views": 9194,
+        "views7": 2326,
         "videos": 28
       },
       "multiverso": {
-        "inscritos": 225,
-        "views": 28631,
-        "views7": 10260,
+        "inscritos": 226,
+        "views": 28768,
+        "views7": 7284,
         "videos": 28
       },
       "genesis": {
         "inscritos": 78,
-        "views": 12359,
-        "views7": 7103,
-        "videos": 17
+        "views": 12563,
+        "views7": 5095,
+        "videos": 18
       },
       "mitologico": {
-        "inscritos": 274,
-        "views": 6044,
-        "views7": 4081,
+        "inscritos": 282,
+        "views": 6110,
+        "views7": 3579,
         "videos": 14
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 28,
+        "views": 29,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -89,7 +89,7 @@ window.PAUTA = {
       "vTBlML_iFGo": {
         "canal": "arquivo",
         "titulo": "O exército inflável que enganou Hitler",
-        "views": 12,
+        "views": 13,
         "likes": 2,
         "comments": null,
         "data": "20261202"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "-mzo-aRE0gI": {
         "canal": "arquivo",
         "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
-        "views": 685,
+        "views": 684,
         "likes": 12,
         "comments": null,
         "data": "20261215"
@@ -169,8 +169,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2067,
-        "likes": 231,
+        "views": 2215,
+        "likes": 242,
         "comments": null,
         "data": "20261210"
       },
@@ -257,7 +257,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 284,
+        "views": 301,
         "likes": 6,
         "comments": null,
         "data": "20261213"
@@ -265,8 +265,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 616,
-        "likes": 23,
+        "views": 637,
+        "likes": 24,
         "comments": null,
         "data": "20261210"
       },
@@ -281,7 +281,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 608,
+        "views": 617,
         "likes": 11,
         "comments": null,
         "data": "20261206"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 826,
+        "views": 899,
         "likes": 22,
         "comments": null,
         "data": "20261218"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1154,
+        "views": 1155,
         "likes": 32,
         "comments": null,
         "data": "20261217"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 680,
+        "views": 681,
         "likes": 15,
         "comments": null,
         "data": "20261214"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1632,
+        "views": 1647,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -478,10 +478,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "piXaixnMQ_A": {
+        "canal": "genesis",
+        "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261218"
+      },
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 6,
+        "views": 8,
         "likes": 2,
         "comments": null,
         "data": "20261211"
@@ -489,7 +497,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 410,
+        "views": 412,
         "likes": 6,
         "comments": null,
         "data": "20261209"
@@ -497,7 +505,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 121,
+        "views": 135,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -513,7 +521,7 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 426,
+        "views": 430,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -521,8 +529,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 2196,
-        "likes": 69,
+        "views": 2377,
+        "likes": 77,
         "comments": null,
         "data": "20261216"
       },
@@ -617,7 +625,7 @@ window.PAUTA = {
       "SurLmLNxXXk": {
         "canal": "mitologico",
         "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
-        "views": 3,
+        "views": 6,
         "likes": null,
         "comments": null,
         "data": "20261217"
@@ -625,7 +633,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 21,
+        "views": 25,
         "likes": 1,
         "comments": null,
         "data": "20261214"
@@ -633,7 +641,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 57,
+        "views": 59,
         "likes": 6,
         "comments": null,
         "data": "20261210"
@@ -641,7 +649,7 @@ window.PAUTA = {
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 1,
+        "views": 10,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -649,7 +657,7 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 98,
+        "views": 104,
         "likes": 4,
         "comments": null,
         "data": "20261217"
@@ -673,7 +681,7 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 391,
+        "views": 393,
         "likes": 19,
         "comments": null,
         "data": "20261214"
@@ -713,8 +721,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1053,
-        "likes": 285,
+        "views": 1093,
+        "likes": 296,
         "comments": null,
         "data": "20261209"
       },
