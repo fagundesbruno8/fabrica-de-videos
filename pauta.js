@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-20",
-  "checkedAt": "2026-12-20T19:46:52-03:00",
+  "checkedAt": "2026-12-20T20:33:27-03:00",
   "metricas": {
-    "lidoEm": "2026-12-20T19:46:52-03:00",
+    "lidoEm": "2026-12-20T20:33:27-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 194,
-        "views": 10522,
-        "views7": 2513,
+        "inscritos": 195,
+        "views": 10570,
+        "views7": 2520,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 260,
-        "views": 31112,
-        "views7": 8107,
+        "inscritos": 259,
+        "views": 31192,
+        "views7": 8176,
         "videos": 31
       },
       "genesis": {
         "inscritos": 91,
-        "views": 15709,
-        "views7": 8073,
+        "views": 15765,
+        "views7": 8129,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 334,
-        "views": 7801,
+        "inscritos": 339,
+        "views": 7822,
         "views7": 3682,
         "videos": 16
       }
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 525,
+        "views": 530,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "UI7r-RQyPCc": {
         "canal": "arquivo",
         "titulo": "Por que os destroços somem no Triângulo das Bermudas #Shorts",
-        "views": 47,
+        "views": 49,
         "likes": null,
         "comments": null,
         "data": "20261219"
@@ -185,7 +185,7 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 159,
+        "views": 158,
         "likes": 10,
         "comments": null,
         "data": "20261211"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2922,
-        "likes": 344,
+        "views": 2959,
+        "likes": 347,
         "comments": null,
         "data": "20261210"
       },
@@ -209,7 +209,7 @@ window.PAUTA = {
       "FRSAQAkiI2s": {
         "canal": "arquivo",
         "titulo": "O homem que pulou do avião com 200 mil e sumiu #Shorts",
-        "views": 217,
+        "views": 219,
         "likes": 8,
         "comments": 1,
         "data": "20261208"
@@ -217,7 +217,7 @@ window.PAUTA = {
       "JP27vQEgWeE": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou 📡 #SinalWow",
-        "views": 1185,
+        "views": 1186,
         "likes": 29,
         "comments": 1,
         "data": "20261203"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "ZUhr67zbhoo": {
         "canal": "arquivo",
         "titulo": "O dia em que a guerra parou para o Natal 🎄 #TréguaDeNatal",
-        "views": 66,
+        "views": 67,
         "likes": 6,
         "comments": null,
         "data": "20261203"
@@ -265,7 +265,7 @@ window.PAUTA = {
       "oEPMUfK6x4M": {
         "canal": "arquivo",
         "titulo": "O navio encontrado sem ninguém a bordo 🚢 #MaryCeleste",
-        "views": 720,
+        "views": 721,
         "likes": 30,
         "comments": 1,
         "data": "20261201"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 766,
+        "views": 835,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 991,
+        "views": 992,
         "likes": 19,
         "comments": null,
         "data": "20261219"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "-pO7ZGkVw4A": {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
-        "views": 683,
+        "views": 682,
         "likes": 15,
         "comments": null,
         "data": "20261214"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1704,
+        "views": 1715,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -561,15 +561,15 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 521,
-        "likes": 38,
+        "views": 577,
+        "likes": 40,
         "comments": null,
         "data": "20261220"
       },
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 851,
+        "views": 849,
         "likes": 32,
         "comments": null,
         "data": "20261219"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4028,
+        "views": 4030,
         "likes": 125,
         "comments": null,
         "data": "20261216"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1468,
-        "likes": 370,
+        "views": 1489,
+        "likes": 379,
         "comments": null,
         "data": "20261209"
       },
