@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-20",
-  "checkedAt": "2026-12-20T21:34:11-03:00",
+  "checkedAt": "2026-12-20T22:35:15-03:00",
   "metricas": {
-    "lidoEm": "2026-12-20T21:34:11-03:00",
+    "lidoEm": "2026-12-20T22:35:15-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 195,
-        "views": 10598,
-        "views7": 2167,
+        "inscritos": 196,
+        "views": 10616,
+        "views7": 2172,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 257,
-        "views": 31312,
-        "views7": 7320,
+        "views": 31318,
+        "views7": 7326,
         "videos": 31
       },
       "genesis": {
-        "inscritos": 91,
-        "views": 15859,
-        "views7": 6849,
+        "inscritos": 92,
+        "views": 15993,
+        "views7": 6985,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 343,
-        "views": 7834,
-        "views7": 2433,
+        "inscritos": 344,
+        "views": 7864,
+        "views7": 2432,
         "videos": 16
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 45,
+        "views": 46,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 530,
+        "views": 535,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2981,
-        "likes": 347,
+        "views": 2993,
+        "likes": 348,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 387,
+        "views": 386,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 648,
+        "views": 646,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 904,
+        "views": 905,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1216,
+        "views": 1220,
         "likes": 36,
         "comments": null,
         "data": "20261217"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1208,
+        "views": 1209,
         "likes": 36,
         "comments": null,
         "data": "20261216"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1715,
+        "views": 1718,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 20,
+        "views": 18,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -561,16 +561,16 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 657,
-        "likes": 41,
+        "views": 737,
+        "likes": 46,
         "comments": null,
         "data": "20261220"
       },
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 851,
-        "likes": 32,
+        "views": 890,
+        "likes": 33,
         "comments": null,
         "data": "20261219"
       },
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4038,
-        "likes": 130,
+        "views": 4055,
+        "likes": 133,
         "comments": null,
         "data": "20261216"
       },
@@ -745,7 +745,7 @@ window.PAUTA = {
       "kNYDMpnWSKc": {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 133,
+        "views": 132,
         "likes": 5,
         "comments": null,
         "data": "20261216"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1499,
-        "likes": 384,
+        "views": 1530,
+        "likes": 385,
         "comments": null,
         "data": "20261209"
       },
