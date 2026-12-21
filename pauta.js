@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T09:52:51-03:00",
+  "checkedAt": "2026-12-21T10:53:26-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T09:52:51-03:00",
+    "lidoEm": "2026-12-21T10:53:26-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 199,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31601,
-        "views7": 7541,
+        "views": 31642,
+        "views7": 7578,
         "videos": 31
       },
       "genesis": {
         "inscritos": 91,
-        "views": 16685,
-        "views7": 7664,
+        "views": 16747,
+        "views7": 7726,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 347,
-        "views": 8037,
-        "views7": 2508,
+        "inscritos": 351,
+        "views": 8043,
+        "views7": 2509,
         "videos": 16
       }
     },
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 935,
+        "views": 944,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,15 +361,15 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1118,
-        "likes": 21,
+        "views": 1133,
+        "likes": 22,
         "comments": null,
         "data": "20261219"
       },
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1048,
+        "views": 1057,
         "likes": 28,
         "comments": null,
         "data": "20261218"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1224,
+        "views": 1225,
         "likes": 36,
         "comments": null,
         "data": "20261217"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1239,
+        "views": 1242,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1728,
+        "views": 1732,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1063,
+        "views": 1064,
         "likes": 48,
         "comments": null,
         "data": "20261220"
@@ -569,7 +569,7 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 945,
+        "views": 957,
         "likes": 33,
         "comments": null,
         "data": "20261219"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4352,
-        "likes": 146,
+        "views": 4401,
+        "likes": 150,
         "comments": null,
         "data": "20261216"
       },
@@ -721,7 +721,7 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1230,
+        "views": 1231,
         "likes": 30,
         "comments": 1,
         "data": "20261219"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1626,
-        "likes": 391,
+        "views": 1631,
+        "likes": 396,
         "comments": null,
         "data": "20261209"
       },
