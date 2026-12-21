@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T13:55:35-03:00",
+  "checkedAt": "2026-12-21T14:56:14-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T13:55:34-03:00",
+    "lidoEm": "2026-12-21T14:56:14-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 202,
-        "views": 10767,
+        "views": 10813,
         "views7": 2199,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31707,
-        "views7": 7634,
+        "views": 31732,
+        "views7": 7647,
         "videos": 31
       },
       "genesis": {
-        "inscritos": 94,
-        "views": 16881,
-        "views7": 7860,
+        "inscritos": 93,
+        "views": 16941,
+        "views7": 7920,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8046,
-        "views7": 2510,
+        "views": 8033,
+        "views7": 2511,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3116,
-        "likes": 356,
+        "views": 3162,
+        "likes": 358,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 407,
+        "views": 419,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 944,
+        "views": 947,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1181,
+        "views": 1183,
         "likes": 22,
         "comments": null,
         "data": "20261219"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1057,
+        "views": 1065,
         "likes": 28,
         "comments": null,
         "data": "20261218"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4533,
-        "likes": 153,
+        "views": 4593,
+        "likes": 152,
         "comments": null,
         "data": "20261216"
       },
@@ -713,7 +713,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 92,
+        "views": 93,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -801,7 +801,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1633,
+        "views": 1619,
         "likes": 393,
         "comments": null,
         "data": "20261209"
