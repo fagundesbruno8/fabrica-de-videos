@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T04:49:53-03:00",
+  "checkedAt": "2026-12-21T05:50:29-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T04:49:53-03:00",
+    "lidoEm": "2026-12-21T05:50:29-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10721,
-        "views7": 2197,
+        "views": 10719,
+        "views7": 2195,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31511,
-        "views7": 7456,
+        "views": 31527,
+        "views7": 7471,
         "videos": 31
       },
       "genesis": {
         "inscritos": 90,
-        "views": 16542,
-        "views7": 7522,
+        "views": 16552,
+        "views7": 7533,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 344,
-        "views": 7943,
-        "views7": 2440,
+        "inscritos": 345,
+        "views": 7944,
+        "views7": 2441,
         "videos": 16
       }
     },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 549,
+        "views": 547,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 921,
+        "views": 933,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1053,
+        "views": 1056,
         "likes": 20,
         "comments": null,
         "data": "20261219"
@@ -473,8 +473,8 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1727,
-        "likes": 35,
+        "views": 1728,
+        "likes": 36,
         "comments": 1,
         "data": "20261206"
       },
@@ -529,7 +529,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 12,
+        "views": 13,
         "likes": 1,
         "comments": null,
         "data": "20261218"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 189,
+        "views": 188,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -569,7 +569,7 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 934,
+        "views": 944,
         "likes": 33,
         "comments": null,
         "data": "20261219"
@@ -722,14 +722,14 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
         "views": 1164,
-        "likes": 30,
-        "comments": 1,
+        "likes": 29,
+        "comments": null,
         "data": "20261219"
       },
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 28,
+        "views": 29,
         "likes": 1,
         "comments": null,
         "data": "20261218"
