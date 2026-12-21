@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T05:50:29-03:00",
+  "checkedAt": "2026-12-21T06:51:01-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T05:50:29-03:00",
+    "lidoEm": "2026-12-21T06:51:01-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10719,
-        "views7": 2195,
+        "views": 10727,
+        "views7": 2198,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31527,
-        "views7": 7471,
+        "views": 31540,
+        "views7": 7483,
         "videos": 31
       },
       "genesis": {
-        "inscritos": 90,
-        "views": 16552,
-        "views7": 7533,
+        "inscritos": 91,
+        "views": 16606,
+        "views7": 7586,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 7944,
-        "views7": 2441,
+        "views": 8009,
+        "views7": 2506,
         "videos": 16
       }
     },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 547,
+        "views": 549,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -153,7 +153,7 @@ window.PAUTA = {
       "-mzo-aRE0gI": {
         "canal": "arquivo",
         "titulo": "A Atlântida estaria no Triângulo das Bermudas? #Shorts",
-        "views": 685,
+        "views": 686,
         "likes": 12,
         "comments": null,
         "data": "20261215"
@@ -193,7 +193,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3072,
+        "views": 3077,
         "likes": 349,
         "comments": null,
         "data": "20261210"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 933,
+        "views": 935,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1056,
+        "views": 1066,
         "likes": 20,
         "comments": null,
         "data": "20261219"
@@ -521,7 +521,7 @@ window.PAUTA = {
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1238,
+        "views": 1239,
         "likes": 34,
         "comments": 1,
         "data": "20261130"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 188,
+        "views": 189,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1021,
+        "views": 1062,
         "likes": 48,
         "comments": null,
         "data": "20261220"
@@ -569,7 +569,7 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 944,
+        "views": 945,
         "likes": 33,
         "comments": null,
         "data": "20261219"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4264,
-        "likes": 137,
+        "views": 4275,
+        "likes": 140,
         "comments": null,
         "data": "20261216"
       },
@@ -721,7 +721,7 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1164,
+        "views": 1230,
         "likes": 29,
         "comments": null,
         "data": "20261219"
@@ -729,7 +729,7 @@ window.PAUTA = {
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 29,
+        "views": 28,
         "likes": 1,
         "comments": null,
         "data": "20261218"
