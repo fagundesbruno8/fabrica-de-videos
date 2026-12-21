@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T03:49:20-03:00",
+  "checkedAt": "2026-12-21T04:49:53-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T03:49:20-03:00",
+    "lidoEm": "2026-12-21T04:49:53-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10719,
-        "views7": 2195,
+        "views": 10721,
+        "views7": 2197,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 261,
-        "views": 31444,
-        "views7": 7416,
+        "inscritos": 262,
+        "views": 31511,
+        "views7": 7456,
         "videos": 31
       },
       "genesis": {
         "inscritos": 90,
-        "views": 16533,
-        "views7": 7515,
+        "views": 16542,
+        "views7": 7522,
         "videos": 20
       },
       "mitologico": {
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 547,
+        "views": 549,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 399,
+        "views": 403,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 827,
+        "views": 841,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 926,
+        "views": 921,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1019,
+        "views": 1053,
         "likes": 20,
         "comments": null,
         "data": "20261219"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1040,
+        "views": 1048,
         "likes": 28,
         "comments": null,
         "data": "20261218"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1220,
+        "views": 1223,
         "likes": 36,
         "comments": null,
         "data": "20261217"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1719,
+        "views": 1727,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1180,
+        "views": 1181,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 20,
+        "views": 21,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 188,
+        "views": 189,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4257,
-        "likes": 136,
+        "views": 4264,
+        "likes": 137,
         "comments": null,
         "data": "20261216"
       },
@@ -722,8 +722,8 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
         "views": 1164,
-        "likes": 29,
-        "comments": null,
+        "likes": 30,
+        "comments": 1,
         "data": "20261219"
       },
       "srGHWoSdpVE": {
