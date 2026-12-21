@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T06:51:01-03:00",
+  "checkedAt": "2026-12-21T07:51:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T06:51:01-03:00",
+    "lidoEm": "2026-12-21T07:51:35-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10727,
-        "views7": 2198,
+        "views": 10730,
+        "views7": 2201,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31540,
-        "views7": 7483,
+        "views": 31533,
+        "views7": 7474,
         "videos": 31
       },
       "genesis": {
         "inscritos": 91,
-        "views": 16606,
-        "views7": 7586,
+        "views": 16620,
+        "views7": 7600,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 345,
-        "views": 8009,
-        "views7": 2506,
+        "inscritos": 346,
+        "views": 8034,
+        "views7": 2507,
         "videos": 16
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 11,
+        "views": 14,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -194,7 +194,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
         "views": 3077,
-        "likes": 349,
+        "likes": 350,
         "comments": null,
         "data": "20261210"
       },
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 935,
+        "views": 936,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1066,
+        "views": 1056,
         "likes": 20,
         "comments": null,
         "data": "20261219"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1728,
+        "views": 1731,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -521,7 +521,7 @@ window.PAUTA = {
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1239,
+        "views": 1238,
         "likes": 34,
         "comments": 1,
         "data": "20261130"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4275,
-        "likes": 140,
+        "views": 4289,
+        "likes": 141,
         "comments": null,
         "data": "20261216"
       },
@@ -713,7 +713,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 90,
+        "views": 91,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1600,
-        "likes": 388,
+        "views": 1624,
+        "likes": 389,
         "comments": null,
         "data": "20261209"
       },
