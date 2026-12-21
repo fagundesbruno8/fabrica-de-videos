@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-20",
-  "checkedAt": "2026-12-20T22:35:15-03:00",
+  "checkedAt": "2026-12-20T23:36:08-03:00",
   "metricas": {
-    "lidoEm": "2026-12-20T22:35:15-03:00",
+    "lidoEm": "2026-12-20T23:36:08-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 196,
-        "views": 10616,
-        "views7": 2172,
+        "views": 10657,
+        "views7": 2178,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 257,
-        "views": 31318,
-        "views7": 7326,
+        "inscritos": 260,
+        "views": 31335,
+        "views7": 7342,
         "videos": 31
       },
       "genesis": {
         "inscritos": 92,
-        "views": 15993,
-        "views7": 6985,
+        "views": 16167,
+        "views7": 7156,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 7864,
-        "views7": 2432,
+        "views": 7895,
+        "views7": 2433,
         "videos": 16
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 46,
+        "views": 41,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -113,8 +113,8 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 535,
-        "likes": 13,
+        "views": 541,
+        "likes": 14,
         "comments": null,
         "data": "20261220"
       },
@@ -193,15 +193,15 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 2993,
-        "likes": 348,
+        "views": 3032,
+        "likes": 347,
         "comments": null,
         "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 1002,
+        "views": 1003,
         "likes": 35,
         "comments": 3,
         "data": "20261209"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 386,
+        "views": 387,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 646,
+        "views": 648,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 905,
+        "views": 921,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1718,
+        "views": 1715,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -497,7 +497,7 @@ window.PAUTA = {
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 607,
+        "views": 608,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 18,
+        "views": 20,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 187,
+        "views": 188,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -561,8 +561,8 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 737,
-        "likes": 46,
+        "views": 845,
+        "likes": 49,
         "comments": null,
         "data": "20261220"
       },
@@ -570,7 +570,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
         "views": 890,
-        "likes": 33,
+        "likes": 32,
         "comments": null,
         "data": "20261219"
       },
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4055,
-        "likes": 133,
+        "views": 4118,
+        "likes": 136,
         "comments": null,
         "data": "20261216"
       },
@@ -745,7 +745,7 @@ window.PAUTA = {
       "kNYDMpnWSKc": {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 132,
+        "views": 133,
         "likes": 5,
         "comments": null,
         "data": "20261216"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1530,
-        "likes": 385,
+        "views": 1560,
+        "likes": 386,
         "comments": null,
         "data": "20261209"
       },
@@ -2365,40 +2365,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/Ogjv3FkjsWY",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
-        },
-        {
-          "id": "02",
-          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
-        },
-        {
-          "id": "03",
-          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
-        },
-        {
-          "id": "04",
-          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
-        },
-        {
-          "id": "05",
-          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
-        },
-        {
-          "id": "06",
-          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
-        },
-        {
-          "id": "07",
-          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
+      "roteiro": null
     }
   ]
 };
