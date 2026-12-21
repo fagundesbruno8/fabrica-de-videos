@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T00:47:35-03:00",
+  "checkedAt": "2026-12-21T01:48:16-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T00:47:34-03:00",
+    "lidoEm": "2026-12-21T01:48:16-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10671,
-        "views7": 2183,
+        "views": 10677,
+        "views7": 2189,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 260,
-        "views": 31338,
-        "views7": 7326,
+        "inscritos": 261,
+        "views": 31371,
+        "views7": 7347,
         "videos": 31
       },
       "genesis": {
         "inscritos": 90,
-        "views": 16360,
-        "views7": 7349,
+        "views": 16464,
+        "views7": 7446,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 342,
-        "views": 7905,
-        "views7": 2433,
+        "inscritos": 343,
+        "views": 7914,
+        "views7": 2437,
         "videos": 16
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 6,
+        "views": 5,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -113,15 +113,15 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 541,
-        "likes": 14,
+        "views": 547,
+        "likes": 13,
         "comments": null,
         "data": "20261220"
       },
       "UI7r-RQyPCc": {
         "canal": "arquivo",
         "titulo": "Por que os destroços somem no Triângulo das Bermudas #Shorts",
-        "views": 49,
+        "views": 50,
         "likes": null,
         "comments": null,
         "data": "20261219"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 42,
+        "views": 59,
         "likes": 2,
         "comments": null,
         "data": "20261219"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 387,
+        "views": 399,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1036,
+        "views": 1040,
         "likes": 28,
         "comments": null,
         "data": "20261218"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 445,
+        "views": 452,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -561,8 +561,8 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 958,
-        "likes": 49,
+        "views": 1021,
+        "likes": 48,
         "comments": null,
         "data": "20261220"
       },
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4190,
-        "likes": 136,
+        "views": 4224,
+        "likes": 135,
         "comments": null,
         "data": "20261216"
       },
@@ -713,8 +713,8 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 86,
-        "likes": 2,
+        "views": 90,
+        "likes": 3,
         "comments": null,
         "data": "20261220"
       },
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1569,
-        "likes": 384,
+        "views": 1574,
+        "likes": 386,
         "comments": null,
         "data": "20261209"
       },
