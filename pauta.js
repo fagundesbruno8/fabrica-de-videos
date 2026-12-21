@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T08:52:17-03:00",
+  "checkedAt": "2026-12-21T09:52:51-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T08:52:17-03:00",
+    "lidoEm": "2026-12-21T09:52:51-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 199,
-        "views": 10730,
-        "views7": 2201,
+        "views": 10731,
+        "views7": 2202,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31544,
-        "views7": 7483,
+        "views": 31601,
+        "views7": 7541,
         "videos": 31
       },
       "genesis": {
         "inscritos": 91,
-        "views": 16650,
-        "views7": 7629,
+        "views": 16685,
+        "views7": 7664,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 346,
-        "views": 8035,
+        "inscritos": 347,
+        "views": 8037,
         "views7": 2508,
         "videos": 16
       }
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 549,
+        "views": 550,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 80,
+        "views": 85,
         "likes": 2,
         "comments": null,
         "data": "20261219"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 845,
+        "views": 844,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -361,8 +361,8 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1066,
-        "likes": 20,
+        "views": 1118,
+        "likes": 21,
         "comments": null,
         "data": "20261219"
       },
@@ -377,7 +377,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1223,
+        "views": 1224,
         "likes": 36,
         "comments": null,
         "data": "20261217"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1062,
+        "views": 1063,
         "likes": 48,
         "comments": null,
         "data": "20261220"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4318,
-        "likes": 143,
+        "views": 4352,
+        "likes": 146,
         "comments": null,
         "data": "20261216"
       },
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1624,
-        "likes": 390,
+        "views": 1626,
+        "likes": 391,
         "comments": null,
         "data": "20261209"
       },
