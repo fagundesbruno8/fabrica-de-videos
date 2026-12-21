@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T01:48:16-03:00",
+  "checkedAt": "2026-12-21T02:48:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T01:48:16-03:00",
+    "lidoEm": "2026-12-21T02:48:48-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10677,
+        "views": 10713,
         "views7": 2189,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 261,
-        "views": 31371,
-        "views7": 7347,
+        "views": 31389,
+        "views7": 7363,
         "videos": 31
       },
       "genesis": {
         "inscritos": 90,
-        "views": 16464,
-        "views7": 7446,
+        "views": 16528,
+        "views7": 7510,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 343,
-        "views": 7914,
-        "views7": 2437,
+        "views": 7928,
+        "views7": 2440,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3036,
-        "likes": 350,
+        "views": 3072,
+        "likes": 349,
         "comments": null,
         "data": "20261210"
       },
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 905,
+        "views": 921,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -362,7 +362,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
         "views": 992,
-        "likes": 19,
+        "likes": 20,
         "comments": null,
         "data": "20261219"
       },
@@ -425,7 +425,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3068,
+        "views": 3069,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1180,
+        "views": 1181,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -569,7 +569,7 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 898,
+        "views": 934,
         "likes": 33,
         "comments": null,
         "data": "20261219"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4224,
-        "likes": 135,
+        "views": 4252,
+        "likes": 136,
         "comments": null,
         "data": "20261216"
       },
@@ -697,7 +697,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 43,
+        "views": 46,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1574,
-        "likes": 386,
+        "views": 1585,
+        "likes": 387,
         "comments": null,
         "data": "20261209"
       },
