@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T19:10:02-03:00",
+  "checkedAt": "2026-12-21T20:11:30-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T19:10:02-03:00",
+    "lidoEm": "2026-12-21T20:11:29-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 218,
-        "views": 10982,
+        "inscritos": 219,
+        "views": 11014,
         "views7": 2211,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 261,
-        "views": 31785,
-        "views7": 7677,
+        "inscritos": 262,
+        "views": 31817,
+        "views7": 7704,
         "videos": 32
       },
       "genesis": {
-        "inscritos": 94,
-        "views": 17048,
-        "views7": 8026,
+        "inscritos": 95,
+        "views": 17114,
+        "views7": 8092,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8045,
-        "views7": 2516,
+        "views": 8046,
+        "views7": 2518,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3319,
-        "likes": 376,
+        "views": 3351,
+        "likes": 378,
         "comments": null,
         "data": "20261210"
       },
@@ -281,16 +281,16 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 0,
-        "likes": 1,
+        "views": 3,
+        "likes": 2,
         "comments": null,
         "data": "20261221"
       },
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 106,
-        "likes": 2,
+        "views": 123,
+        "likes": 4,
         "comments": null,
         "data": "20261219"
       },
@@ -321,7 +321,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 652,
+        "views": 653,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -361,8 +361,8 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 958,
-        "likes": 25,
+        "views": 965,
+        "likes": 26,
         "comments": null,
         "data": "20261220"
       },
@@ -370,7 +370,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
         "views": 1184,
-        "likes": 22,
+        "likes": 23,
         "comments": null,
         "data": "20261219"
       },
@@ -386,7 +386,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
         "views": 1226,
-        "likes": 36,
+        "likes": 37,
         "comments": null,
         "data": "20261217"
       },
@@ -394,7 +394,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
         "views": 1209,
-        "likes": 36,
+        "likes": 37,
         "comments": null,
         "data": "20261216"
       },
@@ -473,7 +473,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1217,
+        "views": 1218,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -481,7 +481,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1739,
+        "views": 1742,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 14,
+        "views": 16,
         "likes": 1,
         "comments": null,
         "data": "20261218"
@@ -601,8 +601,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4696,
-        "likes": 159,
+        "views": 4760,
+        "likes": 158,
         "comments": null,
         "data": "20261216"
       },
@@ -745,7 +745,7 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 111,
+        "views": 112,
         "likes": 5,
         "comments": null,
         "data": "20261217"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "kNYDMpnWSKc": {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 133,
+        "views": 134,
         "likes": 5,
         "comments": null,
         "data": "20261216"
@@ -785,7 +785,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1206,
+        "views": 1205,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -2198,36 +2198,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
