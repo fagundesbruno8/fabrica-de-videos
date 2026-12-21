@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T10:53:26-03:00",
+  "checkedAt": "2026-12-21T11:54:08-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T10:53:26-03:00",
+    "lidoEm": "2026-12-21T11:54:08-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 199,
-        "views": 10731,
+        "inscritos": 201,
+        "views": 10742,
         "views7": 2202,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31642,
+        "views": 31649,
         "views7": 7578,
         "videos": 31
       },
       "genesis": {
         "inscritos": 91,
-        "views": 16747,
-        "views7": 7726,
+        "views": 16789,
+        "views7": 7768,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 351,
-        "views": 8043,
+        "inscritos": 352,
+        "views": 8045,
         "views7": 2509,
         "videos": 16
       }
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3077,
-        "likes": 350,
+        "views": 3088,
+        "likes": 352,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 403,
+        "views": 407,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1732,
+        "views": 1735,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -529,7 +529,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 13,
+        "views": 14,
         "likes": 1,
         "comments": null,
         "data": "20261218"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4401,
-        "likes": 150,
+        "views": 4442,
+        "likes": 151,
         "comments": null,
         "data": "20261216"
       },
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1631,
-        "likes": 396,
+        "views": 1633,
+        "likes": 397,
         "comments": null,
         "data": "20261209"
       },
