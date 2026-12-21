@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T02:48:48-03:00",
+  "checkedAt": "2026-12-21T03:49:20-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T02:48:48-03:00",
+    "lidoEm": "2026-12-21T03:49:20-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 198,
-        "views": 10713,
-        "views7": 2189,
+        "views": 10719,
+        "views7": 2195,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 261,
-        "views": 31389,
-        "views7": 7363,
+        "views": 31444,
+        "views7": 7416,
         "videos": 31
       },
       "genesis": {
         "inscritos": 90,
-        "views": 16528,
-        "views7": 7510,
+        "views": 16533,
+        "views7": 7515,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 343,
-        "views": 7928,
+        "inscritos": 344,
+        "views": 7943,
         "views7": 2440,
         "videos": 16
       }
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 5,
+        "views": 11,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 59,
+        "views": 80,
         "likes": 2,
         "comments": null,
         "data": "20261219"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 648,
+        "views": 651,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 921,
+        "views": 926,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 992,
+        "views": 1019,
         "likes": 20,
         "comments": null,
         "data": "20261219"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1181,
+        "views": 1180,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4252,
+        "views": 4257,
         "likes": 136,
         "comments": null,
         "data": "20261216"
@@ -722,7 +722,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
         "views": 1164,
-        "likes": 28,
+        "likes": 29,
         "comments": null,
         "data": "20261219"
       },
@@ -730,7 +730,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
         "views": 28,
-        "likes": null,
+        "likes": 1,
         "comments": null,
         "data": "20261218"
       },
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1585,
-        "likes": 387,
+        "views": 1600,
+        "likes": 388,
         "comments": null,
         "data": "20261209"
       },
