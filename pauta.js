@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T11:54:08-03:00",
+  "checkedAt": "2026-12-21T12:54:51-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T11:54:08-03:00",
+    "lidoEm": "2026-12-21T12:54:51-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 201,
-        "views": 10742,
+        "inscritos": 202,
+        "views": 10736,
         "views7": 2202,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31649,
+        "views": 31651,
         "views7": 7578,
         "videos": 31
       },
       "genesis": {
-        "inscritos": 91,
-        "views": 16789,
-        "views7": 7768,
+        "inscritos": 93,
+        "views": 16848,
+        "views7": 7827,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 352,
-        "views": 8045,
-        "views7": 2509,
+        "inscritos": 349,
+        "views": 8032,
+        "views7": 2510,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3088,
-        "likes": 352,
+        "views": 3082,
+        "likes": 355,
         "comments": null,
         "data": "20261210"
       },
@@ -297,7 +297,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 844,
+        "views": 846,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4442,
-        "likes": 151,
+        "views": 4501,
+        "likes": 150,
         "comments": null,
         "data": "20261216"
       },
@@ -713,7 +713,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 91,
+        "views": 92,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -801,8 +801,8 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1633,
-        "likes": 397,
+        "views": 1619,
+        "likes": 393,
         "comments": null,
         "data": "20261209"
       },
