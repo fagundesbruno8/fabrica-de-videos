@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T17:01:12-03:00",
+  "checkedAt": "2026-12-21T18:08:15-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T17:01:12-03:00",
+    "lidoEm": "2026-12-21T18:08:15-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 213,
-        "views": 10870,
+        "inscritos": 219,
+        "views": 10920,
         "views7": 2208,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 260,
-        "views": 31753,
-        "views7": 7662,
+        "inscritos": 261,
+        "views": 31778,
+        "views7": 7672,
         "videos": 31
       },
       "genesis": {
         "inscritos": 93,
-        "views": 16973,
-        "views7": 7952,
+        "views": 17026,
+        "views7": 8004,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8039,
-        "views7": 2511,
+        "views": 8042,
+        "views7": 2514,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3210,
-        "likes": 372,
+        "views": 3260,
+        "likes": 376,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 419,
+        "views": 430,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 848,
+        "views": 852,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -353,15 +353,15 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 947,
-        "likes": 24,
+        "views": 954,
+        "likes": 25,
         "comments": null,
         "data": "20261220"
       },
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1184,
+        "views": 1183,
         "likes": 22,
         "comments": null,
         "data": "20261219"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1065,
+        "views": 1069,
         "likes": 28,
         "comments": null,
         "data": "20261218"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 452,
+        "views": 453,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1063,
+        "views": 1066,
         "likes": 48,
         "comments": null,
         "data": "20261220"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4625,
-        "likes": 155,
+        "views": 4674,
+        "likes": 156,
         "comments": null,
         "data": "20261216"
       },
@@ -689,7 +689,7 @@ window.PAUTA = {
       "SurLmLNxXXk": {
         "canal": "mitologico",
         "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
-        "views": 7,
+        "views": 9,
         "likes": null,
         "comments": null,
         "data": "20261217"
@@ -697,7 +697,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 46,
+        "views": 47,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -1765,7 +1765,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "HQ × Anime × Cinema",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
