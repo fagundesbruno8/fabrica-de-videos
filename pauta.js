@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T18:08:15-03:00",
+  "checkedAt": "2026-12-21T19:10:02-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T18:08:15-03:00",
+    "lidoEm": "2026-12-21T19:10:02-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 219,
-        "views": 10920,
-        "views7": 2208,
+        "inscritos": 218,
+        "views": 10982,
+        "views7": 2211,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 261,
-        "views": 31778,
-        "views7": 7672,
-        "videos": 31
+        "views": 31785,
+        "views7": 7677,
+        "videos": 32
       },
       "genesis": {
-        "inscritos": 93,
-        "views": 17026,
-        "views7": 8004,
+        "inscritos": 94,
+        "views": 17048,
+        "views7": 8026,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8042,
-        "views7": 2514,
+        "views": 8045,
+        "views7": 2516,
         "videos": 16
       }
     },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 547,
+        "views": 550,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -193,7 +193,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3260,
+        "views": 3319,
         "likes": 376,
         "comments": null,
         "data": "20261210"
@@ -278,6 +278,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "5G5oapyq5mU": {
+        "canal": "multiverso",
+        "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
+        "views": 0,
+        "likes": 1,
+        "comments": null,
+        "data": "20261221"
+      },
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
@@ -313,7 +321,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 651,
+        "views": 652,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -353,7 +361,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 954,
+        "views": 958,
         "likes": 25,
         "comments": null,
         "data": "20261220"
@@ -361,7 +369,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1183,
+        "views": 1184,
         "likes": 22,
         "comments": null,
         "data": "20261219"
@@ -465,7 +473,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1216,
+        "views": 1217,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -593,8 +601,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4674,
-        "likes": 156,
+        "views": 4696,
+        "likes": 159,
         "comments": null,
         "data": "20261216"
       },
@@ -753,7 +761,7 @@ window.PAUTA = {
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 462,
+        "views": 464,
         "likes": 7,
         "comments": null,
         "data": "20261215"
@@ -777,7 +785,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1205,
+        "views": 1206,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -2304,40 +2312,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": "https://www.youtube.com/shorts/9MX02ez-h0I",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
