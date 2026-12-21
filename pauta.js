@@ -1,30 +1,30 @@
 window.PAUTA = {
-  "snapshot": "2026-12-20",
-  "checkedAt": "2026-12-20T23:36:08-03:00",
+  "snapshot": "2026-12-21",
+  "checkedAt": "2026-12-21T00:47:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-20T23:36:08-03:00",
+    "lidoEm": "2026-12-21T00:47:34-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 196,
-        "views": 10657,
-        "views7": 2178,
+        "inscritos": 198,
+        "views": 10671,
+        "views7": 2183,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 260,
-        "views": 31335,
-        "views7": 7342,
+        "views": 31338,
+        "views7": 7326,
         "videos": 31
       },
       "genesis": {
-        "inscritos": 92,
-        "views": 16167,
-        "views7": 7156,
+        "inscritos": 90,
+        "views": 16360,
+        "views7": 7349,
         "videos": 20
       },
       "mitologico": {
-        "inscritos": 344,
-        "views": 7895,
+        "inscritos": 342,
+        "views": 7905,
         "views7": 2433,
         "videos": 16
       }
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 1,
+        "views": 6,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -41,7 +41,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 41,
+        "views": 46,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3032,
-        "likes": 347,
+        "views": 3036,
+        "likes": 350,
         "comments": null,
         "data": "20261210"
       },
@@ -297,7 +297,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 813,
+        "views": 827,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 921,
+        "views": 905,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1715,
+        "views": 1719,
         "likes": 35,
         "comments": 1,
         "data": "20261206"
@@ -481,7 +481,7 @@ window.PAUTA = {
       "IO5LqVjhlPo": {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
-        "views": 582,
+        "views": 583,
         "likes": 23,
         "comments": 1,
         "data": "20261204"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 845,
+        "views": 958,
         "likes": 49,
         "comments": null,
         "data": "20261220"
@@ -569,8 +569,8 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 890,
-        "likes": 32,
+        "views": 898,
+        "likes": 33,
         "comments": null,
         "data": "20261219"
       },
@@ -593,7 +593,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4118,
+        "views": 4190,
         "likes": 136,
         "comments": null,
         "data": "20261216"
@@ -801,15 +801,15 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1560,
-        "likes": 386,
+        "views": 1569,
+        "likes": 384,
         "comments": null,
         "data": "20261209"
       },
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 752,
+        "views": 753,
         "likes": 70,
         "comments": 1,
         "data": "20261208"
