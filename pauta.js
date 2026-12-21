@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T12:54:51-03:00",
+  "checkedAt": "2026-12-21T13:55:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T12:54:51-03:00",
+    "lidoEm": "2026-12-21T13:55:34-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 202,
-        "views": 10736,
-        "views7": 2202,
+        "views": 10767,
+        "views7": 2199,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31651,
-        "views7": 7578,
+        "views": 31707,
+        "views7": 7634,
         "videos": 31
       },
       "genesis": {
-        "inscritos": 93,
-        "views": 16848,
-        "views7": 7827,
+        "inscritos": 94,
+        "views": 16881,
+        "views7": 7860,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8032,
+        "views": 8046,
         "views7": 2510,
         "videos": 16
       }
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 550,
+        "views": 547,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3082,
-        "likes": 355,
+        "views": 3116,
+        "likes": 356,
         "comments": null,
         "data": "20261210"
       },
@@ -281,7 +281,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 85,
+        "views": 92,
         "likes": 2,
         "comments": null,
         "data": "20261219"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1133,
+        "views": 1181,
         "likes": 22,
         "comments": null,
         "data": "20261219"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1225,
+        "views": 1226,
         "likes": 36,
         "comments": null,
         "data": "20261217"
@@ -561,7 +561,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1064,
+        "views": 1063,
         "likes": 48,
         "comments": null,
         "data": "20261220"
@@ -569,7 +569,7 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 957,
+        "views": 959,
         "likes": 33,
         "comments": null,
         "data": "20261219"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4501,
-        "likes": 150,
+        "views": 4533,
+        "likes": 153,
         "comments": null,
         "data": "20261216"
       },
@@ -801,7 +801,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1619,
+        "views": 1633,
         "likes": 393,
         "comments": null,
         "data": "20261209"
