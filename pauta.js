@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T07:51:35-03:00",
+  "checkedAt": "2026-12-21T08:52:17-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T07:51:35-03:00",
+    "lidoEm": "2026-12-21T08:52:17-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 198,
+        "inscritos": 199,
         "views": 10730,
         "views7": 2201,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 262,
-        "views": 31533,
-        "views7": 7474,
+        "views": 31544,
+        "views7": 7483,
         "videos": 31
       },
       "genesis": {
         "inscritos": 91,
-        "views": 16620,
-        "views7": 7600,
+        "views": 16650,
+        "views7": 7629,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 8034,
-        "views7": 2507,
+        "views": 8035,
+        "views7": 2508,
         "videos": 16
       }
     },
@@ -297,7 +297,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 841,
+        "views": 845,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 936,
+        "views": 935,
         "likes": 24,
         "comments": null,
         "data": "20261220"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1056,
+        "views": 1066,
         "likes": 20,
         "comments": null,
         "data": "20261219"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1731,
+        "views": 1728,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -521,7 +521,7 @@ window.PAUTA = {
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1238,
+        "views": 1239,
         "likes": 34,
         "comments": 1,
         "data": "20261130"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 21,
+        "views": 22,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4289,
-        "likes": 141,
+        "views": 4318,
+        "likes": 143,
         "comments": null,
         "data": "20261216"
       },
@@ -722,14 +722,14 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
         "views": 1230,
-        "likes": 29,
-        "comments": null,
+        "likes": 30,
+        "comments": 1,
         "data": "20261219"
       },
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 28,
+        "views": 29,
         "likes": 1,
         "comments": null,
         "data": "20261218"
@@ -802,7 +802,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
         "views": 1624,
-        "likes": 389,
+        "likes": 390,
         "comments": null,
         "data": "20261209"
       },
