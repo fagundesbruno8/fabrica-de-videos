@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T01:18:29-03:00",
+  "checkedAt": "2026-12-22T02:19:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T01:18:29-03:00",
+    "lidoEm": "2026-12-22T02:19:11-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 221,
-        "views": 11157,
+        "inscritos": 222,
+        "views": 11161,
         "views7": 1971,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 31972,
-        "views7": 7154,
+        "views": 32027,
+        "views7": 7201,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17274,
-        "views7": 7495,
+        "views": 17299,
+        "views7": 7520,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8056,
-        "views7": 2078,
+        "views": 8057,
+        "views7": 2079,
         "videos": 16
       }
     },
@@ -185,7 +185,7 @@ window.PAUTA = {
       "9MX02ez-h0I": {
         "canal": "arquivo",
         "titulo": "5 aviões sumiram, e o resgate também: o Voo 19 #Shorts",
-        "views": 159,
+        "views": 160,
         "likes": 10,
         "comments": null,
         "data": "20261211"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3475,
-        "likes": 391,
+        "views": 3478,
+        "likes": 392,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 175,
+        "views": 200,
         "likes": 5,
         "comments": null,
         "data": "20261219"
@@ -361,8 +361,8 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 56,
-        "likes": 4,
+        "views": 76,
+        "likes": 5,
         "comments": null,
         "data": "20261222"
       },
@@ -401,7 +401,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1211,
+        "views": 1213,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -489,8 +489,8 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1743,
-        "likes": 36,
+        "views": 1751,
+        "likes": 37,
         "comments": 1,
         "data": "20261206"
       },
@@ -577,8 +577,8 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1070,
-        "likes": 49,
+        "views": 1077,
+        "likes": 48,
         "comments": null,
         "data": "20261220"
       },
@@ -601,7 +601,7 @@ window.PAUTA = {
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 441,
+        "views": 442,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -609,7 +609,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4903,
+        "views": 4920,
         "likes": 167,
         "comments": null,
         "data": "20261216"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1236,
+        "views": 1237,
         "likes": 30,
         "comments": 1,
         "data": "20261219"
