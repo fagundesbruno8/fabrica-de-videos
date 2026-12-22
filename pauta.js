@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T23:13:13-03:00",
+  "checkedAt": "2026-12-21T23:22:14-03:00",
   "metricas": {
     "lidoEm": "2026-12-21T23:13:13-03:00",
     "canais": {
@@ -1473,7 +1473,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis_02_short_altura.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -2601,8 +2601,8 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "A primeira vez que o nome Davi aparece fora da Bíblia",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "FICHA RÁPIDA Nº 10",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/genesis.webp",
@@ -2657,72 +2657,12 @@ window.PAUTA = {
       "revisar": null
     },
     {
-      "id": "pauta-434aef0a81415c4e95437ff4feb9987a",
-      "channel": "genesis",
-      "title": "Pôncio Pilatos existiu?",
-      "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "FICHA RÁPIDA Nº 11",
-      "date": "2026-12-29T12:00:00-03:00",
-      "image": "assets/genesis.webp",
-      "note": "Short · ~67 s · 185 palavras. Gancho: Pôncio Pilatos, o homem que mandou crucificar Jesus, existiu mesmo? Durante dezenove séculos, não apareceu nenhuma inscrição da época com o nome dele.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Pôncio Pilatos, o homem que mandou crucificar Jesus, existiu mesmo? Durante dezenove séculos, não apareceu nenhuma inscrição da época com o nome dele.  [tela: PILATOS EXISTIU? · destaque dourado: NENHUMA INSCRIÇÃO]"
-        },
-        {
-          "id": "8–10 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 11]"
-        },
-        {
-          "id": "10–17 s",
-          "fala": "Até que, em mil novecentos e sessenta e um, arqueólogos italianos escavavam o teatro romano de Cesareia, no litoral de Israel.  [tela: CESAREIA · JUNHO DE 1961 · equipe de Antonio Frova]"
-        },
-        {
-          "id": "17–24 s",
-          "fala": "Um bloco de calcário tinha virado degrau de escada, séculos depois. E, numa das faces, havia letras em latim.  [tela: BLOCO DE CALCÁRIO · reaproveitado como DEGRAU]"
-        },
-        {
-          "id": "24–32 s",
-          "fala": "Dá pra ler: Pôncio Pilatos, prefeito da Judeia. E ele dedica um Tiberiêum, uma obra em honra do imperador Tibério.  [tela: [PO]NTIVS PILATVS · [PRAEF]ECTVS IVDA[EA]E · TIBERIEVM]"
-        },
-        {
-          "id": "32–41 s",
-          "fala": "O detalhe é o título. O historiador Tácito, décadas depois, chamou Pilatos de procurador. A pedra mostra o cargo da época: prefeito, um governador com comando militar.  [tela: Tácito: PROCURADOR × pedra: destaque dourado PREFEITO]"
-        },
-        {
-          "id": "41–46 s",
-          "fala": "O original está no Museu de Israel. Em Cesareia, fica uma réplica.  [tela: ORIGINAL: Museu de Israel · RÉPLICA: Cesareia]"
-        },
-        {
-          "id": "46–60 s",
-          "fala": "Então, sim: Pilatos existiu. Governou a Judeia de vinte e seis a trinta e seis depois de Cristo, e também aparece em Flávio Josefo e Fílon. E você, acha que vão achar mais objetos com o nome dele? Comenta aí!  [tela: RESPOSTA: SIM · prefeito da Judeia, 26–36 d.C. · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "60–67 s",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acha que vão achar mais objetos com o nome dele? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        }
-      ],
-      "revisar": null
-    },
-    {
       "id": "pauta-02abcf5a79905d48acfb515fcf39bacf",
       "channel": "genesis",
       "title": "As muralhas de Jericó caíram mesmo?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "FICHA RÁPIDA Nº 12",
       "date": "2026-12-30T12:00:00-03:00",
       "image": "assets/genesis.webp",
@@ -2781,8 +2721,8 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "O túnel do rei Ezequias existe mesmo?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "FICHA RÁPIDA Nº 13",
       "date": "2026-12-31T12:00:00-03:00",
       "image": "assets/genesis.webp",
@@ -3017,120 +2957,12 @@ window.PAUTA = {
       "revisar": null
     },
     {
-      "id": "pauta-1714a85c7b2e5e12a957ed52029f67f6",
-      "channel": "genesis",
-      "title": "Israel escrito na pedra: a estela de Merneptah",
-      "format": "Episódio",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "Fichas do Gênesis",
-      "date": "2026-12-29T19:00:00-03:00",
-      "image": "assets/genesis.webp",
-      "note": "Longo (modo jogo) · roteiro já pronto · 1436 palavras.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Uma pedra escura, com mais de três metros de altura. Um faraó contando vantagem. E, quase no fim do texto, uma palavra que ninguém esperava achar num monumento egípcio: Israel. Hoje a missão é decifrar essa linha em cinco pistas: a pedra, a lista, o sinal, a semente e a cena. Quatro delas fecham. E uma ainda divide os especialistas até hoje."
-        },
-        {
-          "id": "01",
-          "fala": "Pista um: a pedra. Ela está no Museu Egípcio do Cairo, e é um bloco de granito escuro com mais de três metros de altura. O texto foi gravado no quinto ano do reinado do faraó Merneptah, por volta de mil duzentos e oito antes de Cristo. Merneptah era filho de Ramsés segundo, o faraó mais famoso do Egito. E subiu ao trono já velho, porque o pai reinou por mais de sessenta anos e vários irmãos mais velhos morreram antes dele."
-        },
-        {
-          "id": "02",
-          "fala": "E tem um detalhe curioso: a pedra é reciclada. Ela foi feita primeiro para outro faraó, Amenófis terceiro, mais de cento e cinquenta anos antes. Merneptah aproveitou o bloco e mandou gravar o seu texto no verso. Placar: pista um, fechada. Temos a pedra, o faraó e a data. Mas falta a pergunta principal: o que o nome Israel estava fazendo num monumento egípcio?"
-        },
-        {
-          "id": "03",
-          "fala": "Pra entender, a gente volta a mil oitocentos e noventa e seis. O arqueólogo inglês Flínders Pítri está escavando em Tebas, a atual Luxor, nas ruínas do templo funerário de Merneptah. Lá, ele encontra a estela. E chama um especialista em hieróglifos, o alemão Vílhelm Shpíguelberg, pra ler a inscrição. Segundo o relato do próprio Pítri, o colega empacou num nome perto do final. E Pítri disse: isso é Israel."
-        },
-        {
-          "id": "04",
-          "fala": "Pítri contou depois que, naquela noite, disse que essa pedra ia ficar mais famosa do que qualquer outra coisa que ele já tinha achado. E ficou. Mas antes de comemorar, é preciso ler o resto. E aqui vem a primeira surpresa: quase todo o texto nem fala de Canaã. A maior parte das vinte e oito linhas celebra uma vitória contra os líbios, que tinham invadido o Egito pelo oeste. Só no final o faraó olha pro outro lado do mapa."
-        },
-        {
-          "id": "04b",
-          "fala": "E por que um faraó se importaria com Canaã? Porque, naquela época, Canaã era praticamente quintal do Egito. Os faraós controlavam as cidades da região, cobravam tributo e mantinham soldados por lá. Uma revolta em Canaã era problema de casa. E a estela lista quem foi castigado."
-        },
-        {
-          "id": "05",
-          "fala": "Pista dois: a lista. O texto diz, mais ou menos assim: Canaã foi saqueada. Ascalom foi levada. Gezer foi capturada. Yenoam ficou como se não existisse. Israel está devastado, a sua semente não existe mais. Repara na geografia. Ascalom fica no litoral. Gezer, na planície, perto das colinas. Yenoam, provavelmente, mais ao norte, perto do rio Jordão. E Israel aparece na mesma lista. Pista dois, fechada: Israel está no meio dos povos de Canaã."
-        },
-        {
-          "id": "06",
-          "fala": "Mas o escriba egípcio não escreveu Israel do mesmo jeito que escreveu as cidades. Ele usou um sinal diferente. Um sinal pequeno, quase escondido. E é ele que diz quem era Israel em mil e duzentos antes de Cristo."
-        },
-        {
-          "id": "07",
-          "fala": "Pista três: o sinal. A escrita egípcia usa os chamados determinativos. São desenhos que não se leem em voz alta. Eles só indicam que tipo de coisa é aquela palavra. Ascalom, Gezer e Yenoam levam o sinal de terra estrangeira, que parece três colinas. É o jeito egípcio de dizer: isso é um lugar, uma cidade, um território. Já Israel leva outro sinal: um homem e uma mulher sentados, com três tracinhos de plural. Isso quer dizer: gente. Um povo."
-        },
-        {
-          "id": "08",
-          "fala": "A maioria dos especialistas lê assim: por volta de mil e duzentos antes de Cristo, Israel ainda não era um reino com capital e rei. Era um povo, grande o suficiente pra um faraó querer se gabar de ter vencido. Pista três, fechada. E isso conversa com a Bíblia. No livro dos Juízes, Israel é exatamente isso: tribos sem rei, espalhadas pelas colinas de Canaã."
-        },
-        {
-          "id": "09",
-          "fala": "Três pistas de cinco. Antes da quarta: se você curte abrir esses arquivos comigo, se inscreve no canal. É rápido, e a próxima pista é a frase mais estranha da pedra."
-        },
-        {
-          "id": "10",
-          "fala": "Pista quatro: a semente. A frase completa é: Israel está devastado, a sua semente não existe mais. Parece o fim de um povo. Mas a palavra egípcia usada ali pode querer dizer duas coisas. Pode ser descendência, os filhos. Ou pode ser grão, a colheita. Se for grão, o faraó estaria dizendo que destruiu as plantações. E isso indicaria que Israel já era um povo de agricultores."
-        },
-        {
-          "id": "11",
-          "fala": "Os especialistas discutem essa leitura até hoje. Mas, de um jeito ou de outro, tem uma coisa que a frase errou feio. Israel não acabou. O faraó que se gabou de apagar Israel acabou ficando famoso justamente por causa desse nome. Pista quatro, fechada, com um asterisco. Agora, a pista que não fecha."
-        },
-        {
-          "id": "11b",
-          "fala": "E o próprio Merneptah? A múmia dele foi achada em mil oitocentos e noventa e oito, escondida com outras múmias reais numa tumba do Vale dos Reis. Em dois mil e vinte e um, ela atravessou o Cairo num desfile, rumo a um museu novo. Hoje, o faraó e a pedra estão na mesma cidade."
-        },
-        {
-          "id": "12",
-          "fala": "Pista cinco: a cena. Em Karnak, o maior templo do Egito, existe uma parede com relevos de batalha. Por muito tempo, eles foram atribuídos a Ramsés segundo. Mas, nos anos setenta, o egiptólogo americano Frank Iúrco defendeu que as cenas eram de Merneptah. E que mostravam a mesma campanha da estela: Ascalom sendo atacada, outras cidades de Canaã e um grupo de pessoas que seriam o Israel da pedra."
-        },
-        {
-          "id": "13",
-          "fala": "Se ele estiver certo, a gente teria o primeiro retrato dos israelitas da história, vestidos como os outros cananeus. Mas outros especialistas discordam. O israelense Ânson Rêini, por exemplo, achava que o Israel da cena seriam outras figuras: pastores que os egípcios chamavam de shasu. E há quem duvide até que os relevos sejam de Merneptah. A pista cinco leva o carimbo: em debate."
-        },
-        {
-          "id": "14",
-          "fala": "E não é o único debate. Há quem leia o nome da estela não como Israel, mas como Jezreel, um vale no norte de Canaã. É uma posição minoritária. E, no Museu Egípcio de Berlim, existe um pedestal de estátua com um nome parecido, que seria ainda mais antigo. Mas a leitura é tão incerta que a maioria dos especialistas continua com Merneptah como o primeiro registro seguro."
-        },
-        {
-          "id": "15",
-          "fala": "E o chão? O que a terra diz sobre esse Israel de mil e duzentos antes de Cristo? Justamente nessa época, as colinas centrais de Canaã, que antes tinham pouca gente, ganham centenas de vilarejos pequenos. Casas simples, cisternas, terraços para plantar. E um detalhe que os arqueólogos adoram: nesses vilarejos quase não aparecem ossos de porco, que eram comuns em outros sítios da região."
-        },
-        {
-          "id": "16",
-          "fala": "Muitos pesquisadores ligam esses vilarejos ao povo que a estela chama de Israel. Não dá pra cravar, porque uma vila não tem placa com nome. Mas o tempo e o lugar batem: um povo de agricultores, nas colinas, sem cidade grande e sem rei. O retrato da pedra e o retrato do livro dos Juízes."
-        },
-        {
-          "id": "17",
-          "fala": "Depois da estela, o nome Israel some dos registros de fora por mais de três séculos. Ele só volta no século nove antes de Cristo, e aí já como reino. Num monumento assírio, o rei Acabe aparece como o israelita, com dois mil carros de guerra. E na estela de Mesa, um rei de Moabe se gaba de ter vencido Israel. É o mesmo nome, agora com rei, exército e território. E numa pedra achada em Tel Dã, em mil novecentos e noventa e três, aparece um rei de Israel e até a expressão casa de Davi."
-        },
-        {
-          "id": "18",
-          "fala": "Veredito do Arquivo. Pista um, a pedra: fechada. Pista dois, a lista: fechada. Pista três, o sinal de povo: fechada. Pista quatro, a semente: fechada, com asterisco. Pista cinco, a cena de Karnak: em debate. O que a pedra prova é simples e enorme: há mais de três mil e duzentos anos, já existia em Canaã um povo chamado Israel. E um faraó achou importante dizer que tinha vencido esse povo."
-        },
-        {
-          "id": "19",
-          "fala": "Pra ler na fonte: o livro dos Juízes, capítulo cinco. É o cântico de Débora, considerado um dos poemas mais antigos da Bíblia. Ele cita as tribos de Israel, sem rei, vivendo entre as colinas e os vales de Canaã. Leia pensando na estela: é o mesmo povo, visto de dentro, e não pelos olhos de um faraó."
-        },
-        {
-          "id": "20",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        }
-      ],
-      "revisar": null
-    },
-    {
       "id": "pauta-56b4f2f7909f55fb975c7822bff43e53",
       "channel": "mitologico",
       "title": "Por que Hórus tem cabeça de falcão?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MITOS EM 1 MINUTO Nº 06",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/mitologico.webp",
@@ -3189,8 +3021,8 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Por que os egípcios tiravam o cérebro pelo nariz?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MITOS EM 1 MINUTO Nº 07",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/mitologico.webp",
@@ -3249,8 +3081,8 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Por que o gato era sagrado no Egito?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MITOS EM 1 MINUTO Nº 08",
       "date": "2026-12-30T12:00:00-03:00",
       "image": "assets/mitologico.webp",
@@ -3549,8 +3381,8 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Por que existem duas Guerras Secretas?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "HQ × FILME Nº 01",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/multiverso.webp",
@@ -3605,8 +3437,8 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O Ultron do Tony Stark não existe nos quadrinhos",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "HQ × FILME Nº 02",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/multiverso.webp",
@@ -3661,8 +3493,8 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O Kang é descendente do Doutor Destino?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "TEORIA DE FÃ Nº 02",
       "date": "2026-12-30T12:00:00-03:00",
       "image": "assets/multiverso.webp",
@@ -3937,68 +3769,12 @@ window.PAUTA = {
       "revisar": null
     },
     {
-      "id": "pauta-10e5ca71e6d650b684ec7dc8ec929392",
-      "channel": "arquivo",
-      "title": "Por que 3 faroleiros sumiram de uma ilha em 1900?",
-      "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "DOSSIÊS INEXPLICADOS Nº 006",
-      "date": "2026-12-28T12:00:00-03:00",
-      "image": "assets/arquivo.webp",
-      "note": "Short · ~68 s · 174 palavras. Gancho: Dezembro de mil e novecentos. Um barco chega a um farol isolado na Escócia, e os três faroleiros sumiram. Por quê?",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Dezembro de mil e novecentos. Um barco chega a um farol isolado na Escócia, e os três faroleiros sumiram. Por quê?  [tela: DEZ. 1900 · 3 FAROLEIROS SUMIRAM]"
-        },
-        {
-          "id": "8–15 s",
-          "fala": "Arquivo Inexplicado. Dossiê número seis: o farol das Ilhas Flânan. No dia quinze, um navio viu a luz apagada.  [tela: EILEAN MÒR · ILHAS FLANNAN (ESCÓCIA) · 15/12: LUZ APAGADA]"
-        },
-        {
-          "id": "15–26 s",
-          "fala": "Pelas tempestades, o barco de troca só chegou no dia vinte e seis. Ninguém no cais. Camas por fazer, relógio parado, uma capa de chuva deixada lá dentro.  [tela: 26/12/1900 · NINGUÉM NO FAROL]"
-        },
-        {
-          "id": "26–36 s",
-          "fala": "Vieram as lendas: serpente marinha, barco fantasma. A mesa posta com comida intocada saiu de um poema de mil novecentos e doze. O diário com orações, inventado.  [tela: LENDA · MESA POSTA = POEMA DE 1912 · DIÁRIO = INVENTADO]"
-        },
-        {
-          "id": "36–47 s",
-          "fala": "No cais oeste, pistas reais: grades de ferro tortas, uma caixa destruída a mais de trinta metros acima do mar e uma rocha de mais de uma tonelada deslocada.  [tela: CAIS OESTE · CAIXA DESTRUÍDA A +30 m DO MAR · ROCHA DE +1 t]"
-        },
-        {
-          "id": "47–58 s",
-          "fala": "O inspetor concluiu: dois homens desceram para prender o equipamento, e uma onda gigante os levou. O terceiro saiu às pressas, sem casaco, e teria ido junto. Nenhum corpo apareceu.  [tela: RELATÓRIO OFICIAL (8/1/1901): ONDA GIGANTE]"
-        },
-        {
-          "id": "58–63 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "63–68 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
-      "revisar": null
-    },
-    {
       "id": "pauta-643b3f48ef26516fae3bd3319402219b",
       "channel": "arquivo",
       "title": "Por que uma colônia inteira sumiu e deixou só uma palavra?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "DOSSIÊS INEXPLICADOS Nº 007",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/arquivo.webp",
@@ -4057,8 +3833,8 @@ window.PAUTA = {
       "channel": "arquivo",
       "title": "Quem era o homem da praia com um bilhete secreto?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "DOSSIÊS INEXPLICADOS Nº 008",
       "date": "2026-12-30T12:00:00-03:00",
       "image": "assets/arquivo.webp",
