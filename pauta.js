@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T23:01:14-03:00",
+  "checkedAt": "2026-12-21T23:13:13-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T22:12:39-03:00",
+    "lidoEm": "2026-12-21T23:13:13-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 220,
-        "views": 11066,
+        "inscritos": 221,
+        "views": 11085,
         "views7": 1956,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 31830,
-        "views7": 7031,
-        "videos": 32
+        "views": 31840,
+        "views7": 7036,
+        "videos": 33
       },
       "genesis": {
-        "inscritos": 94,
-        "views": 17156,
-        "views7": 7384,
+        "inscritos": 92,
+        "views": 17191,
+        "views7": 7422,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8056,
-        "views7": 2078,
+        "views": 8057,
+        "views7": 2079,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3400,
-        "likes": 386,
+        "views": 3419,
+        "likes": 389,
         "comments": null,
         "data": "20261210"
       },
@@ -337,7 +337,7 @@ window.PAUTA = {
       "26yDgPt8uAY": {
         "canal": "multiverso",
         "titulo": "Por que Galactus desistiu de devorar a Terra?",
-        "views": 144,
+        "views": 145,
         "likes": 9,
         "comments": null,
         "data": "20261205"
@@ -358,10 +358,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "oTMbBuA_CNs": {
+        "canal": "multiverso",
+        "titulo": "Itachi refez mesmo um mito de 712?",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 965,
+        "views": 967,
         "likes": 26,
         "comments": null,
         "data": "20261220"
@@ -385,7 +393,7 @@ window.PAUTA = {
       "-UB6t4ttVMs": {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
-        "views": 1226,
+        "views": 1228,
         "likes": 37,
         "comments": null,
         "data": "20261217"
@@ -481,7 +489,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1739,
+        "views": 1743,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -553,7 +561,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 459,
+        "views": 456,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -601,8 +609,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4796,
-        "likes": 164,
+        "views": 4834,
+        "likes": 169,
         "comments": null,
         "data": "20261216"
       },
@@ -745,7 +753,7 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 111,
+        "views": 112,
         "likes": 5,
         "comments": null,
         "data": "20261217"
