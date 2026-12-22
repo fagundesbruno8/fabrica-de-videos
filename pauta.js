@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T04:20:35-03:00",
+  "checkedAt": "2026-12-22T05:21:17-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T04:20:35-03:00",
+    "lidoEm": "2026-12-22T05:21:17-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
-        "views": 11161,
-        "views7": 1971,
+        "views": 11174,
+        "views7": 1975,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32080,
-        "views7": 7252,
+        "views": 32043,
+        "views7": 7215,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17325,
-        "views7": 7546,
+        "views": 17388,
+        "views7": 7609,
         "videos": 20
       },
       "mitologico": {
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 37,
+        "views": 41,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -41,7 +41,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 47,
+        "views": 48,
         "likes": 2,
         "comments": null,
         "data": "20261213"
@@ -193,7 +193,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3478,
+        "views": 3486,
         "likes": 392,
         "comments": null,
         "data": "20261210"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 237,
+        "views": 200,
         "likes": 5,
         "comments": null,
         "data": "20261219"
@@ -577,7 +577,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1077,
+        "views": 1120,
         "likes": 48,
         "comments": null,
         "data": "20261220"
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4946,
-        "likes": 167,
+        "views": 4966,
+        "likes": 168,
         "comments": null,
         "data": "20261216"
       },
@@ -3280,48 +3280,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 178 palavras. Gancho: Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.  [tela: O GALACTUS JÁ FOI UMA NUVEM (destaque: NUVEM)]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Multiverso. HQ contra filme, número cinco.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 05]"
-        },
-        {
-          "id": "11–21 s",
-          "fala": "O Galáctus estreia em mil novecentos e sessenta e seis, no Quarteto Fantástico número quarenta e oito, de Stén Li e Djék Kãrbi, pra devorar a Terra.  [tela: 1966: O DEVORADOR DE PLANETAS (destaque: 1966)]"
-        },
-        {
-          "id": "21–29 s",
-          "fala": "Em Quarteto Fantástico e o Surfista Prateado, de dois mil e sete, ele aparece como uma tempestade cósmica engolindo planetas. Nada de gigante.  [tela: 2007: UMA TEMPESTADE CÓSMICA (destaque: NADA DE GIGANTE)]"
-        },
-        {
-          "id": "29–38 s",
-          "fala": "Por quê? A Fóx queria o personagem discreto, e o diretor Tím Stóri guardou a versão completa pra um filme solo do Surfista.  [tela: GUARDADO PRO FILME DO SURFISTA (destaque: FILME SOLO)]"
-        },
-        {
-          "id": "38–48 s",
-          "fala": "Mesmo assim, a equipe de efeitos escondeu uma pista: dentro da nuvem dá pra ver uma sombra e uma massa de fogo com o formato do capacete.  [tela: A PISTA: O CAPACETE NA NUVEM (destaque: CAPACETE)]"
-        },
-        {
-          "id": "48–58 s",
-          "fala": "Só que o filme do Surfista nunca saiu. O Galáctus de capacete só chegou aos cinemas em dois mil e vinte e cinco, em Quarteto Fantástico: Primeiros Passos.  [tela: 2025: ENFIM O GIGANTE (destaque: 2025)]"
-        },
-        {
-          "id": "58–67 s",
-          "fala": "Ou seja, a nuvem levou dezoito anos pra virar gigante. Nuvem ou capacete? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: 1966 · 2007 · 2025 · NUVEM OU CAPACETE? · Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Nuvem ou capacete? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
