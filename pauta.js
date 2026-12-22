@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T22:32:54-03:00",
+  "checkedAt": "2026-12-21T22:34:15-03:00",
   "metricas": {
     "lidoEm": "2026-12-21T22:12:39-03:00",
     "canais": {
