@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T03:19:53-03:00",
+  "checkedAt": "2026-12-22T04:20:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T03:19:53-03:00",
+    "lidoEm": "2026-12-22T04:20:35-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
-        "views": 11160,
-        "views7": 1970,
+        "views": 11161,
+        "views7": 1971,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32034,
-        "views7": 7206,
+        "views": 32080,
+        "views7": 7252,
         "videos": 33
       },
       "genesis": {
@@ -24,7 +24,7 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8058,
+        "views": 8060,
         "views7": 2080,
         "videos": 16
       }
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 36,
+        "views": 37,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -281,7 +281,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 8,
+        "views": 14,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 200,
+        "views": 237,
         "likes": 5,
         "comments": null,
         "data": "20261219"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 76,
+        "views": 78,
         "likes": 5,
         "comments": null,
         "data": "20261222"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 970,
+        "views": 971,
         "likes": 26,
         "comments": null,
         "data": "20261220"
@@ -721,7 +721,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 62,
+        "views": 64,
         "likes": 7,
         "comments": null,
         "data": "20261210"
@@ -2250,36 +2250,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3309,7 +3280,48 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 178 palavras. Gancho: Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "0–8 s",
+          "fala": "Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.  [tela: O GALACTUS JÁ FOI UMA NUVEM (destaque: NUVEM)]"
+        },
+        {
+          "id": "8–11 s",
+          "fala": "Arquivo Multiverso. HQ contra filme, número cinco.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 05]"
+        },
+        {
+          "id": "11–21 s",
+          "fala": "O Galáctus estreia em mil novecentos e sessenta e seis, no Quarteto Fantástico número quarenta e oito, de Stén Li e Djék Kãrbi, pra devorar a Terra.  [tela: 1966: O DEVORADOR DE PLANETAS (destaque: 1966)]"
+        },
+        {
+          "id": "21–29 s",
+          "fala": "Em Quarteto Fantástico e o Surfista Prateado, de dois mil e sete, ele aparece como uma tempestade cósmica engolindo planetas. Nada de gigante.  [tela: 2007: UMA TEMPESTADE CÓSMICA (destaque: NADA DE GIGANTE)]"
+        },
+        {
+          "id": "29–38 s",
+          "fala": "Por quê? A Fóx queria o personagem discreto, e o diretor Tím Stóri guardou a versão completa pra um filme solo do Surfista.  [tela: GUARDADO PRO FILME DO SURFISTA (destaque: FILME SOLO)]"
+        },
+        {
+          "id": "38–48 s",
+          "fala": "Mesmo assim, a equipe de efeitos escondeu uma pista: dentro da nuvem dá pra ver uma sombra e uma massa de fogo com o formato do capacete.  [tela: A PISTA: O CAPACETE NA NUVEM (destaque: CAPACETE)]"
+        },
+        {
+          "id": "48–58 s",
+          "fala": "Só que o filme do Surfista nunca saiu. O Galáctus de capacete só chegou aos cinemas em dois mil e vinte e cinco, em Quarteto Fantástico: Primeiros Passos.  [tela: 2025: ENFIM O GIGANTE (destaque: 2025)]"
+        },
+        {
+          "id": "58–67 s",
+          "fala": "Ou seja, a nuvem levou dezoito anos pra virar gigante. Nuvem ou capacete? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: 1966 · 2007 · 2025 · NUVEM OU CAPACETE? · Curta · Inscreva-se · Ative o sininho]"
+        },
+        {
+          "id": "pergunta",
+          "fala": "Nuvem ou capacete? Comenta aí!"
+        },
+        {
+          "id": "chamada",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
