@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T14:27:06-03:00",
+  "checkedAt": "2026-12-22T15:27:44-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T14:27:06-03:00",
+    "lidoEm": "2026-12-22T15:27:44-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 229,
-        "views": 11316,
-        "views7": 2069,
+        "inscritos": 231,
+        "views": 11418,
+        "views7": 2122,
         "videos": 32
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32312,
-        "views7": 7478,
+        "views": 32381,
+        "views7": 7544,
         "videos": 34
       },
       "genesis": {
-        "inscritos": 94,
-        "views": 17579,
-        "views7": 7799,
+        "inscritos": 95,
+        "views": 17597,
+        "views7": 7817,
         "videos": 21
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8069,
-        "views7": 2088,
+        "views": 8070,
+        "views7": 2089,
         "videos": 17
       }
     },
@@ -33,8 +33,8 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 46,
-        "likes": null,
+        "views": 55,
+        "likes": 1,
         "comments": null,
         "data": "20261220"
       },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 88,
+        "views": 132,
         "likes": 6,
         "comments": null,
         "data": "20261222"
@@ -201,8 +201,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3534,
-        "likes": 410,
+        "views": 3583,
+        "likes": 416,
         "comments": null,
         "data": "20261210"
       },
@@ -329,7 +329,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 655,
+        "views": 656,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 37,
+        "views": 48,
         "likes": 2,
         "comments": null,
         "data": "20261222"
@@ -377,15 +377,15 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 179,
-        "likes": 9,
+        "views": 226,
+        "likes": 11,
         "comments": null,
         "data": "20261222"
       },
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1003,
+        "views": 1006,
         "likes": 28,
         "comments": null,
         "data": "20261220"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1084,
+        "views": 1087,
         "likes": 31,
         "comments": null,
         "data": "20261218"
@@ -417,7 +417,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1215,
+        "views": 1217,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3069,
+        "views": 3070,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -465,7 +465,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1305,
+        "views": 1306,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -601,7 +601,7 @@ window.PAUTA = {
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1120,
+        "views": 1119,
         "likes": 49,
         "comments": null,
         "data": "20261220"
@@ -633,8 +633,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5112,
-        "likes": 182,
+        "views": 5131,
+        "likes": 187,
         "comments": null,
         "data": "20261216"
       },
@@ -753,7 +753,7 @@ window.PAUTA = {
       "-Pm1VabOR8A": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
-        "views": 5,
+        "views": 6,
         "likes": null,
         "comments": null,
         "data": "20261222"
