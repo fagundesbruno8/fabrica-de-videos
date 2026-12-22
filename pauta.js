@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T12:25:51-03:00",
+  "checkedAt": "2026-12-22T13:26:28-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T12:25:51-03:00",
+    "lidoEm": "2026-12-22T13:26:28-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 223,
-        "views": 11206,
-        "views7": 1989,
+        "inscritos": 227,
+        "views": 11235,
+        "views7": 2013,
         "videos": 32
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32251,
-        "views7": 7418,
+        "views": 32305,
+        "views7": 7472,
         "videos": 34
       },
       "genesis": {
-        "inscritos": 92,
-        "views": 17476,
-        "views7": 7697,
+        "inscritos": 93,
+        "views": 17551,
+        "views7": 7772,
         "videos": 21
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8065,
-        "views7": 2086,
+        "views": 8068,
+        "views7": 2087,
         "videos": 17
       }
     },
@@ -113,8 +113,8 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 8,
-        "likes": null,
+        "views": 32,
+        "likes": 3,
         "comments": null,
         "data": "20261222"
       },
@@ -201,8 +201,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3504,
-        "likes": 394,
+        "views": 3509,
+        "likes": 403,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 14,
+        "views": 15,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 269,
+        "views": 294,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -369,15 +369,15 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 4,
-        "likes": null,
+        "views": 23,
+        "likes": 1,
         "comments": null,
         "data": "20261222"
       },
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 173,
+        "views": 179,
         "likes": 9,
         "comments": null,
         "data": "20261222"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1084,
+        "views": 1087,
         "likes": 31,
         "comments": null,
         "data": "20261218"
@@ -593,8 +593,8 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 20,
-        "likes": null,
+        "views": 37,
+        "likes": 2,
         "comments": null,
         "data": "20261222"
       },
@@ -633,8 +633,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5034,
-        "likes": 176,
+        "views": 5092,
+        "likes": 178,
         "comments": null,
         "data": "20261216"
       },
@@ -737,7 +737,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 49,
+        "views": 51,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "-Pm1VabOR8A": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
-        "views": 4,
+        "views": 5,
         "likes": null,
         "comments": null,
         "data": "20261222"
