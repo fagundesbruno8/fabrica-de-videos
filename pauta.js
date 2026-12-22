@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T06:21:59-03:00",
+  "checkedAt": "2026-12-22T07:22:41-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T06:21:59-03:00",
+    "lidoEm": "2026-12-22T07:22:41-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
-        "views": 11167,
+        "views": 11176,
         "views7": 1976,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32117,
-        "views7": 7288,
+        "views": 32120,
+        "views7": 7289,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17388,
-        "views7": 7609,
+        "views": 17399,
+        "views7": 7620,
         "videos": 20
       },
       "mitologico": {
@@ -193,7 +193,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3478,
+        "views": 3487,
         "likes": 392,
         "comments": null,
         "data": "20261210"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 248,
+        "views": 247,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -362,7 +362,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
         "views": 102,
-        "likes": 5,
+        "likes": 6,
         "comments": null,
         "data": "20261222"
       },
@@ -401,7 +401,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1213,
+        "views": 1215,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -489,7 +489,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1751,
+        "views": 1753,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4966,
-        "likes": 168,
+        "views": 4977,
+        "likes": 167,
         "comments": null,
         "data": "20261216"
       },
@@ -3392,52 +3392,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~67 s · 171 palavras. Gancho: Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.  [tela: CROATOAN]"
-        },
-        {
-          "id": "7–17 s",
-          "fala": "Arquivo Inexplicado. Dossiê número sete: a colônia perdida de Rôanôuk. Mil quinhentos e oitenta e sete: colonos ingleses chegam a uma ilha da atual Carolina do Norte.  [tela: ROANOKE · 1587 · ATUAL CAROLINA DO NORTE (EUA)]"
-        },
-        {
-          "id": "17–25 s",
-          "fala": "Ali nasce Virgínia Dér, primeira criança inglesa do Novo Mundo. O avô, o governador Djón Uáit, vai à Inglaterra buscar suprimentos.  [tela: VIRGINIA DARE · NETA DO GOVERNADOR JOHN WHITE]"
-        },
-        {
-          "id": "25–31 s",
-          "fala": "Mas vem a guerra com a Armada espanhola, e ele só volta três anos depois.  [tela: 1588: ARMADA ESPANHOLA · VOLTA SÓ EM 18/08/1590]"
-        },
-        {
-          "id": "31–37 s",
-          "fala": "As casas estavam desmontadas. Ninguém. Numa árvore, as letras C, R, O. No poste, a palavra inteira.  [tela: ÁRVORE: \"CRO\" · POSTE: \"CROATOAN\"]"
-        },
-        {
-          "id": "37–45 s",
-          "fala": "A pista: tinham combinado que, se saíssem em perigo, entalhariam uma cruz. Não havia cruz. Nem corpos, nem túmulos.  [tela: SINAL DE PERIGO COMBINADO: UMA CRUZ · NÃO HAVIA]"
-        },
-        {
-          "id": "45–58 s",
-          "fala": "Crôatôan era uma ilha vizinha, hoje Rátteras, e o povo indígena aliado de lá. A teoria mais aceita: os colonos foram viver com eles. Em Rátteras, arqueólogos acharam objetos europeus, mas não a prova definitiva.  [tela: CROATOAN = ATUAL ILHA DE HATTERAS]"
-        },
-        {
-          "id": "58–62 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "62–67 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3452,52 +3407,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~68 s · 172 palavras. Gancho: Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.  [tela: 1948 · SEM NOME · ETIQUETAS ARRANCADAS]"
-        },
-        {
-          "id": "8–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número oito: o Homem de Sâmerton. Adelaide, mil novecentos e quarenta e oito. Encostado no muro da praia, de terno, como se dormisse.  [tela: 01/12/1948 · PRAIA DE SOMERTON · ADELAIDE]"
-        },
-        {
-          "id": "18–22 s",
-          "fala": "A autópsia indicava veneno, mas nenhum foi achado.  [tela: VENENO? NÃO ENCONTRADO · NINGUÉM O RECONHECEU]"
-        },
-        {
-          "id": "22–31 s",
-          "fala": "Meses depois, no bolsinho secreto da calça, acharam o papel: a última página de um livro de poemas persas. Tamám Xud quer dizer: acabou.  [tela: \"TAMÁM SHUD\" = \"ACABOU\" (RUBAIYAT)]"
-        },
-        {
-          "id": "31–39 s",
-          "fala": "O livro apareceu num carro. Na contracapa, um código nunca decifrado e o telefone de uma enfermeira que morava perto. Ela negou conhecê-lo.  [tela: CÓDIGO NUNCA DECIFRADO]"
-        },
-        {
-          "id": "39–53 s",
-          "fala": "Em dois mil e vinte e dois, cientistas tiraram DNA de cabelos presos no molde de gesso do rosto. O nome: Carl Uéb, engenheiro de Mélburn. E o nome Kín, na mala, pode ser do cunhado.  [tela: 2022 · DNA: CARL \"CHARLES\" WEBB?]"
-        },
-        {
-          "id": "53–58 s",
-          "fala": "A polícia ainda não confirmou. A morte e o código seguem sem resposta.  [tela: POLÍCIA: CONFIRMAÇÃO PENDENTE]"
-        },
-        {
-          "id": "58–63 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "63–68 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
