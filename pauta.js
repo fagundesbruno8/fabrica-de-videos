@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T08:23:24-03:00",
+  "checkedAt": "2026-12-22T09:23:59-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T08:23:24-03:00",
+    "lidoEm": "2026-12-22T09:23:59-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
@@ -12,14 +12,14 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32124,
-        "views7": 7291,
+        "views": 32157,
+        "views7": 7324,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17403,
-        "views7": 7624,
+        "views": 17406,
+        "views7": 7627,
         "videos": 20
       },
       "mitologico": {
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 247,
+        "views": 248,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 104,
+        "views": 108,
         "likes": 7,
         "comments": null,
         "data": "20261222"
@@ -369,8 +369,8 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 971,
-        "likes": 26,
+        "views": 999,
+        "likes": 27,
         "comments": null,
         "data": "20261220"
       },
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4981,
-        "likes": 167,
+        "views": 4984,
+        "likes": 169,
         "comments": null,
         "data": "20261216"
       },
@@ -1809,7 +1809,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "HQ × Anime × Cinema",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
