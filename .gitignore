@@ -2,3 +2,5 @@ atualizar.py
 .DS_Store
 metricas.json
 atualizar.log
+*.bak*
+*.bak_*

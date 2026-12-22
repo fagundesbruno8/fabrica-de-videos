@@ -1,5 +1,7 @@
 "use strict";
-/* Painel da Fábrica de Vídeos — somente leitura. Os dados vêm de pauta.js, gerado do Kanban por atualizar.py. */
+/* Painel da Fábrica de Vídeos. Os dados vêm de pauta.js, gerado do Kanban por atualizar.py.
+   Ideias e roteiros têm botões Aprovar · Revisar · Excluir: as escolhas ficam no navegador e seguem
+   para o Kanban numa issue do GitHub (atualizar.py lê as issues do dono do repositório e aplica). */
 
 const CANAIS = {
   arquivo:    { nome: "Arquivo Inexplicado", serie: "Dossiês Inexplicados · mistérios reais", cor: "var(--arquivo)", longo: "agenda" },
@@ -10,9 +12,10 @@ const CANAIS = {
 const COLUNAS = [
   ["ideias", "Ideias", ["ideias"], "var(--fraco)"],
   ["roteiro", "Roteiro", ["roteiro"], "var(--multiverso)"],
+  ["aprovado", "Aprovado · produzir", ["aprovado"], "var(--ok)"],
   ["producao", "Produção", ["assets", "narracao", "animacao", "render"], "var(--prog)"],
   ["revisao", "Revisão", ["revisao"], "var(--falta)"],
-  ["agendado", "Pronto / agendado", ["aprovado", "agendado"], "var(--genesis)"],
+  ["agendado", "Pronto / agendado", ["agendado"], "var(--genesis)"],
   ["publicado", "No ar", ["publicado"], "var(--ok)"],
 ];
 const NOME_ETAPA = Object.fromEntries(COLUNAS.flatMap(([, n, etapas]) => etapas.map(e => [e, n])));
@@ -75,6 +78,77 @@ const passaFiltro = c => (!estado.canal || c.channel === estado.canal) && (!esta
   (!estado.busca || norm(c.title + " " + (c.serie || "")).includes(norm(estado.busca)));
 const ordemData = (a, b) => (a.date || "9999").localeCompare(b.date || "9999");
 
+/* ---------- decisões: aprovar · revisar · excluir ---------- */
+const REPO = "fagundesbruno8/fabrica-de-videos";
+const CHAVE_DEC = "fabrica-decisoes-v1";
+const ROTULO = { aprovar: "✅ Aprovar", revisar: "✏️ Revisar", excluir: "🗑 Excluir" };
+const decidivel = c => c.stage === "ideias" || c.stage === "roteiro";
+let decisoes = {};
+try { decisoes = JSON.parse(localStorage.getItem(CHAVE_DEC) || "{}") || {}; } catch (e) { decisoes = {}; }
+// some a decisão já aplicada: o cartão mudou de etapa, sumiu ou já mostra o pedido de revisão
+for (const [id, d] of Object.entries(decisoes)) {
+  const c = cards.find(x => x.id === id);
+  if (!c || !decidivel(c) || (d.acao === "revisar" && c.revisar === d.nota)) delete decisoes[id];
+}
+const salvarDec = () => { try { localStorage.setItem(CHAVE_DEC, JSON.stringify(decisoes)); } catch (e) { /* navegador sem armazenamento */ } };
+function marcar(c, acao, nota) {
+  decisoes[c.id] = { acao, nota: nota || "", titulo: c.title, canal: c.channel, dia: c.dia, formato: c.format };
+}
+function decidir(c, acao) {
+  const atual = decisoes[c.id];
+  if (acao === "revisar") {
+    const nota = prompt(`O que mudar em “${c.title}”?`, atual && atual.acao === "revisar" ? atual.nota : "");
+    if (nota === null) return;
+    if (nota.trim()) marcar(c, acao, nota.trim()); else delete decisoes[c.id];
+  } else if (atual && atual.acao === acao) delete decisoes[c.id];   // clicar de novo desfaz
+  else marcar(c, acao);
+  salvarDec(); render();
+  if ($("detalhe").open) detalhe(c);
+}
+function acoes(c, grande) {
+  const d = decisoes[c.id];
+  return el("div", { class: "acoes" + (grande ? " grande" : ""), role: "group", "aria-label": "Decisão" },
+    ...Object.entries(ROTULO).map(([k, r]) => el("button", { class: "acao " + k, "aria-pressed": String(!!d && d.acao === k),
+      onclick: e => { e.stopPropagation(); decidir(c, k); } }, r)));
+}
+function aprovarVisiveis(lista) {
+  const novos = lista.filter(c => !decisoes[c.id]);
+  if (!novos.length) return;
+  if (!confirm(`Marcar ${novos.length} cartões desta coluna como aprovados? (os que já têm decisão ficam como estão)`)) return;
+  novos.forEach(c => marcar(c, "aprovar")); salvarDec(); render();
+}
+function enviar() {
+  const pend = Object.entries(decisoes).filter(([, d]) => !d.enviadoEm);
+  const usar = pend.length ? pend : Object.entries(decisoes);
+  if (!usar.length) return;
+  const nomeCanal = k => (CANAIS[k] || {}).nome || k;
+  const nota = d => d.nota ? `\n  > ${d.nota.replace(/\s+/g, " ")}` : "";
+  const linha = d => `- **${ROTULO[d.acao]}** · ${nomeCanal(d.canal)} · ${d.formato === "Short" ? "Short" : "Longo"}${d.dia ? " · " + curto(d.dia) : ""} · ${d.titulo}${nota(d)}`;
+  const maquina = `<!-- decisoes\n${JSON.stringify(usar.map(([id, d]) => ({ id: id.slice(0, 20), acao: d.acao, nota: d.nota || "" })))}\n-->`;
+  const conta = k => usar.filter(([, d]) => d.acao === k).length;
+  const titulo = `Decisões do painel · ${conta("aprovar")} aprovar · ${conta("revisar")} revisar · ${conta("excluir")} excluir`;
+  const montar = corpo => `https://github.com/${REPO}/issues/new?labels=decisao&title=${encodeURIComponent(titulo)}&body=${encodeURIComponent(corpo)}`;
+  let url = montar(`Decisões marcadas no painel da Fábrica. Clique em **Submit new issue** para enviar.\n\n${usar.map(([, d]) => linha(d)).join("\n")}\n\n${maquina}`);
+  if (url.length > 7500)   // lista longa demais para o link: manda só os pedidos de revisão por extenso
+    url = montar(`Decisões marcadas no painel da Fábrica. Clique em **Submit new issue** para enviar.\n\n${titulo}.\n\n${usar.filter(([, d]) => d.acao !== "aprovar").map(([, d]) => linha(d)).join("\n")}\n\n${maquina}`);
+  window.open(url, "_blank", "noopener");
+  const t = new Date().toISOString(); usar.forEach(([id]) => { decisoes[id].enviadoEm = t; }); salvarDec(); render();
+}
+function barra() {
+  let b = $("barra-dec");
+  if (!b) { b = el("div", { id: "barra-dec", class: "barra-dec", role: "region", "aria-label": "Decisões marcadas" }); document.body.append(b); }
+  const lista = Object.values(decisoes), pend = lista.filter(d => !d.enviadoEm).length;
+  b.hidden = !lista.length;
+  if (!lista.length) return;
+  const n = k => lista.filter(d => d.acao === k).length;
+  b.replaceChildren(
+    el("span", { class: "txt" }, el("b", {}, `${lista.length} decis${lista.length > 1 ? "ões" : "ão"}`),
+      ` · ${n("aprovar")} aprovar · ${n("revisar")} revisar · ${n("excluir")} excluir`,
+      pend < lista.length ? el("small", {}, ` · ${lista.length - pend} enviada${lista.length - pend > 1 ? "s" : ""}, aguardando o painel aplicar`) : null),
+    el("button", { class: "enviar", onclick: enviar }, pend ? `Enviar ${pend} no GitHub ↗` : "Reenviar ↗"),
+    el("button", { class: "limpar", onclick: () => { if (confirm("Limpar todas as decisões marcadas nesta página?")) { decisoes = {}; salvarDec(); render(); } } }, "Limpar"));
+}
+
 /* ---------- agenda: horários que o plano exige ---------- */
 function esperados(canal, dia) {
   const s = [{ formato: "Short", hora: HORA_SHORT }];
@@ -132,8 +206,8 @@ function filtros() {
 
 /* ---------- quadro ---------- */
 function cartao(c) {
-  const ch = CANAIS[c.channel], p = prazo(c);
-  return el("button", { class: "cartao", style: `--cor:${ch.cor}`, onclick: () => detalhe(c) },
+  const ch = CANAIS[c.channel], p = prazo(c), d = decisoes[c.id];
+  const botao = el("button", { class: "cartao" + (d ? " dec-" + d.acao : ""), style: `--cor:${ch.cor}`, onclick: () => detalhe(c) },
     el("img", { src: c.image, alt: "", loading: "lazy" }),
     el("div", {},
       el("div", { class: "canalnome" }, ch.nome.replace("Arquivo ", "")),
@@ -143,7 +217,10 @@ function cartao(c) {
         c.serie ? el("span", { class: "tag" }, c.serie) : null,
         p ? el("span", { class: "tag " + p.cls }, p.txt) : null,
         c.roteiro ? el("span", { class: "tag" }, "📝 roteiro") : null,
+        c.revisar ? el("span", { class: "tag revisar", title: c.revisar }, "✏️ revisão pedida") : null,
+        d ? el("span", { class: "tag dec " + d.acao }, ROTULO[d.acao] + (d.enviadoEm ? " · enviado" : "")) : null,
         metCard(c) ? el("span", { class: "tag views", title: "views · curtidas" }, `▶ ${fmtNum(metCard(c).views)} · ♥ ${fmtNum(metCard(c).likes)}`) : null)));
+  return decidivel(c) ? el("div", { class: "cartao-box" }, botao, acoes(c)) : botao;
 }
 function quadro() {
   const box = $("visao-quadro"); box.replaceChildren();
@@ -151,8 +228,11 @@ function quadro() {
   for (const [id, nome, etapas, cor] of COLUNAS) {
     let lista = vis.filter(c => etapas.includes(c.stage));
     lista.sort(id === "publicado" ? (a, b) => ordemData(b, a) : ordemData);
+    const emMassa = (id === "ideias" || id === "roteiro") && lista.some(c => !decisoes[c.id]);
     box.append(el("section", { class: "coluna", "aria-label": nome },
-      el("header", {}, el("h2", { style: `--c:${cor}` }, el("i"), nome), el("span", {}, String(lista.length))),
+      el("header", {}, el("h2", { style: `--c:${cor}` }, el("i"), nome),
+        el("span", { class: "dir" }, emMassa ? el("button", { class: "todos", title: "Marca como aprovados os cartões visíveis desta coluna (respeita os filtros)",
+          onclick: () => aprovarVisiveis(lista) }, "✅ aprovar visíveis") : null, el("span", {}, String(lista.length)))),
       el("div", { class: "lista" }, lista.length ? lista.map(cartao) : el("p", { class: "vazio" }, "Nada aqui"))));
   }
 }
@@ -201,6 +281,9 @@ function detalhe(c) {
         p ? el("span", { class: "tag " + p.cls }, p.txt) : null),
       metCard(c) ? el("p", { class: "metricas" }, `${fmtNum(metCard(c).views)} views · ${fmtNum(metCard(c).likes)} curtidas · ${fmtNum(metCard(c).comments)} comentários`) : null,
       c.note ? el("p", {}, c.note) : null,
+      c.revisar ? el("p", { class: "pedido" }, el("b", {}, "✏️ Revisão pedida: "), c.revisar) : null,
+      decidivel(c) ? acoes(c, true) : null,
+      decisoes[c.id] && decisoes[c.id].nota ? el("p", { class: "pedido" }, el("b", {}, "Sua nota: "), decisoes[c.id].nota) : null,
       c.roteiro && c.roteiro.length ? el("details", { class: "roteiro", open: true },
         el("summary", {}, `Roteiro · ${c.roteiro.length} blocos · ${c.roteiro.reduce((n, b) => n + b.fala.split(/\s+/).length, 0)} palavras (~${Math.max(1, Math.round(c.roteiro.reduce((n, b) => n + b.fala.split(/\s+/).length, 0) / 2.9 / 60 * 10) / 10).toString().replace(".", ",")} min)`),
         el("ol", {}, c.roteiro.map(b => el("li", {}, el("span", { class: "bloco" }, b.id), b.fala)))) : null,
@@ -215,6 +298,7 @@ function render() {
   $("visao-agenda").hidden = estado.visao !== "agenda";
   resumo(); filtros();
   if (estado.visao === "quadro") quadro(); else agenda();
+  barra();
 }
 document.querySelectorAll(".abas button").forEach(b => b.addEventListener("click", () => {
   estado.visao = b.dataset.visao; history.replaceState(null, "", estado.visao === "agenda" ? "#agenda" : "#"); render();

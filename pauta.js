@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T22:37:49-03:00",
+  "checkedAt": "2026-12-21T23:01:14-03:00",
   "metricas": {
     "lidoEm": "2026-12-21T22:12:39-03:00",
     "canais": {
@@ -1817,7 +1817,8 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Programado no Studio para 08/12 12:00 (Brasília). Voz Will, quadros de Amazing Fantasy #15 + cenas de Homem-Aranha (2002), capa Origens Nº 02.",
       "url": "https://www.youtube.com/shorts/IpWUnLCSkyw",
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-c572088c55ca422aad463360e63a68d3",
@@ -2016,7 +2017,8 @@ window.PAUTA = {
           "id": "30b",
           "fala": "Arquivo fechado. Até a próxima ficha!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-e6e7197fdb6d4e2ca2c0733c5b177afd",
@@ -2030,7 +2032,8 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × José, o Rei dos Sonhos (2000) × Egito antigo.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-e31ce7d1123d420cabfae90cec0365d6",
@@ -2044,7 +2047,8 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × O Príncipe do Egito × Os Dez Mandamentos × arqueologia. Conta: quanto tempo 600 mil pessoas levariam para atravessar.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-8a831bd1f4da41aca81b8becfb44a9a4",
@@ -2058,7 +2062,8 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × filmes × arqueologia filisteia.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-4db248feb26046a782da2f7d4932f169",
@@ -2072,7 +2077,8 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Conta do Arquivo: tijolos e altura possível com a técnica da época; zigurates da Mesopotâmia.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-27a80feebad3485597cb10dc709f4efe",
@@ -2086,7 +2092,8 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo 8–10 min + 2 Shorts de corte. Texto × desenhos × o que a ciência diz sobre baleias.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-a2ec27751dbe4fd598f45a5d0a1f06c9",
@@ -2100,7 +2107,8 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: CASO RESOLVIDO (identificado por DNA em 2022).",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-9ee07597478e42de9ebf7ab5a19fe78d",
@@ -2114,7 +2122,8 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-68ba46c437fb4d0695c0c9b2bd0dc47a",
@@ -2128,7 +2137,8 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-b4bc60f7de6b49f883cb0f58f71215a1",
@@ -2142,7 +2152,8 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: SEM EXPLICAÇÃO (aviões nunca achados).",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-b7ca7b47d88e44bf847a916748f770ce",
@@ -2156,7 +2167,8 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short ~60–70 s no formato Dossiê, voz do Bruno. Veredito: TEORIA PROVÁVEL.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-9db1a7693702421187bf4d19b9072275",
@@ -2170,7 +2182,8 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Egípcio (rodízio nórdico → grego → egípcio).",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-4d47b585fcd740bba4d901d7fbcbe8e3",
@@ -2184,7 +2197,8 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Nórdico.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-71bbe127d43446ca9f03f2d71818737b",
@@ -2198,7 +2212,8 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Grego.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-dd45b6551c0942a79306b1e3ad499e39",
@@ -2212,7 +2227,8 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Teoria dos fãs (RDJ como Doutor Destino em Doomsday): Tony adotado da Latvéria = Victor Von Doom no MCU; e a teoria de que não existe nenhuma outra variante do Tony no multiverso do MCU. Longo ≥ 8 min, voz do Narrador. Deixar claro o que é teoria × o que é fato.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-7fc92a9c5bb341bb8ba5374913528866",
@@ -2255,7 +2271,8 @@ window.PAUTA = {
           "id": "06",
           "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
@@ -2398,7 +2415,8 @@ window.PAUTA = {
           "id": "27",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente. Arquivo fechado!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-a73b54f4850b4cc288a1b90cc7ef0beb",
@@ -2441,7 +2459,8 @@ window.PAUTA = {
           "id": "06",
           "fala": "Arquivo fechado. Curtiu? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-6451086654284505bd3e22743549ec6b",
@@ -2455,7 +2474,8 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Voo 19, USS Cyclops, Charles Berlitz (1974), o que as estatísticas dizem (Lloyd’s, Guarda Costeira), hipóteses (metano, ondas gigantes, Corrente do Golfo). Longo ≥ 8 min. Veredito do Arquivo.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-801c5ae52324438fae3d10b1c34b99cc",
@@ -2502,7 +2522,8 @@ window.PAUTA = {
           "id": "07",
           "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
@@ -2516,7 +2537,8 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Arquivo completo #2 (egípcio, segue a rotação nórdico → grego → egípcio): Anúbis, mumificação, pesagem do coração (Livro dos Mortos), chacal, Osíris; o que o cinema mudou (A Múmia etc.). Longo ≥ 8 min, voz do Narrador.",
       "url": null,
-      "roteiro": null
+      "roteiro": null,
+      "revisar": null
     },
     {
       "id": "pauta-660d66a0c45845d0963fc53fbb213823",
@@ -2563,7 +2585,8 @@ window.PAUTA = {
           "id": "07",
           "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-742f2ccbdc3456488a82e5396a40c9cb",
@@ -2622,7 +2645,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-434aef0a81415c4e95437ff4feb9987a",
@@ -2681,7 +2705,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-02abcf5a79905d48acfb515fcf39bacf",
@@ -2740,7 +2765,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-2eeed1beaf8a5d2885e363c405e68bfb",
@@ -2799,7 +2825,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-cb5d71fe6b025d729286ff942ef751d5",
@@ -2858,7 +2885,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-664897634c4b5059abc94b919f6832d8",
@@ -2917,7 +2945,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-d801ce69755c5268aaa43a3838ef021b",
@@ -2976,7 +3005,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-1714a85c7b2e5e12a957ed52029f67f6",
@@ -3083,7 +3113,8 @@ window.PAUTA = {
           "id": "20",
           "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-56b4f2f7909f55fb975c7822bff43e53",
@@ -3142,7 +3173,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-d4847d6b50b35f0c90307ca803796789",
@@ -3201,7 +3233,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-b1859251cc365e60b945e0375edd8fa6",
@@ -3260,7 +3293,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-0aa01586284b5565bf668efdbe9fcba6",
@@ -3319,7 +3353,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-747202c2ce075777b809b30417651dfa",
@@ -3378,7 +3413,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-502ae3101b2153bf967e2482f6c83fee",
@@ -3437,7 +3473,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-741f1d0cd6bf5c49a482a0e0225eef77",
@@ -3496,7 +3533,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-29d045894ca05a608af959f5b52b8360",
@@ -3551,7 +3589,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-4c7721cb37c65875b304b7aacc2e3468",
@@ -3606,7 +3645,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-f08e0737c0da5408a61e666eb075ada1",
@@ -3661,7 +3701,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-b51f249e4bfe56cd8805e8f60aa6351c",
@@ -3716,7 +3757,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-b06d09c2912d51348499c5bce3a5aef7",
@@ -3771,7 +3813,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-2124a356418f5b33ac054424c43d5f71",
@@ -3826,7 +3869,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-b6b6c8de8d385bf5a3d5beea3b8079bb",
@@ -3881,7 +3925,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-10e5ca71e6d650b684ec7dc8ec929392",
@@ -3936,7 +3981,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-643b3f48ef26516fae3bd3319402219b",
@@ -3995,7 +4041,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-3b690eb74ae75fdcb3c656f22d6bd795",
@@ -4054,7 +4101,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-5bf50cf51f4d5e688b3ad98eec62f7f9",
@@ -4113,7 +4161,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-979d79ef807f5dbaa992c0f044753641",
@@ -4172,7 +4221,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-d5a3d9b192cf529ba4619c4dc2279eb4",
@@ -4231,7 +4281,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-ce7c647b16175b7b83874a4f579b5c0e",
@@ -4290,7 +4341,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-38a1b68ca2485e048e5192f9c1b22632",
@@ -4381,7 +4433,8 @@ window.PAUTA = {
           "id": "18",
           "fala": "Hoje, aquele lugar se chama Passo Diátlof, em homenagem ao líder do grupo. Pra ler, procure o estudo de Gôm e Púzrin, que é aberto e gratuito. E o livro Dead Mountain, do Donnie Eichar, que reconstrói a viagem com os diários e as fotos. E você? Acredita na avalanche, ou acha que tem coisa escondida? Comenta aí. Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-19f713ae77505a17a2579fb4e126d527",
@@ -4440,7 +4493,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-582d29b6e9565f26903d1427416af03f",
@@ -4499,7 +4553,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-03a57d6722b35c98b5331e777fab7a0a",
@@ -4558,7 +4613,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-adcfd3bc46115bddb8e17d86cb76a23f",
@@ -4617,7 +4673,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-23e6616e973f54f490d24c31cd201fd6",
@@ -4676,7 +4733,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-e0851df35f4d56baaab31e8a94489e7c",
@@ -4735,7 +4793,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-9ef728fc92bb59b296a53bbd8dbf4634",
@@ -4794,7 +4853,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-06620b11a733553fad170763ce38ac39",
@@ -4889,7 +4949,8 @@ window.PAUTA = {
           "id": "19",
           "fala": "E você, qual dessas cenas mais te surpreendeu? Comenta aí! Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-9935e024833d5762974bf764e273c811",
@@ -4948,7 +5009,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-0722bdacb4275110aebf01887c5ab389",
@@ -5011,7 +5073,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-73476acd503b525aaae8640a73b5c53e",
@@ -5070,7 +5133,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-9bcdec45d6e457148fc4370d4a9e7e02",
@@ -5129,7 +5193,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-330a96d6a51d59c6a9d3af758278115b",
@@ -5192,7 +5257,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-52e7ec76253454e78d74d71c13a83823",
@@ -5255,7 +5321,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-78c6722dcc5e58d58f97f36374546c77",
@@ -5314,7 +5381,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-d2d66fc532a1554a9d31d11bcf46e56c",
@@ -5373,7 +5441,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-4ac9e18625125e419e8e92cc8ce87008",
@@ -5432,7 +5501,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-8f015fa374285e50ad4f28f89224d93c",
@@ -5495,7 +5565,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-e9285e2c30a155549f63248ec003b678",
@@ -5550,7 +5621,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-4b29cbd556eb51a6abdee0c98901fdce",
@@ -5609,7 +5681,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-a117e5556acf56c8900eb3f7401977e4",
@@ -5664,7 +5737,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-3dfc2cdc26575328a15c9eaeabf5e0b2",
@@ -5715,7 +5789,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Curte, se inscreve e ativa o sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-47c4fdc1dfc05ad0b2146a04212cfcc3",
@@ -5774,7 +5849,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-2d7043a1f2345eafad17bc8612f43a32",
@@ -5833,7 +5909,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-c35f84b71db75bafaba31a901964e79a",
@@ -5896,7 +5973,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-42f080452ca256048aa69d7252ded89d",
@@ -5955,7 +6033,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-f3966971e9275f43b4a22507e9bab28a",
@@ -6014,7 +6093,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-56fa9330d0ad5745b585823d2d50153d",
@@ -6073,7 +6153,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-fa0a51972fa053a28765118383423b0e",
@@ -6136,7 +6217,8 @@ window.PAUTA = {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-049f1a8faa4c5763a9b347baff51f38a",
@@ -6207,7 +6289,8 @@ window.PAUTA = {
           "id": "13",
           "fala": "Veredito do Arquivo. O Lóki de verdade não é o irmão adotivo do Thor nem o filho do Kratos. É um filho de gigantes contado entre os deuses, que ajuda e trai na mesma história. Seis provas: um poema, uma pedra de forja, uma pedra de Gótland, uma festa de insultos, uma cruz cristã e um ditado de fazenda. E nenhum templo. Pra ler na fonte, procure a Trímskvida e a Lokassena, na Edda Poética, e a Edda em Prosa do Snórri. E você? O Lóki era o vilão ou o único sincero de Ásgard? Comenta aí. Curte, se inscreve e ativa o sininho!"
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-d8b91bdc4c925f4b826e131c4971ab53",
@@ -6286,7 +6369,8 @@ window.PAUTA = {
           "id": "15",
           "fala": "Se quiser ler a base, a indicação é Guerras Secretas, de dois mil e quinze, do Djônatan Rícman e do Ésad Ríbitch. Pra entender a Valéria e as bruxas, a saga Impensável, do Márk Uêid. E pro Capitão gladiador, Planeta Hulk, de dois mil e quinze. Agora me conta: qual dessas mudanças ficou melhor que a HQ? E qual foi a pior? Comenta aí. Curtiu essa história das HQs? Deixa o like, se inscreve e ativa o sininho pra acompanhar as próximas."
         }
-      ]
+      ],
+      "revisar": null
     },
     {
       "id": "pauta-5a9cac95ce3c5b67bd2f6a4411f0b180",
@@ -6373,7 +6457,8 @@ window.PAUTA = {
           "id": "17",
           "fala": "Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
         }
-      ]
+      ],
+      "revisar": null
     }
   ]
 };
