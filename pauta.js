@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T02:19:11-03:00",
+  "checkedAt": "2026-12-22T03:19:53-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T02:19:11-03:00",
+    "lidoEm": "2026-12-22T03:19:53-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
-        "views": 11161,
-        "views7": 1971,
+        "views": 11160,
+        "views7": 1970,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32027,
-        "views7": 7201,
+        "views": 32034,
+        "views7": 7206,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17299,
-        "views7": 7520,
+        "views": 17325,
+        "views7": 7546,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8057,
-        "views7": 2079,
+        "views": 8058,
+        "views7": 2080,
         "videos": 16
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 37,
+        "views": 36,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 653,
+        "views": 655,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 969,
+        "views": 970,
         "likes": 26,
         "comments": null,
         "data": "20261220"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1079,
+        "views": 1083,
         "likes": 31,
         "comments": null,
         "data": "20261218"
@@ -609,7 +609,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4920,
+        "views": 4946,
         "likes": 167,
         "comments": null,
         "data": "20261216"
@@ -729,7 +729,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 94,
+        "views": 95,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -2250,7 +2250,36 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Teoria de fã, número um."
+        },
+        {
+          "id": "02",
+          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
+        },
+        {
+          "id": "03",
+          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
+        },
+        {
+          "id": "04",
+          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
+        },
+        {
+          "id": "05",
+          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
+        },
+        {
+          "id": "06",
+          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
