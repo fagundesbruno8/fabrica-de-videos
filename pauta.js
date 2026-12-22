@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T21:51:05-03:00",
+  "checkedAt": "2026-12-21T22:12:39-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T21:12:05-03:00",
+    "lidoEm": "2026-12-21T22:12:39-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 220,
-        "views": 11035,
+        "views": 11066,
         "views7": 1956,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 31832,
-        "views7": 7030,
+        "views": 31830,
+        "views7": 7031,
         "videos": 32
       },
       "genesis": {
         "inscritos": 94,
-        "views": 17142,
-        "views7": 7373,
+        "views": 17156,
+        "views7": 7384,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8053,
-        "views7": 2077,
+        "views": 8056,
+        "views7": 2078,
         "videos": 16
       }
     },
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3369,
-        "likes": 380,
+        "views": 3400,
+        "likes": 386,
         "comments": null,
         "data": "20261210"
       },
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 125,
+        "views": 123,
         "likes": 4,
         "comments": null,
         "data": "20261219"
@@ -305,7 +305,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 852,
+        "views": 853,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1184,
+        "views": 1185,
         "likes": 23,
         "comments": null,
         "data": "20261219"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1209,
+        "views": 1211,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -481,7 +481,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1743,
+        "views": 1739,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 456,
+        "views": 459,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -601,8 +601,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4785,
-        "likes": 161,
+        "views": 4796,
+        "likes": 164,
         "comments": null,
         "data": "20261216"
       },
@@ -705,7 +705,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 47,
+        "views": 49,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -721,7 +721,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 93,
+        "views": 94,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -729,7 +729,7 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1236,
+        "views": 1237,
         "likes": 30,
         "comments": 1,
         "data": "20261219"
@@ -745,7 +745,7 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 112,
+        "views": 111,
         "likes": 5,
         "comments": null,
         "data": "20261217"
@@ -1465,7 +1465,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis_02_short_altura.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -1661,7 +1661,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-11T19:00:00-03:00",
-      "image": "assets/genesis_03_moises.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=fUFb_DkUcJ0"
     },
@@ -1801,7 +1801,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "HQ × Anime × Cinema",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
@@ -2226,36 +2226,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-2b919dafa9504ee49bc12d5bee934ec5",
@@ -2269,136 +2240,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Ficha 03 · Moisés: Êxodo, cesto no Nilo, pragas, mar Vermelho, Sinai; filmes (Os Dez Mandamentos, O Príncipe do Egito, Êxodo: Deuses e Reis); arqueologia (Ramsés, Merneptah, falta de evidência do êxodo). Longo ≥ 8 min.",
       "url": "https://www.youtube.com/watch?v=fUFb_DkUcJ0",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Um bebê num cesto, descendo o rio Nilo. Dez pragas sobre o Egito. Um mar que se abre ao meio. A história de Moisés é uma das mais contadas do mundo. Mas o que dela dá pra comprovar?"
-        },
-        {
-          "id": "01",
-          "fala": "Porque a Bíblia conta uma coisa, o cinema conta outra, e a arqueologia… a arqueologia tem a resposta mais surpreendente de todas."
-        },
-        {
-          "id": "01b",
-          "fala": "Arquivo Gênesis, ficha número três: Moisés. Vamos abrir!"
-        },
-        {
-          "id": "02",
-          "fala": "Primeiro, o texto. A história está no livro do Êxodo. Os hebreus vivem como escravos no Egito, e o faraó, com medo de que eles se multipliquem, manda matar todos os meninos recém-nascidos."
-        },
-        {
-          "id": "03",
-          "fala": "Uma mãe esconde o filho por três meses. Depois, coloca o bebê num cesto de juncos, vedado com betume, e deixa nas margens do Nilo. Quem encontra o cesto é a própria filha do faraó. Ela adota o menino e dá a ele o nome de Moisés."
-        },
-        {
-          "id": "03b",
-          "fala": "E o nome guarda uma pista. Em egípcio, a palavra mose quer dizer filho, ou nascido de. Ela aparece em nomes de faraós, como Tutmés e Ramsés. Ou seja: Moisés tem um nome com cara de nome egípcio."
-        },
-        {
-          "id": "04",
-          "fala": "Adulto, Moisés mata um capataz egípcio que espancava um hebreu e foge para o deserto de Midiã. Lá, vira pastor, casa e, um dia, vê uma sarça que pega fogo, mas não se consome. É ali que Deus o manda voltar ao Egito e libertar o seu povo."
-        },
-        {
-          "id": "05",
-          "fala": "O faraó diz não. E vêm as dez pragas: a água do Nilo vira sangue, depois rãs, piolhos, moscas, a morte do gado, úlceras, granizo, gafanhotos, escuridão… e, por último, a morte dos primogênitos."
-        },
-        {
-          "id": "06",
-          "fala": "Na noite da última praga, os hebreus marcam as portas com sangue de cordeiro, e a morte passa por cima das suas casas. Essa é a origem da Páscoa judaica, que é celebrada até hoje."
-        },
-        {
-          "id": "07",
-          "fala": "Então vem a saída. E o texto dá um número enorme: seiscentos mil homens a pé, sem contar mulheres e crianças. Isso daria uns dois milhões de pessoas atravessando o deserto."
-        },
-        {
-          "id": "08",
-          "fala": "O mar se abre, o povo passa e o exército do faraó é engolido pelas águas. Depois, no monte Sinai, Moisés recebe as tábuas da lei, com os dez mandamentos. E o povo vaga quarenta anos pelo deserto."
-        },
-        {
-          "id": "09",
-          "fala": "E o final é surpreendente: Moisés nunca entra na terra prometida. Ele sobe o monte Nebo, olha a terra de longe, e morre ali. A Bíblia diz que ninguém sabe onde ele foi enterrado."
-        },
-        {
-          "id": "10",
-          "fala": "Antes de continuar: se você curte abrir essas fichas comigo, se inscreve no canal. Toda semana tem ficha nova por aqui."
-        },
-        {
-          "id": "11",
-          "fala": "Agora, um detalhe que pouca gente conhece. Na Mesopotâmia, circulava a lenda de Sargão, rei da Acádia. E ela começa assim: a mãe coloca o bebê num cesto de juncos, vedado com betume, e solta no rio."
-        },
-        {
-          "id": "11b",
-          "fala": "Igualzinho. Isso não prova que uma história copiou a outra, mas mostra que o bebê salvo das águas era um tema conhecido no mundo antigo, usado pra contar a origem de grandes líderes."
-        },
-        {
-          "id": "12",
-          "fala": "Agora, a tela. Em mil novecentos e cinquenta e seis, Os Dez Mandamentos, de Cecil B. DeMille, com Charlton Heston como Moisés, criou a imagem que todo mundo tem na cabeça: o mar se abrindo em duas paredes de água. A cena ganhou o Oscar de efeitos especiais."
-        },
-        {
-          "id": "13",
-          "fala": "Em mil novecentos e noventa e oito, a animação O Príncipe do Egito mudou o foco: Moisés e o futuro faraó crescem juntos, como irmãos. Isso não está na Bíblia, mas virou o coração do filme."
-        },
-        {
-          "id": "14",
-          "fala": "Em dois mil e catorze, Êxodo: Deuses e Reis, de Ridley Scott, foi pelo caminho oposto. As pragas aparecem como uma reação em cadeia natural: crocodilos atacam, a água fica vermelha, as rãs fogem, vêm moscas e doenças. E o mar não se abre de repente: ele recua, como antes de um tsunami."
-        },
-        {
-          "id": "15",
-          "fala": "E aqui no Brasil teve um fenômeno. A novela Os Dez Mandamentos, da Record, em dois mil e quinze, virou filme no ano seguinte e anunciou um recorde de público, num caso cercado de polêmica sobre ingressos comprados em grandes lotes por igrejas."
-        },
-        {
-          "id": "16",
-          "fala": "Agora, a parte mais delicada: a terra. O que a arqueologia encontrou?"
-        },
-        {
-          "id": "17",
-          "fala": "Primeiro, o que bate. A Bíblia diz que os hebreus construíram uma cidade-armazém chamada Ramsés. E essa cidade existiu: Pi-Ramessés, a capital do faraó Ramsés segundo, no delta do Nilo. Hoje, as ruínas ficam perto da cidade de Qantir."
-        },
-        {
-          "id": "18",
-          "fala": "Também é certo que povos semitas, vindos de Canaã, viveram no delta do Nilo por séculos. E um documento egípcio, o Papiro de Leiden, fala de trabalhadores estrangeiros carregando pedras para uma obra de Ramsés."
-        },
-        {
-          "id": "19",
-          "fala": "E tem a Estela de Merneptah, de mais ou menos mil duzentos e oito antes de Cristo. Nela, um faraó se gaba de ter vencido povos em Canaã. E aparece um nome: Israel. É a primeira vez que essa palavra aparece na história, e ela já está em Canaã, não no Egito."
-        },
-        {
-          "id": "20",
-          "fala": "Agora, o que não bate. Não existe nenhum registro egípcio de Moisés, das pragas ou da fuga de um povo inteiro. Nenhum."
-        },
-        {
-          "id": "21",
-          "fala": "E dois milhões de pessoas por quarenta anos no deserto deixariam rastros: acampamentos, cerâmica, túmulos. Arqueólogos escavaram Cades-Barneia, onde o povo teria passado a maior parte desse tempo, e não acharam sinais de ocupação da época."
-        },
-        {
-          "id": "22",
-          "fala": "Muitos pesquisadores hoje acham que a história pode guardar a memória de um grupo pequeno que saiu do Egito, e que foi crescendo ao ser contada por gerações. Mas é uma hipótese."
-        },
-        {
-          "id": "23",
-          "fala": "E as pragas? Já tentaram explicar com uma erupção de vulcão na ilha de Santorini, com proliferação de algas vermelhas no Nilo, com um papiro egípcio que fala de um rio de sangue. Mas nenhuma explicação fecha as datas ao mesmo tempo."
-        },
-        {
-          "id": "24",
-          "fala": "Veredito do Arquivo. O texto: uma história completa, no Êxodo. A tela: cada época contou o seu Moisés. A terra: confirma o cenário, o Egito de Ramsés, os semitas no delta e Israel em Canaã. Mas não confirma o próprio Moisés, nem a saída de dois milhões de pessoas."
-        },
-        {
-          "id": "25",
-          "fala": "O que sobra é uma das histórias mais influentes da humanidade. Dela vieram a Páscoa, os dez mandamentos e a ideia de um povo que sai da escravidão para a liberdade. Seja qual for a origem, ela mudou o mundo."
-        },
-        {
-          "id": "25x",
-          "fala": "E se você curte os deuses do Egito que aparecem por trás dessas pragas, como Anúbis e Osíris, o Arquivo Mitológico, nosso canal irmão, conta essas histórias."
-        },
-        {
-          "id": "26",
-          "fala": "Pra ler na fonte: Êxodo, capítulos um a quinze. Repare no capítulo catorze, versículo vinte e um: o texto fala de um forte vento leste soprando a noite inteira."
-        },
-        {
-          "id": "27",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente. Arquivo fechado!"
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a73b54f4850b4cc288a1b90cc7ef0beb",
@@ -2469,40 +2311,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": "https://www.youtube.com/shorts/9MX02ez-h0I",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-a155dbeb6eaa45beb8ea17db6a042dc2",
@@ -2530,40 +2339,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/Ogjv3FkjsWY",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
-        },
-        {
-          "id": "02",
-          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
-        },
-        {
-          "id": "03",
-          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
-        },
-        {
-          "id": "04",
-          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
-        },
-        {
-          "id": "05",
-          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
-        },
-        {
-          "id": "06",
-          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
-        },
-        {
-          "id": "07",
-          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-742f2ccbdc3456488a82e5396a40c9cb",
@@ -2577,52 +2353,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 184 palavras. Gancho: A primeira vez que o nome Davi aparece fora da Bíblia não foi escrita por um amigo. Foi escrita por um inimigo.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "A primeira vez que o nome Davi aparece fora da Bíblia não foi escrita por um amigo. Foi escrita por um inimigo.  [tela: DAVI FORA DA BÍBLIA? · destaque dourado: INIMIGO]"
-        },
-        {
-          "id": "8–9 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 10]"
-        },
-        {
-          "id": "9–17 s",
-          "fala": "Em mil novecentos e noventa e três, em Tel Dan, no norte de Israel, arqueólogos viram letras numa pedra reaproveitada num muro.  [tela: TEL DAN · JULHO DE 1993 · Gila Cook · equipe de Avraham Biran]"
-        },
-        {
-          "id": "17–22 s",
-          "fala": "Um pedaço de basalto, em aramaico, do século nove antes de Cristo.  [tela: BASALTO · ARAMAICO · SÉC. IX a.C. · +2 fragmentos em 1994]"
-        },
-        {
-          "id": "22–30 s",
-          "fala": "Quem fala é um rei de Damasco, provavelmente Hazaél, se gabando de matar o rei de Israel e o da Casa de Davi.  [tela: Hazael, rei de Damasco · destaque dourado: “CASA DE DAVI” (BYTDWD)]"
-        },
-        {
-          "id": "30–37 s",
-          "fala": "Casa de Davi era a dinastia dos reis de Judá. Detalhe: na Bíblia, quem mata esses dois reis é Jeú.  [tela: DINASTIA DE JUDÁ · 2 Reis 9: JEÚ mata os dois reis]"
-        },
-        {
-          "id": "37–46 s",
-          "fala": "Uma minoria contesta, porque falta o ponto entre as palavras. Mas, para a maioria, é a menção mais antiga de Davi fora da Bíblia.  [tela: DEBATE: sem ponto entre BYT e DWD · destaque dourado: MAIORIA ACEITA]"
-        },
-        {
-          "id": "46–60 s",
-          "fala": "Ou seja: a pedra não prova as histórias de Davi. Mas mostra que, mais de um século depois, até os inimigos conheciam a dinastia dele. E você, acha que vão achar o nome do próprio Davi? Comenta aí!  [tela: RESPOSTA: até os inimigos conheciam a CASA DE DAVI · c. 1000 a.C. → c. 840 a.C. · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "60–67 s",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acha que vão achar o nome do próprio Davi? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-434aef0a81415c4e95437ff4feb9987a",
@@ -2636,52 +2367,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 185 palavras. Gancho: Pôncio Pilatos, o homem que mandou crucificar Jesus, existiu mesmo? Durante dezenove séculos, não apareceu nenhuma inscrição da época com o nome dele.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Pôncio Pilatos, o homem que mandou crucificar Jesus, existiu mesmo? Durante dezenove séculos, não apareceu nenhuma inscrição da época com o nome dele.  [tela: PILATOS EXISTIU? · destaque dourado: NENHUMA INSCRIÇÃO]"
-        },
-        {
-          "id": "8–10 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 11]"
-        },
-        {
-          "id": "10–17 s",
-          "fala": "Até que, em mil novecentos e sessenta e um, arqueólogos italianos escavavam o teatro romano de Cesareia, no litoral de Israel.  [tela: CESAREIA · JUNHO DE 1961 · equipe de Antonio Frova]"
-        },
-        {
-          "id": "17–24 s",
-          "fala": "Um bloco de calcário tinha virado degrau de escada, séculos depois. E, numa das faces, havia letras em latim.  [tela: BLOCO DE CALCÁRIO · reaproveitado como DEGRAU]"
-        },
-        {
-          "id": "24–32 s",
-          "fala": "Dá pra ler: Pôncio Pilatos, prefeito da Judeia. E ele dedica um Tiberiêum, uma obra em honra do imperador Tibério.  [tela: [PO]NTIVS PILATVS · [PRAEF]ECTVS IVDA[EA]E · TIBERIEVM]"
-        },
-        {
-          "id": "32–41 s",
-          "fala": "O detalhe é o título. O historiador Tácito, décadas depois, chamou Pilatos de procurador. A pedra mostra o cargo da época: prefeito, um governador com comando militar.  [tela: Tácito: PROCURADOR × pedra: destaque dourado PREFEITO]"
-        },
-        {
-          "id": "41–46 s",
-          "fala": "O original está no Museu de Israel. Em Cesareia, fica uma réplica.  [tela: ORIGINAL: Museu de Israel · RÉPLICA: Cesareia]"
-        },
-        {
-          "id": "46–60 s",
-          "fala": "Então, sim: Pilatos existiu. Governou a Judeia de vinte e seis a trinta e seis depois de Cristo, e também aparece em Flávio Josefo e Fílon. E você, acha que vão achar mais objetos com o nome dele? Comenta aí!  [tela: RESPOSTA: SIM · prefeito da Judeia, 26–36 d.C. · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "60–67 s",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acha que vão achar mais objetos com o nome dele? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-02abcf5a79905d48acfb515fcf39bacf",
@@ -2990,100 +2676,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Longo (modo jogo) · roteiro já pronto · 1436 palavras.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Uma pedra escura, com mais de três metros de altura. Um faraó contando vantagem. E, quase no fim do texto, uma palavra que ninguém esperava achar num monumento egípcio: Israel. Hoje a missão é decifrar essa linha em cinco pistas: a pedra, a lista, o sinal, a semente e a cena. Quatro delas fecham. E uma ainda divide os especialistas até hoje."
-        },
-        {
-          "id": "01",
-          "fala": "Pista um: a pedra. Ela está no Museu Egípcio do Cairo, e é um bloco de granito escuro com mais de três metros de altura. O texto foi gravado no quinto ano do reinado do faraó Merneptah, por volta de mil duzentos e oito antes de Cristo. Merneptah era filho de Ramsés segundo, o faraó mais famoso do Egito. E subiu ao trono já velho, porque o pai reinou por mais de sessenta anos e vários irmãos mais velhos morreram antes dele."
-        },
-        {
-          "id": "02",
-          "fala": "E tem um detalhe curioso: a pedra é reciclada. Ela foi feita primeiro para outro faraó, Amenófis terceiro, mais de cento e cinquenta anos antes. Merneptah aproveitou o bloco e mandou gravar o seu texto no verso. Placar: pista um, fechada. Temos a pedra, o faraó e a data. Mas falta a pergunta principal: o que o nome Israel estava fazendo num monumento egípcio?"
-        },
-        {
-          "id": "03",
-          "fala": "Pra entender, a gente volta a mil oitocentos e noventa e seis. O arqueólogo inglês Flínders Pítri está escavando em Tebas, a atual Luxor, nas ruínas do templo funerário de Merneptah. Lá, ele encontra a estela. E chama um especialista em hieróglifos, o alemão Vílhelm Shpíguelberg, pra ler a inscrição. Segundo o relato do próprio Pítri, o colega empacou num nome perto do final. E Pítri disse: isso é Israel."
-        },
-        {
-          "id": "04",
-          "fala": "Pítri contou depois que, naquela noite, disse que essa pedra ia ficar mais famosa do que qualquer outra coisa que ele já tinha achado. E ficou. Mas antes de comemorar, é preciso ler o resto. E aqui vem a primeira surpresa: quase todo o texto nem fala de Canaã. A maior parte das vinte e oito linhas celebra uma vitória contra os líbios, que tinham invadido o Egito pelo oeste. Só no final o faraó olha pro outro lado do mapa."
-        },
-        {
-          "id": "04b",
-          "fala": "E por que um faraó se importaria com Canaã? Porque, naquela época, Canaã era praticamente quintal do Egito. Os faraós controlavam as cidades da região, cobravam tributo e mantinham soldados por lá. Uma revolta em Canaã era problema de casa. E a estela lista quem foi castigado."
-        },
-        {
-          "id": "05",
-          "fala": "Pista dois: a lista. O texto diz, mais ou menos assim: Canaã foi saqueada. Ascalom foi levada. Gezer foi capturada. Yenoam ficou como se não existisse. Israel está devastado, a sua semente não existe mais. Repara na geografia. Ascalom fica no litoral. Gezer, na planície, perto das colinas. Yenoam, provavelmente, mais ao norte, perto do rio Jordão. E Israel aparece na mesma lista. Pista dois, fechada: Israel está no meio dos povos de Canaã."
-        },
-        {
-          "id": "06",
-          "fala": "Mas o escriba egípcio não escreveu Israel do mesmo jeito que escreveu as cidades. Ele usou um sinal diferente. Um sinal pequeno, quase escondido. E é ele que diz quem era Israel em mil e duzentos antes de Cristo."
-        },
-        {
-          "id": "07",
-          "fala": "Pista três: o sinal. A escrita egípcia usa os chamados determinativos. São desenhos que não se leem em voz alta. Eles só indicam que tipo de coisa é aquela palavra. Ascalom, Gezer e Yenoam levam o sinal de terra estrangeira, que parece três colinas. É o jeito egípcio de dizer: isso é um lugar, uma cidade, um território. Já Israel leva outro sinal: um homem e uma mulher sentados, com três tracinhos de plural. Isso quer dizer: gente. Um povo."
-        },
-        {
-          "id": "08",
-          "fala": "A maioria dos especialistas lê assim: por volta de mil e duzentos antes de Cristo, Israel ainda não era um reino com capital e rei. Era um povo, grande o suficiente pra um faraó querer se gabar de ter vencido. Pista três, fechada. E isso conversa com a Bíblia. No livro dos Juízes, Israel é exatamente isso: tribos sem rei, espalhadas pelas colinas de Canaã."
-        },
-        {
-          "id": "09",
-          "fala": "Três pistas de cinco. Antes da quarta: se você curte abrir esses arquivos comigo, se inscreve no canal. É rápido, e a próxima pista é a frase mais estranha da pedra."
-        },
-        {
-          "id": "10",
-          "fala": "Pista quatro: a semente. A frase completa é: Israel está devastado, a sua semente não existe mais. Parece o fim de um povo. Mas a palavra egípcia usada ali pode querer dizer duas coisas. Pode ser descendência, os filhos. Ou pode ser grão, a colheita. Se for grão, o faraó estaria dizendo que destruiu as plantações. E isso indicaria que Israel já era um povo de agricultores."
-        },
-        {
-          "id": "11",
-          "fala": "Os especialistas discutem essa leitura até hoje. Mas, de um jeito ou de outro, tem uma coisa que a frase errou feio. Israel não acabou. O faraó que se gabou de apagar Israel acabou ficando famoso justamente por causa desse nome. Pista quatro, fechada, com um asterisco. Agora, a pista que não fecha."
-        },
-        {
-          "id": "11b",
-          "fala": "E o próprio Merneptah? A múmia dele foi achada em mil oitocentos e noventa e oito, escondida com outras múmias reais numa tumba do Vale dos Reis. Em dois mil e vinte e um, ela atravessou o Cairo num desfile, rumo a um museu novo. Hoje, o faraó e a pedra estão na mesma cidade."
-        },
-        {
-          "id": "12",
-          "fala": "Pista cinco: a cena. Em Karnak, o maior templo do Egito, existe uma parede com relevos de batalha. Por muito tempo, eles foram atribuídos a Ramsés segundo. Mas, nos anos setenta, o egiptólogo americano Frank Iúrco defendeu que as cenas eram de Merneptah. E que mostravam a mesma campanha da estela: Ascalom sendo atacada, outras cidades de Canaã e um grupo de pessoas que seriam o Israel da pedra."
-        },
-        {
-          "id": "13",
-          "fala": "Se ele estiver certo, a gente teria o primeiro retrato dos israelitas da história, vestidos como os outros cananeus. Mas outros especialistas discordam. O israelense Ânson Rêini, por exemplo, achava que o Israel da cena seriam outras figuras: pastores que os egípcios chamavam de shasu. E há quem duvide até que os relevos sejam de Merneptah. A pista cinco leva o carimbo: em debate."
-        },
-        {
-          "id": "14",
-          "fala": "E não é o único debate. Há quem leia o nome da estela não como Israel, mas como Jezreel, um vale no norte de Canaã. É uma posição minoritária. E, no Museu Egípcio de Berlim, existe um pedestal de estátua com um nome parecido, que seria ainda mais antigo. Mas a leitura é tão incerta que a maioria dos especialistas continua com Merneptah como o primeiro registro seguro."
-        },
-        {
-          "id": "15",
-          "fala": "E o chão? O que a terra diz sobre esse Israel de mil e duzentos antes de Cristo? Justamente nessa época, as colinas centrais de Canaã, que antes tinham pouca gente, ganham centenas de vilarejos pequenos. Casas simples, cisternas, terraços para plantar. E um detalhe que os arqueólogos adoram: nesses vilarejos quase não aparecem ossos de porco, que eram comuns em outros sítios da região."
-        },
-        {
-          "id": "16",
-          "fala": "Muitos pesquisadores ligam esses vilarejos ao povo que a estela chama de Israel. Não dá pra cravar, porque uma vila não tem placa com nome. Mas o tempo e o lugar batem: um povo de agricultores, nas colinas, sem cidade grande e sem rei. O retrato da pedra e o retrato do livro dos Juízes."
-        },
-        {
-          "id": "17",
-          "fala": "Depois da estela, o nome Israel some dos registros de fora por mais de três séculos. Ele só volta no século nove antes de Cristo, e aí já como reino. Num monumento assírio, o rei Acabe aparece como o israelita, com dois mil carros de guerra. E na estela de Mesa, um rei de Moabe se gaba de ter vencido Israel. É o mesmo nome, agora com rei, exército e território. E numa pedra achada em Tel Dã, em mil novecentos e noventa e três, aparece um rei de Israel e até a expressão casa de Davi."
-        },
-        {
-          "id": "18",
-          "fala": "Veredito do Arquivo. Pista um, a pedra: fechada. Pista dois, a lista: fechada. Pista três, o sinal de povo: fechada. Pista quatro, a semente: fechada, com asterisco. Pista cinco, a cena de Karnak: em debate. O que a pedra prova é simples e enorme: há mais de três mil e duzentos anos, já existia em Canaã um povo chamado Israel. E um faraó achou importante dizer que tinha vencido esse povo."
-        },
-        {
-          "id": "19",
-          "fala": "Pra ler na fonte: o livro dos Juízes, capítulo cinco. É o cântico de Débora, considerado um dos poemas mais antigos da Bíblia. Ele cita as tribos de Israel, sem rei, vivendo entre as colinas e os vales de Canaã. Leia pensando na estela: é o mesmo povo, visto de dentro, e não pelos olhos de um faraó."
-        },
-        {
-          "id": "20",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-56b4f2f7909f55fb975c7822bff43e53",
@@ -3392,52 +2985,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: O pai de Ramsés Segundo se chamava Séti: 'o de Set'. Por que um faraó teria o nome do vilão do Egito?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "O pai de Ramsés Segundo se chamava Séti: 'o de Set'. Por que um faraó teria o nome do vilão do Egito?  [tela: SETI I = 'O DE SET' · PAI DE RAMSÉS II]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número onze.  [tela: MITOS EM 1 MINUTO Nº 11]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Porque, por muito tempo, Set não foi vilão: ia na proa da barca do Sol, furando a serpente Apófis, o caos que queria engolir o Sol.  [tela: SET CONTRA APÓFIS · LIVRO DOS MORTOS DE CHERITWEBESHET · MUSEU DO CAIRO]"
-        },
-        {
-          "id": "20–30 s",
-          "fala": "Há mais de quatro mil e seiscentos anos, o rei Péribsen pôs o animal de Set no alto do próprio nome, no lugar do falcão de Hórus.  [tela: PERIBSEN · 2ª DINASTIA · c. 2700 a.C. · SET NO LUGAR DO FALCÃO]"
-        },
-        {
-          "id": "30–35 s",
-          "fala": "E nesta estátua, Hórus e Set coroam juntos o faraó Ramsés Terceiro.  [tela: HÓRUS E SET COROAM RAMSÉS III · c. 1180 a.C. · MUSEU DO CAIRO]"
-        },
-        {
-          "id": "35–43 s",
-          "fala": "Já nos Textos das Pirâmides, Set mata o irmão, Osíris. Mas era um caos necessário: a força do deserto, das tempestades e dos estrangeiros.  [tela: TEXTOS DAS PIRÂMIDES · c. 2350 a.C. · SET MATA OSÍRIS]"
-        },
-        {
-          "id": "43–55 s",
-          "fala": "A virada veio quando o Egito foi dominado por povos de fora, como os persas. O deus dos estrangeiros virou o deus do inimigo e foi raspado das paredes, como em Karnak.  [tela: KARNAK: SET RASPADO DA PAREDE · ESTELA DE PERIBSEN: ANIMAL DE SET APAGADO]"
-        },
-        {
-          "id": "55–63 s",
-          "fala": "Então, Set virou vilão não só pelo mito, mas porque o Egito ganhou inimigos de fora, e ele era o deus deles.  [tela: DEUS DOS ESTRANGEIROS → DEUS DO INIMIGO]"
-        },
-        {
-          "id": "63–69 s",
-          "fala": "Pra você, Set era vilão ou incompreendido? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: VILÃO OU INCOMPREENDIDO? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Pra você, Set era vilão ou incompreendido? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-741f1d0cd6bf5c49a482a0e0225eef77",
@@ -3451,52 +2999,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~67 s · 185 palavras. Gancho: Por que um olho arrancado virou o amuleto mais famoso do Egito?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–4 s",
-          "fala": "Por que um olho arrancado virou o amuleto mais famoso do Egito?  [tela: POR QUE O OLHO DE HÓRUS VIROU AMULETO?]"
-        },
-        {
-          "id": "4–7 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número doze.  [tela: MITOS EM 1 MINUTO Nº 12]"
-        },
-        {
-          "id": "7–18 s",
-          "fala": "Na briga pelo trono, Set arrancou o olho de Hórus. Os Textos das Pirâmides, de mais de quatro mil anos, citam esse olho em cerca de um quarto dos feitiços.  [tela: TEXTOS DAS PIRÂMIDES · c. 2350–2200 a.C. · O OLHO EM ~1/4 DOS FEITIÇOS]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "Quem cura é Tót, o deus da sabedoria. Num papiro mais novo, é a deusa Hátor, com leite de gazela. O olho curado virou udját: 'o inteiro', 'o que está são'.  [tela: TOT (THOTH) · PAPIRO CHESTER BEATTY I · HATHOR · WEDJAT = 'O INTEIRO']"
-        },
-        {
-          "id": "29–39 s",
-          "fala": "E Hórus deu esse olho ao pai morto, Osíris, pra ele voltar a viver. Por isso, toda oferenda aos mortos passou a se chamar Olho de Hórus.  [tela: OFERENDA = 'OLHO DE HÓRUS' · TUMBA DE PASHEDU (TT3), DEIR EL-MEDINA]"
-        },
-        {
-          "id": "39–45 s",
-          "fala": "Repara: a risca embaixo do olho lembra a marca que o falcão tem no rosto.  [tela: A RISCA DO OLHO = A MARCA DO FALCÃO]"
-        },
-        {
-          "id": "45–52 s",
-          "fala": "E os embalsamadores punham o olho bem em cima do corte por onde tiravam os órgãos da múmia, como nesta placa.  [tela: PLACA SOBRE O CORTE DO EMBALSAMAMENTO · MET]"
-        },
-        {
-          "id": "52–61 s",
-          "fala": "Então, virou amuleto porque era o olho que foi destruído e voltou inteiro. Quem usava queria isso: proteção, cura e voltar inteiro, até da morte.  [tela: PROTEÇÃO · CURA · VOLTAR INTEIRO]"
-        },
-        {
-          "id": "61–67 s",
-          "fala": "Você já viu esse olho por aí? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: JÁ VIU ESSE OLHO POR AÍ? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você já viu esse olho por aí? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-29d045894ca05a608af959f5b52b8360",
@@ -3950,52 +3453,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~67 s · 171 palavras. Gancho: Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.  [tela: CROATOAN]"
-        },
-        {
-          "id": "7–17 s",
-          "fala": "Arquivo Inexplicado. Dossiê número sete: a colônia perdida de Rôanôuk. Mil quinhentos e oitenta e sete: colonos ingleses chegam a uma ilha da atual Carolina do Norte.  [tela: ROANOKE · 1587 · ATUAL CAROLINA DO NORTE (EUA)]"
-        },
-        {
-          "id": "17–25 s",
-          "fala": "Ali nasce Virgínia Dér, primeira criança inglesa do Novo Mundo. O avô, o governador Djón Uáit, vai à Inglaterra buscar suprimentos.  [tela: VIRGINIA DARE · NETA DO GOVERNADOR JOHN WHITE]"
-        },
-        {
-          "id": "25–31 s",
-          "fala": "Mas vem a guerra com a Armada espanhola, e ele só volta três anos depois.  [tela: 1588: ARMADA ESPANHOLA · VOLTA SÓ EM 18/08/1590]"
-        },
-        {
-          "id": "31–37 s",
-          "fala": "As casas estavam desmontadas. Ninguém. Numa árvore, as letras C, R, O. No poste, a palavra inteira.  [tela: ÁRVORE: \"CRO\" · POSTE: \"CROATOAN\"]"
-        },
-        {
-          "id": "37–45 s",
-          "fala": "A pista: tinham combinado que, se saíssem em perigo, entalhariam uma cruz. Não havia cruz. Nem corpos, nem túmulos.  [tela: SINAL DE PERIGO COMBINADO: UMA CRUZ · NÃO HAVIA]"
-        },
-        {
-          "id": "45–58 s",
-          "fala": "Crôatôan era uma ilha vizinha, hoje Rátteras, e o povo indígena aliado de lá. A teoria mais aceita: os colonos foram viver com eles. Em Rátteras, arqueólogos acharam objetos europeus, mas não a prova definitiva.  [tela: CROATOAN = ATUAL ILHA DE HATTERAS]"
-        },
-        {
-          "id": "58–62 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "62–67 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-3b690eb74ae75fdcb3c656f22d6bd795",
@@ -4009,52 +3467,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~68 s · 172 palavras. Gancho: Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.  [tela: 1948 · SEM NOME · ETIQUETAS ARRANCADAS]"
-        },
-        {
-          "id": "8–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número oito: o Homem de Sâmerton. Adelaide, mil novecentos e quarenta e oito. Encostado no muro da praia, de terno, como se dormisse.  [tela: 01/12/1948 · PRAIA DE SOMERTON · ADELAIDE]"
-        },
-        {
-          "id": "18–22 s",
-          "fala": "A autópsia indicava veneno, mas nenhum foi achado.  [tela: VENENO? NÃO ENCONTRADO · NINGUÉM O RECONHECEU]"
-        },
-        {
-          "id": "22–31 s",
-          "fala": "Meses depois, no bolsinho secreto da calça, acharam o papel: a última página de um livro de poemas persas. Tamám Xud quer dizer: acabou.  [tela: \"TAMÁM SHUD\" = \"ACABOU\" (RUBAIYAT)]"
-        },
-        {
-          "id": "31–39 s",
-          "fala": "O livro apareceu num carro. Na contracapa, um código nunca decifrado e o telefone de uma enfermeira que morava perto. Ela negou conhecê-lo.  [tela: CÓDIGO NUNCA DECIFRADO]"
-        },
-        {
-          "id": "39–53 s",
-          "fala": "Em dois mil e vinte e dois, cientistas tiraram DNA de cabelos presos no molde de gesso do rosto. O nome: Carl Uéb, engenheiro de Mélburn. E o nome Kín, na mala, pode ser do cunhado.  [tela: 2022 · DNA: CARL \"CHARLES\" WEBB?]"
-        },
-        {
-          "id": "53–58 s",
-          "fala": "A polícia ainda não confirmou. A morte e o código seguem sem resposta.  [tela: POLÍCIA: CONFIRMAÇÃO PENDENTE]"
-        },
-        {
-          "id": "58–63 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "63–68 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-5bf50cf51f4d5e688b3ad98eec62f7f9",
@@ -4068,52 +3481,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.  [tela: O SOM DE 1997 · MICROFONES A +3.000 km UM DO OUTRO]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número nove: o Blup. Mil novecentos e noventa e sete. A Nôa, agência oceânica americana, escutava vulcões submarinos com microfones debaixo d'água.  [tela: NOAA · HIDROFONES NO PACÍFICO]"
-        },
-        {
-          "id": "18–26 s",
-          "fala": "E gravou um ronco grave, que subia de tom por quase um minuto, vindo do extremo sul do Pacífico.  [tela: ~1 MINUTO · SUBINDO DE TOM · PACÍFICO SUL]"
-        },
-        {
-          "id": "26–30 s",
-          "fala": "Parecia som de animal. Mas era forte demais para qualquer baleia.  [tela: FORTE DEMAIS PARA UMA BALEIA]"
-        },
-        {
-          "id": "30–38 s",
-          "fala": "A internet enlouqueceu. Monstro marinho? Teve quem ligasse o som ao Ktúlu, a criatura inventada por Lâvcraft, que dormiria no Pacífico Sul.  [tela: CTHULHU? É FICÇÃO (LOVECRAFT, 1928)]"
-        },
-        {
-          "id": "38–51 s",
-          "fala": "A resposta veio do gelo. A agência levou microfones para perto da Antártida e gravou terremotos de gelo. Em dois mil e oito, ouviu um áisberg gigante se partir: som quase igual ao do Blup.  [tela: 2008 · ICEBERG A53A SE PARTINDO · MESMO \"SOM\"]"
-        },
-        {
-          "id": "51–57 s",
-          "fala": "Conclusão da Nôa: o Blup foi um áisberg se soltando de uma geleira da Antártida.  [tela: EXPLICAÇÃO OFICIAL: TERREMOTO DE GELO]"
-        },
-        {
-          "id": "57–64 s",
-          "fala": "Veredito do Arquivo: caso resolvido. E você, o que acha? Ainda tem algo lá embaixo? Comenta aí.  [tela: STATUS: RESOLVIDO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Ainda tem algo lá embaixo? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-979d79ef807f5dbaa992c0f044753641",
@@ -4127,52 +3495,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Esta foto foi tirada com a tripulação a bordo. Dias depois, o navio apareceu encalhado, de velas abertas e sem ninguém.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Esta foto foi tirada com a tripulação a bordo. Dias depois, o navio apareceu encalhado, de velas abertas e sem ninguém.  [tela: JAN. 1921 · A ÚLTIMA FOTO COM A TRIPULAÇÃO]"
-        },
-        {
-          "id": "8–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número dez: o Kérol Díring. Uma escuna de cinco mastros voltando do Rio de Janeiro, em mil novecentos e vinte e um.  [tela: CARROLL A. DEERING · 5 MASTROS · VOLTANDO DO RIO]"
-        },
-        {
-          "id": "18–24 s",
-          "fala": "A viagem ia mal. Numa parada em Barbados, o imediato, bêbado, jurou que ia pegar o capitão.  [tela: AMEAÇA EM BARBADOS]"
-        },
-        {
-          "id": "24–33 s",
-          "fala": "Perto da costa americana, um homem ruivo, com sotaque estrangeiro, gritou a um navio-farol que tinham perdido as âncoras. Não parecia oficial.  [tela: \"PERDEMOS AS ÂNCORAS\"]"
-        },
-        {
-          "id": "33–43 s",
-          "fala": "Trinta e um de janeiro: a escuna é achada no Cabo Rátteras. Sem botes, diário de bordo, instrumentos ou pertences. Na cozinha, comida separada. A bordo, só gatos.  [tela: 31/01/1921 · ENCALHADA · SEM NINGUÉM]"
-        },
-        {
-          "id": "43–49 s",
-          "fala": "Um bilhete numa garrafa falava de piratas. Era falso: o próprio pescador que achou tinha escrito.  [tela: BILHETE NA GARRAFA = FRAUDE]"
-        },
-        {
-          "id": "49–58 s",
-          "fala": "O governo investigou piratas, contrabandistas, até comunistas. A suspeita mais forte foi motim. Mas ninguém foi achado, e o caso fechou sem conclusão.  [tela: SUSPEITA MAIS FORTE: MOTIM · SEM CONCLUSÃO]"
-        },
-        {
-          "id": "58–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Motim ou piratas? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Motim ou piratas? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-d5a3d9b192cf529ba4619c4dc2279eb4",
@@ -4186,52 +3509,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 174 palavras. Gancho: Um adolescente surge do nada numa cidade alemã, mal sabendo falar, com uma carta na mão. Ninguém sabe de onde ele veio.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Um adolescente surge do nada numa cidade alemã, mal sabendo falar, com uma carta na mão. Ninguém sabe de onde ele veio.  [tela: 1828 · UM MENINO SEM PASSADO]"
-        },
-        {
-          "id": "8–17 s",
-          "fala": "Arquivo Inexplicado. Dossiê número onze: Káspar Ráuzer. Nuremberg, mil oitocentos e vinte e oito. Repetia: quero ser da cavalaria, como meu pai.  [tela: 26/05/1828 · NUREMBERG · \"QUERO SER DA CAVALARIA\"]"
-        },
-        {
-          "id": "17–23 s",
-          "fala": "A carta dizia que ele foi deixado bebê com um trabalhador pobre e nunca saíra de casa.  [tela: A CARTA QUE ELE CARREGAVA (1828)]"
-        },
-        {
-          "id": "23–32 s",
-          "fala": "Ele contou que cresceu numa cela escura, a pão e água. Surgiu o boato: seria um príncipe de Báden, trocado no berço.  [tela: CELA ESCURA · PÃO E ÁGUA · \"PRÍNCIPE DE BADEN?\"]"
-        },
-        {
-          "id": "32–42 s",
-          "fala": "Cinco anos depois, ele chega em casa esfaqueado. Diz que um estranho o atacou e deixou uma bolsinha. Dentro, este bilhete, escrito ao contrário. Três dias depois, morre.  [tela: 1833 · O BILHETE EM ESCRITA ESPELHADA]"
-        },
-        {
-          "id": "42–49 s",
-          "fala": "Mas o bilhete tinha os erros de escrita do próprio Káspar. Muitos acham que ele se feriu sozinho.  [tela: OS ERROS DE ESCRITA ERAM DO PRÓPRIO KASPAR]"
-        },
-        {
-          "id": "49–59 s",
-          "fala": "E o príncipe? Em dois mil e vinte e quatro, o DNA dos cabelos dele descartou a família de Báden. Quem ele era, ninguém sabe.  [tela: DNA (2024): NÃO ERA PRÍNCIPE]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-ce7c647b16175b7b83874a4f579b5c0e",
@@ -4245,52 +3523,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Num vale da Noruega, bolas de luz surgem do nada, ficam paradas no ar e às vezes disparam em alta velocidade. Ninguém sabe explicar.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Num vale da Noruega, bolas de luz surgem do nada, ficam paradas no ar e às vezes disparam em alta velocidade. Ninguém sabe explicar.  [tela: LUZES QUE NINGUÉM EXPLICA]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número doze: as luzes de Réssdalen. Um vale de doze quilômetros, com relatos desde pelo menos os anos trinta.  [tela: HESSDALEN · NORUEGA · RELATOS DESDE OS ANOS 1930]"
-        },
-        {
-          "id": "18–25 s",
-          "fala": "Brancas, amarelas ou vermelhas, de dia ou de noite. Às vezes duram segundos. Às vezes, mais de uma hora.  [tela: BRANCAS · AMARELAS · VERMELHAS · DE SEGUNDOS A +1 HORA]"
-        },
-        {
-          "id": "25–31 s",
-          "fala": "Entre oitenta e um e oitenta e quatro, virou febre: de quinze a vinte aparições por semana.  [tela: 1981–1984: 15 A 20 APARIÇÕES POR SEMANA]"
-        },
-        {
-          "id": "31–42 s",
-          "fala": "E aí o mistério virou ciência: desde mil novecentos e noventa e oito, uma estação automática registra as luzes com câmeras e sensores, e cientistas analisam a luz delas.  [tela: DESDE 1998: ESTAÇÃO AUTOMÁTICA DE MEDIÇÃO]"
-        },
-        {
-          "id": "42–48 s",
-          "fala": "Parte dos casos era avião, farol de carro, estrela ou miragem. Outra parte, não.  [tela: ALGUNS: AVIÕES, CARROS, ESTRELAS · OUTROS: ?]"
-        },
-        {
-          "id": "48–59 s",
-          "fala": "As hipóteses: poeira das minas queimando no ar, um plasma gerado pelo gás radônio, ou o vale funcionando como uma bateria natural, com o rio no meio. Nenhuma foi comprovada.  [tela: POEIRA? PLASMA? BATERIA NATURAL? NADA COMPROVADO]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ]
+      "roteiro": null
     },
     {
       "id": "pauta-38a1b68ca2485e048e5192f9c1b22632",
