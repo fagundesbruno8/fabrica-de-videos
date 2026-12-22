@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T20:11:30-03:00",
+  "checkedAt": "2026-12-21T21:12:05-03:00",
   "metricas": {
-    "lidoEm": "2026-12-21T20:11:29-03:00",
+    "lidoEm": "2026-12-21T21:12:05-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 219,
-        "views": 11014,
-        "views7": 2211,
+        "inscritos": 220,
+        "views": 11035,
+        "views7": 1956,
         "videos": 31
       },
       "multiverso": {
-        "inscritos": 262,
-        "views": 31817,
-        "views7": 7704,
+        "inscritos": 265,
+        "views": 31832,
+        "views7": 7030,
         "videos": 32
       },
       "genesis": {
-        "inscritos": 95,
-        "views": 17114,
-        "views7": 8092,
+        "inscritos": 94,
+        "views": 17142,
+        "views7": 7373,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8046,
-        "views7": 2518,
+        "views": 8053,
+        "views7": 2077,
         "videos": 16
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 23,
+        "views": 26,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3351,
-        "likes": 378,
+        "views": 3369,
+        "likes": 380,
         "comments": null,
         "data": "20261210"
       },
@@ -281,7 +281,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 3,
+        "views": 4,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 123,
+        "views": 125,
         "likes": 4,
         "comments": null,
         "data": "20261219"
@@ -297,7 +297,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 430,
+        "views": 435,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -377,8 +377,8 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1069,
-        "likes": 28,
+        "views": 1074,
+        "likes": 31,
         "comments": null,
         "data": "20261218"
       },
@@ -401,7 +401,7 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1242,
+        "views": 1243,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -481,7 +481,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1742,
+        "views": 1743,
         "likes": 36,
         "comments": 1,
         "data": "20261206"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 453,
+        "views": 456,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -601,8 +601,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4760,
-        "likes": 158,
+        "views": 4785,
+        "likes": 161,
         "comments": null,
         "data": "20261216"
       },
@@ -729,7 +729,7 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1231,
+        "views": 1236,
         "likes": 30,
         "comments": 1,
         "data": "20261219"
@@ -777,7 +777,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1251,
+        "views": 1252,
         "likes": 26,
         "comments": 1,
         "data": "20261213"
@@ -785,7 +785,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1205,
+        "views": 1206,
         "likes": 26,
         "comments": null,
         "data": "20261212"
