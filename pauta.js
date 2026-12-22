@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T22:34:15-03:00",
+  "checkedAt": "2026-12-21T22:37:49-03:00",
   "metricas": {
     "lidoEm": "2026-12-21T22:12:39-03:00",
     "canais": {
@@ -5992,7 +5992,7 @@ window.PAUTA = {
         },
         {
           "id": "43–50 s",
-          "fala": "A teoria do náufrago diz que eles pousaram no atol de Nikumarôro, mais ao sul. A mancha ficava lá.  [tela: HIPÓTESE DO NÁUFRAGO · NIKUMARORO (~650 KM AO SUL)]"
+          "fala": "A teoria do náufrago diz que eles pousaram no atol de Nikumarôro, mais ao sul. A mancha ficava lá.  [tela: HIPÓTESE DO NÁUFRAGO · NIKUMARORO (~650 KM A SUDESTE)]"
         },
         {
           "id": "50–55 s",
