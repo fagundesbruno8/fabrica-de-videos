@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T05:21:17-03:00",
+  "checkedAt": "2026-12-22T06:21:59-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T05:21:17-03:00",
+    "lidoEm": "2026-12-22T06:21:59-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
-        "views": 11174,
-        "views7": 1975,
+        "views": 11167,
+        "views7": 1976,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32043,
-        "views7": 7215,
+        "views": 32117,
+        "views7": 7288,
         "videos": 33
       },
       "genesis": {
@@ -24,7 +24,7 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8060,
+        "views": 8061,
         "views7": 2080,
         "videos": 16
       }
@@ -113,7 +113,7 @@ window.PAUTA = {
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Os números #Shorts",
-        "views": 554,
+        "views": 555,
         "likes": 13,
         "comments": null,
         "data": "20261220"
@@ -193,7 +193,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3486,
+        "views": 3478,
         "likes": 392,
         "comments": null,
         "data": "20261210"
@@ -289,15 +289,15 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 200,
-        "likes": 5,
+        "views": 248,
+        "likes": 6,
         "comments": null,
         "data": "20261219"
       },
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 449,
+        "views": 450,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 78,
+        "views": 102,
         "likes": 5,
         "comments": null,
         "data": "20261222"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1083,
+        "views": 1084,
         "likes": 31,
         "comments": null,
         "data": "20261218"
@@ -793,7 +793,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1206,
+        "views": 1207,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -3280,7 +3280,48 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 178 palavras. Gancho: Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "0–8 s",
+          "fala": "Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.  [tela: O GALACTUS JÁ FOI UMA NUVEM (destaque: NUVEM)]"
+        },
+        {
+          "id": "8–11 s",
+          "fala": "Arquivo Multiverso. HQ contra filme, número cinco.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 05]"
+        },
+        {
+          "id": "11–21 s",
+          "fala": "O Galáctus estreia em mil novecentos e sessenta e seis, no Quarteto Fantástico número quarenta e oito, de Stén Li e Djék Kãrbi, pra devorar a Terra.  [tela: 1966: O DEVORADOR DE PLANETAS (destaque: 1966)]"
+        },
+        {
+          "id": "21–29 s",
+          "fala": "Em Quarteto Fantástico e o Surfista Prateado, de dois mil e sete, ele aparece como uma tempestade cósmica engolindo planetas. Nada de gigante.  [tela: 2007: UMA TEMPESTADE CÓSMICA (destaque: NADA DE GIGANTE)]"
+        },
+        {
+          "id": "29–38 s",
+          "fala": "Por quê? A Fóx queria o personagem discreto, e o diretor Tím Stóri guardou a versão completa pra um filme solo do Surfista.  [tela: GUARDADO PRO FILME DO SURFISTA (destaque: FILME SOLO)]"
+        },
+        {
+          "id": "38–48 s",
+          "fala": "Mesmo assim, a equipe de efeitos escondeu uma pista: dentro da nuvem dá pra ver uma sombra e uma massa de fogo com o formato do capacete.  [tela: A PISTA: O CAPACETE NA NUVEM (destaque: CAPACETE)]"
+        },
+        {
+          "id": "48–58 s",
+          "fala": "Só que o filme do Surfista nunca saiu. O Galáctus de capacete só chegou aos cinemas em dois mil e vinte e cinco, em Quarteto Fantástico: Primeiros Passos.  [tela: 2025: ENFIM O GIGANTE (destaque: 2025)]"
+        },
+        {
+          "id": "58–67 s",
+          "fala": "Ou seja, a nuvem levou dezoito anos pra virar gigante. Nuvem ou capacete? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: 1966 · 2007 · 2025 · NUVEM OU CAPACETE? · Curta · Inscreva-se · Ative o sininho]"
+        },
+        {
+          "id": "pergunta",
+          "fala": "Nuvem ou capacete? Comenta aí!"
+        },
+        {
+          "id": "chamada",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -3295,7 +3336,48 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~66 s · 177 palavras. Gancho: No cinema, o uniforme preto do Homem-Aranha cai do céu num meteoro. Nos quadrinhos, ele vem do Mundo Bélico.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "0–7 s",
+          "fala": "No cinema, o uniforme preto do Homem-Aranha cai do céu num meteoro. Nos quadrinhos, ele vem do Mundo Bélico.  [tela: O UNIFORME PRETO VEIO DO MUNDO BÉLICO (destaque: MUNDO BÉLICO)]"
+        },
+        {
+          "id": "7–10 s",
+          "fala": "Arquivo Multiverso. HQ contra filme, número seis.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 06]"
+        },
+        {
+          "id": "10–23 s",
+          "fala": "O Mundo Bélico é o planeta das Guerras Secretas de mil novecentos e oitenta e quatro, que um ser cósmico, o Biiônder, monta com pedaços de outros mundos pra ver heróis e vilões brigarem.  [tela: MUNDO BÉLICO: UM PLANETA FEITO DE PEDAÇOS (destaque: PEDAÇOS)]"
+        },
+        {
+          "id": "23–33 s",
+          "fala": "Lá, o uniforme do Aranha fica em frangalhos. O Péter vai a uma máquina alienígena que conserta roupas, e dela sai uma esfera preta que cobre o corpo dele.  [tela: DA MÁQUINA SAI UMA ESFERA PRETA (destaque: ESFERA PRETA)]"
+        },
+        {
+          "id": "33–42 s",
+          "fala": "Era um ser vivo, que anos depois vira o Vênom. Está nas Guerras Secretas número oito, de dezembro de oitenta e quatro.  [tela: 1984: UNIFORME · 1988: VENOM (destaque: SER VIVO)]"
+        },
+        {
+          "id": "42–52 s",
+          "fala": "Em Homem-Aranha três, de Sém Ráimi, nada de Mundo Bélico: o simbionte sai de um meteorito no Central Park, num encontro do Péter com a Méri Djêin.  [tela: NO FILME: METEORITO NO CENTRAL PARK (destaque: METEORITO)]"
+        },
+        {
+          "id": "52–60 s",
+          "fala": "A ideia nem nasceu na Marvel: foi de um fã, Rêndi Xúler. A Marvel comprou a sugestão por duzentos e vinte dólares.  [tela: IDEIA DE UM FÃ: US$ 220 (destaque: 220 DÓLARES)]"
+        },
+        {
+          "id": "60–66 s",
+          "fala": "Mundo Bélico ou meteoro: qual origem é melhor? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: MUNDO BÉLICO OU METEORO? · Curta · Inscreva-se · Ative o sininho]"
+        },
+        {
+          "id": "pergunta",
+          "fala": "Mundo Bélico ou meteoro: qual origem é melhor? Comenta aí!"
+        },
+        {
+          "id": "chamada",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -3310,7 +3392,52 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~67 s · 171 palavras. Gancho: Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "0–7 s",
+          "fala": "Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.  [tela: CROATOAN]"
+        },
+        {
+          "id": "7–17 s",
+          "fala": "Arquivo Inexplicado. Dossiê número sete: a colônia perdida de Rôanôuk. Mil quinhentos e oitenta e sete: colonos ingleses chegam a uma ilha da atual Carolina do Norte.  [tela: ROANOKE · 1587 · ATUAL CAROLINA DO NORTE (EUA)]"
+        },
+        {
+          "id": "17–25 s",
+          "fala": "Ali nasce Virgínia Dér, primeira criança inglesa do Novo Mundo. O avô, o governador Djón Uáit, vai à Inglaterra buscar suprimentos.  [tela: VIRGINIA DARE · NETA DO GOVERNADOR JOHN WHITE]"
+        },
+        {
+          "id": "25–31 s",
+          "fala": "Mas vem a guerra com a Armada espanhola, e ele só volta três anos depois.  [tela: 1588: ARMADA ESPANHOLA · VOLTA SÓ EM 18/08/1590]"
+        },
+        {
+          "id": "31–37 s",
+          "fala": "As casas estavam desmontadas. Ninguém. Numa árvore, as letras C, R, O. No poste, a palavra inteira.  [tela: ÁRVORE: \"CRO\" · POSTE: \"CROATOAN\"]"
+        },
+        {
+          "id": "37–45 s",
+          "fala": "A pista: tinham combinado que, se saíssem em perigo, entalhariam uma cruz. Não havia cruz. Nem corpos, nem túmulos.  [tela: SINAL DE PERIGO COMBINADO: UMA CRUZ · NÃO HAVIA]"
+        },
+        {
+          "id": "45–58 s",
+          "fala": "Crôatôan era uma ilha vizinha, hoje Rátteras, e o povo indígena aliado de lá. A teoria mais aceita: os colonos foram viver com eles. Em Rátteras, arqueólogos acharam objetos europeus, mas não a prova definitiva.  [tela: CROATOAN = ATUAL ILHA DE HATTERAS]"
+        },
+        {
+          "id": "58–62 s",
+          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
+        },
+        {
+          "id": "62–67 s",
+          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
+        },
+        {
+          "id": "pergunta",
+          "fala": "E você, o que acha? Comenta aí."
+        },
+        {
+          "id": "chamada",
+          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -3325,7 +3452,52 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~68 s · 172 palavras. Gancho: Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "0–8 s",
+          "fala": "Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.  [tela: 1948 · SEM NOME · ETIQUETAS ARRANCADAS]"
+        },
+        {
+          "id": "8–18 s",
+          "fala": "Arquivo Inexplicado. Dossiê número oito: o Homem de Sâmerton. Adelaide, mil novecentos e quarenta e oito. Encostado no muro da praia, de terno, como se dormisse.  [tela: 01/12/1948 · PRAIA DE SOMERTON · ADELAIDE]"
+        },
+        {
+          "id": "18–22 s",
+          "fala": "A autópsia indicava veneno, mas nenhum foi achado.  [tela: VENENO? NÃO ENCONTRADO · NINGUÉM O RECONHECEU]"
+        },
+        {
+          "id": "22–31 s",
+          "fala": "Meses depois, no bolsinho secreto da calça, acharam o papel: a última página de um livro de poemas persas. Tamám Xud quer dizer: acabou.  [tela: \"TAMÁM SHUD\" = \"ACABOU\" (RUBAIYAT)]"
+        },
+        {
+          "id": "31–39 s",
+          "fala": "O livro apareceu num carro. Na contracapa, um código nunca decifrado e o telefone de uma enfermeira que morava perto. Ela negou conhecê-lo.  [tela: CÓDIGO NUNCA DECIFRADO]"
+        },
+        {
+          "id": "39–53 s",
+          "fala": "Em dois mil e vinte e dois, cientistas tiraram DNA de cabelos presos no molde de gesso do rosto. O nome: Carl Uéb, engenheiro de Mélburn. E o nome Kín, na mala, pode ser do cunhado.  [tela: 2022 · DNA: CARL \"CHARLES\" WEBB?]"
+        },
+        {
+          "id": "53–58 s",
+          "fala": "A polícia ainda não confirmou. A morte e o código seguem sem resposta.  [tela: POLÍCIA: CONFIRMAÇÃO PENDENTE]"
+        },
+        {
+          "id": "58–63 s",
+          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
+        },
+        {
+          "id": "63–68 s",
+          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
+        },
+        {
+          "id": "pergunta",
+          "fala": "E você, o que acha? Comenta aí."
+        },
+        {
+          "id": "chamada",
+          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -3400,7 +3572,84 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Longo (modo jogo) · roteiro já pronto · 1443 palavras.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Fevereiro de mil novecentos e cinquenta e nove. Nove estudantes acampam numa montanha da União Soviética. Durante a noite, eles cortam a própria barraca por dentro e saem pra neve quase sem roupa, num frio de dezenas de graus abaixo de zero. Nenhum volta vivo. Hoje a gente segue seis pistas, testa cinco hipóteses e chega a um veredito. Mas presta atenção: mesmo com o caso oficialmente encerrado, uma parte dessa noite continua sem explicação."
+        },
+        {
+          "id": "01",
+          "fala": "Pista um: a barraca. Vinte e seis de fevereiro. Uma equipe de resgate sobe a encosta do monte Rôlat Siárril, no norte dos montes Urais. Na língua do povo mânsi, o nome costuma ser traduzido como Montanha Morta. Lá em cima, eles encontram a barraca do grupo, meio enterrada na neve. O pano está rasgado. E uma perícia concluiu depois que os cortes foram feitos de dentro pra fora. Lá dentro ficou quase tudo: botas, casacos, comida, até dinheiro. Quem saiu daquela barraca saiu com pressa. E sem nenhuma proteção contra o frio."
+        },
+        {
+          "id": "02",
+          "fala": "Quem eram eles? No dia vinte e três de janeiro, dez pessoas saíram de trem de Sverdlóvsk, a atual Ecaterimburgo. A maioria era estudante ou ex-aluno do Instituto Politécnico dos Urais. O líder era Ígor Diátlof, de vinte e três anos, estudante de engenharia de rádio. No grupo tinha duas mulheres, Zinaída Kolmogórova e Liudmila Dubínina. O mais velho era Semion Zolotariôv, de trinta e sete anos, veterano da Segunda Guerra. A meta era uma travessia de esqui da categoria mais difícil da época, até o monte Otórten. Todos eram experientes."
+        },
+        {
+          "id": "03",
+          "fala": "Mas um deles voltou no meio do caminho. Iúri Iúdin estava com dor nas pernas e nas costas e desistiu no dia vinte e oito de janeiro. Ele se despediu dos amigos e foi embora. Foi o único que sobreviveu. Anos depois, Iúdin disse que, se pudesse fazer uma única pergunta a Deus, seria esta: o que aconteceu com os meus amigos naquela noite?"
+        },
+        {
+          "id": "04",
+          "fala": "Os nove continuaram. A gente sabe como foram os últimos dias porque eles deixaram diários e muitas fotos. Tem risada, neve, gente montando acampamento. No dia primeiro de fevereiro, no fim da tarde, eles armaram a barraca na encosta aberta da montanha, em vez de descer pra floresta. Ainda escreveram um jornalzinho de brincadeira, cheio de piadas sobre o grupo. Foi a última noite."
+        },
+        {
+          "id": "05",
+          "fala": "Diátlof tinha combinado de mandar um telegrama do povoado de Vijái até o dia doze de fevereiro. O telegrama nunca chegou. As famílias pressionaram, e as buscas começaram no dia vinte. Depois da barraca, veio a pista dois: as pegadas. Oito ou nove pessoas desceram a encosta. Algumas de meia, uma com uma bota só, outras descalças. As marcas não mostram correria. Mostram gente andando junta, morro abaixo, por uns quinhentos metros, até a neve apagar tudo."
+        },
+        {
+          "id": "06",
+          "fala": "Pista três: o cedro. Na beira da floresta, a cerca de um quilômetro e meio da barraca, debaixo de um cedro alto, o resgate achou os restos de uma fogueira e dois corpos: Iúri Doróchenko e Iúri Krivonítchenko, só com roupa de baixo. Os galhos do cedro estavam quebrados até uns cinco metros de altura. Como se alguém tivesse subido pra olhar alguma coisa. Ou pra conseguir lenha."
+        },
+        {
+          "id": "07",
+          "fala": "Pista quatro: o caminho de volta. Entre o cedro e a barraca, apareceram mais três corpos espalhados pela encosta: Ígor Diátlof, Zinaída Kolmogórova e, dias depois, Rustem Slobódin. Os três estavam virados na direção da barraca. Eles morreram tentando voltar. Slobódin tinha uma pequena fratura no crânio, mas os médicos concluíram que os cinco morreram de hipotermia. Ainda faltavam quatro. E a neve só ia devolver esses quatro em maio."
+        },
+        {
+          "id": "08",
+          "fala": "Antes da próxima pista: se você gosta de mistério real investigado com calma, se inscreve no Arquivo Inexplicado. Todo domingo tem dossiê completo. E as duas últimas pistas são as mais estranhas do caso."
+        },
+        {
+          "id": "09",
+          "fala": "Pista cinco: a ravina. Em quatro de maio, com o degelo, os últimos quatro foram encontrados num barranco perto de um riacho, debaixo de uns quatro metros de neve. Eles tinham montado um piso de galhos na neve e vestiam roupas dos amigos que morreram no cedro. Três tinham ferimentos terríveis. Liudmila Dubínina e Semion Zolotariôv estavam com várias costelas quebradas. Nikolai Tibô-Brinhól, com o crânio fraturado. Um dos legistas comparou a força ao impacto de um acidente de carro. E quase não havia marcas por fora. Dubínina estava sem a língua e sem os olhos. Mas o corpo dela passou semanas na água do riacho, e a decomposição pode explicar isso."
+        },
+        {
+          "id": "10",
+          "fala": "Pista seis: a radiação. Algumas peças de roupa desse último grupo tinham traços de material radioativo, acima do normal. Uma das explicações levantadas: Krivonítchenko tinha trabalhado num complexo nuclear secreto, e roupas dele podem ter circulado no grupo. Em maio de mil novecentos e cinquenta e nove, a investigação soviética encerrou o caso. A causa, segundo o documento, foi uma força natural irresistível. Sem culpados. Seis pistas na mesa. Agora, os suspeitos."
+        },
+        {
+          "id": "11",
+          "fala": "Hipótese um: um ataque. As primeiras suspeitas caíram sobre os mânsi, o povo indígena da região, e até sobre prisioneiros fugidos. Só que não havia pegadas de mais ninguém em volta da barraca. Nada foi roubado. E as fraturas da ravina não tinham marcas de luta. Hipótese um: descartada."
+        },
+        {
+          "id": "12",
+          "fala": "Hipótese dois: um teste militar. A radiação, as fraturas e relatos de esferas de luz no céu naquele inverno alimentaram a ideia de um míssil ou de uma explosão secreta. Mas ninguém achou cratera, destroço ou estilhaço na encosta. E as luzes foram vistas por outros grupos semanas depois da morte dos nove. Hoje, elas costumam ser ligadas a lançamentos de foguetes. Sem nenhuma prova, hipótese dois: descartada."
+        },
+        {
+          "id": "13",
+          "fala": "Hipótese três: as criaturas. Óvni, iéti, até um urso. A internet adora essas. Mas o resgate não registrou nenhuma pegada de animal. E nenhuma fera explica nove pessoas saindo da barraca e descendo o morro andando, em grupo. Descartada."
+        },
+        {
+          "id": "14",
+          "fala": "Hipótese quatro: o infrassom. Em dois mil e treze, o americano Donnie Eichar lançou o livro Dead Mountain com uma ideia curiosa. O vento batendo no formato daquela montanha poderia criar redemoinhos e um som grave demais pro ouvido humano, o infrassom, que pode causar mal-estar e pânico. O grupo fugiria sem saber de quê. É uma ideia elegante. Mas é impossível de provar e não explica as costelas quebradas. Como explicação completa: descartada."
+        },
+        {
+          "id": "15",
+          "fala": "Hipótese cinco: a avalanche. Ela é antiga, e sempre teve um problema: o resgate não viu sinal de avalanche, e a encosta parecia suave demais. Em dois mil e dezenove, a Procuradoria-Geral da Rússia reabriu o caso. Em julho de dois mil e vinte, anunciou a conclusão: uma avalanche de placa de neve, somada à falta de visibilidade. O grupo se afastou da barraca e morreu de frio. Parte das famílias não aceitou e pediu uma investigação criminal."
+        },
+        {
+          "id": "16",
+          "fala": "Aí entram dois cientistas da Suíça: Johan Gôm, da Escola Politécnica Federal de Lausanne, e Alexander Púzrin, da Escola Politécnica Federal de Zurique. Em janeiro de dois mil e vinte e um, eles publicaram um estudo na revista Communications Earth and Environment. A ideia: pra montar a barraca, o grupo cavou um corte na encosta. Durante a noite, o vento foi trazendo neve e acumulando acima desse corte. Horas depois, uma placa de neve pequena e pesada se soltou e caiu sobre a barraca. Pra testar os ferimentos, eles adaptaram um programa de simulação de neve criado pro filme Frozen, da Disney, e usaram dados de testes de impacto de carros dos anos setenta. Resultado: uma placa pequena podia quebrar costelas de quem estava deitado, sem deixar marcas por fora. E, por ser pequena, o vento podia ter apagado os sinais antes da chegada do resgate."
+        },
+        {
+          "id": "17",
+          "fala": "Então, caso resolvido? Quase. O estudo explica como eles podem ter se ferido e por que saíram às pressas. Mas por que andar um quilômetro e meio no escuro, em vez de voltar e cavar a barraca? A resposta mais aceita é o medo de uma segunda avalanche. Só que isso é dedução, não prova. Os próprios autores disseram que mostraram que a avalanche era possível, não que o mistério está resolvido. Veredito do Arquivo: teoria provável. A natureza venceu. Mas a última noite dos nove continua sem testemunha."
+        },
+        {
+          "id": "18",
+          "fala": "Hoje, aquele lugar se chama Passo Diátlof, em homenagem ao líder do grupo. Pra ler, procure o estudo de Gôm e Púzrin, que é aberto e gratuito. E o livro Dead Mountain, do Donnie Eichar, que reconstrói a viagem com os diários e as fotos. E você? Acredita na avalanche, ou acha que tem coisa escondida? Comenta aí. Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
+        }
+      ],
       "revisar": null
     },
     {
