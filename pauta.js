@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T11:25:14-03:00",
+  "checkedAt": "2026-12-22T12:25:51-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T11:25:14-03:00",
+    "lidoEm": "2026-12-22T12:25:51-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 223,
-        "views": 11191,
-        "views7": 1981,
-        "videos": 31
+        "views": 11206,
+        "views7": 1989,
+        "videos": 32
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32224,
-        "views7": 7390,
-        "videos": 33
+        "views": 32251,
+        "views7": 7418,
+        "videos": 34
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17429,
-        "views7": 7650,
-        "videos": 20
+        "views": 17476,
+        "views7": 7697,
+        "videos": 21
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8063,
-        "views7": 2082,
-        "videos": 16
+        "views": 8065,
+        "views7": 2086,
+        "videos": 17
       }
     },
     "videos": {
@@ -109,6 +109,14 @@ window.PAUTA = {
         "likes": 3,
         "comments": null,
         "data": "20261201"
+      },
+      "jghzojCyY0U": {
+        "canal": "arquivo",
+        "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
+        "views": 8,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
       },
       "GHbgUPn6Ob8": {
         "canal": "arquivo",
@@ -193,7 +201,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3497,
+        "views": 3504,
         "likes": 394,
         "comments": null,
         "data": "20261210"
@@ -281,7 +289,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 15,
+        "views": 14,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -297,7 +305,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 450,
+        "views": 449,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -358,11 +366,19 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "uHalaJHMBSw": {
+        "canal": "multiverso",
+        "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
+        "views": 4,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 148,
-        "likes": 8,
+        "views": 173,
+        "likes": 9,
         "comments": null,
         "data": "20261222"
       },
@@ -370,7 +386,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
         "views": 1003,
-        "likes": 27,
+        "likes": 28,
         "comments": null,
         "data": "20261220"
       },
@@ -574,6 +590,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "nJSh987Pnvg": {
+        "canal": "genesis",
+        "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
+        "views": 20,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
@@ -609,8 +633,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5007,
-        "likes": 178,
+        "views": 5034,
+        "likes": 176,
         "comments": null,
         "data": "20261216"
       },
@@ -726,6 +750,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "-Pm1VabOR8A": {
+        "canal": "mitologico",
+        "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
+        "views": 4,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
@@ -817,7 +849,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1625,
+        "views": 1623,
         "likes": 393,
         "comments": null,
         "data": "20261209"
