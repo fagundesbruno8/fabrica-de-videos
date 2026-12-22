@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-21",
-  "checkedAt": "2026-12-21T22:30:33-03:00",
+  "checkedAt": "2026-12-21T22:32:54-03:00",
   "metricas": {
     "lidoEm": "2026-12-21T22:12:39-03:00",
     "canais": {
@@ -4922,7 +4922,7 @@ window.PAUTA = {
         },
         {
           "id": "27–34 s",
-          "fala": "Benzáiten é a deusa indiana Saraswáti. Bixamônten vem de Kubéra, da Índia. Daikokúten vem de Maha-cála, um deus budista indiano.  [tela: BENZAITEN = SARASVATI · BISHAMONTEN = KUBERA · DAIKOKUTEN = MAHĀKĀLA]"
+          "fala": "Benzáiten vem da deusa indiana Saraswáti. Bixamônten vem de Kubéra, da Índia. Daikokúten vem de Maha-cála, um deus budista indiano.  [tela: BENZAITEN = SARASVATI · BISHAMONTEN = KUBERA · DAIKOKUTEN = MAHĀKĀLA]"
         },
         {
           "id": "34–38 s",
@@ -5048,7 +5048,7 @@ window.PAUTA = {
         },
         {
           "id": "40–48 s",
-          "fala": "Olha a moeda dele: o rei Svéin Éstridsson, da Dinamarca, usava o nome da mãe, porque o sangue real vinha dela.  [tela: SVEN ESTRIDSEN (SVEINN ÁSTRÍÐARSON) · REI DA DINAMARCA · 1047–1076]"
+          "fala": "Olha esta moeda: o rei Svéin Éstridsson, da Dinamarca, também usava o nome da mãe, porque o sangue real vinha dela.  [tela: SVEN ESTRIDSEN (SVEINN ÁSTRÍÐARSON) · REI DA DINAMARCA · 1047–1076]"
         },
         {
           "id": "48–57 s",
@@ -5082,7 +5082,7 @@ window.PAUTA = {
       "serie": "MITOS EM 1 MINUTO Nº 16",
       "date": "2027-01-07T12:00:00-03:00",
       "image": "assets/mitologico.webp",
-      "note": "Short · ~65 s · 180 palavras. Gancho: Quinta-feira, em inglês, é o dia do Thor. E o martelo dele, muito antes da Marvel, ia no pescoço dos vikings. Por quê?\nEm alta: {\"termo\": \"Vingadores: Doutor Destino (Avengers: Doomsday, estreia em 18/12) · Thor\", \"provas\": [{\"titulo\": \"Vingadores: Doutor Destino | Trailer Dublado\", \"canal\": \"Marvel Brasil\", \"views\": 6760708, \"data\": \"23/11/2026\", \"url\": \"https://www.youtube.com/watch?v=OCvR-nay2K0\"}, {\"titulo\": \"Avengers: Doomsday | Official Clip: “Thor & Steve”\", \"canal\": \"Marvel Entertainment\", \"views\": 9660226, \"data\": \"07/12/2026\", \"url\": \"https://www.youtube.com/watch?v=Grd_L0JjeOk\"}, {\"titulo\": \"Every Mythical Inaccuracy in Thor: Love and Thunder\", \"canal\": \"The Mythology Guy\", \"views\": 200720, \"data\": \"04/12/20",
+      "note": "Short · ~67 s · 183 palavras. Gancho: Quinta-feira, em inglês, é o dia do Thor. E o martelo dele, muito antes da Marvel, ia no pescoço dos vikings. Por quê?\nEm alta: {\"termo\": \"Vingadores: Doutor Destino (Avengers: Doomsday; estreou em 17/12 no Brasil e 18/12 nos EUA) · Thor\", \"provas\": [{\"titulo\": \"Vingadores: Doutor Destino | Trailer Dublado\", \"canal\": \"Marvel Brasil\", \"views\": 6760708, \"data\": \"23/11/2026\", \"url\": \"https://www.youtube.com/watch?v=OCvR-nay2K0\"}, {\"titulo\": \"Avengers: Doomsday | Official Clip: “Thor & Steve”\", \"canal\": \"Marvel Entertainment\", \"views\": 9660226, \"data\": \"07/12/2026\", \"url\": \"https://www.youtube.com/watch?v=Grd_L0JjeOk\"}, {\"titulo\": \"Every Mythical Inaccuracy in Thor: Love and Thunder\", \"canal\": \"The Mythology Guy\", \"views\":",
       "url": null,
       "roteiro": [
         {
@@ -5094,31 +5094,31 @@ window.PAUTA = {
           "fala": "Arquivo Mitológico. Mitos em um minuto, número dezesseis.  [tela: MITOS EM 1 MINUTO Nº 16]"
         },
         {
-          "id": "11–19 s",
-          "fala": "Já acharam cerca de mil desses pingentes, da Escandinávia à Inglaterra e à Rússia. Este, de prata, é da Suécia.  [tela: ~1.000 PINGENTES · DA ESCANDINÁVIA À RÚSSIA]"
+          "id": "11–20 s",
+          "fala": "Já acharam cerca de mil desses pingentes, da Escandinávia à Inglaterra e à Rússia. Este, de prata, foi achado no sul da Suécia.  [tela: ~1.000 PINGENTES · DA ESCANDINÁVIA À RÚSSIA]"
         },
         {
-          "id": "19–31 s",
+          "id": "20–32 s",
           "fala": "O martelo era o Miôlnir, a arma que protegia deuses e humanos dos gigantes. E este amuleto de cobre, achado numa ilha sueca, tem runas pedindo a proteção do Thor e do martelo.  [tela: MJÖLNIR · AMULETO DE KVINNEBY (ÖLAND, séc. XI): RUNAS PEDEM PROTEÇÃO]"
         },
         {
-          "id": "31–38 s",
+          "id": "32–39 s",
           "fala": "Agora, o detalhe: a moda explode no século dez. Justo quando a cruz cristã começa a se espalhar pelo norte.  [tela: SÉC. X: O MARTELO VIRA MODA · A CRUZ CHEGA AO NORTE]"
         },
         {
-          "id": "38–47 s",
+          "id": "39–48 s",
           "fala": "E tem prova: na Jutlândia, na Dinamarca, apareceu o molde de um ferreiro, em pedra-sabão, com espaço pra duas cruzes e um martelo. No mesmo molde.  [tela: MOLDE DE TREND (JUTLÂNDIA) · 2 CRUZES + 1 MARTELO · séc. X]"
         },
         {
-          "id": "47–52 s",
+          "id": "48–53 s",
           "fala": "Em túmulos de Bírka, na Suécia, martelo e cruz aparecem lado a lado.  [tela: BIRKA (SUÉCIA): MARTELO E CRUZ NO MESMO TÚMULO]"
         },
         {
-          "id": "52–60 s",
+          "id": "53–61 s",
           "fala": "Então, o martelo no pescoço era proteção. E, pra muitos, uma resposta à cruz. Outros usavam os dois: proteção em dobro.  [tela: RESPOSTA: PROTEÇÃO · E UMA RESPOSTA À CRUZ]"
         },
         {
-          "id": "60–65 s",
+          "id": "61–67 s",
           "fala": "Você usaria o martelo ou a cruz? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: MARTELO OU CRUZ? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
         },
         {
@@ -6135,6 +6135,243 @@ window.PAUTA = {
         {
           "id": "chamada",
           "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
+        }
+      ]
+    },
+    {
+      "id": "pauta-049f1a8faa4c5763a9b347baff51f38a",
+      "channel": "mitologico",
+      "title": "O Loki de verdade: o que a Marvel e God of War mudaram",
+      "format": "Episódio",
+      "status": "producao",
+      "stage": "roteiro",
+      "serie": "Longo",
+      "date": "2027-01-07T19:00:00-03:00",
+      "image": "assets/mitologico.webp",
+      "note": "Longo (modo jogo) · 1486 palavras. Títulos alternativos: God of War Laufey: quem era a mãe do Loki de verdade? | O Loki de verdade teve a boca costurada (e a prova está numa pedra)\nEm alta: {\"termo\": \"God of War Laufey (Laufey = mãe do Loki) + Vingadores: Doutor Destino (Thor e Loki) · Loki mitologia\", \"provas\": [{\"titulo\": \"God of War Laufey - Story Trailer | PS5 Games\", \"canal\": \"PlayStation\", \"views\": 2097331, \"data\": \"11/12/2026\", \"url\": \"https://www.youtube.com/watch?v=wtjGNj3tBtg\"}, {\"titulo\": \"God of War Laufey - Official Story Trailer | The Game Awards 2026\", \"canal\": \"IGN\", \"views\": 1755209, \"data\": \"11/12/2026\", \"url\": \"https://www.youtube.com/watch?v=SNNsW-6QKPU\"}, {\"titulo\": \"God of War Laufey New Exclusive Gameplay | NEW Brutal God of War Game Looks ABSOLUTELY INSANE",
+      "url": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "O Lóki está em toda parte. Nos cinemas, em Vingadores: Doutor Destino. E no próximo Gód of Uór, que leva o nome da mãe dele: Láufei. Mas o Lóki de verdade é bem mais estranho que os dois. Ele teve a boca costurada por um anão. Deu à luz um cavalo de oito patas. E foi parar numa cruz cristã, na Inglaterra. Hoje a missão é achar seis provas do Lóki em pedra e pergaminho. Depois, a gente compara com a Marvel e com o Gód of Uór, e carimba o que é invenção. E no fim, a pergunta que nem os vikings deixaram respondida: alguém adorava o Lóki?"
+        },
+        {
+          "id": "01",
+          "fala": "Primeiro, de onde vem o Lóki. Quase tudo está em dois livros da Islândia. O primeiro é a Edda Poética, que sobreviveu num manuscrito chamado Códex Régius, de por volta de mil duzentos e setenta. O segundo é a Edda em Prosa, do islandês Snórri Stúrlusson, de por volta de mil duzentos e vinte. Os dois foram escritos por cristãos, mais de dois séculos depois da conversão da Islândia. Por isso, cada pedra da Era Viking que confirma uma história vale ouro. Quando a fonte for tardia, eu aviso."
+        },
+        {
+          "id": "02",
+          "fala": "Prova um: o nome. No poema Trímskvida, do Códex Régius, o Lóki é apresentado assim: 'falou Lóki, filho de Láufei'. Filho da mãe, e não do pai, o que era raro no norte. O pai, segundo o Snórri, era o gigante Fárbauti, 'o que golpeia perigoso'. A mãe, Láufei, também chamada Nál, 'agulha'. Ou seja: o Lóki é filho de gigantes. E aqui vem a primeira diferença. Na Marvel, no filme Thor, de dois mil e onze, Láufei é um homem: o rei dos gigantes de gelo, pai do Lóki. No Gód of Uór, Láufei é a Fêi, a mulher do Kratos e mãe do Atreus. E o nome de gigante do Atreus é justamente Lóki. Agora, no novo jogo, ela vira protagonista. Só que, nas fontes, Láufei é pouco mais que um nome."
+        },
+        {
+          "id": "03",
+          "fala": "Então, por que um filho de gigantes vive em Ásgard? O Snórri diz que o Lóki é 'contado entre os deuses'. Bonito, muito esperto, e de mau caráter. E no poema Lokassena, o próprio Lóki lembra ao Odin: no começo do mundo, os dois misturaram o sangue. Irmãos de sangue. O Lóki é irmão de sangue do Odin, e não irmão adotivo do Thor. Primeiro carimbo: a Marvel inventou."
+        },
+        {
+          "id": "04",
+          "fala": "Prova dois: a boca costurada. O Snórri conta uma aposta. O Lóki apostou a própria cabeça que dois anões, Brókk e Êitri, não iam conseguir forjar tesouros melhores que os de outros anões. Enquanto o Êitri forjava, o Brókk soprava o fole. E uma mosca picava o Brókk sem parar. Muita gente lê essa mosca como o Lóki disfarçado. Foi nessa hora que nasceu o martelo do Thor, com o cabo curto. Os anões ganharam. Mas o Lóki se saiu com essa: a aposta era a cabeça, não o pescoço. Então o Brókk fez o que dava. Costurou a boca do Lóki. Agora, a pedra. Em mil novecentos e cinquenta, numa praia de Snáptun, na Dinamarca, apareceu esta pedra-sabão, de por volta do ano mil. Um rosto de bigode, com marcas nos lábios, como pontos de costura. E tem um detalhe: é uma pedra de forja. O furo embaixo do rosto era pro bico do fole do ferreiro. Ou seja, um ferreiro viking soprava o fogo pela boca do Lóki."
+        },
+        {
+          "id": "05",
+          "fala": "Prova três: o cavalo de oito patas. Um construtor ofereceu aos deuses uma muralha em volta de Ásgard, pronta em um só inverno. O preço: o Sol, a Lua e a deusa Freia. Os deuses aceitaram, achando impossível. Mas o cavalo do construtor, Svádilfari, carregava pedra demais. Faltando três dias, a muralha estava quase pronta. Os deuses ameaçaram o Lóki, que tinha dado a ideia. E ele resolveu do jeito dele: virou uma égua e levou o cavalo pro mato. A obra parou. Tempos depois, o Lóki deu à luz um potro cinzento de oito patas: Sléipnir, o cavalo do Odin, o melhor entre deuses e homens. Isso está na Edda do Snórri. E nesta pedra de Gótland, na Suécia, esculpida séculos antes do Snórri, aparece um cavaleiro num cavalo de oito patas. Muitos estudiosos leem como o Odin no Sléipnir."
+        },
+        {
+          "id": "06",
+          "fala": "Antes da próxima prova: se você curte mito contado direto das fontes, se inscreve no canal. Faltam três provas. E a próxima é uma festa que terminou muito mal."
+        },
+        {
+          "id": "07",
+          "fala": "Prova quatro: a festa dos insultos. No poema Lokassena, do Códex Régius, os deuses bebem no salão do gigante do mar, Égir. O Lóki chega, mata um criado e é expulso. Volta e insulta os deuses um por um. Chama o Brági de covarde. Diz que a Freia já dormiu com todos os presentes. E acusa o Odin de praticar magia de mulher. O Odin devolve: diz que o Lóki passou oito invernos debaixo da terra, como mulher, ordenhando vacas e tendo filhos. Ninguém consegue calar o Lóki. Até o Thor chegar com o martelo. Aí o Lóki sai. Mas, antes, avisa que o salão vai arder em chamas. Esse é o Lóki das fontes: não é o vilão de capa verde. É quem fala o que os deuses escondem."
+        },
+        {
+          "id": "08",
+          "fala": "Prova cinco: o castigo. Depois da morte do deus Bálder, os deuses caçam o Lóki e prendem ele numa caverna. Em cima do rosto dele, uma serpente pinga veneno. A esposa, Síguin, segura uma tigela pra aparar as gotas. Quando ela sai pra esvaziar, o veneno cai, o Lóki se contorce, e a terra treme. E essa cena está numa cruz cristã. A cruz de Gósforth, na Inglaterra, esculpida na Era Viking, mostra uma figura amarrada, uma mulher segurando alguma coisa sobre ela e uma serpente em cima. A leitura mais aceita: Síguin e Lóki. E na mesma região, na igreja de Kírkbi Stífen, um fragmento de cruz mostra uma figura amarrada, com chifres. O apelido dela é 'pedra do Lóki'."
+        },
+        {
+          "id": "09",
+          "fala": "Prova seis: o Lóki fora dos livros. Do Thor, há lugares com o nome dele, amuletos aos montes e templos citados por cronistas. Do Lóki, nada disso. Os estudiosos concordam: não há prova de que alguém adorava o Lóki. Mas ele sobreviveu na boca do povo. Na Jutlândia, na Dinamarca, quando o ar tremia de calor sobre o campo, se dizia: 'o Lóke está ceifando a aveia'. E nas Ilhas Faroé, uma balada mostra o Lóki escondendo um menino de um gigante. O deus mais odiado das Eddas virou personagem de conversa de fazenda."
+        },
+        {
+          "id": "10",
+          "fala": "Então, quem era o Lóki? Aí ninguém concorda. Jacob Grimm achou que ele era um deus do fogo. Outro estudioso viu nele o Lúcifer dos cristãos. Teve quem dissesse que o Lóki nasceu de uma aranha. Hoje, a leitura mais comum é a do trapaceiro: o personagem que cria os problemas dos deuses e depois resolve. Um estudioso inglês escreveu que se gastou mais tinta com o Lóki do que com qualquer outra figura nórdica. E faz sentido. Sem o Lóki, o Thor não teria o martelo, e o Odin não teria o cavalo. E o fim do mundo não teria começo."
+        },
+        {
+          "id": "11",
+          "fala": "Hora do placar da Marvel. Na Marvel, o Lóki é irmão adotivo do Thor. No mito, é irmão de sangue do Odin. Na Marvel, Láufei é o pai. No mito, é a mãe. No filme Thor: Rágnarok, a Hela é a filha mais velha do Odin. No mito, a Hel é filha do Lóki, irmã do lobo Fênrir e da serpente do mundo. E o título 'deus da trapaça' é moderno: o Snórri chama o Lóki de 'caluniador dos deuses' e 'o que deu origem às fraudes'. Quatro carimbos pra Marvel. Nenhum estraga o filme. Mas o original é bem mais pesado."
+        },
+        {
+          "id": "12",
+          "fala": "E o Gód of Uór? Lá, o Lóki é o Atreus, filho do Kratos. No mito, o pai é o gigante Fárbauti. O jogo pegou um nome quase vazio, Láufei, e criou uma mãe inteira, com história, poderes e agora um jogo só dela. No novo jogo, a Fêi vai parar num além com deuses de vários panteões, e uma das vilãs é uma deusa egípcia: Sékmet. Misturar panteões é invenção do jogo. Mas a Sékmet de verdade também tem uma história que vale um arquivo, com sete mil jarros de cerveja."
+        },
+        {
+          "id": "13",
+          "fala": "Veredito do Arquivo. O Lóki de verdade não é o irmão adotivo do Thor nem o filho do Kratos. É um filho de gigantes contado entre os deuses, que ajuda e trai na mesma história. Seis provas: um poema, uma pedra de forja, uma pedra de Gótland, uma festa de insultos, uma cruz cristã e um ditado de fazenda. E nenhum templo. Pra ler na fonte, procure a Trímskvida e a Lokassena, na Edda Poética, e a Edda em Prosa do Snórri. E você? O Lóki era o vilão ou o único sincero de Ásgard? Comenta aí. Curte, se inscreve e ativa o sininho!"
+        }
+      ]
+    },
+    {
+      "id": "pauta-d8b91bdc4c925f4b826e131c4971ab53",
+      "channel": "multiverso",
+      "title": "O que Vingadores: Doutor Destino pegou das HQs (e o que inventou)",
+      "format": "Episódio",
+      "status": "producao",
+      "stage": "roteiro",
+      "serie": "Longo",
+      "date": "2027-01-10T19:00:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Longo (modo jogo) · 1527 palavras. Títulos alternativos: O final de Vingadores: Doutor Destino estava numa HQ de 2015 | Vingadores: Doutor Destino × HQ: 10 peças, 1 placar\nEm alta: {\"tema\": \"Vingadores: Doutor Destino (estreia de 16–18/12/2026) + Guerras Secretas / Mundo Bélico (cena pós-créditos)\", \"termos_buscados\": [\"vingadores doomsday\", \"vingadores doomsday final explicado\", \"doomsday cena pós-créditos\", \"guerras secretas marvel\", \"mundo bélico marvel\", \"planeta hulk guerras secretas\"], \"provas\": [{\"titulo\": \"MINHA OPINIÃO SINCERA SOBRE VINGADORES DOOMSDAY!\", \"canal\": \"Ei Nerd\", \"views\": 2501157, \"data\": \"2026-12-17\", \"id\": \"pVIzXpkYDPE\"}, {\"titulo\": \"ANÁLISE COM SPOILERS - VINGADORES: DOOMSDAY\", \"canal\": \"Ei Nerd\", \"views\": 2291998, \"data\": \"2026-12-20\", \"id\": \"dgh",
+      "url": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "O Destino sentado no trono de um planeta feito de pedaços. O Capitão América obrigado a lutar numa arena. Um Hulk Vermelho montado num dinossauro. Tudo isso saiu dos quadrinhos. Agora, o rosto do Tôni Stárk debaixo da máscara e a morte da Valéria, não. Isso o cinema inventou. Hoje é placar: dez peças de Vingadores: Doutor Destino, e cada uma ganha um carimbo. Ou veio da HQ, ou o cinema inventou. Aviso: daqui pra frente tem spoiler do filme inteiro, inclusive do final e da cena pós-créditos."
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. HQ contra filme, arquivo completo. E que hora pra abrir esse arquivo. Segundo a Réntrak, o filme fez a maior estreia da história dos cinemas no Brasil: um milhão e quinhentas e oitenta mil pessoas e quase quarenta e um milhões de reais num dia só. Aqui ele se chama Vingadores: Doutor Destino. Lá fora, Avengers: Doomsday. E o Kévin Fáigui já contou a base: as Guerras Secretas de dois mil e quinze, do Djônatan Rícman, e a saga que veio antes, Time Runs Out. O tempo está acabando. Placar zerado."
+        },
+        {
+          "id": "02",
+          "fala": "Peça número um: as incursões. No filme, o multiverso está desmoronando, e universos inteiros começam a se chocar. Cada choque tem nome: incursão. Isso é Rícman puro. Nas revistas dos Vingadores e dos Novos Vingadores, de dois mil e treze a dois mil e quinze, as Terras do multiverso começam a colidir, uma atrás da outra. Quando duas se encontram, os dois universos acabam. A última incursão da HQ é entre a Terra principal da Marvel e a Terra do universo Ultimate. No filme, a colisão final fica entre a Terra do Quarteto e a dos Vingadores. Mudaram os endereços, a regra é a mesma. Carimbo: veio da HQ. Placar: HQ um, invenção zero."
+        },
+        {
+          "id": "03",
+          "fala": "Peça número dois: a bomba. O filme abre com os Xis-Men de uma Terra em guerra com a Terra de um Péter Párker, o do Tóbi Maguáier. O Ciclope manda o Lógan e o Uêid levarem uma bomba de antimatéria. O Péter impede, e quem detona a bomba é o Magneto. Um universo inteiro some logo no começo. Na HQ, o dilema é o mesmo, mas quem segura a bomba é outro grupo: os Illuminati, a reunião secreta do Reed, do Pantera Negra, do Namor e de outros gênios. Eles constroem armas pra destruir a outra Terra antes do choque e discutem quem tem coragem de apertar o botão. Carimbo: veio da HQ, com outros heróis. HQ dois."
+        },
+        {
+          "id": "04",
+          "fala": "Peça número três: de onde vem o poder do Destino. No filme, a revelação acontece no Fim dos Tempos. O Thor e o Stív encontram o Lóki morto, com o coração arrancado. É o Lóki que, desde o fim da série dele, segurava as linhas do tempo. Quem arrancou foi o Destino, e foi isso que começou o colapso. Na HQ, o caminho é outro. O Destino se junta ao Doutor Estranho e ao Homem Molecular e rouba o poder dos Biiônders. O Lóki nem entra nessa conta. Carimbo: o cinema inventou. HQ dois, invenção um."
+        },
+        {
+          "id": "05",
+          "fala": "Peça número quatro: o planeta novo. No fim do filme, os dois últimos mundos se chocam, e o Destino usa esse poder pra construir um mundo novo com o que sobrou das duas realidades. Ele vira o Imperador Deus, e os prisioneiros ganham vidas novas, com memórias novas. Isso é a HQ de dois mil e quinze quase sem mudar. Lá, o multiverso acaba, o Destino junta os pedaços num planeta só, o Mundo Bélico, e se coroa Imperador Deus Destino, senhor e messias do planeta. E na cena pós-créditos, a Marvel escreve com todas as letras: o Imperador Deus Destino vai voltar. Carimbo: veio da HQ. HQ três."
+        },
+        {
+          "id": "06",
+          "fala": "Peça número cinco: o Quarteto na corte do Destino. No filme, o Quarteto Fantástico termina servindo o Destino no mundo novo. Na HQ, é ainda mais pesado. A Sue vira esposa do Destino, e o Franklin acredita que o Destino é o pai dele. Quando o Reed finalmente reencontra a Sue, ela nem reconhece o marido. O filme não foi tão longe, pelo menos por enquanto. Mas a família do Reed presa na corte do Destino está lá. Carimbo: veio da HQ. HQ quatro."
+        },
+        {
+          "id": "07",
+          "fala": "Peça número seis: a Valéria. No filme, ela é a esposa do Víctor, vivida pela Sândra Rúler, e aparece em lembranças com o filho do casal, o Málakai. Os dois morrem na explosão que marca o rosto do Destino, e ele culpa o Stív e a Péggy. Nos quadrinhos, a Valéria estreia em mil novecentos e sessenta e nove, como o primeiro amor do Víctor. E em dois mil e três, na saga Impensável, de Márk Uêid e Máik Uirríngo, o Destino troca a Valéria por poder. Ele entrega a moça a três demônios, e a pele dela vira a armadura dele. Na HQ, ele é o carrasco. No filme, o viúvo. Carimbo: o cinema inventou. HQ quatro, invenção dois."
+        },
+        {
+          "id": "08",
+          "fala": "Peça número sete: as bruxas. Desde os primeiros materiais do filme, todo mundo queria saber quem eram as feiticeiras mascaradas da Latvéria. Teve quem apostasse na Feiticeira Escarlate e até na Capitã Marvel. No elenco, elas têm nome: Hazarét Esmeralda, Hazarét Ametista e Hazarét Heliodoro. E esse nome vem da mesma saga da Valéria. Na HQ, os Hazarét são os três demônios que dão a magia pro Destino em troca dela. No filme, viraram as bruxas do lado dele. Carimbo: veio da HQ, com outra cara. HQ cinco."
+        },
+        {
+          "id": "09",
+          "fala": "Peça número oito: o Thor. No filme, o Thor ganha a Força Ódin, o poder do pai, e vai pra cima do Destino na Latvéria. Ele consegue arrancar a máscara. E aí vê o rosto do Tôni Stárk. Ele hesita, e essa hesitação custa a vida dele. Nas Guerras Secretas da HQ, o Thor tem outro papel. No Mundo Bélico, as versões do Thor de vários universos formam uma tropa, a Tropa Thor, que trabalha como polícia do Destino, sob o comando do xerife Estranho. Na HQ, o martelo serve o Destino. No filme, cai diante dele. Carimbo: o cinema inventou. HQ cinco, invenção três."
+        },
+        {
+          "id": "10",
+          "fala": "Peça número nove: o rosto debaixo da máscara. É o maior choque do filme: debaixo do ferro, a cara do Tôni. E, no fim, uma variante do Tôni Stárk, de outra Terra, cai no mundo novo do Destino. Então o Destino é o Tôni? Antes da estreia, o Kévin Fáigui disse à revista Émpire que não, e comparou com o Chris Évans, que já foi o Capitão e o Tocha Humana: o Stív Rôdjers é uma variante do Tocha? Na HQ, a resposta é simples. No fim das Guerras Secretas de dois mil e quinze, o Destino tira a máscara, e o rosto está curado. É o rosto do próprio Víctor. Carimbo: o cinema inventou. HQ cinco, invenção quatro."
+        },
+        {
+          "id": "11",
+          "fala": "Peça número dez, a melhor pra fechar: o gladiador. No fim do filme, o Stív Rôdjers está preso no mundo do Destino, obrigado a lutar como gladiador. E a cena pós-créditos, que no começo só passava nas salas Infinity Vision e desde vinte e um de dezembro entrou em todas as sessões, mostra a Groenlândia do Mundo Bélico: um Hulk Vermelho com o rosto do Hárrison Fórd, montado num dinossauro vermelho, e outros Hulks montados atrás."
+        },
+        {
+          "id": "12",
+          "fala": "Isso é Planeta Hulk, de dois mil e quinze, de Sém Râmfris e Márc Lêiming. Na HQ, um Stív Rôdjers é gladiador nas arenas do Destino, e o parceiro dele é o Dinossauro Demônio, criado pelo Djék Kãrbi em mil novecentos e setenta e oito. O Destino manda o Stív atravessar a Groenlândia, terra de Hulks, pra enfrentar o Rei Vermelho e libertar o Bãki. E o Rei Vermelho, o Hulk Vermelho, também monta um Dinossauro Demônio. Carimbo: veio da HQ. HQ seis."
+        },
+        {
+          "id": "13",
+          "fala": "Placar final: seis peças vieram da HQ, quatro o cinema inventou. E repara no padrão. O esqueleto vem todo do Rícman e companhia: o choque de mundos, a bomba, o planeta montado, a família do Reed na corte, as bruxas, o Capitão na arena. O que o filme inventou é o coração da história: a família do Destino, a culpa do Stív, o rosto do Tôni, a morte do Thor. A Marvel pegou o mapa dos quadrinhos e trocou as motivações por outras mais pessoais."
+        },
+        {
+          "id": "14",
+          "fala": "E isso deixa uma pergunta pra Vingadores: Guerras Secretas, em dezembro de dois mil e vinte e sete. Se o resto também seguir a HQ, quem derruba o Imperador Deus? Nos quadrinhos, é o Reed. O Homem Molecular passa o poder dos Biiônders pra ele, e o Mundo Bélico acaba. No filme, a gente ainda vai ver. Teve até um Tôni caindo do céu no último minuto."
+        },
+        {
+          "id": "15",
+          "fala": "Se quiser ler a base, a indicação é Guerras Secretas, de dois mil e quinze, do Djônatan Rícman e do Ésad Ríbitch. Pra entender a Valéria e as bruxas, a saga Impensável, do Márk Uêid. E pro Capitão gladiador, Planeta Hulk, de dois mil e quinze. Agora me conta: qual dessas mudanças ficou melhor que a HQ? E qual foi a pior? Comenta aí. Curtiu essa história das HQs? Deixa o like, se inscreve e ativa o sininho pra acompanhar as próximas."
+        }
+      ]
+    },
+    {
+      "id": "pauta-5a9cac95ce3c5b67bd2f6a4411f0b180",
+      "channel": "arquivo",
+      "title": "Por que ninguém encontra o MH370? Dossiê completo",
+      "format": "Episódio",
+      "status": "producao",
+      "stage": "roteiro",
+      "serie": "Longo",
+      "date": "2027-01-09T19:00:00-03:00",
+      "image": "assets/arquivo.webp",
+      "note": "Longo (modo jogo) · 1634 palavras. Títulos alternativos: MH370: 6 pistas sobre o avião que sumiu com 239 pessoas | O avião que sumiu em 2014 voltou a ser procurado\nEm alta: {\"termo\": \"MH370 (busca retomada em 06/12/2026)\", \"provas\": [{\"titulo\": \"Did the Search for MH370 Go Right Past It?\", \"canal\": \"Postal Silence\", \"views\": 1646552, \"data\": \"2026-12-06\", \"url\": \"https://www.youtube.com/watch?v=Hfm7d_5fN5s\"}, {\"titulo\": \"Buscas pelo MH370 são reabertas. O avião perdido da Malaysia Airlines\", \"canal\": \"Detrás de Sergio Hidalgo\", \"views\": 1045853, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=cLvSR8nGldA\"}, {\"titulo\": \"Satélite flagrou o avião desaparecido? #MH370\", \"canal\": \"Jeff Wise\", \"views\": 534987, \"data\": \"2026-12-19\"",
+      "url": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Uma e dezenove da madrugada de oito de março de dois mil e catorze. O comandante de um Boeing sete sete sete se despede do controle de tráfego aéreo da Malásia: boa noite, Maléizian três sete zero. Dois minutos depois, o avião some das telas dos radares civis. A bordo, duzentas e trinta e nove pessoas. Doze anos depois, a busca mais cara da história da aviação ainda não achou o avião. E, desde dezembro de dois mil e vinte e seis, um navio voltou ao fundo do Oceano Índico para procurá-lo de novo. Hoje a gente segue seis pistas, testa cinco hipóteses e chega a um veredito. E presta atenção na pista número cinco. Ela quase nunca aparece no noticiário."
+        },
+        {
+          "id": "01",
+          "fala": "O voo ême agá três sete zero, da Maléisia Érlains, decolou de Kuala Lumpur à meia-noite e quarenta e dois, rumo a Pequim. Uma viagem de umas seis horas, numa rota de rotina. Eram duzentos e vinte e sete passageiros, cento e cinquenta e três deles chineses, e doze tripulantes. No comando, Zarríe Ármad Xá, de cinquenta e dois anos, com mais de dezoito mil horas de voo. Ao lado dele, o copiloto Fárik Abdul Rámid, de vinte e seis. O avião, de matrícula nove, ême, ême, érre, ó, voava havia quase doze anos. Nada naquela noite parecia diferente."
+        },
+        {
+          "id": "02",
+          "fala": "Pista um: o silêncio. À uma e dezenove, o avião se aproxima do ponto Igári, sobre o mar, onde o controle da Malásia entrega o voo para o Vietnã. É ali que vem a despedida. À uma e vinte e um, o transponder, o aparelho que identifica o avião nos radares civis, para de responder. O Vietnã nunca recebe a chamada. Os dois lados demoram a perceber, e o centro de resgate só é acionado às cinco e meia da manhã. Se alguém quisesse sumir, não haveria lugar melhor: a fronteira entre dois controles, onde cada um acha que o outro está olhando."
+        },
+        {
+          "id": "03",
+          "fala": "Pista dois: a curva. O que os radares civis perderam, o radar militar da Malásia viu. Um sinal sem identificação deu meia-volta para oeste, cruzou de novo a península malaia, passou perto da ilha de Penang e seguiu pelo Estreito de Malaca. Às duas e vinte e dois, o radar militar perdeu o rastro, a noroeste de Penang, já sobre o mar de Andamão. Os militares acompanharam tudo e não mandaram nenhum caça. Disseram depois que o avião parecia amigo. E o relatório oficial concluiu: essa meia-volta foi feita no controle manual, não no piloto automático."
+        },
+        {
+          "id": "04",
+          "fala": "Pista três: os pings. Depois de sumir do radar, o avião ainda conversou com alguém. Um satélite da empresa Ínmarsat, sobre o Oceano Índico, registrou sete apertos de mão automáticos com o sistema de comunicação de bordo. Sem voz, sem mensagem. Só um sinal de que o avião estava ligado. O último, às oito e dezenove da manhã. Medindo o tempo que cada sinal levou para ir e voltar, os cientistas desenharam arcos no mapa. O avião estava em algum ponto de cada arco. Com o efeito Doppler, sobrou um corredor: o sul do Oceano Índico, longe de qualquer pista de pouso. Ou seja, ele voou mais seis horas, até o combustível acabar."
+        },
+        {
+          "id": "05",
+          "fala": "Aí começou a maior caçada da história da aviação. Primeiro no mar do Sul da China, depois no Índico. A Austrália assumiu a coordenação e, até janeiro de dois mil e dezessete, varreu com sonar mais de cento e vinte mil quilômetros quadrados de fundo do mar. A quase quatro quilômetros de profundidade, achou dois navios do século dezenove, um deles provavelmente desaparecido em mil oitocentos e oitenta e três. O avião, não. Em dois mil e dezoito, a empresa Ôuxan Infíniti tentou de novo, com robôs autônomos, em mais de cento e doze mil quilômetros quadrados. Nada. No relatório final, a agência australiana escreveu que era quase inconcebível, e inaceitável para a sociedade, um avião desse tamanho desaparecer na era moderna."
+        },
+        {
+          "id": "06",
+          "fala": "Pista quatro: o pedaço de asa. Em vinte e nove de julho de dois mil e quinze, uma equipe que limpava uma praia na Ilha da Reunião, perto de Madagascar, encontrou uma peça de uns dois metros, coberta de cracas. Era um flaperon, uma parte móvel da asa de um Boeing sete sete sete. Os números de série confirmaram: era do ême agá três sete zero. Depois vieram outros pedaços, em Moçambique, na África do Sul, nas Ilhas Maurício. Dos vinte e sete itens examinados, três foram confirmados e sete considerados quase certamente do avião. E as correntes do Índico batem com o corredor dos satélites. O avião está mesmo lá embaixo."
+        },
+        {
+          "id": "07",
+          "fala": "Pista cinco, a que quase não aparece no noticiário: o simulador. O comandante tinha em casa um simulador de voo montado por ele mesmo. Em dois mil e dezesseis, uma reportagem revelou que o FBI, ao analisar os discos, encontrou pontos de uma rota simulada: saindo de Kuala Lumpur, subindo para o noroeste e depois descendo até o sul do Oceano Índico, quase sem combustível. A simulação tinha sido feita menos de um mês antes do voo. A agência australiana confirmou a análise. O governo da Malásia disse que isso, sozinho, não prova nada. E é verdade: pilotos testam rotas estranhas por diversão. Mas a coincidência é difícil de ignorar."
+        },
+        {
+          "id": "08",
+          "fala": "Pista seis: o relatório. Em trinta de julho de dois mil e dezoito, a equipe de investigação liderada pela Malásia publicou cerca de mil e quinhentas páginas. As conclusões: a meia-volta foi feita à mão, não houve sinal de pane mecânica que explique o desvio, e nada de anormal apareceu no histórico dos dois pilotos. Mas a equipe não conseguiu determinar quem estava no controle. E não descartou a interferência ilícita de uma terceira pessoa. O chefe da investigação resumiu: a resposta só será conclusiva quando os destroços forem encontrados. Seis pistas na mesa. Agora, os suspeitos."
+        },
+        {
+          "id": "09",
+          "fala": "Hipótese um: um incêndio ou uma pane elétrica. Em dois mil e catorze, viralizou a ideia de que um fogo a bordo teria derrubado os sistemas, e o piloto teria virado para buscar um aeroporto de emergência antes de desmaiar com a fumaça. Só que o avião não fez uma curva só. Fez várias, mudou de rumo de novo depois do último radar e voou mais seis horas, de forma estável. Um avião em chamas não faz isso. E o relatório não encontrou sinal de pane mecânica. Hipótese um: descartada."
+        },
+        {
+          "id": "10",
+          "fala": "Hipótese dois: sequestradores entre os passageiros. Logo no começo, descobriram dois iranianos viajando com passaportes roubados. Parecia a pista perfeita. Mas a Interpol e a polícia concluíram que eram dois jovens tentando emigrar para a Europa, sem nenhuma ligação com terrorismo. Nenhum grupo assumiu o desaparecimento. Ninguém pediu resgate. Os passageiros foram investigados um a um, e nada apareceu. Hipótese dois: descartada."
+        },
+        {
+          "id": "11",
+          "fala": "Hipótese três: o avião foi abatido. Alguns livros defendem que ele teria sido derrubado por engano no mar do Sul da China, durante um exercício militar, e que o resto seria encenação. Mas aí não dá para explicar seis horas de sinais de satélite. Nem o flaperon e os outros destroços, que apareceram do outro lado, nas praias do Oceano Índico, como as correntes previam. Hipótese três: descartada."
+        },
+        {
+          "id": "12",
+          "fala": "Hipótese quatro: o avião pousou escondido. Já falaram em base militar no meio do oceano, em pista secreta, até no Cazaquistão, com os dados do satélite falsificados. Mas um Boeing sete sete sete não pousa sem ser visto, e não existe pista nenhuma no corredor do sul do Índico. Os destroços no mar enterram essa ideia de vez. Hipótese quatro: descartada."
+        },
+        {
+          "id": "13",
+          "fala": "Hipótese cinco: alguém na cabine desviou o avião de propósito. Veja o que se encaixa. O transponder se apagou exatamente na troca entre dois controles. A curva foi manual. O avião cruzou a Malásia sem pedir socorro e depois seguiu para um dos pontos mais remotos do planeta. A rota lembra a do simulador. E nenhuma pane explica esse caminho. Quem fez isso? O comandante é o nome mais citado, mas nunca apareceu um motivo, nem uma prova direta. Até o fim do voo é discutido. Para a agência australiana, os últimos sinais indicam uma queda rápida, sem ninguém no controle. Para outros investigadores, o estado do flaperon sugere um pouso controlado na água. Por isso essa hipótese é a mais provável, mas não está provada."
+        },
+        {
+          "id": "14",
+          "fala": "E a busca? Em dois mil e vinte e cinco, a Malásia fechou um contrato inédito: a Ôuxan Infíniti só recebe setenta milhões de dólares se achar o avião. Se não achar, não ganha nada. Em duas etapas, de março de dois mil e vinte e cinco a janeiro de dois mil e vinte e seis, os robôs mapearam cerca de sete mil e quinhentos quilômetros quadrados. Nada. Em seis de dezembro de dois mil e vinte e seis, o navio Armada oitenta e seis zero cinco voltou ao sul do Índico, para sessenta dias de buscas, com prazo até junho de dois mil e vinte e sete."
+        },
+        {
+          "id": "15",
+          "fala": "Então, qual é o veredito? O lugar, a ciência praticamente resolveu: o avião caiu no sul do Oceano Índico, perto do sétimo arco, quando o combustível acabou. O como, as pistas apontam para um desvio feito de propósito, por alguém que sabia o que estava fazendo. O quem e o porquê continuam sem prova. Veredito do Arquivo: teoria provável. O avião está no fundo do Índico. E só as caixas-pretas podem contar o resto, mesmo que o gravador de voz guarde só as duas últimas horas."
+        },
+        {
+          "id": "16",
+          "fala": "Para se aprofundar, o relatório final da agência australiana, A busca operacional pelo ême agá três sete zero, é gratuito e cheio de mapas. E você? Acha que esse navio vai encontrar o avião desta vez? Comenta aí."
+        },
+        {
+          "id": "17",
+          "fala": "Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
         }
       ]
     }
