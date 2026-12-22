@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T07:22:41-03:00",
+  "checkedAt": "2026-12-22T08:23:24-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T07:22:41-03:00",
+    "lidoEm": "2026-12-22T08:23:24-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
-        "views": 11176,
-        "views7": 1976,
+        "views": 11185,
+        "views7": 1977,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32120,
-        "views7": 7289,
+        "views": 32124,
+        "views7": 7291,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17399,
-        "views7": 7620,
+        "views": 17403,
+        "views7": 7624,
         "videos": 20
       },
       "mitologico": {
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 41,
+        "views": 42,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3487,
-        "likes": 392,
+        "views": 3495,
+        "likes": 393,
         "comments": null,
         "data": "20261210"
       },
@@ -361,8 +361,8 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 102,
-        "likes": 6,
+        "views": 104,
+        "likes": 7,
         "comments": null,
         "data": "20261222"
       },
@@ -481,7 +481,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1218,
+        "views": 1220,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -609,7 +609,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4977,
+        "views": 4981,
         "likes": 167,
         "comments": null,
         "data": "20261216"
@@ -1809,7 +1809,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "HQ × Anime × Cinema",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/multiverso.webp",
+      "image": "assets/origens_01_cavaleiro_short.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
