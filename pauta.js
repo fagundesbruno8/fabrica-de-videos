@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T09:23:59-03:00",
+  "checkedAt": "2026-12-22T10:24:34-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T09:23:59-03:00",
+    "lidoEm": "2026-12-22T10:24:34-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 222,
@@ -12,8 +12,8 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32157,
-        "views7": 7324,
+        "views": 32178,
+        "views7": 7345,
         "videos": 33
       },
       "genesis": {
@@ -289,7 +289,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 248,
+        "views": 269,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 108,
+        "views": 104,
         "likes": 7,
         "comments": null,
         "data": "20261222"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 999,
+        "views": 1003,
         "likes": 27,
         "comments": null,
         "data": "20261220"
@@ -578,7 +578,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
         "views": 1120,
-        "likes": 48,
+        "likes": 49,
         "comments": null,
         "data": "20261220"
       },
@@ -610,7 +610,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
         "views": 4984,
-        "likes": 169,
+        "likes": 173,
         "comments": null,
         "data": "20261216"
       },
