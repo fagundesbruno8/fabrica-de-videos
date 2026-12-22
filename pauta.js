@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T13:26:28-03:00",
+  "checkedAt": "2026-12-22T14:27:06-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T13:26:28-03:00",
+    "lidoEm": "2026-12-22T14:27:06-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 227,
-        "views": 11235,
-        "views7": 2013,
+        "inscritos": 229,
+        "views": 11316,
+        "views7": 2069,
         "videos": 32
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32305,
-        "views7": 7472,
+        "views": 32312,
+        "views7": 7478,
         "videos": 34
       },
       "genesis": {
-        "inscritos": 93,
-        "views": 17551,
-        "views7": 7772,
+        "inscritos": 94,
+        "views": 17579,
+        "views7": 7799,
         "videos": 21
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8068,
-        "views7": 2087,
+        "views": 8069,
+        "views7": 2088,
         "videos": 17
       }
     },
@@ -113,8 +113,8 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 32,
-        "likes": 3,
+        "views": 88,
+        "likes": 6,
         "comments": null,
         "data": "20261222"
       },
@@ -201,8 +201,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3509,
-        "likes": 403,
+        "views": 3534,
+        "likes": 410,
         "comments": null,
         "data": "20261210"
       },
@@ -297,7 +297,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 294,
+        "views": 289,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -369,8 +369,8 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 23,
-        "likes": 1,
+        "views": 37,
+        "likes": 2,
         "comments": null,
         "data": "20261222"
       },
@@ -401,7 +401,7 @@ window.PAUTA = {
       "ZT5CeCjSQSI": {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
-        "views": 1087,
+        "views": 1084,
         "likes": 31,
         "comments": null,
         "data": "20261218"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1754,
+        "views": 1755,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 37,
+        "views": 44,
         "likes": 2,
         "comments": null,
         "data": "20261222"
@@ -633,8 +633,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5092,
-        "likes": 178,
+        "views": 5112,
+        "likes": 182,
         "comments": null,
         "data": "20261216"
       },
@@ -649,7 +649,7 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 744,
+        "views": 745,
         "likes": 34,
         "comments": null,
         "data": "20261214"
@@ -769,7 +769,7 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1237,
+        "views": 1238,
         "likes": 30,
         "comments": 1,
         "data": "20261219"
