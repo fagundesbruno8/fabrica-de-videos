@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T10:24:34-03:00",
+  "checkedAt": "2026-12-22T11:25:14-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T10:24:34-03:00",
+    "lidoEm": "2026-12-22T11:25:14-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 222,
-        "views": 11185,
-        "views7": 1977,
+        "inscritos": 223,
+        "views": 11191,
+        "views7": 1981,
         "videos": 31
       },
       "multiverso": {
         "inscritos": 265,
-        "views": 32178,
-        "views7": 7345,
+        "views": 32224,
+        "views7": 7390,
         "videos": 33
       },
       "genesis": {
         "inscritos": 92,
-        "views": 17406,
-        "views7": 7627,
+        "views": 17429,
+        "views7": 7650,
         "videos": 20
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8061,
-        "views7": 2080,
+        "views": 8063,
+        "views7": 2082,
         "videos": 16
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 42,
+        "views": 46,
         "likes": null,
         "comments": null,
         "data": "20261220"
@@ -193,8 +193,8 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3495,
-        "likes": 393,
+        "views": 3497,
+        "likes": 394,
         "comments": null,
         "data": "20261210"
       },
@@ -281,7 +281,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 14,
+        "views": 15,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -361,8 +361,8 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 104,
-        "likes": 7,
+        "views": 148,
+        "likes": 8,
         "comments": null,
         "data": "20261222"
       },
@@ -489,7 +489,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1753,
+        "views": 1754,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -609,8 +609,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 4984,
-        "likes": 173,
+        "views": 5007,
+        "likes": 178,
         "comments": null,
         "data": "20261216"
       },
@@ -729,7 +729,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 95,
+        "views": 96,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -745,7 +745,7 @@ window.PAUTA = {
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 29,
+        "views": 30,
         "likes": 1,
         "comments": null,
         "data": "20261218"
