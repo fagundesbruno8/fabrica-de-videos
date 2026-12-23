@@ -1,6 +1,6 @@
 :root{
   --bg:#0e1117; --painel:#161b24; --painel2:#1d2430; --linha:#2a3342; --texto:#e9edf3; --suave:#9aa6b8; --fraco:#6b778a;
-  --arquivo:#e0614f; --multiverso:#9b8cff; --genesis:#d6a34a; --mitologico:#4fb6c9;
+  --arquivo:#e0614f; --multiverso:#9b8cff; --genesis:#d6a34a; --mitologico:#4fb6c9; --thearchive:#c9b37e;
   --ok:#3fb27f; --prog:#5aa7ff; --falta:#f0a33a; --atraso:#ff5d5d;
   --raio:12px; --sombra:0 6px 20px rgba(0,0,0,.35);
 }

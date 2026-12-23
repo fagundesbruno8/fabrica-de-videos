@@ -8,6 +8,7 @@ const CANAIS = {
   multiverso: { nome: "Arquivo Multiverso",  serie: "HQ × Anime × Cinema",  cor: "var(--multiverso)", longo: "agenda" },
   genesis:    { nome: "Arquivo Gênesis",     serie: "Fichas · Bíblia × cinema × arqueologia",  cor: "var(--genesis)", longo: "agenda" },
   mitologico: { nome: "Arquivo Mitológico",  serie: "Mitos e deuses · nórdico, grego, egípcio, japonês", cor: "var(--mitologico)", longo: "agenda" },
+  thearchive: { nome: "The Archive (EN)",    serie: "Inglês · the real story behind the legend", cor: "var(--thearchive)", longo: "agenda", inicio: "2027-01-04" },
 };
 const COLUNAS = [
   ["ideias", "Ideias", ["ideias"], "var(--fraco)"],
@@ -151,6 +152,7 @@ function barra() {
 
 /* ---------- agenda: horários que o plano exige ---------- */
 function esperados(canal, dia) {
+  if (CANAIS[canal].inicio && dia < CANAIS[canal].inicio) return [];   // canal novo: sem horário obrigatório antes de estrear
   const s = [{ formato: "Short", hora: HORA_SHORT }];
   return s;                                       // longos (19h) seguem a agenda semanal: aparecem quando agendados, sem slot fixo
 }
