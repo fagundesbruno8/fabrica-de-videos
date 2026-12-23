@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T19:22:16-03:00",
+  "checkedAt": "2026-12-23T20:04:54-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T19:03:58-03:00",
+    "lidoEm": "2026-12-23T20:04:54-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12063,
-        "views7": 1735,
+        "views": 12075,
+        "views7": 1747,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33040,
-        "views7": 6927,
+        "views": 33073,
+        "views7": 6960,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18072,
+        "views": 18068,
         "views7": 8163,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8136,
-        "views7": 1681,
+        "views": 8166,
+        "views7": 1707,
         "videos": 19
       }
     },
@@ -121,8 +121,8 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 40,
-        "likes": 2,
+        "views": 52,
+        "likes": 3,
         "comments": null,
         "data": "20261223"
       },
@@ -305,7 +305,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 19,
+        "views": 21,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -393,15 +393,15 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 114,
-        "likes": 5,
+        "views": 135,
+        "likes": 6,
         "comments": null,
         "data": "20261223"
       },
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 138,
+        "views": 148,
         "likes": 5,
         "comments": null,
         "data": "20261222"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 475,
+        "views": 477,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 203,
+        "views": 197,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -801,7 +801,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 65,
+        "views": 67,
         "likes": 7,
         "comments": null,
         "data": "20261210"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 24,
+        "views": 50,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -913,7 +913,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1623,
+        "views": 1625,
         "likes": 393,
         "comments": null,
         "data": "20261209"
