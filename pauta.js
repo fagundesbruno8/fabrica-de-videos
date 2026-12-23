@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T12:34:04-03:00",
+  "checkedAt": "2026-12-23T13:34:43-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T12:34:04-03:00",
+    "lidoEm": "2026-12-23T13:34:43-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12050,
-        "views7": 1677,
+        "views": 12014,
+        "views7": 1687,
         "videos": 33
       },
       "multiverso": {
-        "inscritos": 266,
-        "views": 32845,
-        "views7": 6743,
+        "inscritos": 267,
+        "views": 32882,
+        "views7": 6780,
         "videos": 36
       },
       "genesis": {
         "inscritos": 98,
-        "views": 17908,
-        "views7": 8014,
+        "views": 17950,
+        "views7": 8056,
         "videos": 22
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8111,
-        "views7": 1658,
+        "views": 8121,
+        "views7": 1668,
         "videos": 19
       }
     },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 3,
+        "views": 6,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 338,
+        "views": 345,
         "likes": 9,
         "comments": null,
         "data": "20261222"
@@ -209,7 +209,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3966,
+        "views": 3920,
         "likes": 439,
         "comments": null,
         "data": "20261210"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 350,
+        "views": 348,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 859,
+        "views": 858,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -385,8 +385,8 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 1,
-        "likes": null,
+        "views": 40,
+        "likes": 2,
         "comments": null,
         "data": "20261223"
       },
@@ -402,7 +402,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
         "views": 491,
-        "likes": 18,
+        "likes": 19,
         "comments": null,
         "data": "20261222"
       },
@@ -489,7 +489,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1306,
+        "views": 1307,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -617,15 +617,15 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 23,
-        "likes": 2,
+        "views": 64,
+        "likes": 4,
         "comments": null,
         "data": "20261223"
       },
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 91,
+        "views": 92,
         "likes": 3,
         "comments": null,
         "data": "20261222"
@@ -793,15 +793,15 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 4,
-        "likes": null,
+        "views": 12,
+        "likes": 1,
         "comments": null,
         "data": "20261223"
       },
       "-Pm1VabOR8A": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
-        "views": 29,
+        "views": 31,
         "likes": null,
         "comments": null,
         "data": "20261222"
