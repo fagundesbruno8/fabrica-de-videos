@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T17:54:38-03:00",
+  "checkedAt": "2026-12-23T18:03:09-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T17:02:24-03:00",
+    "lidoEm": "2026-12-23T18:03:09-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12019,
-        "views7": 1691,
+        "views": 12031,
+        "views7": 1703,
         "videos": 33
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33019,
-        "views7": 6906,
+        "views": 33043,
+        "views7": 6930,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18054,
-        "views7": 8151,
+        "views": 18057,
+        "views7": 8154,
         "videos": 22
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8137,
-        "views7": 1680,
+        "views": 8136,
+        "views7": 1681,
         "videos": 19
       }
     },
@@ -113,7 +113,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 8,
+        "views": 20,
         "likes": 1,
         "comments": null,
         "data": "20261223"
@@ -305,7 +305,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 24,
+        "views": 26,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 114,
+        "views": 135,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 137,
+        "views": 138,
         "likes": 5,
         "comments": null,
         "data": "20261222"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 92,
+        "views": 95,
         "likes": 3,
         "comments": null,
         "data": "20261222"
@@ -801,7 +801,7 @@ window.PAUTA = {
       "-Pm1VabOR8A": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
-        "views": 31,
+        "views": 32,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -897,7 +897,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1625,
+        "views": 1623,
         "likes": 393,
         "comments": null,
         "data": "20261209"
