@@ -1,26 +1,26 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T19:02:44-03:00",
+  "checkedAt": "2026-12-23T19:03:58-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T18:03:09-03:00",
+    "lidoEm": "2026-12-23T19:03:58-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12031,
-        "views7": 1703,
-        "videos": 33
+        "views": 12063,
+        "views7": 1735,
+        "videos": 34
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33043,
-        "views7": 6930,
+        "views": 33040,
+        "views7": 6927,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18057,
-        "views7": 8154,
-        "videos": 22
+        "views": 18072,
+        "views7": 8163,
+        "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
@@ -30,10 +30,18 @@ window.PAUTA = {
       }
     },
     "videos": {
+      "O7kXXj70xRk": {
+        "canal": "arquivo",
+        "titulo": "Hiroo Onoda: 29 anos na selva por uma guerra que já tinha acabado",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261223"
+      },
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 88,
+        "views": 100,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -113,8 +121,8 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 20,
-        "likes": 1,
+        "views": 40,
+        "likes": 2,
         "comments": null,
         "data": "20261223"
       },
@@ -385,7 +393,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 135,
+        "views": 114,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -401,7 +409,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 535,
+        "views": 553,
         "likes": 20,
         "comments": null,
         "data": "20261222"
@@ -582,6 +590,14 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "IwnuuaAYUxM": {
+        "canal": "genesis",
+        "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261223"
+      },
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
@@ -609,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 197,
+        "views": 203,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -617,7 +633,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 156,
+        "views": 163,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -625,7 +641,7 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 95,
+        "views": 97,
         "likes": 3,
         "comments": null,
         "data": "20261222"
