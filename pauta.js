@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T13:34:43-03:00",
+  "checkedAt": "2026-12-23T14:35:20-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T13:34:43-03:00",
+    "lidoEm": "2026-12-23T14:35:20-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12014,
-        "views7": 1687,
+        "views": 12017,
+        "views7": 1690,
         "videos": 33
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 32882,
-        "views7": 6780,
+        "views": 32961,
+        "views7": 6854,
         "videos": 36
       },
       "genesis": {
         "inscritos": 98,
-        "views": 17950,
-        "views7": 8056,
+        "views": 17996,
+        "views7": 8102,
         "videos": 22
       },
       "mitologico": {
@@ -113,7 +113,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 6,
+        "views": 8,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 345,
+        "views": 346,
         "likes": 9,
         "comments": null,
         "data": "20261222"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 858,
+        "views": 861,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 657,
+        "views": 658,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -385,15 +385,15 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 40,
-        "likes": 2,
+        "views": 112,
+        "likes": 5,
         "comments": null,
         "data": "20261223"
       },
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 135,
+        "views": 137,
         "likes": 4,
         "comments": null,
         "data": "20261222"
@@ -529,7 +529,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1765,
+        "views": 1766,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 64,
+        "views": 111,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 92,
+        "views": 91,
         "likes": 3,
         "comments": null,
         "data": "20261222"
