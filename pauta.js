@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T16:01:40-03:00",
+  "checkedAt": "2026-12-23T17:02:24-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T16:01:40-03:00",
+    "lidoEm": "2026-12-23T17:02:24-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 244,
-        "views": 12025,
-        "views7": 1697,
+        "inscritos": 243,
+        "views": 12019,
+        "views7": 1691,
         "videos": 33
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 32996,
-        "views7": 6886,
+        "views": 33019,
+        "views7": 6906,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18021,
-        "views7": 8120,
+        "views": 18054,
+        "views7": 8151,
         "videos": 22
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8133,
+        "views": 8137,
         "views7": 1680,
         "videos": 19
       }
@@ -113,7 +113,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 14,
+        "views": 8,
         "likes": 1,
         "comments": null,
         "data": "20261223"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "0T-4nePUW74": {
         "canal": "multiverso",
         "titulo": "O que a série mudou no Cavaleiro da Lua",
-        "views": 4952,
+        "views": 4953,
         "likes": 7,
         "comments": null,
         "data": "20261207"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 657,
+        "views": 658,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 120,
+        "views": 114,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -393,16 +393,16 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 138,
-        "likes": 4,
+        "views": 137,
+        "likes": 5,
         "comments": null,
         "data": "20261222"
       },
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 508,
-        "likes": 19,
+        "views": 535,
+        "likes": 20,
         "comments": null,
         "data": "20261222"
       },
@@ -529,7 +529,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1766,
+        "views": 1767,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -601,7 +601,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 473,
+        "views": 475,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 126,
+        "views": 156,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 91,
+        "views": 92,
         "likes": 3,
         "comments": null,
         "data": "20261222"
@@ -857,7 +857,7 @@ window.PAUTA = {
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 399,
+        "views": 400,
         "likes": 19,
         "comments": null,
         "data": "20261214"
@@ -865,7 +865,7 @@ window.PAUTA = {
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1252,
+        "views": 1253,
         "likes": 26,
         "comments": 1,
         "data": "20261213"
@@ -897,7 +897,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1623,
+        "views": 1625,
         "likes": 393,
         "comments": null,
         "data": "20261209"
