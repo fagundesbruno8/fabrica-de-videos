@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T14:35:20-03:00",
+  "checkedAt": "2026-12-23T16:01:40-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T14:35:20-03:00",
+    "lidoEm": "2026-12-23T16:01:40-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12017,
-        "views7": 1690,
+        "views": 12025,
+        "views7": 1697,
         "videos": 33
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 32961,
-        "views7": 6854,
+        "views": 32996,
+        "views7": 6886,
         "videos": 36
       },
       "genesis": {
-        "inscritos": 98,
-        "views": 17996,
-        "views7": 8102,
+        "inscritos": 99,
+        "views": 18021,
+        "views7": 8120,
         "videos": 22
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8121,
-        "views7": 1668,
+        "views": 8133,
+        "views7": 1680,
         "videos": 19
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 87,
+        "views": 88,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -41,7 +41,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 55,
+        "views": 56,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -113,8 +113,8 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 8,
-        "likes": null,
+        "views": 14,
+        "likes": 1,
         "comments": null,
         "data": "20261223"
       },
@@ -297,7 +297,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 13,
+        "views": 19,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 452,
+        "views": 456,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 658,
+        "views": 657,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 112,
+        "views": 120,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 137,
+        "views": 138,
         "likes": 4,
         "comments": null,
         "data": "20261222"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 491,
+        "views": 508,
         "likes": 19,
         "comments": null,
         "data": "20261222"
@@ -609,7 +609,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 190,
+        "views": 197,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 111,
+        "views": 126,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -641,7 +641,7 @@ window.PAUTA = {
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 959,
+        "views": 962,
         "likes": 33,
         "comments": null,
         "data": "20261219"
@@ -793,8 +793,8 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 12,
-        "likes": 1,
+        "views": 24,
+        "likes": 3,
         "comments": null,
         "data": "20261223"
       },
@@ -3248,48 +3248,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~66 s · 177 palavras. Gancho: A primeira vez que o Grút disse eu sou Grút, a frase não parava aí.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "A primeira vez que o Grút disse eu sou Grút, a frase não parava aí.  [tela: “EU SOU GROOT…” E A FRASE CONTINUAVA (destaque: 1960)]"
-        },
-        {
-          "id": "6–8 s",
-          "fala": "Arquivo Multiverso. HQ contra filme, número três.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 03]"
-        },
-        {
-          "id": "8–20 s",
-          "fala": "Mil novecentos e sessenta, Têils tu Astônich número treze, de Stén Li, Lári Líber e Djék Kãrbi. Um monstro-árvore pousa numa cidadezinha e anuncia: eu sou Grút, monarca do Planeta X!  [tela: “EU SOU GROOT, MONARCA DO PLANETA X!” (destaque: MONARCA)]"
-        },
-        {
-          "id": "20–29 s",
-          "fala": "E continua: vim levar a sua vila inteira pro meu planeta, pra fazer experiências com vocês. Ele falava normal. E era o vilão.  [tela: ELE FALAVA NORMAL. E ERA O VILÃO (destaque: VILÃO)]"
-        },
-        {
-          "id": "29–34 s",
-          "fala": "Quem derrota o Grút é um biólogo, com cupins criados por ele. Isso mesmo: cupins.  [tela: DERROTADO POR CUPINS (destaque: CUPINS)]"
-        },
-        {
-          "id": "34–46 s",
-          "fala": "O Grút dos Guardiões só aparece décadas depois, numa saga espacial de dois mil e sete, ao lado do Rócket. E é nessa fase que passa a dizer só três palavras.  [tela: 2007: SÓ TRÊS PALAVRAS (destaque: I AM GROOT)]"
-        },
-        {
-          "id": "46–57 s",
-          "fala": "No cinema, em Guardiões da Galáxia, de dois mil e quatorze, a voz é do Vín Dízel. E ele mesmo gravou a frase em vários idiomas, inclusive português do Brasil.  [tela: VIN DIESEL GRAVOU EM PORTUGUÊS (destaque: PORTUGUÊS)]"
-        },
-        {
-          "id": "57–66 s",
-          "fala": "Ou seja, o eu sou Grút da versão brasileira é do próprio Vín Dízel. Você sabia? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: 1960: FRASE INTEIRA × 2014: TRÊS PALAVRAS · Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você sabia? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3304,48 +3263,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~68 s · 181 palavras. Gancho: Quem matou os pais do Bátman? No filme de mil novecentos e oitenta e nove, foi o Coringa. Nos quadrinhos, ele não teve nada a ver com isso.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–10 s",
-          "fala": "Quem matou os pais do Bátman? No filme de mil novecentos e oitenta e nove, foi o Coringa. Nos quadrinhos, ele não teve nada a ver com isso.  [tela: QUEM MATOU OS PAIS DO BATMAN? (destaque: CORINGA)]"
-        },
-        {
-          "id": "10–13 s",
-          "fala": "Arquivo Multiverso. HQ contra filme, número quatro.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 04]"
-        },
-        {
-          "id": "13–27 s",
-          "fala": "A origem aparece em mil novecentos e trinta e nove, na Ditétiv Cómics número trinta e três, em cinco quadrinhos: um assaltante pede o colar da mãe, o pai reage e os dois morrem na frente do menino.  [tela: 1939: SÓ CINCO QUADRINHOS (destaque: ASSALTANTE)]"
-        },
-        {
-          "id": "27–36 s",
-          "fala": "O assaltante nem tinha nome. Só ganhou um em mil novecentos e quarenta e oito, no Bátman número quarenta e sete: Djô Tchíl.  [tela: O NOME DELE: JOE CHILL (destaque: JOE CHILL)]"
-        },
-        {
-          "id": "36–48 s",
-          "fala": "Aí vem o Tím Bârton. No filme, o jovem Djék Nêipier, futuro Coringa do Djék Níkolson, mata os Uêin e pergunta: você já dançou com o diabo sob a luz pálida da lua?  [tela: “YOU EVER DANCE WITH THE DEVIL IN THE PALE MOONLIGHT?” (destaque: JACK NAPIER)]"
-        },
-        {
-          "id": "48–56 s",
-          "fala": "Anos depois, o Coringa repete a frase, e o Brús descobre tudo. Os rascunhos do roteirista Sém Rém usavam o Djô Tchíl.  [tela: A MESMA FRASE ENTREGA O CORINGA (destaque: SAM HAMM)]"
-        },
-        {
-          "id": "56–61 s",
-          "fala": "Na HQ, a tragédia é um acaso. No filme, virou vingança pessoal.  [tela: HQ: ACASO × FILME: VINGANÇA (destaque: ACASO)]"
-        },
-        {
-          "id": "61–68 s",
-          "fala": "Você prefere o assaltante sem nome ou o Coringa? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: ASSALTANTE OU CORINGA? · Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você prefere o assaltante sem nome ou o Coringa? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
