@@ -1,39 +1,39 @@
 window.PAUTA = {
-  "snapshot": "2026-12-22",
-  "checkedAt": "2026-12-22T15:27:44-03:00",
+  "snapshot": "2026-12-23",
+  "checkedAt": "2026-12-23T12:34:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-22T15:27:44-03:00",
+    "lidoEm": "2026-12-23T12:34:04-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 231,
-        "views": 11418,
-        "views7": 2122,
-        "videos": 32
+        "inscritos": 244,
+        "views": 12050,
+        "views7": 1677,
+        "videos": 33
       },
       "multiverso": {
-        "inscritos": 265,
-        "views": 32381,
-        "views7": 7544,
-        "videos": 34
+        "inscritos": 266,
+        "views": 32845,
+        "views7": 6743,
+        "videos": 36
       },
       "genesis": {
-        "inscritos": 95,
-        "views": 17597,
-        "views7": 7817,
-        "videos": 21
+        "inscritos": 98,
+        "views": 17908,
+        "views7": 8014,
+        "videos": 22
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8070,
-        "views7": 2089,
-        "videos": 17
+        "views": 8111,
+        "views7": 1658,
+        "videos": 19
       }
     },
     "videos": {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 55,
+        "views": 87,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -41,8 +41,8 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 48,
-        "likes": 2,
+        "views": 55,
+        "likes": 3,
         "comments": null,
         "data": "20261213"
       },
@@ -110,11 +110,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "CGCeacyqyCU": {
+        "canal": "arquivo",
+        "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
+        "views": 3,
+        "likes": null,
+        "comments": null,
+        "data": "20261223"
+      },
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 132,
-        "likes": 6,
+        "views": 338,
+        "likes": 9,
         "comments": null,
         "data": "20261222"
       },
@@ -201,15 +209,15 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3583,
-        "likes": 416,
+        "views": 3966,
+        "likes": 439,
         "comments": null,
         "data": "20261210"
       },
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 1003,
+        "views": 1004,
         "likes": 35,
         "comments": 3,
         "data": "20261209"
@@ -286,10 +294,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "vdwENSRa-F0": {
+        "canal": "multiverso",
+        "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
+        "views": 13,
+        "likes": null,
+        "comments": 2,
+        "data": "20261222"
+      },
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 15,
+        "views": 24,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -297,7 +313,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 289,
+        "views": 350,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -305,7 +321,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 449,
+        "views": 452,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -313,8 +329,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 853,
-        "likes": 27,
+        "views": 859,
+        "likes": 28,
         "comments": null,
         "data": "20261210"
       },
@@ -329,7 +345,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 656,
+        "views": 657,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -366,26 +382,34 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "0C4OWOgme2w": {
+        "canal": "multiverso",
+        "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261223"
+      },
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 48,
-        "likes": 2,
+        "views": 135,
+        "likes": 4,
         "comments": null,
         "data": "20261222"
       },
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 226,
-        "likes": 11,
+        "views": 491,
+        "likes": 18,
         "comments": null,
         "data": "20261222"
       },
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1006,
+        "views": 1010,
         "likes": 28,
         "comments": null,
         "data": "20261220"
@@ -393,7 +417,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1185,
+        "views": 1183,
         "likes": 23,
         "comments": null,
         "data": "20261219"
@@ -417,7 +441,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1217,
+        "views": 1221,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -425,7 +449,7 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1243,
+        "views": 1244,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -505,7 +529,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1755,
+        "views": 1765,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -537,7 +561,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1181,
+        "views": 1182,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -569,7 +593,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 23,
+        "views": 24,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -577,7 +601,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 464,
+        "views": 473,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -590,11 +614,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "uD6XU9WlYro": {
+        "canal": "genesis",
+        "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
+        "views": 23,
+        "likes": 2,
+        "comments": null,
+        "data": "20261223"
+      },
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 44,
-        "likes": 2,
+        "views": 91,
+        "likes": 3,
         "comments": null,
         "data": "20261222"
       },
@@ -633,8 +665,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5131,
-        "likes": 187,
+        "views": 5361,
+        "likes": 196,
         "comments": null,
         "data": "20261216"
       },
@@ -705,7 +737,7 @@ window.PAUTA = {
       "hLe52izvDE8": {
         "canal": "genesis",
         "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
-        "views": 631,
+        "views": 632,
         "likes": 26,
         "comments": 2,
         "data": "20261208"
@@ -726,10 +758,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261208"
       },
+      "WNrTJ2_uzOg": {
+        "canal": "mitologico",
+        "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
+        "views": 1,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
       "SurLmLNxXXk": {
         "canal": "mitologico",
         "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
-        "views": 9,
+        "views": 10,
         "likes": null,
         "comments": null,
         "data": "20261217"
@@ -737,7 +777,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 51,
+        "views": 54,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -745,15 +785,23 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 64,
+        "views": 65,
         "likes": 7,
         "comments": null,
         "data": "20261210"
       },
+      "233YE8ekKIE": {
+        "canal": "mitologico",
+        "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
+        "views": 4,
+        "likes": null,
+        "comments": null,
+        "data": "20261223"
+      },
       "-Pm1VabOR8A": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
-        "views": 6,
+        "views": 29,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -761,7 +809,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 96,
+        "views": 97,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -777,7 +825,7 @@ window.PAUTA = {
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 30,
+        "views": 31,
         "likes": 1,
         "comments": null,
         "data": "20261218"
@@ -785,7 +833,7 @@ window.PAUTA = {
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 112,
+        "views": 113,
         "likes": 5,
         "comments": null,
         "data": "20261217"
@@ -793,7 +841,7 @@ window.PAUTA = {
       "kNYDMpnWSKc": {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 134,
+        "views": 135,
         "likes": 5,
         "comments": null,
         "data": "20261216"
@@ -801,7 +849,7 @@ window.PAUTA = {
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 464,
+        "views": 465,
         "likes": 7,
         "comments": null,
         "data": "20261215"
@@ -833,7 +881,7 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 530,
+        "views": 532,
         "likes": 16,
         "comments": null,
         "data": "20261211"
@@ -841,7 +889,7 @@ window.PAUTA = {
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 102,
+        "views": 103,
         "likes": 5,
         "comments": 1,
         "data": "20261210"
@@ -3312,48 +3360,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 178 palavras. Gancho: Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.  [tela: O GALACTUS JÁ FOI UMA NUVEM (destaque: NUVEM)]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Multiverso. HQ contra filme, número cinco.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 05]"
-        },
-        {
-          "id": "11–21 s",
-          "fala": "O Galáctus estreia em mil novecentos e sessenta e seis, no Quarteto Fantástico número quarenta e oito, de Stén Li e Djék Kãrbi, pra devorar a Terra.  [tela: 1966: O DEVORADOR DE PLANETAS (destaque: 1966)]"
-        },
-        {
-          "id": "21–29 s",
-          "fala": "Em Quarteto Fantástico e o Surfista Prateado, de dois mil e sete, ele aparece como uma tempestade cósmica engolindo planetas. Nada de gigante.  [tela: 2007: UMA TEMPESTADE CÓSMICA (destaque: NADA DE GIGANTE)]"
-        },
-        {
-          "id": "29–38 s",
-          "fala": "Por quê? A Fóx queria o personagem discreto, e o diretor Tím Stóri guardou a versão completa pra um filme solo do Surfista.  [tela: GUARDADO PRO FILME DO SURFISTA (destaque: FILME SOLO)]"
-        },
-        {
-          "id": "38–48 s",
-          "fala": "Mesmo assim, a equipe de efeitos escondeu uma pista: dentro da nuvem dá pra ver uma sombra e uma massa de fogo com o formato do capacete.  [tela: A PISTA: O CAPACETE NA NUVEM (destaque: CAPACETE)]"
-        },
-        {
-          "id": "48–58 s",
-          "fala": "Só que o filme do Surfista nunca saiu. O Galáctus de capacete só chegou aos cinemas em dois mil e vinte e cinco, em Quarteto Fantástico: Primeiros Passos.  [tela: 2025: ENFIM O GIGANTE (destaque: 2025)]"
-        },
-        {
-          "id": "58–67 s",
-          "fala": "Ou seja, a nuvem levou dezoito anos pra virar gigante. Nuvem ou capacete? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: 1966 · 2007 · 2025 · NUVEM OU CAPACETE? · Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Nuvem ou capacete? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3368,48 +3375,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~66 s · 177 palavras. Gancho: No cinema, o uniforme preto do Homem-Aranha cai do céu num meteoro. Nos quadrinhos, ele vem do Mundo Bélico.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "No cinema, o uniforme preto do Homem-Aranha cai do céu num meteoro. Nos quadrinhos, ele vem do Mundo Bélico.  [tela: O UNIFORME PRETO VEIO DO MUNDO BÉLICO (destaque: MUNDO BÉLICO)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "Arquivo Multiverso. HQ contra filme, número seis.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 06]"
-        },
-        {
-          "id": "10–23 s",
-          "fala": "O Mundo Bélico é o planeta das Guerras Secretas de mil novecentos e oitenta e quatro, que um ser cósmico, o Biiônder, monta com pedaços de outros mundos pra ver heróis e vilões brigarem.  [tela: MUNDO BÉLICO: UM PLANETA FEITO DE PEDAÇOS (destaque: PEDAÇOS)]"
-        },
-        {
-          "id": "23–33 s",
-          "fala": "Lá, o uniforme do Aranha fica em frangalhos. O Péter vai a uma máquina alienígena que conserta roupas, e dela sai uma esfera preta que cobre o corpo dele.  [tela: DA MÁQUINA SAI UMA ESFERA PRETA (destaque: ESFERA PRETA)]"
-        },
-        {
-          "id": "33–42 s",
-          "fala": "Era um ser vivo, que anos depois vira o Vênom. Está nas Guerras Secretas número oito, de dezembro de oitenta e quatro.  [tela: 1984: UNIFORME · 1988: VENOM (destaque: SER VIVO)]"
-        },
-        {
-          "id": "42–52 s",
-          "fala": "Em Homem-Aranha três, de Sém Ráimi, nada de Mundo Bélico: o simbionte sai de um meteorito no Central Park, num encontro do Péter com a Méri Djêin.  [tela: NO FILME: METEORITO NO CENTRAL PARK (destaque: METEORITO)]"
-        },
-        {
-          "id": "52–60 s",
-          "fala": "A ideia nem nasceu na Marvel: foi de um fã, Rêndi Xúler. A Marvel comprou a sugestão por duzentos e vinte dólares.  [tela: IDEIA DE UM FÃ: US$ 220 (destaque: 220 DÓLARES)]"
-        },
-        {
-          "id": "60–66 s",
-          "fala": "Mundo Bélico ou meteoro: qual origem é melhor? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: MUNDO BÉLICO OU METEORO? · Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Mundo Bélico ou meteoro: qual origem é melhor? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3514,84 +3480,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Longo (modo jogo) · roteiro já pronto · 1443 palavras.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Fevereiro de mil novecentos e cinquenta e nove. Nove estudantes acampam numa montanha da União Soviética. Durante a noite, eles cortam a própria barraca por dentro e saem pra neve quase sem roupa, num frio de dezenas de graus abaixo de zero. Nenhum volta vivo. Hoje a gente segue seis pistas, testa cinco hipóteses e chega a um veredito. Mas presta atenção: mesmo com o caso oficialmente encerrado, uma parte dessa noite continua sem explicação."
-        },
-        {
-          "id": "01",
-          "fala": "Pista um: a barraca. Vinte e seis de fevereiro. Uma equipe de resgate sobe a encosta do monte Rôlat Siárril, no norte dos montes Urais. Na língua do povo mânsi, o nome costuma ser traduzido como Montanha Morta. Lá em cima, eles encontram a barraca do grupo, meio enterrada na neve. O pano está rasgado. E uma perícia concluiu depois que os cortes foram feitos de dentro pra fora. Lá dentro ficou quase tudo: botas, casacos, comida, até dinheiro. Quem saiu daquela barraca saiu com pressa. E sem nenhuma proteção contra o frio."
-        },
-        {
-          "id": "02",
-          "fala": "Quem eram eles? No dia vinte e três de janeiro, dez pessoas saíram de trem de Sverdlóvsk, a atual Ecaterimburgo. A maioria era estudante ou ex-aluno do Instituto Politécnico dos Urais. O líder era Ígor Diátlof, de vinte e três anos, estudante de engenharia de rádio. No grupo tinha duas mulheres, Zinaída Kolmogórova e Liudmila Dubínina. O mais velho era Semion Zolotariôv, de trinta e sete anos, veterano da Segunda Guerra. A meta era uma travessia de esqui da categoria mais difícil da época, até o monte Otórten. Todos eram experientes."
-        },
-        {
-          "id": "03",
-          "fala": "Mas um deles voltou no meio do caminho. Iúri Iúdin estava com dor nas pernas e nas costas e desistiu no dia vinte e oito de janeiro. Ele se despediu dos amigos e foi embora. Foi o único que sobreviveu. Anos depois, Iúdin disse que, se pudesse fazer uma única pergunta a Deus, seria esta: o que aconteceu com os meus amigos naquela noite?"
-        },
-        {
-          "id": "04",
-          "fala": "Os nove continuaram. A gente sabe como foram os últimos dias porque eles deixaram diários e muitas fotos. Tem risada, neve, gente montando acampamento. No dia primeiro de fevereiro, no fim da tarde, eles armaram a barraca na encosta aberta da montanha, em vez de descer pra floresta. Ainda escreveram um jornalzinho de brincadeira, cheio de piadas sobre o grupo. Foi a última noite."
-        },
-        {
-          "id": "05",
-          "fala": "Diátlof tinha combinado de mandar um telegrama do povoado de Vijái até o dia doze de fevereiro. O telegrama nunca chegou. As famílias pressionaram, e as buscas começaram no dia vinte. Depois da barraca, veio a pista dois: as pegadas. Oito ou nove pessoas desceram a encosta. Algumas de meia, uma com uma bota só, outras descalças. As marcas não mostram correria. Mostram gente andando junta, morro abaixo, por uns quinhentos metros, até a neve apagar tudo."
-        },
-        {
-          "id": "06",
-          "fala": "Pista três: o cedro. Na beira da floresta, a cerca de um quilômetro e meio da barraca, debaixo de um cedro alto, o resgate achou os restos de uma fogueira e dois corpos: Iúri Doróchenko e Iúri Krivonítchenko, só com roupa de baixo. Os galhos do cedro estavam quebrados até uns cinco metros de altura. Como se alguém tivesse subido pra olhar alguma coisa. Ou pra conseguir lenha."
-        },
-        {
-          "id": "07",
-          "fala": "Pista quatro: o caminho de volta. Entre o cedro e a barraca, apareceram mais três corpos espalhados pela encosta: Ígor Diátlof, Zinaída Kolmogórova e, dias depois, Rustem Slobódin. Os três estavam virados na direção da barraca. Eles morreram tentando voltar. Slobódin tinha uma pequena fratura no crânio, mas os médicos concluíram que os cinco morreram de hipotermia. Ainda faltavam quatro. E a neve só ia devolver esses quatro em maio."
-        },
-        {
-          "id": "08",
-          "fala": "Antes da próxima pista: se você gosta de mistério real investigado com calma, se inscreve no Arquivo Inexplicado. Todo domingo tem dossiê completo. E as duas últimas pistas são as mais estranhas do caso."
-        },
-        {
-          "id": "09",
-          "fala": "Pista cinco: a ravina. Em quatro de maio, com o degelo, os últimos quatro foram encontrados num barranco perto de um riacho, debaixo de uns quatro metros de neve. Eles tinham montado um piso de galhos na neve e vestiam roupas dos amigos que morreram no cedro. Três tinham ferimentos terríveis. Liudmila Dubínina e Semion Zolotariôv estavam com várias costelas quebradas. Nikolai Tibô-Brinhól, com o crânio fraturado. Um dos legistas comparou a força ao impacto de um acidente de carro. E quase não havia marcas por fora. Dubínina estava sem a língua e sem os olhos. Mas o corpo dela passou semanas na água do riacho, e a decomposição pode explicar isso."
-        },
-        {
-          "id": "10",
-          "fala": "Pista seis: a radiação. Algumas peças de roupa desse último grupo tinham traços de material radioativo, acima do normal. Uma das explicações levantadas: Krivonítchenko tinha trabalhado num complexo nuclear secreto, e roupas dele podem ter circulado no grupo. Em maio de mil novecentos e cinquenta e nove, a investigação soviética encerrou o caso. A causa, segundo o documento, foi uma força natural irresistível. Sem culpados. Seis pistas na mesa. Agora, os suspeitos."
-        },
-        {
-          "id": "11",
-          "fala": "Hipótese um: um ataque. As primeiras suspeitas caíram sobre os mânsi, o povo indígena da região, e até sobre prisioneiros fugidos. Só que não havia pegadas de mais ninguém em volta da barraca. Nada foi roubado. E as fraturas da ravina não tinham marcas de luta. Hipótese um: descartada."
-        },
-        {
-          "id": "12",
-          "fala": "Hipótese dois: um teste militar. A radiação, as fraturas e relatos de esferas de luz no céu naquele inverno alimentaram a ideia de um míssil ou de uma explosão secreta. Mas ninguém achou cratera, destroço ou estilhaço na encosta. E as luzes foram vistas por outros grupos semanas depois da morte dos nove. Hoje, elas costumam ser ligadas a lançamentos de foguetes. Sem nenhuma prova, hipótese dois: descartada."
-        },
-        {
-          "id": "13",
-          "fala": "Hipótese três: as criaturas. Óvni, iéti, até um urso. A internet adora essas. Mas o resgate não registrou nenhuma pegada de animal. E nenhuma fera explica nove pessoas saindo da barraca e descendo o morro andando, em grupo. Descartada."
-        },
-        {
-          "id": "14",
-          "fala": "Hipótese quatro: o infrassom. Em dois mil e treze, o americano Donnie Eichar lançou o livro Dead Mountain com uma ideia curiosa. O vento batendo no formato daquela montanha poderia criar redemoinhos e um som grave demais pro ouvido humano, o infrassom, que pode causar mal-estar e pânico. O grupo fugiria sem saber de quê. É uma ideia elegante. Mas é impossível de provar e não explica as costelas quebradas. Como explicação completa: descartada."
-        },
-        {
-          "id": "15",
-          "fala": "Hipótese cinco: a avalanche. Ela é antiga, e sempre teve um problema: o resgate não viu sinal de avalanche, e a encosta parecia suave demais. Em dois mil e dezenove, a Procuradoria-Geral da Rússia reabriu o caso. Em julho de dois mil e vinte, anunciou a conclusão: uma avalanche de placa de neve, somada à falta de visibilidade. O grupo se afastou da barraca e morreu de frio. Parte das famílias não aceitou e pediu uma investigação criminal."
-        },
-        {
-          "id": "16",
-          "fala": "Aí entram dois cientistas da Suíça: Johan Gôm, da Escola Politécnica Federal de Lausanne, e Alexander Púzrin, da Escola Politécnica Federal de Zurique. Em janeiro de dois mil e vinte e um, eles publicaram um estudo na revista Communications Earth and Environment. A ideia: pra montar a barraca, o grupo cavou um corte na encosta. Durante a noite, o vento foi trazendo neve e acumulando acima desse corte. Horas depois, uma placa de neve pequena e pesada se soltou e caiu sobre a barraca. Pra testar os ferimentos, eles adaptaram um programa de simulação de neve criado pro filme Frozen, da Disney, e usaram dados de testes de impacto de carros dos anos setenta. Resultado: uma placa pequena podia quebrar costelas de quem estava deitado, sem deixar marcas por fora. E, por ser pequena, o vento podia ter apagado os sinais antes da chegada do resgate."
-        },
-        {
-          "id": "17",
-          "fala": "Então, caso resolvido? Quase. O estudo explica como eles podem ter se ferido e por que saíram às pressas. Mas por que andar um quilômetro e meio no escuro, em vez de voltar e cavar a barraca? A resposta mais aceita é o medo de uma segunda avalanche. Só que isso é dedução, não prova. Os próprios autores disseram que mostraram que a avalanche era possível, não que o mistério está resolvido. Veredito do Arquivo: teoria provável. A natureza venceu. Mas a última noite dos nove continua sem testemunha."
-        },
-        {
-          "id": "18",
-          "fala": "Hoje, aquele lugar se chama Passo Diátlof, em homenagem ao líder do grupo. Pra ler, procure o estudo de Gôm e Púzrin, que é aberto e gratuito. E o livro Dead Mountain, do Donnie Eichar, que reconstrói a viagem com os diários e as fotos. E você? Acredita na avalanche, ou acha que tem coisa escondida? Comenta aí. Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
