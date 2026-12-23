@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T18:03:09-03:00",
+  "checkedAt": "2026-12-23T19:02:44-03:00",
   "metricas": {
     "lidoEm": "2026-12-23T18:03:09-03:00",
     "canais": {
@@ -6329,8 +6329,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "The first time 'Israel' appears in history isn't in the Bible",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "BIBLE FILES #01",
       "date": "2027-01-04T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6442,15 +6442,15 @@ window.PAUTA = {
           "fala": "Like, subscribe and hit the bell for the next file."
         }
       ],
-      "revisar": null
+      "revisar": "toda vez que citar uma joi na cor tem que aparecer a joia correspondente, e faz uma imagem comaprativo entre as joias filme e hq com tempo pra pessoa ver e entender o que mudou"
     },
     {
       "id": "pauta-c06c1730540a583484683e4c2b941dfa",
       "channel": "thearchive",
       "title": "Why did 9 hikers cut open their tent and run into the snow?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYSTERY FILE #001",
       "date": "2027-01-06T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6509,8 +6509,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Did Egyptian priests turn into Anubis? The mask survived",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYTH IN 60 #01",
       "date": "2027-01-07T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6569,8 +6569,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Was Goliath 9'9\"… or 6'9\"? 📏",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "BIBLE FILES #02",
       "date": "2027-01-08T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6629,8 +6629,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Uncle Ben never said Spider-Man's most famous line",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "COMIC vs FILM #02",
       "date": "2027-01-09T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6742,15 +6742,15 @@ window.PAUTA = {
           "fala": "Like, subscribe and hit the bell for the next file."
         }
       ],
-      "revisar": null
+      "revisar": "cita que ele apareceu na serie do lock"
     },
     {
       "id": "pauta-8fdae1aebb4e5cbeb086628f4f8e27c6",
       "channel": "thearchive",
       "title": "Why does Anubis have a jackal's head? (It may be a wolf)",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYTH IN 60 #02",
       "date": "2027-01-11T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6805,72 +6805,12 @@ window.PAUTA = {
       "revisar": null
     },
     {
-      "id": "pauta-cdde8f1a355751d2b4e08f431104ecbb",
-      "channel": "thearchive",
-      "title": "Noah didn't take just two of every animal?",
-      "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "BIBLE FILES #03",
-      "date": "2027-01-12T21:00:00-03:00",
-      "image": "assets/thearchive.webp",
-      "note": "Short · ~68 s · 174 palavras. Gancho: Noah didn't take just two of every animal. Keep reading, one chapter further.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "0–5 s",
-          "fala": "Noah didn't take just two of every animal. Keep reading, one chapter further.  [tela: NOT JUST TWO? (highlight: TWO)]"
-        },
-        {
-          "id": "5–8 s",
-          "fala": "The Archive. Bible Files, number three.  [tela: THE ARCHIVE · BIBLE FILES #03]"
-        },
-        {
-          "id": "8–15 s",
-          "fala": "Genesis 6, verse 19: two of every kind, male and female. That's the version on every Sunday school wall.  [tela: GENESIS 6:19 · TWO OF EVERY KIND]"
-        },
-        {
-          "id": "15–26 s",
-          "fala": "Now Genesis 7, verse 2: take seven pairs of every clean animal, and one pair of the animals that are not clean. And seven pairs of the birds.  [tela: GENESIS 7:2–3 · SEVEN PAIRS (highlight: SEVEN)]"
-        },
-        {
-          "id": "26–42 s",
-          "fala": "Why the extra clean animals? Jump to Genesis 8, verse 20. The first thing Noah does on dry land is build an altar and sacrifice clean animals and birds. With only one pair, a single sacrifice would wipe out a species.  [tela: GENESIS 8:20 · THE SACRIFICE]"
-        },
-        {
-          "id": "42–48 s",
-          "fala": "Many scholars see two older sources woven together here: one counting pairs, one counting sevens.  [tela: TWO SOURCES, ONE STORY]"
-        },
-        {
-          "id": "48–58 s",
-          "fala": "And the ark itself? 300 by 50 by 30 cubits, roughly 450 feet long. In Williamstown, Kentucky, the Ark Encounter built one with a longer cubit: 510 feet.  [tela: ≈ 450 FT · ARK ENCOUNTER, KY: 510 FT]"
-        },
-        {
-          "id": "58–64 s",
-          "fala": "So, two by two, or seven by seven? Tell me which one you learned.  [tela: 2 OR 7? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "So, two by two, or seven by seven? Tell me which one you learned."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
-      "revisar": null
-    },
-    {
       "id": "pauta-aaf26567563c566bb8aa9114513cf97c",
       "channel": "thearchive",
       "title": "Doctor Doom's 1962 debut: what did the movies change?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "COMIC vs FILM #03",
       "date": "2027-01-13T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6925,72 +6865,12 @@ window.PAUTA = {
       "revisar": null
     },
     {
-      "id": "pauta-12c5e41798f7567c930d964be774e6ba",
-      "channel": "thearchive",
-      "title": "The signal from space that never came back 📡 #WowSignal",
-      "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "MYSTERY FILE #003",
-      "date": "2027-01-14T21:00:00-03:00",
-      "image": "assets/thearchive.webp",
-      "note": "Short · ~67 s · 171 palavras. Gancho: For 72 seconds in 1977, a radio telescope in Ohio caught a signal so strong that the astronomer wrote one word next to it: Wow!",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "0–10 s",
-          "fala": "For 72 seconds in 1977, a radio telescope in Ohio caught a signal so strong that the astronomer wrote one word next to it: Wow!  [tela: 72 SECONDS · “WOW!” (highlight: WOW!)]"
-        },
-        {
-          "id": "10–12 s",
-          "fala": "The Archive. Mystery File, number three.  [tela: THE ARCHIVE · MYSTERY FILE #003]"
-        },
-        {
-          "id": "12–22 s",
-          "fala": "August 15, 1977. Big Ear, Ohio State University's radio telescope in Delaware, Ohio. Days later, volunteer Jerry Ehman reads the printout and circles six characters: 6EQUJ5.  [tela: AUG. 15, 1977 · BIG EAR, DELAWARE, OHIO · 6EQUJ5]"
-        },
-        {
-          "id": "22–35 s",
-          "fala": "That U means the signal hit about thirty times the background noise. It came from the direction of Sagittarius, near 1420 megahertz, the natural frequency of hydrogen. Exactly where alien hunters expected a message.  [tela: 1420 MHz · HYDROGEN LINE · SAGITTARIUS]"
-        },
-        {
-          "id": "35–40 s",
-          "fala": "Astronomers have pointed telescopes there again and again. It never came back.  [tela: NEVER DETECTED AGAIN]"
-        },
-        {
-          "id": "40–46 s",
-          "fala": "And Big Ear? In 1998, it was torn down to expand a golf course.  [tela: 1998 · DEMOLISHED FOR A GOLF COURSE (highlight: GOLF)]"
-        },
-        {
-          "id": "46–59 s",
-          "fala": "In 2024, a team using old Arecibo data proposed a natural answer: a cold hydrogen cloud that suddenly flared, energized by a burst from a star. A cosmic flash, not a hello. It's still unconfirmed.  [tela: 2024 · HYPOTHESIS: HYDROGEN CLOUD FLARE]"
-        },
-        {
-          "id": "59–63 s",
-          "fala": "Case status: unexplained. Aliens, or nature? Tell me below.  [tela: VERDICT: UNEXPLAINED · ALIENS OR NATURE? 💬]"
-        },
-        {
-          "id": "63–67 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Aliens, or nature? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
-      "revisar": null
-    },
-    {
       "id": "pauta-74a4f3a32ad25778b4d73b2302756226",
       "channel": "thearchive",
       "title": "Why is Thursday named after Thor?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYTH IN 60 #03",
       "date": "2027-01-15T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7049,8 +6929,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Is Hercules in the Bible?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "BIBLE FILES #04",
       "date": "2027-01-16T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7166,75 +7046,15 @@ window.PAUTA = {
           "fala": "Like, subscribe and hit the bell for the next file."
         }
       ],
-      "revisar": null
-    },
-    {
-      "id": "pauta-2912de7bd43558da8bf1891fa5a61eae",
-      "channel": "thearchive",
-      "title": "The ship found with no one aboard 🚢 #MaryCeleste",
-      "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
-      "serie": "MYSTERY FILE #004",
-      "date": "2027-01-18T21:00:00-03:00",
-      "image": "assets/thearchive.webp",
-      "note": "Short · ~68 s · 175 palavras. Gancho: In December 1872, sailors found a ship drifting in the Atlantic. Cargo intact. Six months of food. And not a single person on board.",
-      "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "In December 1872, sailors found a ship drifting in the Atlantic. Cargo intact. Six months of food. And not a single person on board.  [tela: NOBODY ON BOARD (highlight: NOBODY)]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "The Archive. Mystery File, number four.  [tela: THE ARCHIVE · MYSTERY FILE #004]"
-        },
-        {
-          "id": "12–23 s",
-          "fala": "The Mary Celeste had left New York for Genoa with 1,701 barrels of alcohol. On board: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia, and seven crew.  [tela: NEW YORK → GENOA · 1,701 BARRELS · 10 PEOPLE]"
-        },
-        {
-          "id": "23–31 s",
-          "fala": "The Dei Gratia found her between the Azores and Portugal. Missing: the lifeboat. The last log entry was nine days old.  [tela: DEC. 4, 1872 · LIFEBOAT MISSING · LAST LOG: 9 DAYS]"
-        },
-        {
-          "id": "31–41 s",
-          "fala": "Then the legend grew. In 1884, a young Arthur Conan Doyle wrote a story about the 'Marie Celeste', full of invented details. Even the misspelling stuck.  [tela: 1884 · CONAN DOYLE'S “MARIE CELESTE” = FICTION (highlight: FICTION)]"
-        },
-        {
-          "id": "41–53 s",
-          "fala": "The real clue is quieter: alcohol fumes in a closed hold. In 2006, chemist Andrea Sella recreated that kind of blast: a big flash of flame, and no scorch marks.  [tela: 2006 TEST · FLASH, NO BURN MARKS]"
-        },
-        {
-          "id": "53–61 s",
-          "fala": "So Briggs may have ordered everyone into the lifeboat, and they never made it back. Case status: probably abandoned in fear.  [tela: VERDICT: ABANDONED IN FEAR (PROBABLE)]"
-        },
-        {
-          "id": "61–64 s",
-          "fala": "What would you have done? Tell me below.  [tela: WHAT WOULD YOU DO? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "What would you have done? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
-      "revisar": null
+      "revisar": "encaixar melhor as imagens com as citacoes da narracao"
     },
     {
       "id": "pauta-d39b0e5f736d5671ad0fa03a1e4f5d40",
       "channel": "thearchive",
       "title": "Why did Thor wear a wedding dress?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYTH IN 60 #04",
       "date": "2027-01-19T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7293,8 +7113,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "What did Hollywood invent about Moses?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "BIBLE FILES #05",
       "date": "2027-01-20T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7353,8 +7173,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "The Vormir scene doesn't exist in the comics",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "COMIC vs FILM #05",
       "date": "2027-01-21T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7413,8 +7233,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Flight 19 vanish, and the rescue plane too?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYSTERY FILE #005",
       "date": "2027-01-22T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7473,8 +7293,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Egyptians weigh your heart against a feather?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYTH IN 60 #05",
       "date": "2027-01-23T21:00:00-03:00",
       "image": "assets/thearchive.webp",
