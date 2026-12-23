@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T19:03:58-03:00",
+  "checkedAt": "2026-12-23T19:22:16-03:00",
   "metricas": {
     "lidoEm": "2026-12-23T19:03:58-03:00",
     "canais": {
@@ -6410,7 +6410,7 @@ window.PAUTA = {
       "serie": "COMIC vs FILM #01",
       "date": "2027-01-05T21:00:00-03:00",
       "image": "assets/thearchive.webp",
-      "note": "Short · ~67 s · 171 palavras. Gancho: Not one of the six Infinity Stones in the movies kept its comic book color. Not one.",
+      "note": "Short · ~68 s · 167 palavras. Gancho: Not one of the six Infinity Stones in the movies kept its comic book color. Not one.",
       "url": null,
       "roteiro": [
         {
@@ -6422,31 +6422,79 @@ window.PAUTA = {
           "fala": "The Archive. Comic versus Film, number one.  [tela: THE ARCHIVE · COMIC vs FILM #01]"
         },
         {
-          "id": "10–22 s",
-          "fala": "In the comics, the classic set from The Thanos Quest and The Infinity Gauntlet goes like this: Power is red, Time orange, Soul green, Space purple, Mind blue, and Reality yellow.  [tela: COMICS: POWER · TIME · SOUL · SPACE · MIND · REALITY]"
+          "id": "10–13 s",
+          "fala": "In the classic comics, the gems go like this.  [tela: THE COMIC COLORS]"
         },
         {
-          "id": "22–32 s",
-          "fala": "Then Marvel Studios spread them across seven years of movies. Space turned blue, inside the Tesseract. Mind turned yellow, in Loki's scepter. Reality became the red Aether.  [tela: SPACE → BLUE · MIND → YELLOW · REALITY → RED]"
+          "id": "13–15 s",
+          "fala": "Power is red.  [tela: POWER = RED]"
         },
         {
-          "id": "32–40 s",
-          "fala": "Power went purple, inside the Orb. Time went green, in the Eye of Agamotto. And Soul ended up orange, hidden on Vormir.  [tela: POWER → PURPLE · TIME → GREEN · SOUL → ORANGE · 6/6 CHANGED (highlight: 6/6)]"
+          "id": "15–16 s",
+          "fala": "Time, orange.  [tela: TIME = ORANGE]"
         },
         {
-          "id": "40–51 s",
-          "fala": "Even the name changed. The first one appeared in 1972 as a Soul Gem. In 1990 the set became the Infinity Gems. Stones came from the movies.  [tela: 1972 SOUL GEM → 1990 INFINITY GEMS → MOVIES: STONES]"
+          "id": "16–17 s",
+          "fala": "Soul, green.  [tela: SOUL = GREEN]"
         },
         {
-          "id": "51–59 s",
-          "fala": "And here's the twist: the comics gave in. Marvel later renamed them Infinity Stones and repainted them in the movie colors.  [tela: THE COMICS COPIED THE MOVIES (highlight: COPIED)]"
+          "id": "17–18 s",
+          "fala": "Space, purple.  [tela: SPACE = PURPLE]"
         },
         {
-          "id": "59–63 s",
+          "id": "18–19 s",
+          "fala": "Mind, blue.  [tela: MIND = BLUE]"
+        },
+        {
+          "id": "19–20 s",
+          "fala": "And Reality, yellow.  [tela: REALITY = YELLOW]"
+        },
+        {
+          "id": "20–24 s",
+          "fala": "Then Marvel Studios spread them across seven years of movies.  [tela: SEVEN YEARS · 2011 → 2018]"
+        },
+        {
+          "id": "24–27 s",
+          "fala": "Space turned blue, inside the Tesseract.  [tela: SPACE → BLUE]"
+        },
+        {
+          "id": "27–29 s",
+          "fala": "Mind turned yellow, in Loki's scepter.  [tela: MIND → YELLOW]"
+        },
+        {
+          "id": "29–31 s",
+          "fala": "Reality became the red Aether.  [tela: REALITY → RED]"
+        },
+        {
+          "id": "31–34 s",
+          "fala": "Power went purple, inside the Orb.  [tela: POWER → PURPLE]"
+        },
+        {
+          "id": "34–37 s",
+          "fala": "Time went green, in the Eye of Agamotto.  [tela: TIME → GREEN]"
+        },
+        {
+          "id": "37–40 s",
+          "fala": "And Soul ended up orange, hidden on Vormir.  [tela: SOUL → ORANGE]"
+        },
+        {
+          "id": "40–46 s",
+          "fala": "Here they are side by side. Comics on the left, movies on the right.  [tela: POWER: RED → PURPLE · TIME: ORANGE → GREEN · SOUL: GREEN → ORANGE · SPACE: PURPLE → BLUE · MIND: BLUE → YELLOW · REALITY: YELLOW → RED]"
+        },
+        {
+          "id": "46–55 s",
+          "fala": "Why? Director James Gunn says his Power Stone was originally red, like the comics. He turned it purple after seeing the red Aether.  [tela: RED WENT TO THE AETHER → POWER WENT PURPLE (highlight: PURPLE)]"
+        },
+        {
+          "id": "55–61 s",
+          "fala": "The twist? Since 2017, the comics call them Infinity Stones too, in the movie colors.  [tela: SINCE 2017: COMICS USE THE MOVIE COLORS (highlight: MOVIE)]"
+        },
+        {
+          "id": "61–64 s",
           "fala": "Which palette wins, comics or movies? Tell me below.  [tela: COMICS OR MOVIES? 💬]"
         },
         {
-          "id": "63–67 s",
+          "id": "64–68 s",
           "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
         },
         {
@@ -6458,7 +6506,7 @@ window.PAUTA = {
           "fala": "Like, subscribe and hit the bell for the next file."
         }
       ],
-      "revisar": "toda vez que citar uma joi na cor tem que aparecer a joia correspondente, e faz uma imagem comaprativo entre as joias filme e hq com tempo pra pessoa ver e entender o que mudou"
+      "revisar": null
     },
     {
       "id": "pauta-c06c1730540a583484683e4c2b941dfa",
@@ -6710,7 +6758,7 @@ window.PAUTA = {
       "serie": "MYSTERY FILE #002",
       "date": "2027-01-10T21:00:00-03:00",
       "image": "assets/thearchive.webp",
-      "note": "Short · ~65 s · 165 palavras. Gancho: On Thanksgiving Eve, 1971, a man hijacked a jet, collected two hundred thousand dollars, and jumped into the night. He was never seen again.",
+      "note": "Short · ~69 s · 175 palavras. Gancho: On Thanksgiving Eve, 1971, a man hijacked a jet, collected two hundred thousand dollars, and jumped into the night. He was never seen again.",
       "url": null,
       "roteiro": [
         {
@@ -6734,19 +6782,27 @@ window.PAUTA = {
           "fala": "Somewhere over southwest Washington, in the rain, he lowers the rear airstair. And jumps.  [tela: THE REAR AIRSTAIR · HE JUMPS (highlight: JUMPS)]"
         },
         {
-          "id": "37–51 s",
-          "fala": "The FBI searched for years. No body. No parachute. Then, in 1980, an eight-year-old boy raking the sand on the Columbia River found almost six thousand dollars in rotting twenties. The serial numbers matched the ransom.  [tela: FEB. 1980 · ~$6,000 FOUND · SERIALS MATCH]"
+          "id": "37–49 s",
+          "fala": "The FBI searched for years. No body. No parachute. In 1980, an eight-year-old boy found almost six thousand dollars on the Columbia River. The serial numbers matched the ransom.  [tela: FEB. 1980 · ~$6,000 FOUND · SERIALS MATCH]"
         },
         {
-          "id": "51–57 s",
-          "fala": "The rest was never found. In 2016, the FBI suspended the active investigation. Still unsolved.  [tela: 2016 · CASE SUSPENDED · UNSOLVED]"
+          "id": "49–53 s",
+          "fala": "In 2016, the FBI suspended its active investigation. Still unsolved.  [tela: 2016 · CASE SUSPENDED · UNSOLVED]"
         },
         {
-          "id": "57–60 s",
+          "id": "53–54 s",
+          "fala": "Unless you ask Marvel.  [tela: UNLESS YOU ASK MARVEL…]"
+        },
+        {
+          "id": "54–61 s",
+          "fala": "In Loki, episode one, Disney Plus, 2021, the hijacker is Loki himself, who lost a bet to Thor.  [tela: LOKI (2021), EP. 1: COOPER = LOKI · FICTION (highlight: LOKI)]"
+        },
+        {
+          "id": "61–65 s",
           "fala": "Did Cooper survive the jump? Tell me below.  [tela: DID HE SURVIVE? 💬]"
         },
         {
-          "id": "60–65 s",
+          "id": "65–69 s",
           "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
         },
         {
@@ -6758,7 +6814,7 @@ window.PAUTA = {
           "fala": "Like, subscribe and hit the bell for the next file."
         }
       ],
-      "revisar": "cita que ele apareceu na serie do lock"
+      "revisar": null
     },
     {
       "id": "pauta-8fdae1aebb4e5cbeb086628f4f8e27c6",
@@ -7014,36 +7070,76 @@ window.PAUTA = {
       "serie": "COMIC vs FILM #04",
       "date": "2027-01-17T21:00:00-03:00",
       "image": "assets/thearchive.webp",
-      "note": "Short · ~69 s · 178 palavras. Gancho: In the movie, Thanos snaps to save the universe. In the comic, he snaps to impress a woman.",
+      "note": "Short · ~69 s · 171 palavras. Gancho: In the movie, Thanos snaps to save the universe. In the comic, he snaps to impress a woman.",
       "url": null,
       "roteiro": [
         {
-          "id": "0–7 s",
-          "fala": "In the movie, Thanos snaps to save the universe. In the comic, he snaps to impress a woman.  [tela: SAVE THE UNIVERSE… OR IMPRESS DEATH? (highlight: DEATH)]"
+          "id": "0–4 s",
+          "fala": "In the movie, Thanos snaps to save the universe.  [tela: THE MOVIE: TO SAVE THE UNIVERSE]"
+        },
+        {
+          "id": "4–7 s",
+          "fala": "In the comic, he snaps to impress a woman.  [tela: THE COMIC: TO IMPRESS… DEATH (highlight: DEATH)]"
         },
         {
           "id": "7–10 s",
           "fala": "The Archive. Comic versus Film, number four.  [tela: THE ARCHIVE · COMIC vs FILM #04]"
         },
         {
-          "id": "10–22 s",
-          "fala": "The Infinity Gauntlet number 1, 1991, by Jim Starlin and George Pérez. Thanos holds all six gems, and he's in love with Mistress Death, the living embodiment of death.  [tela: THE INFINITY GAUNTLET #1 · 1991]"
+          "id": "10–15 s",
+          "fala": "The Infinity Gauntlet number 1, 1991, by Jim Starlin and George Pérez.  [tela: THE INFINITY GAUNTLET #1 · 1991 · STARLIN & PÉREZ]"
         },
         {
-          "id": "22–32 s",
-          "fala": "She won't even acknowledge him. So he rages, destroys stars, and then remembers what she wants. With one snap, half of all living beings in the universe vanish.  [tela: ONE SNAP · 50% GONE (highlight: 50%)]"
+          "id": "15–17 s",
+          "fala": "Thanos holds all six gems,  [tela: ALL SIX GEMS]"
         },
         {
-          "id": "32–37 s",
-          "fala": "It's a courtship gift. And Death still won't say a word.  [tela: A GIFT FOR DEATH]"
+          "id": "17–20 s",
+          "fala": "and he's in love with Mistress Death.  [tela: IN LOVE WITH DEATH (highlight: DEATH)]"
         },
         {
-          "id": "37–47 s",
-          "fala": "Avengers: Infinity War, 2018, changed the motive. Thanos watched his home world, Titan, collapse from overpopulation, so he wants balance: half of everyone, chosen at random.  [tela: INFINITY WAR (2018) · “BALANCE”]"
+          "id": "20–23 s",
+          "fala": "She won't even acknowledge him.  [tela: SHE IGNORES HIM]"
         },
         {
-          "id": "47–62 s",
-          "fala": "Same snap, opposite reason. In the comic, love. In the movie, a twisted kind of mercy. And the name was always a clue: Starlin came up with Thanos in a college psychology class, from Freud's Thanatos, the death drive.  [tela: LOVE vs MERCY · THANATOS → THANOS]"
+          "id": "23–25 s",
+          "fala": "So he rages, destroys stars,  [tela: HE DESTROYS STARS]"
+        },
+        {
+          "id": "25–27 s",
+          "fala": "and then remembers what she wants.  [tela: WHAT DOES SHE WANT?]"
+        },
+        {
+          "id": "27–32 s",
+          "fala": "With one snap, half of all life in the universe vanishes.  [tela: ONE SNAP · 50% GONE (highlight: 50%)]"
+        },
+        {
+          "id": "32–36 s",
+          "fala": "It's a courtship gift. And Death still won't say a word.  [tela: A GIFT FOR DEATH · NO ANSWER]"
+        },
+        {
+          "id": "36–39 s",
+          "fala": "Avengers: Infinity War, 2018, changed the motive.  [tela: THE MOVIE CHANGED THE MOTIVE]"
+        },
+        {
+          "id": "39–42 s",
+          "fala": "Thanos watched his home world, Titan, collapse from overpopulation,  [tela: TITAN · OVERPOPULATION]"
+        },
+        {
+          "id": "42–47 s",
+          "fala": "so he wants balance: half of everyone, chosen at random.  [tela: “BALANCE” · HALF, AT RANDOM]"
+        },
+        {
+          "id": "47–53 s",
+          "fala": "Same snap, different reason. In the comic, love. In the movie, a twisted kind of mercy.  [tela: COMIC: LOVE · FILM: MERCY]"
+        },
+        {
+          "id": "53–59 s",
+          "fala": "And the name is a clue: Starlin came up with Thanos in a college psychology class,  [tela: JIM STARLIN · COLLEGE PSYCH CLASS]"
+        },
+        {
+          "id": "59–62 s",
+          "fala": "from Freud's Thanatos, the death drive.  [tela: FREUD: THANATOS → THANOS (highlight: THANOS)]"
         },
         {
           "id": "62–65 s",
@@ -7062,7 +7158,7 @@ window.PAUTA = {
           "fala": "Like, subscribe and hit the bell for the next file."
         }
       ],
-      "revisar": "encaixar melhor as imagens com as citacoes da narracao"
+      "revisar": null
     },
     {
       "id": "pauta-d39b0e5f736d5671ad0fa03a1e4f5d40",
