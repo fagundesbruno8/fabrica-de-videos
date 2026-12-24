@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T20:04:54-03:00",
+  "checkedAt": "2026-12-23T21:05:52-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T20:04:54-03:00",
+    "lidoEm": "2026-12-23T21:05:51-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12075,
-        "views7": 1747,
+        "views": 12079,
+        "views7": 1541,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33073,
-        "views7": 6960,
+        "views": 33121,
+        "views7": 5777,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18068,
-        "views7": 8163,
+        "views": 18074,
+        "views7": 2802,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8166,
-        "views7": 1707,
+        "views": 8167,
+        "views7": 1573,
         "videos": 19
       }
     },
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 56,
+        "views": 57,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -57,7 +57,7 @@ window.PAUTA = {
       "7I8TfU9cGY8": {
         "canal": "arquivo",
         "titulo": "O sinal do espaço que nunca mais voltou",
-        "views": 3,
+        "views": 5,
         "likes": 1,
         "comments": null,
         "data": "20261209"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 346,
+        "views": 347,
         "likes": 9,
         "comments": null,
         "data": "20261222"
@@ -353,7 +353,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 658,
+        "views": 661,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -393,8 +393,8 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 135,
-        "likes": 6,
+        "views": 173,
+        "likes": 7,
         "comments": null,
         "data": "20261223"
       },
@@ -537,7 +537,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1767,
+        "views": 1774,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 197,
+        "views": 203,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -801,7 +801,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 67,
+        "views": 65,
         "likes": 7,
         "comments": null,
         "data": "20261210"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 50,
+        "views": 51,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -921,7 +921,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 753,
+        "views": 755,
         "likes": 70,
         "comments": 1,
         "data": "20261208"
