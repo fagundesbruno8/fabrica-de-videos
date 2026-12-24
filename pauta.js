@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T21:05:52-03:00",
+  "checkedAt": "2026-12-23T21:22:02-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T21:05:51-03:00",
+    "lidoEm": "2026-12-23T21:22:02-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12079,
-        "views7": 1541,
+        "views": 12087,
+        "views7": 1549,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33121,
-        "views7": 5777,
+        "views": 33127,
+        "views7": 5783,
         "videos": 36
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8167,
-        "views7": 1573,
+        "views": 8166,
+        "views7": 1571,
         "videos": 19
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 100,
+        "views": 98,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 52,
+        "views": 62,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -409,8 +409,8 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 553,
-        "likes": 20,
+        "views": 559,
+        "likes": 21,
         "comments": null,
         "data": "20261222"
       },
@@ -801,7 +801,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 65,
+        "views": 68,
         "likes": 7,
         "comments": null,
         "data": "20261210"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 51,
+        "views": 49,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -921,7 +921,7 @@ window.PAUTA = {
       "mnhZ0zx8mIM": {
         "canal": "mitologico",
         "titulo": "Por que Thor se vestiu de noiva? #Shorts",
-        "views": 755,
+        "views": 753,
         "likes": 70,
         "comments": 1,
         "data": "20261208"
@@ -6405,8 +6405,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why don't the movie Infinity Stones match the comics?",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "COMIC vs FILM #01",
       "date": "2027-01-05T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -6753,8 +6753,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "He jumped from a jet with $200,000 and vanished: D.B. Cooper",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "MYSTERY FILE #002",
       "date": "2027-01-10T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -7065,8 +7065,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Thanos snap his fingers? Comic vs. movie",
       "format": "Short",
-      "status": "producao",
-      "stage": "roteiro",
+      "status": "fila",
+      "stage": "aprovado",
       "serie": "COMIC vs FILM #04",
       "date": "2027-01-17T21:00:00-03:00",
       "image": "assets/thearchive.webp",
