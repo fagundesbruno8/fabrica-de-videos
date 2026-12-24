@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T15:00:43-03:00",
+  "checkedAt": "2026-12-24T16:01:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T15:00:43-03:00",
+    "lidoEm": "2026-12-24T16:01:48-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 243,
+        "inscritos": 244,
         "views": 12245,
         "views7": 1700,
         "videos": 35
       },
       "multiverso": {
-        "inscritos": 267,
-        "views": 33948,
-        "views7": 6584,
+        "inscritos": 268,
+        "views": 34049,
+        "views7": 6687,
         "videos": 37
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18122,
-        "views7": 2832,
+        "views": 18143,
+        "views7": 2853,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8182,
-        "views7": 1581,
+        "views": 8183,
+        "views7": 1582,
         "videos": 20
       }
     },
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 30,
+        "views": 31,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,15 +401,15 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 188,
-        "likes": 8,
+        "views": 224,
+        "likes": 14,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 724,
+        "views": 790,
         "likes": 22,
         "comments": null,
         "data": "20261223"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1245,
+        "views": 1244,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1786,
+        "views": 1785,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -609,7 +609,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -649,8 +649,8 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 11,
-        "likes": null,
+        "views": 31,
+        "likes": 1,
         "comments": null,
         "data": "20261224"
       },
@@ -833,7 +833,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 3,
+        "views": 4,
         "likes": 1,
         "comments": null,
         "data": "20261224"
