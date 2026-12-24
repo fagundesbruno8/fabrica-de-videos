@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T02:17:02-03:00",
+  "checkedAt": "2026-12-24T03:17:56-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T02:17:01-03:00",
+    "lidoEm": "2026-12-24T03:17:56-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12125,
-        "views7": 1584,
+        "views": 12169,
+        "views7": 1629,
         "videos": 34
       },
       "multiverso": {
-        "inscritos": 267,
-        "views": 33330,
-        "views7": 5982,
+        "inscritos": 266,
+        "views": 33385,
+        "views7": 6028,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18086,
-        "views7": 2806,
+        "views": 18101,
+        "views7": 2817,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8174,
-        "views7": 1576,
+        "views": 8188,
+        "views7": 1585,
         "videos": 19
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 102,
+        "views": 109,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 59,
+        "views": 58,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 89,
+        "views": 127,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -313,8 +313,8 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 31,
-        "likes": 3,
+        "views": 32,
+        "likes": 2,
         "comments": null,
         "data": "20261221"
       },
@@ -393,15 +393,15 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 341,
-        "likes": 20,
+        "views": 382,
+        "likes": 18,
         "comments": null,
         "data": "20261223"
       },
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 154,
+        "views": 155,
         "likes": 8,
         "comments": null,
         "data": "20261222"
@@ -409,24 +409,24 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 574,
-        "likes": 23,
+        "views": 575,
+        "likes": 21,
         "comments": null,
         "data": "20261222"
       },
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1010,
-        "likes": 29,
+        "views": 1011,
+        "likes": 28,
         "comments": null,
         "data": "20261220"
       },
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1183,
-        "likes": 24,
+        "views": 1184,
+        "likes": 23,
         "comments": null,
         "data": "20261219"
       },
@@ -434,7 +434,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
         "views": 1087,
-        "likes": 32,
+        "likes": 31,
         "comments": null,
         "data": "20261218"
       },
@@ -442,7 +442,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
         "views": 1228,
-        "likes": 38,
+        "likes": 37,
         "comments": null,
         "data": "20261217"
       },
@@ -450,14 +450,14 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
         "views": 1221,
-        "likes": 38,
+        "likes": 37,
         "comments": null,
         "data": "20261216"
       },
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1244,
+        "views": 1245,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -466,15 +466,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
         "views": 683,
-        "likes": 16,
+        "likes": 15,
         "comments": null,
         "data": "20261214"
       },
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 568,
-        "likes": 14,
+        "views": 569,
+        "likes": 13,
         "comments": 1,
         "data": "20261213"
       },
@@ -482,15 +482,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
         "views": 1244,
-        "likes": 46,
+        "likes": 45,
         "comments": 1,
         "data": "20261212"
       },
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3070,
-        "likes": 84,
+        "views": 3071,
+        "likes": 83,
         "comments": null,
         "data": "20261211"
       },
@@ -498,15 +498,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
         "views": 1307,
-        "likes": 53,
+        "likes": 52,
         "comments": 1,
         "data": "20261210"
       },
       "2icKI2ixKd0": {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
-        "views": 45,
-        "likes": 5,
+        "views": 46,
+        "likes": 4,
         "comments": null,
         "data": "20261209"
       },
@@ -522,7 +522,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
         "views": 1836,
-        "likes": 68,
+        "likes": 67,
         "comments": 1,
         "data": "20261208"
       },
@@ -530,15 +530,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
         "views": 1220,
-        "likes": 33,
+        "likes": 32,
         "comments": 1,
         "data": "20261206"
       },
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1778,
-        "likes": 38,
+        "views": 1781,
+        "likes": 37,
         "comments": 1,
         "data": "20261206"
       },
@@ -546,15 +546,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
         "views": 583,
-        "likes": 24,
+        "likes": 23,
         "comments": 1,
         "data": "20261204"
       },
       "aC_OtQft6Sc": {
         "canal": "multiverso",
         "titulo": "O pacto que transformou Norrin no Surfista Prateado #Shorts",
-        "views": 472,
-        "likes": 15,
+        "views": 473,
+        "likes": 14,
         "comments": 1,
         "data": "20261203"
       },
@@ -569,7 +569,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1182,
+        "views": 1183,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 481,
+        "views": 482,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 207,
+        "views": 209,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 165,
+        "views": 170,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -641,24 +641,24 @@ window.PAUTA = {
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 98,
-        "likes": 4,
+        "views": 100,
+        "likes": 3,
         "comments": null,
         "data": "20261222"
       },
       "-0Z0UukA3tY": {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
-        "views": 1119,
-        "likes": 50,
+        "views": 1120,
+        "likes": 49,
         "comments": null,
         "data": "20261220"
       },
       "V1bhEIrMBgQ": {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
-        "views": 962,
-        "likes": 34,
+        "views": 963,
+        "likes": 33,
         "comments": null,
         "data": "20261219"
       },
@@ -666,14 +666,14 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Qual era o segredo da força de Sansão? #Shorts",
         "views": 4,
-        "likes": 1,
+        "likes": null,
         "comments": null,
         "data": "20261218"
       },
       "_1BNqvq4_c4": {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
-        "views": 442,
+        "views": 443,
         "likes": 7,
         "comments": null,
         "data": "20261217"
@@ -681,8 +681,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5361,
-        "likes": 197,
+        "views": 5362,
+        "likes": 196,
         "comments": null,
         "data": "20261216"
       },
@@ -777,7 +777,7 @@ window.PAUTA = {
       "WNrTJ2_uzOg": {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
-        "views": 2,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -809,16 +809,16 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 53,
-        "likes": 4,
+        "views": 54,
+        "likes": 3,
         "comments": null,
         "data": "20261223"
       },
       "-Pm1VabOR8A": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
-        "views": 32,
-        "likes": 1,
+        "views": 33,
+        "likes": null,
         "comments": null,
         "data": "20261222"
       },
@@ -833,32 +833,32 @@ window.PAUTA = {
       "RqxeLuR8vF0": {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
-        "views": 1238,
-        "likes": 31,
+        "views": 1240,
+        "likes": 30,
         "comments": 1,
         "data": "20261219"
       },
       "srGHWoSdpVE": {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
-        "views": 31,
-        "likes": 2,
+        "views": 32,
+        "likes": 1,
         "comments": null,
         "data": "20261218"
       },
       "VcTADBch4Is": {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
-        "views": 113,
-        "likes": 6,
+        "views": 115,
+        "likes": 5,
         "comments": null,
         "data": "20261217"
       },
       "kNYDMpnWSKc": {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
-        "views": 135,
-        "likes": 6,
+        "views": 136,
+        "likes": 5,
         "comments": null,
         "data": "20261216"
       },
@@ -866,7 +866,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
         "views": 465,
-        "likes": 8,
+        "likes": 7,
         "comments": null,
         "data": "20261215"
       },
@@ -874,23 +874,23 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
         "views": 400,
-        "likes": 19,
+        "likes": 20,
         "comments": null,
         "data": "20261214"
       },
       "fK8utK8NYaA": {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
-        "views": 1253,
-        "likes": 27,
+        "views": 1254,
+        "likes": 26,
         "comments": 1,
         "data": "20261213"
       },
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1207,
-        "likes": 27,
+        "views": 1208,
+        "likes": 26,
         "comments": null,
         "data": "20261212"
       },
@@ -905,16 +905,16 @@ window.PAUTA = {
       "3WL90MqSpSQ": {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 103,
-        "likes": 6,
+        "views": 104,
+        "likes": 5,
         "comments": 1,
         "data": "20261210"
       },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1625,
-        "likes": 394,
+        "views": 1626,
+        "likes": 393,
         "comments": null,
         "data": "20261209"
       },
