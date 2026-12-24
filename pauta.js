@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T05:19:57-03:00",
+  "checkedAt": "2026-12-24T06:21:02-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T05:19:57-03:00",
+    "lidoEm": "2026-12-24T06:21:02-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12169,
-        "views7": 1628,
+        "views": 12189,
+        "views7": 1647,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 266,
-        "views": 33464,
-        "views7": 6104,
+        "views": 33468,
+        "views7": 6105,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18108,
-        "views7": 2822,
+        "views": 18111,
+        "views7": 2827,
         "videos": 23
       },
       "mitologico": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 109,
+        "views": 110,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 59,
+        "views": 60,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 126,
+        "views": 144,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -305,8 +305,8 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 26,
-        "likes": 2,
+        "views": 29,
+        "likes": null,
         "comments": 2,
         "data": "20261222"
       },
@@ -330,7 +330,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
         "views": 458,
-        "likes": 10,
+        "likes": 8,
         "comments": null,
         "data": "20261213"
       },
@@ -393,7 +393,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 457,
+        "views": 455,
         "likes": 18,
         "comments": null,
         "data": "20261223"
@@ -402,7 +402,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
         "views": 155,
-        "likes": 8,
+        "likes": 6,
         "comments": null,
         "data": "20261222"
       },
@@ -474,7 +474,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
         "views": 569,
-        "likes": 14,
+        "likes": 13,
         "comments": 1,
         "data": "20261213"
       },
@@ -513,8 +513,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1170,
-        "likes": 46,
+        "views": 1171,
+        "likes": 45,
         "comments": 1,
         "data": "20261208"
       },
@@ -553,8 +553,8 @@ window.PAUTA = {
       "aC_OtQft6Sc": {
         "canal": "multiverso",
         "titulo": "O pacto que transformou Norrin no Surfista Prateado #Shorts",
-        "views": 472,
-        "likes": 15,
+        "views": 473,
+        "likes": 14,
         "comments": 1,
         "data": "20261203"
       },
@@ -569,7 +569,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1182,
+        "views": 1183,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 1,
+        "views": 2,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -601,8 +601,8 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 16,
-        "likes": 2,
+        "views": 18,
+        "likes": 1,
         "comments": null,
         "data": "20261218"
       },
@@ -633,7 +633,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 175,
+        "views": 177,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -689,7 +689,7 @@ window.PAUTA = {
       "Nt25P3jdSmc": {
         "canal": "genesis",
         "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
-        "views": 104,
+        "views": 103,
         "likes": 2,
         "comments": null,
         "data": "20261215"
@@ -697,7 +697,7 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 746,
+        "views": 745,
         "likes": 34,
         "comments": null,
         "data": "20261214"
@@ -898,7 +898,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
         "views": 533,
-        "likes": 16,
+        "likes": 17,
         "comments": null,
         "data": "20261211"
       },
