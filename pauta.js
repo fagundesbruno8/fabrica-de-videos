@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T13:59:53-03:00",
+  "checkedAt": "2026-12-24T15:00:43-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T13:59:53-03:00",
+    "lidoEm": "2026-12-24T15:00:43-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
@@ -12,14 +12,14 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33919,
-        "views7": 6556,
+        "views": 33948,
+        "views7": 6584,
         "videos": 37
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18123,
-        "views7": 2833,
+        "views": 18122,
+        "views7": 2832,
         "videos": 24
       },
       "mitologico": {
@@ -130,7 +130,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
         "views": 190,
-        "likes": 3,
+        "likes": 4,
         "comments": null,
         "data": "20261223"
       },
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 27,
+        "views": 30,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,8 +401,8 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 164,
-        "likes": 5,
+        "views": 188,
+        "likes": 8,
         "comments": null,
         "data": "20261224"
       },
@@ -417,7 +417,7 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 180,
+        "views": 182,
         "likes": 7,
         "comments": null,
         "data": "20261222"
@@ -441,7 +441,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1184,
+        "views": 1183,
         "likes": 23,
         "comments": null,
         "data": "20261219"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1785,
+        "views": 1786,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -609,7 +609,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 1,
+        "views": 0,
         "likes": null,
         "comments": null,
         "data": "20261223"
