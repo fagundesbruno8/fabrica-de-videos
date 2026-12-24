@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T03:17:56-03:00",
+  "checkedAt": "2026-12-24T04:19:05-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T03:17:56-03:00",
+    "lidoEm": "2026-12-24T04:19:05-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 266,
-        "views": 33385,
-        "views7": 6028,
+        "views": 33452,
+        "views7": 6089,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18101,
-        "views7": 2817,
+        "views": 18102,
+        "views7": 2818,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8188,
-        "views7": 1585,
+        "views": 8190,
+        "views7": 1586,
         "videos": 19
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 109,
+        "views": 110,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 127,
+        "views": 126,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -329,15 +329,15 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 456,
-        "likes": 10,
+        "views": 458,
+        "likes": 8,
         "comments": null,
         "data": "20261213"
       },
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 861,
+        "views": 863,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 382,
+        "views": 443,
         "likes": 18,
         "comments": null,
         "data": "20261223"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 569,
+        "views": 568,
         "likes": 13,
         "comments": 1,
         "data": "20261213"
@@ -513,8 +513,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1170,
-        "likes": 46,
+        "views": 1171,
+        "likes": 45,
         "comments": 1,
         "data": "20261208"
       },
@@ -553,15 +553,15 @@ window.PAUTA = {
       "aC_OtQft6Sc": {
         "canal": "multiverso",
         "titulo": "O pacto que transformou Norrin no Surfista Prateado #Shorts",
-        "views": 473,
-        "likes": 14,
+        "views": 472,
+        "likes": 15,
         "comments": 1,
         "data": "20261203"
       },
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 608,
+        "views": 611,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 170,
+        "views": 171,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -825,7 +825,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 97,
+        "views": 98,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -866,15 +866,15 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
         "views": 465,
-        "likes": 7,
+        "likes": 8,
         "comments": null,
         "data": "20261215"
       },
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 400,
-        "likes": 20,
+        "views": 401,
+        "likes": 19,
         "comments": null,
         "data": "20261214"
       },
