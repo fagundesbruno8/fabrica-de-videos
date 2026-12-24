@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T18:06:08-03:00",
+  "checkedAt": "2026-12-24T19:06:57-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T18:06:08-03:00",
+    "lidoEm": "2026-12-24T19:06:57-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12275,
-        "views7": 1728,
+        "views": 12279,
+        "views7": 1732,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34155,
-        "views7": 6794,
+        "views": 34209,
+        "views7": 6843,
         "videos": 37
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18156,
+        "views": 18158,
         "views7": 2861,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8191,
-        "views7": 1590,
+        "views": 8193,
+        "views7": 1592,
         "videos": 20
       }
     },
@@ -121,7 +121,7 @@ window.PAUTA = {
       "jyX7HolltUQ": {
         "canal": "arquivo",
         "titulo": "Acharam mesmo o avião de Amelia Earhart? #Shorts",
-        "views": 17,
+        "views": 20,
         "likes": 1,
         "comments": null,
         "data": "20261224"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 199,
+        "views": 200,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 31,
+        "views": 33,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 457,
+        "views": 458,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -345,7 +345,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 863,
+        "views": 864,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 295,
+        "views": 337,
         "likes": 18,
         "comments": null,
         "data": "20261224"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 824,
+        "views": 830,
         "likes": 26,
         "comments": null,
         "data": "20261223"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 573,
+        "views": 574,
         "likes": 22,
         "comments": null,
         "data": "20261222"
@@ -441,7 +441,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1185,
+        "views": 1183,
         "likes": 23,
         "comments": null,
         "data": "20261219"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1220,
+        "views": 1221,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1787,
+        "views": 1789,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 484,
+        "views": 485,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "x7heShw12DY": {
         "canal": "genesis",
         "titulo": "O mar Vermelho se abriu mesmo? #Shorts",
-        "views": 75,
+        "views": 76,
         "likes": 4,
         "comments": 1,
         "data": "20261212"
@@ -841,7 +841,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 57,
+        "views": 59,
         "likes": 3,
         "comments": null,
         "data": "20261223"
