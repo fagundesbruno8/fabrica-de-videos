@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T00:15:05-03:00",
+  "checkedAt": "2026-12-24T01:16:05-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T00:15:04-03:00",
+    "lidoEm": "2026-12-24T01:16:05-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12120,
+        "views": 12121,
         "views7": 1581,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 266,
-        "views": 33221,
-        "views7": 5875,
+        "views": 33276,
+        "views7": 5928,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18083,
-        "views7": 2804,
+        "views": 18089,
+        "views7": 2807,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8173,
-        "views7": 1575,
+        "views": 8174,
+        "views7": 1576,
         "videos": 19
       }
     },
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 57,
+        "views": 58,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -305,16 +305,16 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 21,
-        "likes": null,
+        "views": 26,
+        "likes": 2,
         "comments": 2,
         "data": "20261222"
       },
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 29,
-        "likes": 2,
+        "views": 31,
+        "likes": 3,
         "comments": null,
         "data": "20261221"
       },
@@ -393,16 +393,16 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 244,
-        "likes": 17,
+        "views": 287,
+        "likes": 20,
         "comments": null,
         "data": "20261223"
       },
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 151,
-        "likes": 5,
+        "views": 154,
+        "likes": 8,
         "comments": null,
         "data": "20261222"
       },
@@ -410,7 +410,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
         "views": 574,
-        "likes": 21,
+        "likes": 23,
         "comments": null,
         "data": "20261222"
       },
@@ -418,7 +418,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
         "views": 1010,
-        "likes": 28,
+        "likes": 29,
         "comments": null,
         "data": "20261220"
       },
@@ -426,7 +426,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
         "views": 1183,
-        "likes": 23,
+        "likes": 24,
         "comments": null,
         "data": "20261219"
       },
@@ -434,7 +434,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que não existe outro Tony Stark no multiverso? #Shorts",
         "views": 1087,
-        "likes": 31,
+        "likes": 32,
         "comments": null,
         "data": "20261218"
       },
@@ -442,7 +442,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "E se o estalo do Thanos fosse de verdade? #Shorts",
         "views": 1228,
-        "likes": 37,
+        "likes": 38,
         "comments": null,
         "data": "20261217"
       },
@@ -450,7 +450,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
         "views": 1221,
-        "likes": 37,
+        "likes": 38,
         "comments": null,
         "data": "20261216"
       },
@@ -466,7 +466,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Na HQ, o Thanos estalou os dedos por amor #Shorts",
         "views": 683,
-        "likes": 15,
+        "likes": 16,
         "comments": null,
         "data": "20261214"
       },
@@ -474,7 +474,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
         "views": 568,
-        "likes": 13,
+        "likes": 14,
         "comments": 1,
         "data": "20261213"
       },
@@ -482,7 +482,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
         "views": 1244,
-        "likes": 45,
+        "likes": 46,
         "comments": 1,
         "data": "20261212"
       },
@@ -490,7 +490,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
         "views": 3070,
-        "likes": 83,
+        "likes": 84,
         "comments": null,
         "data": "20261211"
       },
@@ -498,7 +498,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
         "views": 1307,
-        "likes": 52,
+        "likes": 53,
         "comments": 1,
         "data": "20261210"
       },
@@ -506,7 +506,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Wolverine dos quadrinhos tem 1,60 m? #Shorts",
         "views": 45,
-        "likes": 4,
+        "likes": 5,
         "comments": null,
         "data": "20261209"
       },
@@ -514,7 +514,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
         "views": 1170,
-        "likes": 45,
+        "likes": 46,
         "comments": 1,
         "data": "20261208"
       },
@@ -522,7 +522,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Cavaleiro da Lua: o pacto com Khonshu tinha um preço #Shorts",
         "views": 1836,
-        "likes": 67,
+        "likes": 68,
         "comments": 1,
         "data": "20261208"
       },
@@ -530,15 +530,15 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
         "views": 1220,
-        "likes": 32,
+        "likes": 33,
         "comments": 1,
         "data": "20261206"
       },
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1776,
-        "likes": 37,
+        "views": 1778,
+        "likes": 38,
         "comments": 1,
         "data": "20261206"
       },
@@ -546,7 +546,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Vigia de What If...? quebrou a regra muito antes #Shorts",
         "views": 583,
-        "likes": 23,
+        "likes": 24,
         "comments": 1,
         "data": "20261204"
       },
@@ -554,7 +554,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O pacto que transformou Norrin no Surfista Prateado #Shorts",
         "views": 472,
-        "likes": 14,
+        "likes": 15,
         "comments": 1,
         "data": "20261203"
       },
@@ -593,7 +593,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -602,7 +602,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
         "views": 16,
-        "likes": 1,
+        "likes": 2,
         "comments": null,
         "data": "20261218"
       },
@@ -617,7 +617,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 480,
+        "views": 481,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 207,
+        "views": 209,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -634,15 +634,15 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
         "views": 165,
-        "likes": 5,
+        "likes": 6,
         "comments": null,
         "data": "20261223"
       },
       "nJSh987Pnvg": {
         "canal": "genesis",
         "titulo": "Os reis magos não eram três (nem reis)? #Shorts",
-        "views": 97,
-        "likes": 3,
+        "views": 98,
+        "likes": 4,
         "comments": null,
         "data": "20261222"
       },
@@ -650,7 +650,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Moisés nunca entrou na terra prometida #Shorts",
         "views": 1119,
-        "likes": 49,
+        "likes": 50,
         "comments": null,
         "data": "20261220"
       },
@@ -658,14 +658,14 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
         "views": 962,
-        "likes": 33,
+        "likes": 34,
         "comments": null,
         "data": "20261219"
       },
       "qm95zF9iY1Q": {
         "canal": "genesis",
         "titulo": "Qual era o segredo da força de Sansão? #Shorts",
-        "views": 3,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -674,7 +674,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
         "views": 442,
-        "likes": 7,
+        "likes": 8,
         "comments": null,
         "data": "20261217"
       },
@@ -682,7 +682,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
         "views": 5361,
-        "likes": 196,
+        "likes": 197,
         "comments": null,
         "data": "20261216"
       },
@@ -777,8 +777,8 @@ window.PAUTA = {
       "WNrTJ2_uzOg": {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
-        "views": 1,
-        "likes": null,
+        "views": 2,
+        "likes": 1,
         "comments": null,
         "data": "20261222"
       },
@@ -810,7 +810,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
         "views": 53,
-        "likes": 3,
+        "likes": 4,
         "comments": null,
         "data": "20261223"
       },
@@ -818,7 +818,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
         "views": 32,
-        "likes": null,
+        "likes": 1,
         "comments": null,
         "data": "20261222"
       },
@@ -834,7 +834,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
         "views": 1238,
-        "likes": 30,
+        "likes": 31,
         "comments": 1,
         "data": "20261219"
       },
@@ -842,7 +842,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Como Hércules enganou o titã Atlas #Shorts",
         "views": 31,
-        "likes": 1,
+        "likes": 2,
         "comments": null,
         "data": "20261218"
       },
@@ -850,7 +850,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
         "views": 113,
-        "likes": 5,
+        "likes": 6,
         "comments": null,
         "data": "20261217"
       },
@@ -858,7 +858,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
         "views": 135,
-        "likes": 5,
+        "likes": 6,
         "comments": null,
         "data": "20261216"
       },
@@ -866,7 +866,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
         "views": 465,
-        "likes": 7,
+        "likes": 8,
         "comments": null,
         "data": "20261215"
       },
@@ -882,7 +882,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "O sacerdote que virava Anúbis #Shorts",
         "views": 1253,
-        "likes": 26,
+        "likes": 27,
         "comments": 1,
         "data": "20261213"
       },
@@ -890,7 +890,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
         "views": 1207,
-        "likes": 26,
+        "likes": 27,
         "comments": null,
         "data": "20261212"
       },
@@ -898,7 +898,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
         "views": 532,
-        "likes": 16,
+        "likes": 17,
         "comments": null,
         "data": "20261211"
       },
@@ -906,7 +906,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
         "views": 103,
-        "likes": 5,
+        "likes": 6,
         "comments": 1,
         "data": "20261210"
       },
@@ -914,7 +914,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
         "views": 1625,
-        "likes": 393,
+        "likes": 394,
         "comments": null,
         "data": "20261209"
       },
@@ -1905,7 +1905,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "HQ × Anime × Cinema",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
@@ -2464,40 +2464,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": "https://www.youtube.com/shorts/9MX02ez-h0I",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3729,52 +3696,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 174 palavras. Gancho: Um adolescente surge do nada numa cidade alemã, mal sabendo falar, com uma carta na mão. Ninguém sabe de onde ele veio.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Um adolescente surge do nada numa cidade alemã, mal sabendo falar, com uma carta na mão. Ninguém sabe de onde ele veio.  [tela: 1828 · UM MENINO SEM PASSADO]"
-        },
-        {
-          "id": "8–17 s",
-          "fala": "Arquivo Inexplicado. Dossiê número onze: Káspar Ráuzer. Nuremberg, mil oitocentos e vinte e oito. Repetia: quero ser da cavalaria, como meu pai.  [tela: 26/05/1828 · NUREMBERG · \"QUERO SER DA CAVALARIA\"]"
-        },
-        {
-          "id": "17–23 s",
-          "fala": "A carta dizia que ele foi deixado bebê com um trabalhador pobre e nunca saíra de casa.  [tela: A CARTA QUE ELE CARREGAVA (1828)]"
-        },
-        {
-          "id": "23–32 s",
-          "fala": "Ele contou que cresceu numa cela escura, a pão e água. Surgiu o boato: seria um príncipe de Báden, trocado no berço.  [tela: CELA ESCURA · PÃO E ÁGUA · \"PRÍNCIPE DE BADEN?\"]"
-        },
-        {
-          "id": "32–42 s",
-          "fala": "Cinco anos depois, ele chega em casa esfaqueado. Diz que um estranho o atacou e deixou uma bolsinha. Dentro, este bilhete, escrito ao contrário. Três dias depois, morre.  [tela: 1833 · O BILHETE EM ESCRITA ESPELHADA]"
-        },
-        {
-          "id": "42–49 s",
-          "fala": "Mas o bilhete tinha os erros de escrita do próprio Káspar. Muitos acham que ele se feriu sozinho.  [tela: OS ERROS DE ESCRITA ERAM DO PRÓPRIO KASPAR]"
-        },
-        {
-          "id": "49–59 s",
-          "fala": "E o príncipe? Em dois mil e vinte e quatro, o DNA dos cabelos dele descartou a família de Báden. Quem ele era, ninguém sabe.  [tela: DNA (2024): NÃO ERA PRÍNCIPE]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3789,52 +3711,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Num vale da Noruega, bolas de luz surgem do nada, ficam paradas no ar e às vezes disparam em alta velocidade. Ninguém sabe explicar.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Num vale da Noruega, bolas de luz surgem do nada, ficam paradas no ar e às vezes disparam em alta velocidade. Ninguém sabe explicar.  [tela: LUZES QUE NINGUÉM EXPLICA]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número doze: as luzes de Réssdalen. Um vale de doze quilômetros, com relatos desde pelo menos os anos trinta.  [tela: HESSDALEN · NORUEGA · RELATOS DESDE OS ANOS 1930]"
-        },
-        {
-          "id": "18–25 s",
-          "fala": "Brancas, amarelas ou vermelhas, de dia ou de noite. Às vezes duram segundos. Às vezes, mais de uma hora.  [tela: BRANCAS · AMARELAS · VERMELHAS · DE SEGUNDOS A +1 HORA]"
-        },
-        {
-          "id": "25–31 s",
-          "fala": "Entre oitenta e um e oitenta e quatro, virou febre: de quinze a vinte aparições por semana.  [tela: 1981–1984: 15 A 20 APARIÇÕES POR SEMANA]"
-        },
-        {
-          "id": "31–42 s",
-          "fala": "E aí o mistério virou ciência: desde mil novecentos e noventa e oito, uma estação automática registra as luzes com câmeras e sensores, e cientistas analisam a luz delas.  [tela: DESDE 1998: ESTAÇÃO AUTOMÁTICA DE MEDIÇÃO]"
-        },
-        {
-          "id": "42–48 s",
-          "fala": "Parte dos casos era avião, farol de carro, estrela ou miragem. Outra parte, não.  [tela: ALGUNS: AVIÕES, CARROS, ESTRELAS · OUTROS: ?]"
-        },
-        {
-          "id": "48–59 s",
-          "fala": "As hipóteses: poeira das minas queimando no ar, um plasma gerado pelo gás radônio, ou o vale funcionando como uma bateria natural, com o rio no meio. Nenhuma foi comprovada.  [tela: POEIRA? PLASMA? BATERIA NATURAL? NADA COMPROVADO]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5198,10 +5075,10 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "The first time 'Israel' appears in history isn't in the Bible",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "BIBLE FILES #01",
-      "date": "2027-01-04T21:00:00-03:00",
+      "date": "2026-12-25T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 175 palavras. Gancho: The oldest mention of Israel outside the Bible isn't in a scroll. It's carved into ten feet of black granite, by Israel's enemy.",
       "url": null,
@@ -5213,10 +5090,10 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why don't the movie Infinity Stones match the comics?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "publicado",
+      "stage": "publicado",
       "serie": "COMIC vs FILM #01",
-      "date": "2027-01-05T21:00:00-03:00",
+      "date": "2026-12-24T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 167 palavras. Gancho: Not one of the six Infinity Stones in the movies kept its comic book color. Not one.",
       "url": null,
@@ -5231,7 +5108,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYSTERY FILE #001",
-      "date": "2027-01-06T21:00:00-03:00",
+      "date": "2026-12-26T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Nine experienced hikers cut their tent open from the inside and ran into the snow in socks, at about minus 22 degrees Fahrenheit. Why?",
       "url": null,
@@ -5246,7 +5123,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYTH IN 60 #01",
-      "date": "2027-01-07T21:00:00-03:00",
+      "date": "2026-12-27T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Egyptian priests didn't just pray to Anubis. Some of them became him. And one of their masks survived.",
       "url": null,
@@ -5261,7 +5138,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "BIBLE FILES #02",
-      "date": "2027-01-08T21:00:00-03:00",
+      "date": "2026-12-28T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~67 s · 172 palavras. Gancho: Goliath was nine foot nine. Or six foot nine. It depends on which Bible you open.",
       "url": null,
@@ -5276,7 +5153,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "COMIC vs FILM #02",
-      "date": "2027-01-09T21:00:00-03:00",
+      "date": "2026-12-29T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~67 s · 172 palavras. Gancho: Spider-Man's most famous line was never said by Uncle Ben. Not in the original comic.",
       "url": null,
@@ -5291,7 +5168,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYSTERY FILE #002",
-      "date": "2027-01-10T21:00:00-03:00",
+      "date": "2026-12-30T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: On Thanksgiving Eve, 1971, a man hijacked a jet, collected two hundred thousand dollars, and jumped into the night. He was never seen again.",
       "url": null,
@@ -5359,7 +5236,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYTH IN 60 #02",
-      "date": "2027-01-11T21:00:00-03:00",
+      "date": "2026-12-31T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~65 s · 166 palavras. Gancho: Anubis has the head of a jackal. Except science now says it was probably a wolf.",
       "url": null,
@@ -5419,7 +5296,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "COMIC vs FILM #03",
-      "date": "2027-01-13T21:00:00-03:00",
+      "date": "2027-01-01T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: In his very first story, Doctor Doom sent the Fantastic Four back in time to steal a pirate's treasure.",
       "url": null,
@@ -5434,7 +5311,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYTH IN 60 #03",
-      "date": "2027-01-15T21:00:00-03:00",
+      "date": "2027-01-02T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~63 s · 160 palavras. Gancho: Every single week, you say the name of a Norse god without noticing. Thursday is Thor's day.",
       "url": null,
@@ -5449,7 +5326,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "BIBLE FILES #03",
-      "date": "2027-01-16T21:00:00-03:00",
+      "date": "2027-01-03T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Hercules is named in the Bible. You just won't find him in most Protestant Bibles.",
       "url": null,
@@ -5464,7 +5341,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "COMIC vs FILM #04",
-      "date": "2027-01-17T21:00:00-03:00",
+      "date": "2027-01-04T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 171 palavras. Gancho: In the movie, Thanos snaps to save the universe. In the comic, he snaps to impress a woman.",
       "url": null,
@@ -5479,7 +5356,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYTH IN 60 #04",
-      "date": "2027-01-19T21:00:00-03:00",
+      "date": "2027-01-05T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: The god of thunder once put on a wedding dress, to get his hammer back.",
       "url": null,
@@ -5494,7 +5371,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "BIBLE FILES #04",
-      "date": "2027-01-20T21:00:00-03:00",
+      "date": "2027-01-06T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~66 s · 169 palavras. Gancho: In the movies, Moses grows up with a brother who becomes Pharaoh. The Bible never gives him one.",
       "url": null,
@@ -5509,7 +5386,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "COMIC vs FILM #05",
-      "date": "2027-01-21T21:00:00-03:00",
+      "date": "2027-01-07T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 175 palavras. Gancho: The most heartbreaking scene in Infinity War has no source in the comics. None.",
       "url": null,
@@ -5524,7 +5401,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYSTERY FILE #003",
-      "date": "2027-01-22T21:00:00-03:00",
+      "date": "2027-01-08T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Five Navy bombers took off from Florida on a training flight. None came back. Neither did the plane sent to find them.",
       "url": null,
@@ -5539,7 +5416,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "MYTH IN 60 #05",
-      "date": "2027-01-23T21:00:00-03:00",
+      "date": "2027-01-09T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Ancient Egyptians believed that after death, your heart would be weighed against a single feather.",
       "url": null,
