@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T22:06:42-03:00",
+  "checkedAt": "2026-12-23T23:07:33-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T22:06:42-03:00",
+    "lidoEm": "2026-12-23T23:07:33-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12079,
-        "views7": 1541,
+        "views": 12081,
+        "views7": 1542,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33128,
-        "views7": 5784,
+        "views": 33175,
+        "views7": 5829,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18074,
+        "views": 18080,
         "views7": 2802,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8168,
-        "views7": 1571,
+        "views": 8173,
+        "views7": 1575,
         "videos": 19
       }
     },
@@ -129,7 +129,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 347,
+        "views": 348,
         "likes": 9,
         "comments": null,
         "data": "20261222"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "_oN3Qy4tIJk": {
         "canal": "arquivo",
         "titulo": "Por que 9 jovens fugiram da barraca na neve? #Shorts",
-        "views": 1004,
+        "views": 1005,
         "likes": 35,
         "comments": 3,
         "data": "20261209"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 27,
+        "views": 29,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -393,8 +393,8 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 173,
-        "likes": 7,
+        "views": 202,
+        "likes": 10,
         "comments": null,
         "data": "20261223"
       },
@@ -409,7 +409,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 559,
+        "views": 573,
         "likes": 21,
         "comments": null,
         "data": "20261222"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1774,
+        "views": 1776,
         "likes": 37,
         "comments": 1,
         "data": "20261206"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 477,
+        "views": 479,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 203,
+        "views": 207,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -801,7 +801,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 68,
+        "views": 69,
         "likes": 7,
         "comments": null,
         "data": "20261210"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 49,
+        "views": 53,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -4181,52 +4181,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~68 s · 188 palavras. Gancho: Em mil oitocentos e noventa e oito, um fotógrafo amador fotografou um pano de linho em Turim. Quando revelou o negativo, apareceu um rosto.\nEm alta: {\"termo\": \"Sudário de Turim (DNA, “O Homem do Sudário”, Diary of a CEO)\", \"provas\": [{\"titulo\": \"cientistas estudaram o SUDÁRIO de TURIM e descobriram algo IMPOSSÍVEL\", \"canal\": \"Fatos Explicados\", \"views\": 112645, \"data\": \"27/11/2026\", \"url\": \"https://www.youtube.com/watch?v=sW0kINbQEeU\"}, {\"titulo\": \"O Santo Sudário ganha vida | O Homem do Sudário, Ep. 1 Parte 1\", \"canal\": \"Wider Perspective Production\", \"views\": 280983, \"data\": \"01/12/2026\", \"url\": \"https://www.youtube.com/watch?v=tmloFu-2kfg\", \"obs\": \"original em inglês; aparece com título em português no Brasil\"}, {\"titulo\": \"O Santo Sudá",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Em mil oitocentos e noventa e oito, um fotógrafo amador fotografou um pano de linho em Turim. Quando revelou o negativo, apareceu um rosto.  [tela: 1898 · Secondo Pia · destaque dourado: APARECEU UM ROSTO]"
-        },
-        {
-          "id": "9–10 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 21]"
-        },
-        {
-          "id": "10–18 s",
-          "fala": "O Sudário de Turim tem mais de quatro metros e a marca de um homem crucificado. Muitos acreditam que envolveu Jesus.  [tela: SUDÁRIO DE TURIM · 4,4 m × 1,1 m · LINHO]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "A pista mais antiga é uma medalha de peregrino achada no rio Sena, que mostra o pano exposto em Lirê, na França, por volta de mil trezentos e cinquenta e cinco.  [tela: MEDALHA DE LIREY · Museu de Cluny, Paris · exposições em Lirey c. 1355]"
-        },
-        {
-          "id": "29–38 s",
-          "fala": "Em mil trezentos e oitenta e nove, o bispo da região escreveu ao papa que um artista tinha confessado ter pintado a imagem.  [tela: 1389 · bispo Pierre d’Arcis ao papa Clemente VII (Avinhão): “um artista confessou”]"
-        },
-        {
-          "id": "38–47 s",
-          "fala": "Em mil novecentos e oitenta e oito, três laboratórios dataram o linho por carbono quatorze: entre mil duzentos e sessenta e mil trezentos e noventa.  [tela: CARBONO-14 (1988) · Oxford · Zurique · Arizona · 1260–1390 d.C. · revista Nature, 1989]"
-        },
-        {
-          "id": "47–58 s",
-          "fala": "Em dois mil e vinte e cinco, o brasileiro Cícero Moraes mostrou em 3D que a imagem bate mais com um baixo-relevo do que com um corpo. Defensores contestam a amostra.  [tela: CÍCERO MORAES · Archaeometry, 2025 · BAIXO-RELEVO ✔ · CORPO ✖ · defensores: amostra de remendo?]"
-        },
-        {
-          "id": "58–66 s",
-          "fala": "Então: para a ciência, é uma peça medieval. E a Igreja nunca declarou oficialmente que é autêntico. E você, acredita? Comenta aí!  [tela: RESPOSTA: PEÇA MEDIEVAL (ciência) · Igreja: nunca declarou autêntico · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "66–68 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acredita? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4241,52 +4196,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 183 palavras. Gancho: Na Bíblia, o rei Acabe e a rainha Jezabel perseguem o profeta Elias. Mas uma pedra assíria mostra Acabe numa batalha que a Bíblia nem conta.\nEm alta: {\"termo\": \"Profeta Elias / Acabe e Jezabel (“filmes bíblicos” completos em alta + novela Reis)\", \"provas\": [{\"titulo\": \"ELIAS – O Filme (2027) | O profeta que nunca morreu | Filme bíblico completo\", \"canal\": \"Archivo Santo\", \"views\": 4954495, \"data\": \"27/11/2026\", \"url\": \"https://www.youtube.com/watch?v=8hkQgKS-Ol4\", \"obs\": \"original em espanhol; aparece com título e dublagem em português no Brasil\"}, {\"titulo\": \"Como Morreu Cada Rei de Israel (Um Durou Só 7 Dias)\", \"canal\": \"Sr. Origem\", \"views\": 156447, \"data\": \"últimos 30 dias (filtro “Este mês” do YouTube, consulta de 21/12/2026)\", \"url\": ",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Na Bíblia, o rei Acabe e a rainha Jezabel perseguem o profeta Elias. Mas uma pedra assíria mostra Acabe numa batalha que a Bíblia nem conta.  [tela: ACABE EXISTIU? · destaque dourado: A BÍBLIA NEM CONTA]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 22]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Em mil oitocentos e sessenta e um, um cônsul britânico achou no sul da Turquia uma estela do rei assírio Salmaneser terceiro, coberta de escrita.  [tela: ESTELA DE KURKH · SALMANASAR III (Shalmaneser III) · achada em 1861 por J. G. Taylor]"
-        },
-        {
-          "id": "20–29 s",
-          "fala": "No fim do texto, ele narra a batalha de Carcar, em oitocentos e cinquenta e três antes de Cristo, contra uma aliança de doze reis.  [tela: BATALHA DE QARQAR · 853 a.C. · ALIANÇA DE “12 REIS”]"
-        },
-        {
-          "id": "29–38 s",
-          "fala": "Na lista dos inimigos está Acabe, o israelita, com dez mil soldados e dois mil carros de guerra. Mais carros do que qualquer outro aliado.  [tela: “ACABE, O ISRAELITA” · 2.000 CARROS · 10.000 SOLDADOS · Damasco: 1.200 carros]"
-        },
-        {
-          "id": "38–43 s",
-          "fala": "Alguns estudiosos acham que o número foi exagerado ou copiado errado: talvez fossem duzentos.  [tela: DEBATE: 2.000 OU 200?]"
-        },
-        {
-          "id": "43–53 s",
-          "fala": "Mesmo assim, é uma das menções mais antigas de um rei de Israel fora da Bíblia, gravada na época dele. A pedra está no Museu Britânico.  [tela: UMA DAS 1ªs MENÇÕES DE UM REI DE ISRAEL · MUSEU BRITÂNICO]"
-        },
-        {
-          "id": "53–64 s",
-          "fala": "Então: Acabe existiu, e era um rei poderoso. Os milagres de Elias, a pedra não confirma. E você, sabia que o vilão de Elias tinha tantos carros de guerra? Comenta aí!  [tela: RESPOSTA: ACABE EXISTIU · milagres de Elias: a pedra não fala · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "64–67 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, sabia que o vilão de Elias tinha tantos carros de guerra? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4301,52 +4211,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 184 palavras. Gancho: Antes de mil novecentos e quarenta e sete, a cópia completa mais antiga do livro de Isaías, em hebraico, era da Idade Média. Aí, numa caverna, apareceu uma mil anos mais velha.\nEm alta: {\"termo\": \"“A Bíblia foi alterada?” / Manuscritos do Mar Morto (IA e DNA)\", \"provas\": [{\"titulo\": \"Os Manuscritos do Mar Morto acabaram de passar por testes de DNA — e os resultados são chocantes\", \"canal\": \"Mystery Decoded\", \"views\": 151675, \"data\": \"10/12/2026\", \"url\": \"https://www.youtube.com/watch?v=XjztC_G_mNc\", \"obs\": \"original em inglês\"}, {\"titulo\": \"A bíblia não caiu do céu pronta, quem escolheu os livros? | Henrique Caldeira\", \"canal\": \"MetanoiaRecortes\", \"views\": 138674, \"data\": \"últimos 30 dias (filtro “Este mês” do YouTube, consulta de 21/12/2026)\", \"url\": \"https://www.youtube.com",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–12 s",
-          "fala": "Antes de mil novecentos e quarenta e sete, a cópia completa mais antiga do livro de Isaías, em hebraico, era da Idade Média. Aí, numa caverna, apareceu uma mil anos mais velha.  [tela: A BÍBLIA FOI ALTERADA? · destaque dourado: MIL ANOS MAIS VELHA]"
-        },
-        {
-          "id": "12–13 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 23]"
-        },
-        {
-          "id": "13–18 s",
-          "fala": "Pastores beduínos acharam jarros com rolos numa caverna em Cumrân, perto do mar Morto.  [tela: QUMRAN · CAVERNA 1 · 1946–1947]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "Um deles é o Grande Rolo de Isaías: mais de sete metros, os sessenta e seis capítulos completos, copiados por volta de cento e vinte e cinco antes de Cristo.  [tela: 1QIsaª · 7,34 m · 54 COLUNAS · 66 CAPÍTULOS · c. 125 a.C.]"
-        },
-        {
-          "id": "29–36 s",
-          "fala": "Ele permitiu um teste raro: comparar com as cópias medievais, como o Códice de Leningrado, do ano mil e oito.  [tela: ROLO DE ISAÍAS (c. 125 a.C.) VS CÓDICE DE LENINGRADO (1008 d.C.)]"
-        },
-        {
-          "id": "36–48 s",
-          "fala": "Resultado: mais de duas mil e seiscentas diferenças. Parece muito, mas a maioria é pequena: grafia, uma letra, singular ou plural, ordem das palavras. Algumas mudam o sentido de um versículo.  [tela: +2.600 DIFERENÇAS · MAIORIA PEQUENA · ALGUMAS MUDAM O SENTIDO (ex.: Isaías 53:11)]"
-        },
-        {
-          "id": "48–54 s",
-          "fala": "E um segundo rolo de Isaías, da mesma caverna, é muito mais próximo do texto medieval.  [tela: 2º ROLO (1QIsaᵇ) · MUITO PRÓXIMO DO TEXTO MEDIEVAL]"
-        },
-        {
-          "id": "54–64 s",
-          "fala": "Então: o livro não foi reescrito em mil anos. Mas também não foi copiado sem nenhum erro. E você, achava que a Bíblia tinha mudado mais ou menos? Comenta aí!  [tela: RESPOSTA: NÃO FOI REESCRITO · MAS TEM VARIAÇÕES · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "64–67 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, achava que a Bíblia tinha mudado mais ou menos? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4596,52 +4461,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~67 s · 183 palavras. Gancho: Quinta-feira, em inglês, é o dia do Thor. E o martelo dele, muito antes da Marvel, ia no pescoço dos vikings. Por quê?\nEm alta: {\"termo\": \"Vingadores: Doutor Destino (Avengers: Doomsday; estreou em 17/12 no Brasil e 18/12 nos EUA) · Thor\", \"provas\": [{\"titulo\": \"Vingadores: Doutor Destino | Trailer Dublado\", \"canal\": \"Marvel Brasil\", \"views\": 6760708, \"data\": \"23/11/2026\", \"url\": \"https://www.youtube.com/watch?v=OCvR-nay2K0\"}, {\"titulo\": \"Avengers: Doomsday | Official Clip: “Thor & Steve”\", \"canal\": \"Marvel Entertainment\", \"views\": 9660226, \"data\": \"07/12/2026\", \"url\": \"https://www.youtube.com/watch?v=Grd_L0JjeOk\"}, {\"titulo\": \"Every Mythical Inaccuracy in Thor: Love and Thunder\", \"canal\": \"The Mythology Guy\", \"views\":",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Quinta-feira, em inglês, é o dia do Thor. E o martelo dele, muito antes da Marvel, ia no pescoço dos vikings. Por quê?  [tela: POR QUE OS VIKINGS USAVAM O MARTELO DO THOR?]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dezesseis.  [tela: MITOS EM 1 MINUTO Nº 16]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Já acharam cerca de mil desses pingentes, da Escandinávia à Inglaterra e à Rússia. Este, de prata, foi achado no sul da Suécia.  [tela: ~1.000 PINGENTES · DA ESCANDINÁVIA À RÚSSIA]"
-        },
-        {
-          "id": "20–32 s",
-          "fala": "O martelo era o Miôlnir, a arma que protegia deuses e humanos dos gigantes. E este amuleto de cobre, achado numa ilha sueca, tem runas pedindo a proteção do Thor e do martelo.  [tela: MJÖLNIR · AMULETO DE KVINNEBY (ÖLAND, séc. XI): RUNAS PEDEM PROTEÇÃO]"
-        },
-        {
-          "id": "32–39 s",
-          "fala": "Agora, o detalhe: a moda explode no século dez. Justo quando a cruz cristã começa a se espalhar pelo norte.  [tela: SÉC. X: O MARTELO VIRA MODA · A CRUZ CHEGA AO NORTE]"
-        },
-        {
-          "id": "39–48 s",
-          "fala": "E tem prova: na Jutlândia, na Dinamarca, apareceu o molde de um ferreiro, em pedra-sabão, com espaço pra duas cruzes e um martelo. No mesmo molde.  [tela: MOLDE DE TREND (JUTLÂNDIA) · 2 CRUZES + 1 MARTELO · séc. X]"
-        },
-        {
-          "id": "48–53 s",
-          "fala": "Em túmulos de Bírka, na Suécia, martelo e cruz aparecem lado a lado.  [tela: BIRKA (SUÉCIA): MARTELO E CRUZ NO MESMO TÚMULO]"
-        },
-        {
-          "id": "53–61 s",
-          "fala": "Então, o martelo no pescoço era proteção. E, pra muitos, uma resposta à cruz. Outros usavam os dois: proteção em dobro.  [tela: RESPOSTA: PROTEÇÃO · E UMA RESPOSTA À CRUZ]"
-        },
-        {
-          "id": "61–67 s",
-          "fala": "Você usaria o martelo ou a cruz? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: MARTELO OU CRUZ? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você usaria o martelo ou a cruz? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4656,56 +4476,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: No Egito antigo, homem e mulher, rico e pobre: todo mundo pintava os olhos. E a química só entendeu o motivo em dois mil e dez.\nEm alta: {\"termo\": \"maquiagem egípcia / Egito antigo curiosidades\", \"provas\": [{\"titulo\": \"Os egípcios usavam MAQUIAGEM nos olhos e o motivo vai te deixar INCRÉDULO\", \"canal\": \"Zona Curiosa\", \"views\": 208349, \"data\": \"21/11/2026\", \"url\": \"https://www.youtube.com/watch?v=OKz8QdJqLUE\"}, {\"titulo\": \"Como Morreu Cada Faraó do Egito (Segredos que as Tomografias Revelaram)\", \"canal\": \"O Pensador Nato\", \"views\": 352625, \"data\": \"07/12/2026\", \"url\": \"https://www.youtube.com/watch?v=a8z-8hCAbuY\"}, {\"titulo\": \"Como Cada Deus Egípcio Foi Destruído\", \"canal\": \"Sr. Origem\", \"views\": 77621, \"data\": \"08/12/2026\", \"ur",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "No Egito antigo, homem e mulher, rico e pobre: todo mundo pintava os olhos. E a química só entendeu o motivo em dois mil e dez.  [tela: POR QUE OS EGÍPCIOS PINTAVAM OS OLHOS?]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dezessete.  [tela: MITOS EM 1 MINUTO Nº 17]"
-        },
-        {
-          "id": "12–21 s",
-          "fala": "Olha Nefertíti: o contorno preto é o kôl, feito de galena, um minério de chumbo, guardado em potinhos como este, da rainha Tíi.  [tela: KOHL = GALENA (MINÉRIO DE CHUMBO) · POTE DA RAINHA TIYE (c. 1400 a.C.)]"
-        },
-        {
-          "id": "21–24 s",
-          "fala": "Primeiro motivo: fé. Os deuses eram pintados assim.  [tela: 1. FÉ · OS DEUSES TINHAM O OLHO PINTADO]"
-        },
-        {
-          "id": "24–30 s",
-          "fala": "Segundo: o sol. Acreditava-se que o preto em volta dos olhos protegia da luz forte do deserto.  [tela: 2. O SOL DO DESERTO (CRENÇA)]"
-        },
-        {
-          "id": "30–36 s",
-          "fala": "Terceiro: saúde. O papiro Ébers, de uns três mil e quinhentos anos, já receitava esses pós pros olhos.  [tela: 3. SAÚDE · PAPIRO EBERS (c. 1550 a.C.)]"
-        },
-        {
-          "id": "36–45 s",
-          "fala": "Em mil novecentos e noventa e nove, cientistas do Louvre acharam ali dois compostos de chumbo que não existem na natureza do Egito: eram fabricados.  [tela: LOUVRE · NATURE (1999): LAURIONITA E FOSGENITA, FABRICADAS]"
-        },
-        {
-          "id": "45–59 s",
-          "fala": "E em dois mil e dez, a resposta: em dose mínima, eles fazem as células da pele produzir óxido nítrico, que ajuda a defesa contra bactérias. Na beira do Nilo, isso podia proteger contra infecção nos olhos.  [tela: ANALYTICAL CHEMISTRY (2010): ÓXIDO NÍTRICO · DEFESA CONTRA BACTÉRIAS]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Ou seja: era beleza, fé e remédio. Só não tenta em casa: chumbo é tóxico!  [tela: BELEZA + FÉ + REMÉDIO · ⚠ CHUMBO É TÓXICO]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Você sabia dessa? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: VOCÊ SABIA? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você sabia dessa? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5233,56 +5004,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 173 palavras. Gancho: Trinta de janeiro de mil novecentos e setenta e nove. Um Boeing da Varig decola de Tóquio e some sobre o Pacífico. Nunca acharam um destroço.\nEm alta: {\"termo\": \"Varig 967 / avião desaparecido Brasil\", \"por_que\": \"Não está entre os mais vistos do mês, mas é o desaparecimento aéreo brasileiro mais buscado de todos os tempos, com vídeos novos saindo em dezembro de 2026.\", \"provas\": [{\"titulo\": \"O Misterioso Desaparecimento do VOO VARIG e o NÚMERO 7\", \"canal\": \"Você Sabia?\", \"views\": 9280944, \"data\": \"antigo (perene)\", \"url\": \"https://www.youtube.com/watch?v=HgGyN-oFzc8\"}, {\"titulo\": \"O VARIG 967 Desapareceu Sem Deixar Vestígios EP. 658\", \"canal\": \"Aviões e Músicas\", \"views\": 916130, \"data\": \"antigo (perene)\", \"url\": \"https://www.youtube.com/wa",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–10 s",
-          "fala": "Trinta de janeiro de mil novecentos e setenta e nove. Um Boeing da Varig decola de Tóquio e some sobre o Pacífico. Nunca acharam um destroço.  [tela: 30/01/1979 · BOEING 707 PP-VLU · NENHUM DESTROÇO]"
-        },
-        {
-          "id": "10–14 s",
-          "fala": "Arquivo Inexplicado. Dossiê número quinze: o voo Varig nove meia sete.  [tela: VARIG 967 · NARITA → LOS ANGELES → RIO]"
-        },
-        {
-          "id": "14–22 s",
-          "fala": "Era um cargueiro, com seis tripulantes e cinquenta e três quadros do pintor Manabu Mabe, vindos de uma exposição.  [tela: 6 TRIPULANTES · 53 QUADROS DE MANABU MABE · US$ 1,24 MI]"
-        },
-        {
-          "id": "22–30 s",
-          "fala": "O comandante, Gilberto Araújo da Silva, tinha sobrevivido ao incêndio do voo Varig oito dois zero, perto de Paris, seis anos antes.  [tela: CMTE. GILBERTO ARAÚJO DA SILVA · SOBREVIVEU AO VARIG 820 (1973)]"
-        },
-        {
-          "id": "30–40 s",
-          "fala": "Vinte e dois minutos após decolar, ele fez o último contato. Tudo normal. Às nove e vinte e três, deveria chamar de novo. Silêncio.  [tela: 20:23 DECOLAGEM · 20:45 ÚLTIMO CONTATO · 21:23 SILÊNCIO]"
-        },
-        {
-          "id": "40–45 s",
-          "fala": "Mais de oito dias de buscas: nenhuma mancha de óleo, nenhum corpo, nenhuma tela.  [tela: +8 DIAS DE BUSCA · ZERO VESTÍGIOS]"
-        },
-        {
-          "id": "45–50 s",
-          "fala": "Vieram as teorias: roubo das obras, abate soviético, até óvni. Nenhuma tem prova.  [tela: TEORIAS: ROUBO · ABATE · ÓVNI → SEM PROVA]"
-        },
-        {
-          "id": "50–61 s",
-          "fala": "A hipótese mais citada é uma despressurização lenta: a tripulação desmaia sem perceber, e o piloto automático segue até o combustível acabar, longe da área de busca.  [tela: HIPÓTESE MAIS CITADA: DESPRESSURIZAÇÃO LENTA]"
-        },
-        {
-          "id": "61–64 s",
-          "fala": "Veredito do Arquivo: em aberto. Você acredita? Comenta aí!  [tela: STATUS: EM ABERTO · VOCÊ ACREDITA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você acredita? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5297,52 +5019,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~70 s · 175 palavras. Gancho: Um objeto vindo de outra estrela cruzou o Sistema Solar, e um astrônomo de Harvard levantou a dúvida: e se for uma nave alienígena?\nEm alta: {\"termo\": \"3I/ATLAS / cometa interestelar\", \"por_que\": \"Segue gerando vídeos em PT no último mês (novas imagens do Webb, estudo de nov/2026); no total, o tema passou de 1 milhão em canais brasileiros.\", \"provas\": [{\"titulo\": \"O James Webb caça o 3I/ATLAS\", \"canal\": \"Jose Manuel Nieves\", \"views\": 285234, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=CJJ8U8_Qee0\"}, {\"titulo\": \"O 3I ATLAS MUDOU DE ROTA… O QUE ESTÁ ACONTECENDO?\", \"canal\": \"Não Adivinho\", \"views\": 122030, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Um objeto vindo de outra estrela cruzou o Sistema Solar, e um astrônomo de Harvard levantou a dúvida: e se for uma nave alienígena?  [tela: VISITANTE INTERESTELAR · NAVE ALIENÍGENA?]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "Arquivo Inexplicado. Dossiê número dezesseis: o três-i Átlas.  [tela: 3I/ATLAS · 3º OBJETO INTERESTELAR]"
-        },
-        {
-          "id": "12–24 s",
-          "fala": "Julho de dois mil e vinte e cinco: um telescópio no Chile detecta um objeto rápido demais pra ficar preso ao Sol. Só o terceiro visitante interestelar da história.  [tela: 01/07/2025 · ATLAS (RÍO HURTADO, CHILE) · ÓRBITA HIPERBÓLICA]"
-        },
-        {
-          "id": "24–32 s",
-          "fala": "Ávi Lôub assinou um artigo dizendo que ele podia ser tecnologia alienígena, até hostil. Chamou de exercício. A internet adorou.  [tela: AVI LOEB (HARVARD) · ARTIGO DE JUL/2025: “EXERCÍCIO PEDAGÓGICO”]"
-        },
-        {
-          "id": "32–40 s",
-          "fala": "Aí vieram as provas. O Râbol viu poeira em volta do núcleo. O Djêims Uéb achou gás carbônico. O Sfírex, água.  [tela: HUBBLE: POEIRA · WEBB: CO₂ · SPHEREx: ÁGUA]"
-        },
-        {
-          "id": "40–50 s",
-          "fala": "Perto do Sol, brilhou mais e ganhou cauda. E a tal mudança de rota? É o empurrão dos jatos de gás, como em todo cometa.  [tela: “MUDOU DE ROTA” = JATOS DE GÁS (ACELERAÇÃO NÃO GRAVITACIONAL)]"
-        },
-        {
-          "id": "50–59 s",
-          "fala": "A NASA foi direta: é um cometa. E um estudo de dois mil e vinte e seis mostrou o núcleo: escuro, típico de cometa.  [tela: NASA (19/11/2025): “É UM COMETA” · MNRAS (NOV/2026): NÚCLEO ESCURO]"
-        },
-        {
-          "id": "59–65 s",
-          "fala": "Veredito do Arquivo: caso resolvido. É um cometa, nascido em outra estrela. Você acredita? Comenta aí!  [tela: STATUS: CASO RESOLVIDO · É UM COMETA]"
-        },
-        {
-          "id": "65–70 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você acredita? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5811,52 +5488,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Nine experienced hikers cut their tent open from the inside and ran into the snow in socks, at about minus 22 degrees Fahrenheit. Why?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Nine experienced hikers cut their tent open from the inside and ran into the snow in socks, at about minus 22 degrees Fahrenheit. Why?  [tela: WHY DID THEY RUN? · −22 °F (highlight: WHY)]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "The Archive. Mystery File, number one.  [tela: THE ARCHIVE · MYSTERY FILE #001]"
-        },
-        {
-          "id": "12–20 s",
-          "fala": "February 1959, in the Soviet Ural Mountains. A ski team led by Igor Dyatlov camps on the slope of Kholat Syakhl.  [tela: FEB. 1–2, 1959 · URAL MOUNTAINS, USSR]"
-        },
-        {
-          "id": "20–29 s",
-          "fala": "Weeks later, searchers find the tent slashed from within, boots and coats still inside. Footprints lead about a mile downhill, to the trees.  [tela: TENT CUT FROM INSIDE · ~1 MILE TO THE TREES]"
-        },
-        {
-          "id": "29–37 s",
-          "fala": "Some froze. Three had crushed chests or a fractured skull, with almost no outer wounds, as if from enormous pressure.  [tela: CRUSHED RIBS · FRACTURED SKULL · NO OUTER WOUNDS]"
-        },
-        {
-          "id": "37–43 s",
-          "fala": "The Soviet verdict: a compelling natural force. Then the theories: secret weapons, infrasound, even aliens.  [tela: “A COMPELLING NATURAL FORCE”]"
-        },
-        {
-          "id": "43–60 s",
-          "fala": "In 2021, Swiss scientists Johan Gaume and Alexander Puzrin modeled that slope. A small slab of wind-packed snow could have broken loose at night and hit the tent, causing the injuries and the panic. Their snow model uses the same method Disney used for Frozen.  [tela: 2021 · SLAB AVALANCHE MODEL (highlight: AVALANCHE)]"
-        },
-        {
-          "id": "60–65 s",
-          "fala": "Case status: probable avalanche. Do you buy it, or is something missing?  [tela: VERDICT: PROBABLE AVALANCHE · DO YOU BUY IT? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Do you buy it, or is something missing?"
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5871,52 +5503,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Egyptian priests didn't just pray to Anubis. Some of them became him. And one of their masks survived.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Egyptian priests didn't just pray to Anubis. Some of them became him. And one of their masks survived.  [tela: A REAL ANUBIS MASK (highlight: REAL)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Myth in 60, number one.  [tela: THE ARCHIVE · MYTH IN 60 #01]"
-        },
-        {
-          "id": "10–19 s",
-          "fala": "Anubis, the jackal-headed god, watched over embalming. When a body was prepared for eternity, the god himself was supposed to be in the room.  [tela: ANUBIS · GOD OF EMBALMING]"
-        },
-        {
-          "id": "19–30 s",
-          "fala": "The proof sits in Hildesheim, Germany: a painted ceramic Anubis head, made to be worn. It rests on the shoulders, with openings so the priest could see.  [tela: ROEMER- UND PELIZAEUS-MUSEUM · HILDESHEIM]"
-        },
-        {
-          "id": "30–42 s",
-          "fala": "The papyri back it up. In the Book of the Dead of Hunefer, from about 1300 B.C., Anubis holds the mummy upright at the tomb door, during the Opening of the Mouth.  [tela: PAPYRUS OF HUNEFER · c. 1300 B.C.]"
-        },
-        {
-          "id": "42–51 s",
-          "fala": "That ritual let the dead eat, drink and speak again in the afterlife. Egyptologists read that Anubis as a priest wearing the mask.  [tela: A PRIEST IN THE MASK (highlight: PRIEST)]"
-        },
-        {
-          "id": "51–60 s",
-          "fala": "So at an Egyptian funeral, the god of the dead wasn't just painted on the wall. He was standing right there, holding the body.  [tela: THE GOD WAS IN THE ROOM]"
-        },
-        {
-          "id": "60–64 s",
-          "fala": "Would you put on the mask? Tell me below.  [tela: WOULD YOU WEAR IT? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Would you put on the mask? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5946,52 +5533,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~67 s · 172 palavras. Gancho: Spider-Man's most famous line was never said by Uncle Ben. Not in the original comic.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "Spider-Man's most famous line was never said by Uncle Ben. Not in the original comic.  [tela: UNCLE BEN NEVER SAID IT (highlight: NEVER)]"
-        },
-        {
-          "id": "6–9 s",
-          "fala": "The Archive. Comic versus Film, number two.  [tela: THE ARCHIVE · COMIC vs FILM #02]"
-        },
-        {
-          "id": "9–19 s",
-          "fala": "August 1962. Amazing Fantasy number 15, by Stan Lee and Steve Ditko. Peter Parker gets his powers and uses them for money, as a TV wrestler.  [tela: AMAZING FANTASY #15 · AUG. 1962]"
-        },
-        {
-          "id": "19–27 s",
-          "fala": "A burglar runs right past him. Peter lets him go. Not his problem. Days later, that same burglar kills Uncle Ben.  [tela: HE LET THE BURGLAR GO]"
-        },
-        {
-          "id": "27–37 s",
-          "fala": "And the line? It's in the very last panel, and nobody says it. It's a caption, the narrator: with great power there must also come great responsibility.  [tela: “WITH GREAT POWER THERE MUST ALSO COME — GREAT RESPONSIBILITY!” · CAPTION]"
-        },
-        {
-          "id": "37–47 s",
-          "fala": "Later comics gave the words to Uncle Ben, and Sam Raimi's Spider-Man, in 2002, made it his famous advice: with great power comes great responsibility.  [tela: SPIDER-MAN (2002) · UNCLE BEN'S ADVICE]"
-        },
-        {
-          "id": "47–59 s",
-          "fala": "And the idea is older than Spider-Man. Winston Churchill said it in Parliament in 1906. And in the 1948 Superman serial, Clark's father tells him that great powers bring great responsibility.  [tela: 1906 · 1948 · 1962 · 2002]"
-        },
-        {
-          "id": "59–63 s",
-          "fala": "Did you know the line wasn't Uncle Ben's? Comment below.  [tela: DID YOU KNOW? 💬]"
-        },
-        {
-          "id": "63–67 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did you know the line wasn't Uncle Ben's? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6134,52 +5676,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: In his very first story, Doctor Doom sent the Fantastic Four back in time to steal a pirate's treasure.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "In his very first story, Doctor Doom sent the Fantastic Four back in time to steal a pirate's treasure.  [tela: DOOM'S FIRST PLAN: PIRATE TREASURE]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Comic versus Film, number three.  [tela: THE ARCHIVE · COMIC vs FILM #03]"
-        },
-        {
-          "id": "10–21 s",
-          "fala": "The Fantastic Four number 5, July 1962, by Stan Lee and Jack Kirby. Doom ships the team to the Caribbean of the past, to bring him Blackbeard's treasure.  [tela: FANTASTIC FOUR #5 · JULY 1962]"
-        },
-        {
-          "id": "21–27 s",
-          "fala": "And the Thing, in a pirate disguise, turns out to be the Blackbeard of legend himself.  [tela: THE THING WAS BLACKBEARD (highlight: BLACKBEARD)]"
-        },
-        {
-          "id": "27–41 s",
-          "fala": "His full origin came two years later: a forbidden machine, an explosion, a scarred face, and an iron mask forged with monks in Tibet. Kirby said he saw Doom as the Man in the Iron Mask.  [tela: FF ANNUAL #2 · 1964 · “THE MAN IN THE IRON MASK”]"
-        },
-        {
-          "id": "41–52 s",
-          "fala": "The movies kept rebuilding him. In 2005, Julian McMahon played a billionaire whose skin turns to metal. In 2015, Toby Kebbell's Doom fused with his suit on another world.  [tela: 2005: METAL SKIN · 2015: FUSED SUIT]"
-        },
-        {
-          "id": "52–61 s",
-          "fala": "Now it's Robert Downey Jr., in Avengers: Doomsday. And the very first Doom movie, made in 1994, was never officially released.  [tela: 2026: ROBERT DOWNEY JR. · 1994: NEVER RELEASED]"
-        },
-        {
-          "id": "61–65 s",
-          "fala": "Which Doom is the real Doom for you? Comment below.  [tela: WHICH DOOM? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Which Doom is the real Doom for you? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6204,7 +5701,7 @@ window.PAUTA = {
       "format": "Short",
       "status": "fila",
       "stage": "aprovado",
-      "serie": "BIBLE FILES #04",
+      "serie": "BIBLE FILES #03",
       "date": "2027-01-16T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Hercules is named in the Bible. You just won't find him in most Protestant Bibles.",
@@ -6239,52 +5736,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: The god of thunder once put on a wedding dress, to get his hammer back.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "The god of thunder once put on a wedding dress, to get his hammer back.  [tela: THOR, THE BRIDE (highlight: BRIDE)]"
-        },
-        {
-          "id": "6–9 s",
-          "fala": "The Archive. Myth in 60, number four.  [tela: THE ARCHIVE · MYTH IN 60 #04]"
-        },
-        {
-          "id": "9–21 s",
-          "fala": "It's in an old Norse poem, the Lay of Thrym. Thor wakes up and his hammer, Mjölnir, is gone. The giant Thrym has buried it eight leagues under the earth.  [tela: THE LAY OF THRYM · MJÖLNIR STOLEN]"
-        },
-        {
-          "id": "21–32 s",
-          "fala": "The ransom? A bride: the goddess Freyja. She refuses, furious. So Heimdall suggests dressing Thor as the bride. Veil, keys at the belt, the works. Loki goes as the bridesmaid.  [tela: PLAN: THOR IN A VEIL]"
-        },
-        {
-          "id": "32–44 s",
-          "fala": "At the wedding feast, the bride eats a whole ox and eight salmon, and drinks three casks of mead. Loki explains: Freyja was so eager, she hadn't eaten in eight nights.  [tela: 1 OX · 8 SALMON · 3 CASKS (highlight: 1 OX)]"
-        },
-        {
-          "id": "44–55 s",
-          "fala": "Then Thrym brings out the hammer to bless the marriage, and lays it in the bride's lap. Bad idea. Thor grabs it, and the wedding is over.  [tela: THE HAMMER IN THE BRIDE'S LAP]"
-        },
-        {
-          "id": "55–61 s",
-          "fala": "The poem survives in the Codex Regius, written in Iceland around 1270, more than 750 years ago.  [tela: CODEX REGIUS · ICELAND · c. 1270]"
-        },
-        {
-          "id": "61–65 s",
-          "fala": "What's the funniest myth you know? Comment below.  [tela: FUNNIEST MYTH? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "What's the funniest myth you know? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6294,7 +5746,7 @@ window.PAUTA = {
       "format": "Short",
       "status": "fila",
       "stage": "aprovado",
-      "serie": "BIBLE FILES #05",
+      "serie": "BIBLE FILES #04",
       "date": "2027-01-20T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~66 s · 169 palavras. Gancho: In the movies, Moses grows up with a brother who becomes Pharaoh. The Bible never gives him one.",
@@ -6314,52 +5766,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 175 palavras. Gancho: The most heartbreaking scene in Infinity War has no source in the comics. None.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "The most heartbreaking scene in Infinity War has no source in the comics. None.  [tela: VORMIR: NOT IN THE COMICS (highlight: NOT)]"
-        },
-        {
-          "id": "6–8 s",
-          "fala": "The Archive. Comic versus Film, number five.  [tela: THE ARCHIVE · COMIC vs FILM #05]"
-        },
-        {
-          "id": "8–17 s",
-          "fala": "In the movie, Thanos climbs to Vormir, and the Soul Stone demands a sacrifice: someone you love. He throws Gamora off the cliff.  [tela: THE PRICE: SOMEONE YOU LOVE]"
-        },
-        {
-          "id": "17–27 s",
-          "fala": "And the guardian waiting there is the Red Skull, the villain of Captain America: The First Avenger, who vanished when he grabbed the Tesseract.  [tela: THE STONEKEEPER = RED SKULL]"
-        },
-        {
-          "id": "27–38 s",
-          "fala": "None of this is in the comics. In The Thanos Quest, 1990, Thanos takes the gems one by one from the Elders of the Universe, by tricking and beating them.  [tela: THE THANOS QUEST · 1990]"
-        },
-        {
-          "id": "38–47 s",
-          "fala": "The Soul Gem? He frees a cosmic prisoner called the In-Betweener, then takes the gem by force. No cliff. No ritual. No sacrifice.  [tela: NO CLIFF · NO RITUAL · NO SACRIFICE]"
-        },
-        {
-          "id": "47–57 s",
-          "fala": "And in the comics, the Red Skull chases a different cosmic toy: the Cosmic Cube. The movies merged it with the Space Stone as the Tesseract.  [tela: COSMIC CUBE + SPACE STONE = TESSERACT]"
-        },
-        {
-          "id": "57–64 s",
-          "fala": "So the movie invented the scene that made Thanos feel human. Did Vormir make you cry? Be honest.  [tela: THE MOVIE INVENTED IT · DID YOU CRY? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did Vormir make you cry? Be honest."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6369,7 +5776,7 @@ window.PAUTA = {
       "format": "Short",
       "status": "fila",
       "stage": "aprovado",
-      "serie": "MYSTERY FILE #005",
+      "serie": "MYSTERY FILE #003",
       "date": "2027-01-22T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Five Navy bombers took off from Florida on a training flight. None came back. Neither did the plane sent to find them.",
