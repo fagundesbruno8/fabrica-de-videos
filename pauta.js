@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T04:19:05-03:00",
+  "checkedAt": "2026-12-24T05:19:57-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T04:19:05-03:00",
+    "lidoEm": "2026-12-24T05:19:57-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
         "views": 12169,
-        "views7": 1629,
+        "views7": 1628,
         "videos": 34
       },
       "multiverso": {
         "inscritos": 266,
-        "views": 33452,
-        "views7": 6089,
+        "views": 33464,
+        "views7": 6104,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18102,
-        "views7": 2818,
+        "views": 18108,
+        "views7": 2822,
         "videos": 23
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8190,
+        "views": 8192,
         "views7": 1586,
         "videos": 19
       }
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 110,
+        "views": 109,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 58,
+        "views": 59,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 348,
+        "views": 349,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -330,14 +330,14 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
         "views": 458,
-        "likes": 8,
+        "likes": 10,
         "comments": null,
         "data": "20261213"
       },
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 863,
+        "views": 861,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 443,
+        "views": 457,
         "likes": 18,
         "comments": null,
         "data": "20261223"
@@ -473,8 +473,8 @@ window.PAUTA = {
       "Wpgr5K3VRK0": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino já foi o Homem de Ferro #Shorts",
-        "views": 568,
-        "likes": 13,
+        "views": 569,
+        "likes": 14,
         "comments": 1,
         "data": "20261213"
       },
@@ -513,8 +513,8 @@ window.PAUTA = {
       "IpWUnLCSkyw": {
         "canal": "multiverso",
         "titulo": "A frase do Homem-Aranha que o tio Ben nunca disse 🕷️ #Shorts",
-        "views": 1171,
-        "likes": 45,
+        "views": 1170,
+        "likes": 46,
         "comments": 1,
         "data": "20261208"
       },
@@ -569,7 +569,7 @@ window.PAUTA = {
       "8CJQ7ADjXV8": {
         "canal": "multiverso",
         "titulo": "O Destino roubou o poder do dono da partida #Shorts",
-        "views": 1183,
+        "views": 1182,
         "likes": 37,
         "comments": 1,
         "data": "20261130"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 171,
+        "views": 175,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -689,7 +689,7 @@ window.PAUTA = {
       "Nt25P3jdSmc": {
         "canal": "genesis",
         "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
-        "views": 103,
+        "views": 104,
         "likes": 2,
         "comments": null,
         "data": "20261215"
@@ -697,7 +697,7 @@ window.PAUTA = {
       "SJmOrkh5OSQ": {
         "canal": "genesis",
         "titulo": "O nome de Moisés é egípcio? #Shorts",
-        "views": 745,
+        "views": 746,
         "likes": 34,
         "comments": null,
         "data": "20261214"
@@ -865,16 +865,16 @@ window.PAUTA = {
       "l7NZDDPQt8I": {
         "canal": "mitologico",
         "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
-        "views": 465,
-        "likes": 8,
+        "views": 467,
+        "likes": 7,
         "comments": null,
         "data": "20261215"
       },
       "znJ-qyfeCIM": {
         "canal": "mitologico",
         "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
-        "views": 401,
-        "likes": 19,
+        "views": 400,
+        "likes": 20,
         "comments": null,
         "data": "20261214"
       },
@@ -897,8 +897,8 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 532,
-        "likes": 17,
+        "views": 533,
+        "likes": 16,
         "comments": null,
         "data": "20261211"
       },
