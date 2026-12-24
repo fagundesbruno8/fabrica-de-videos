@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T12:59:05-03:00",
+  "checkedAt": "2026-12-24T13:59:53-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T12:59:05-03:00",
+    "lidoEm": "2026-12-24T13:59:53-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12225,
-        "views7": 1680,
+        "views": 12245,
+        "views7": 1700,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 267,
-        "views": 33814,
-        "views7": 6455,
+        "views": 33919,
+        "views7": 6556,
         "videos": 37
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18109,
-        "views7": 2823,
+        "views": 18123,
+        "views7": 2833,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8184,
-        "views7": 1582,
+        "views": 8182,
+        "views7": 1581,
         "videos": 20
       }
     },
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 170,
+        "views": 190,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 29,
+        "views": 27,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 79,
+        "views": 164,
         "likes": 5,
         "comments": null,
         "data": "20261224"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 716,
+        "views": 724,
         "likes": 22,
         "comments": null,
         "data": "20261223"
@@ -417,7 +417,7 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 168,
+        "views": 180,
         "likes": 7,
         "comments": null,
         "data": "20261222"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 575,
+        "views": 573,
         "likes": 21,
         "comments": null,
         "data": "20261222"
@@ -553,8 +553,8 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1781,
-        "likes": 37,
+        "views": 1785,
+        "likes": 38,
         "comments": 1,
         "data": "20261206"
       },
@@ -609,7 +609,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 483,
+        "views": 484,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -641,7 +641,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 209,
+        "views": 214,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 2,
+        "views": 11,
         "likes": null,
         "comments": null,
         "data": "20261224"
@@ -705,7 +705,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5362,
+        "views": 5361,
         "likes": 196,
         "comments": null,
         "data": "20261216"
@@ -713,7 +713,7 @@ window.PAUTA = {
       "Nt25P3jdSmc": {
         "canal": "genesis",
         "titulo": "2 milhões de pessoas no deserto e nenhum rastro? #Shorts",
-        "views": 104,
+        "views": 103,
         "likes": 2,
         "comments": null,
         "data": "20261215"
@@ -801,7 +801,7 @@ window.PAUTA = {
       "WNrTJ2_uzOg": {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
-        "views": 4,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -833,7 +833,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 1,
+        "views": 3,
         "likes": 1,
         "comments": null,
         "data": "20261224"
@@ -929,7 +929,7 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 533,
+        "views": 532,
         "likes": 16,
         "comments": null,
         "data": "20261211"
