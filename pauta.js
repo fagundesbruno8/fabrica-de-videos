@@ -1,25 +1,25 @@
 window.PAUTA = {
-  "snapshot": "2026-12-23",
-  "checkedAt": "2026-12-23T23:07:33-03:00",
+  "snapshot": "2026-12-24",
+  "checkedAt": "2026-12-24T00:15:05-03:00",
   "metricas": {
-    "lidoEm": "2026-12-23T23:07:33-03:00",
+    "lidoEm": "2026-12-24T00:15:04-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12081,
-        "views7": 1542,
+        "views": 12120,
+        "views7": 1581,
         "videos": 34
       },
       "multiverso": {
-        "inscritos": 267,
-        "views": 33175,
-        "views7": 5829,
+        "inscritos": 266,
+        "views": 33221,
+        "views7": 5875,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18080,
-        "views7": 2802,
+        "views": 18083,
+        "views7": 2804,
         "videos": 23
       },
       "mitologico": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 100,
+        "views": 102,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 52,
+        "views": 89,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -393,15 +393,15 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 202,
-        "likes": 10,
+        "views": 244,
+        "likes": 17,
         "comments": null,
         "data": "20261223"
       },
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 148,
+        "views": 151,
         "likes": 5,
         "comments": null,
         "data": "20261222"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 573,
+        "views": 574,
         "likes": 21,
         "comments": null,
         "data": "20261222"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 479,
+        "views": 480,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -633,8 +633,8 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 163,
-        "likes": 4,
+        "views": 165,
+        "likes": 5,
         "comments": null,
         "data": "20261223"
       },
@@ -3157,52 +3157,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: O pai de Ramsés Segundo se chamava Séti: 'o de Set'. Por que um faraó teria o nome do vilão do Egito?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "O pai de Ramsés Segundo se chamava Séti: 'o de Set'. Por que um faraó teria o nome do vilão do Egito?  [tela: SETI I = 'O DE SET' · PAI DE RAMSÉS II]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número onze.  [tela: MITOS EM 1 MINUTO Nº 11]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Porque, por muito tempo, Set não foi vilão: ia na proa da barca do Sol, furando a serpente Apófis, o caos que queria engolir o Sol.  [tela: SET CONTRA APÓFIS · LIVRO DOS MORTOS DE CHERITWEBESHET · MUSEU DO CAIRO]"
-        },
-        {
-          "id": "20–30 s",
-          "fala": "Há mais de quatro mil e seiscentos anos, o rei Péribsen pôs o animal de Set no alto do próprio nome, no lugar do falcão de Hórus.  [tela: PERIBSEN · 2ª DINASTIA · c. 2700 a.C. · SET NO LUGAR DO FALCÃO]"
-        },
-        {
-          "id": "30–35 s",
-          "fala": "E nesta estátua, Hórus e Set coroam juntos o faraó Ramsés Terceiro.  [tela: HÓRUS E SET COROAM RAMSÉS III · c. 1180 a.C. · MUSEU DO CAIRO]"
-        },
-        {
-          "id": "35–43 s",
-          "fala": "Já nos Textos das Pirâmides, Set mata o irmão, Osíris. Mas era um caos necessário: a força do deserto, das tempestades e dos estrangeiros.  [tela: TEXTOS DAS PIRÂMIDES · c. 2350 a.C. · SET MATA OSÍRIS]"
-        },
-        {
-          "id": "43–55 s",
-          "fala": "A virada veio quando o Egito foi dominado por povos de fora, como os persas. O deus dos estrangeiros virou o deus do inimigo e foi raspado das paredes, como em Karnak.  [tela: KARNAK: SET RASPADO DA PAREDE · ESTELA DE PERIBSEN: ANIMAL DE SET APAGADO]"
-        },
-        {
-          "id": "55–63 s",
-          "fala": "Então, Set virou vilão não só pelo mito, mas porque o Egito ganhou inimigos de fora, e ele era o deus deles.  [tela: DEUS DOS ESTRANGEIROS → DEUS DO INIMIGO]"
-        },
-        {
-          "id": "63–69 s",
-          "fala": "Pra você, Set era vilão ou incompreendido? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: VILÃO OU INCOMPREENDIDO? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Pra você, Set era vilão ou incompreendido? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3217,52 +3172,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~67 s · 185 palavras. Gancho: Por que um olho arrancado virou o amuleto mais famoso do Egito?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–4 s",
-          "fala": "Por que um olho arrancado virou o amuleto mais famoso do Egito?  [tela: POR QUE O OLHO DE HÓRUS VIROU AMULETO?]"
-        },
-        {
-          "id": "4–7 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número doze.  [tela: MITOS EM 1 MINUTO Nº 12]"
-        },
-        {
-          "id": "7–18 s",
-          "fala": "Na briga pelo trono, Set arrancou o olho de Hórus. Os Textos das Pirâmides, de mais de quatro mil anos, citam esse olho em cerca de um quarto dos feitiços.  [tela: TEXTOS DAS PIRÂMIDES · c. 2350–2200 a.C. · O OLHO EM ~1/4 DOS FEITIÇOS]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "Quem cura é Tót, o deus da sabedoria. Num papiro mais novo, é a deusa Hátor, com leite de gazela. O olho curado virou udját: 'o inteiro', 'o que está são'.  [tela: TOT (THOTH) · PAPIRO CHESTER BEATTY I · HATHOR · WEDJAT = 'O INTEIRO']"
-        },
-        {
-          "id": "29–39 s",
-          "fala": "E Hórus deu esse olho ao pai morto, Osíris, pra ele voltar a viver. Por isso, toda oferenda aos mortos passou a se chamar Olho de Hórus.  [tela: OFERENDA = 'OLHO DE HÓRUS' · TUMBA DE PASHEDU (TT3), DEIR EL-MEDINA]"
-        },
-        {
-          "id": "39–45 s",
-          "fala": "Repara: a risca embaixo do olho lembra a marca que o falcão tem no rosto.  [tela: A RISCA DO OLHO = A MARCA DO FALCÃO]"
-        },
-        {
-          "id": "45–52 s",
-          "fala": "E os embalsamadores punham o olho bem em cima do corte por onde tiravam os órgãos da múmia, como nesta placa.  [tela: PLACA SOBRE O CORTE DO EMBALSAMAMENTO · MET]"
-        },
-        {
-          "id": "52–61 s",
-          "fala": "Então, virou amuleto porque era o olho que foi destruído e voltou inteiro. Quem usava queria isso: proteção, cura e voltar inteiro, até da morte.  [tela: PROTEÇÃO · CURA · VOLTAR INTEIRO]"
-        },
-        {
-          "id": "61–67 s",
-          "fala": "Você já viu esse olho por aí? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: JÁ VIU ESSE OLHO POR AÍ? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você já viu esse olho por aí? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3789,52 +3699,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.  [tela: O SOM DE 1997 · MICROFONES A +3.000 km UM DO OUTRO]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número nove: o Blup. Mil novecentos e noventa e sete. A Nôa, agência oceânica americana, escutava vulcões submarinos com microfones debaixo d'água.  [tela: NOAA · HIDROFONES NO PACÍFICO]"
-        },
-        {
-          "id": "18–26 s",
-          "fala": "E gravou um ronco grave, que subia de tom por quase um minuto, vindo do extremo sul do Pacífico.  [tela: ~1 MINUTO · SUBINDO DE TOM · PACÍFICO SUL]"
-        },
-        {
-          "id": "26–30 s",
-          "fala": "Parecia som de animal. Mas era forte demais para qualquer baleia.  [tela: FORTE DEMAIS PARA UMA BALEIA]"
-        },
-        {
-          "id": "30–38 s",
-          "fala": "A internet enlouqueceu. Monstro marinho? Teve quem ligasse o som ao Ktúlu, a criatura inventada por Lâvcraft, que dormiria no Pacífico Sul.  [tela: CTHULHU? É FICÇÃO (LOVECRAFT, 1928)]"
-        },
-        {
-          "id": "38–51 s",
-          "fala": "A resposta veio do gelo. A agência levou microfones para perto da Antártida e gravou terremotos de gelo. Em dois mil e oito, ouviu um áisberg gigante se partir: som quase igual ao do Blup.  [tela: 2008 · ICEBERG A53A SE PARTINDO · MESMO \"SOM\"]"
-        },
-        {
-          "id": "51–57 s",
-          "fala": "Conclusão da Nôa: o Blup foi um áisberg se soltando de uma geleira da Antártida.  [tela: EXPLICAÇÃO OFICIAL: TERREMOTO DE GELO]"
-        },
-        {
-          "id": "57–64 s",
-          "fala": "Veredito do Arquivo: caso resolvido. E você, o que acha? Ainda tem algo lá embaixo? Comenta aí.  [tela: STATUS: RESOLVIDO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Ainda tem algo lá embaixo? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3849,52 +3714,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Esta foto foi tirada com a tripulação a bordo. Dias depois, o navio apareceu encalhado, de velas abertas e sem ninguém.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Esta foto foi tirada com a tripulação a bordo. Dias depois, o navio apareceu encalhado, de velas abertas e sem ninguém.  [tela: JAN. 1921 · A ÚLTIMA FOTO COM A TRIPULAÇÃO]"
-        },
-        {
-          "id": "8–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número dez: o Kérol Díring. Uma escuna de cinco mastros voltando do Rio de Janeiro, em mil novecentos e vinte e um.  [tela: CARROLL A. DEERING · 5 MASTROS · VOLTANDO DO RIO]"
-        },
-        {
-          "id": "18–24 s",
-          "fala": "A viagem ia mal. Numa parada em Barbados, o imediato, bêbado, jurou que ia pegar o capitão.  [tela: AMEAÇA EM BARBADOS]"
-        },
-        {
-          "id": "24–33 s",
-          "fala": "Perto da costa americana, um homem ruivo, com sotaque estrangeiro, gritou a um navio-farol que tinham perdido as âncoras. Não parecia oficial.  [tela: \"PERDEMOS AS ÂNCORAS\"]"
-        },
-        {
-          "id": "33–43 s",
-          "fala": "Trinta e um de janeiro: a escuna é achada no Cabo Rátteras. Sem botes, diário de bordo, instrumentos ou pertences. Na cozinha, comida separada. A bordo, só gatos.  [tela: 31/01/1921 · ENCALHADA · SEM NINGUÉM]"
-        },
-        {
-          "id": "43–49 s",
-          "fala": "Um bilhete numa garrafa falava de piratas. Era falso: o próprio pescador que achou tinha escrito.  [tela: BILHETE NA GARRAFA = FRAUDE]"
-        },
-        {
-          "id": "49–58 s",
-          "fala": "O governo investigou piratas, contrabandistas, até comunistas. A suspeita mais forte foi motim. Mas ninguém foi achado, e o caso fechou sem conclusão.  [tela: SUSPEITA MAIS FORTE: MOTIM · SEM CONCLUSÃO]"
-        },
-        {
-          "id": "58–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Motim ou piratas? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Motim ou piratas? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5370,80 +5190,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Longo (modo jogo) · 1634 palavras. Títulos alternativos: MH370: 6 pistas sobre o avião que sumiu com 239 pessoas | O avião que sumiu em 2014 voltou a ser procurado\nEm alta: {\"termo\": \"MH370 (busca retomada em 06/12/2026)\", \"provas\": [{\"titulo\": \"Did the Search for MH370 Go Right Past It?\", \"canal\": \"Postal Silence\", \"views\": 1646552, \"data\": \"2026-12-06\", \"url\": \"https://www.youtube.com/watch?v=Hfm7d_5fN5s\"}, {\"titulo\": \"Buscas pelo MH370 são reabertas. O avião perdido da Malaysia Airlines\", \"canal\": \"Detrás de Sergio Hidalgo\", \"views\": 1045853, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=cLvSR8nGldA\"}, {\"titulo\": \"Satélite flagrou o avião desaparecido? #MH370\", \"canal\": \"Jeff Wise\", \"views\": 534987, \"data\": \"2026-12-19\"",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Uma e dezenove da madrugada de oito de março de dois mil e catorze. O comandante de um Boeing sete sete sete se despede do controle de tráfego aéreo da Malásia: boa noite, Maléizian três sete zero. Dois minutos depois, o avião some das telas dos radares civis. A bordo, duzentas e trinta e nove pessoas. Doze anos depois, a busca mais cara da história da aviação ainda não achou o avião. E, desde dezembro de dois mil e vinte e seis, um navio voltou ao fundo do Oceano Índico para procurá-lo de novo. Hoje a gente segue seis pistas, testa cinco hipóteses e chega a um veredito. E presta atenção na pista número cinco. Ela quase nunca aparece no noticiário."
-        },
-        {
-          "id": "01",
-          "fala": "O voo ême agá três sete zero, da Maléisia Érlains, decolou de Kuala Lumpur à meia-noite e quarenta e dois, rumo a Pequim. Uma viagem de umas seis horas, numa rota de rotina. Eram duzentos e vinte e sete passageiros, cento e cinquenta e três deles chineses, e doze tripulantes. No comando, Zarríe Ármad Xá, de cinquenta e dois anos, com mais de dezoito mil horas de voo. Ao lado dele, o copiloto Fárik Abdul Rámid, de vinte e seis. O avião, de matrícula nove, ême, ême, érre, ó, voava havia quase doze anos. Nada naquela noite parecia diferente."
-        },
-        {
-          "id": "02",
-          "fala": "Pista um: o silêncio. À uma e dezenove, o avião se aproxima do ponto Igári, sobre o mar, onde o controle da Malásia entrega o voo para o Vietnã. É ali que vem a despedida. À uma e vinte e um, o transponder, o aparelho que identifica o avião nos radares civis, para de responder. O Vietnã nunca recebe a chamada. Os dois lados demoram a perceber, e o centro de resgate só é acionado às cinco e meia da manhã. Se alguém quisesse sumir, não haveria lugar melhor: a fronteira entre dois controles, onde cada um acha que o outro está olhando."
-        },
-        {
-          "id": "03",
-          "fala": "Pista dois: a curva. O que os radares civis perderam, o radar militar da Malásia viu. Um sinal sem identificação deu meia-volta para oeste, cruzou de novo a península malaia, passou perto da ilha de Penang e seguiu pelo Estreito de Malaca. Às duas e vinte e dois, o radar militar perdeu o rastro, a noroeste de Penang, já sobre o mar de Andamão. Os militares acompanharam tudo e não mandaram nenhum caça. Disseram depois que o avião parecia amigo. E o relatório oficial concluiu: essa meia-volta foi feita no controle manual, não no piloto automático."
-        },
-        {
-          "id": "04",
-          "fala": "Pista três: os pings. Depois de sumir do radar, o avião ainda conversou com alguém. Um satélite da empresa Ínmarsat, sobre o Oceano Índico, registrou sete apertos de mão automáticos com o sistema de comunicação de bordo. Sem voz, sem mensagem. Só um sinal de que o avião estava ligado. O último, às oito e dezenove da manhã. Medindo o tempo que cada sinal levou para ir e voltar, os cientistas desenharam arcos no mapa. O avião estava em algum ponto de cada arco. Com o efeito Doppler, sobrou um corredor: o sul do Oceano Índico, longe de qualquer pista de pouso. Ou seja, ele voou mais seis horas, até o combustível acabar."
-        },
-        {
-          "id": "05",
-          "fala": "Aí começou a maior caçada da história da aviação. Primeiro no mar do Sul da China, depois no Índico. A Austrália assumiu a coordenação e, até janeiro de dois mil e dezessete, varreu com sonar mais de cento e vinte mil quilômetros quadrados de fundo do mar. A quase quatro quilômetros de profundidade, achou dois navios do século dezenove, um deles provavelmente desaparecido em mil oitocentos e oitenta e três. O avião, não. Em dois mil e dezoito, a empresa Ôuxan Infíniti tentou de novo, com robôs autônomos, em mais de cento e doze mil quilômetros quadrados. Nada. No relatório final, a agência australiana escreveu que era quase inconcebível, e inaceitável para a sociedade, um avião desse tamanho desaparecer na era moderna."
-        },
-        {
-          "id": "06",
-          "fala": "Pista quatro: o pedaço de asa. Em vinte e nove de julho de dois mil e quinze, uma equipe que limpava uma praia na Ilha da Reunião, perto de Madagascar, encontrou uma peça de uns dois metros, coberta de cracas. Era um flaperon, uma parte móvel da asa de um Boeing sete sete sete. Os números de série confirmaram: era do ême agá três sete zero. Depois vieram outros pedaços, em Moçambique, na África do Sul, nas Ilhas Maurício. Dos vinte e sete itens examinados, três foram confirmados e sete considerados quase certamente do avião. E as correntes do Índico batem com o corredor dos satélites. O avião está mesmo lá embaixo."
-        },
-        {
-          "id": "07",
-          "fala": "Pista cinco, a que quase não aparece no noticiário: o simulador. O comandante tinha em casa um simulador de voo montado por ele mesmo. Em dois mil e dezesseis, uma reportagem revelou que o FBI, ao analisar os discos, encontrou pontos de uma rota simulada: saindo de Kuala Lumpur, subindo para o noroeste e depois descendo até o sul do Oceano Índico, quase sem combustível. A simulação tinha sido feita menos de um mês antes do voo. A agência australiana confirmou a análise. O governo da Malásia disse que isso, sozinho, não prova nada. E é verdade: pilotos testam rotas estranhas por diversão. Mas a coincidência é difícil de ignorar."
-        },
-        {
-          "id": "08",
-          "fala": "Pista seis: o relatório. Em trinta de julho de dois mil e dezoito, a equipe de investigação liderada pela Malásia publicou cerca de mil e quinhentas páginas. As conclusões: a meia-volta foi feita à mão, não houve sinal de pane mecânica que explique o desvio, e nada de anormal apareceu no histórico dos dois pilotos. Mas a equipe não conseguiu determinar quem estava no controle. E não descartou a interferência ilícita de uma terceira pessoa. O chefe da investigação resumiu: a resposta só será conclusiva quando os destroços forem encontrados. Seis pistas na mesa. Agora, os suspeitos."
-        },
-        {
-          "id": "09",
-          "fala": "Hipótese um: um incêndio ou uma pane elétrica. Em dois mil e catorze, viralizou a ideia de que um fogo a bordo teria derrubado os sistemas, e o piloto teria virado para buscar um aeroporto de emergência antes de desmaiar com a fumaça. Só que o avião não fez uma curva só. Fez várias, mudou de rumo de novo depois do último radar e voou mais seis horas, de forma estável. Um avião em chamas não faz isso. E o relatório não encontrou sinal de pane mecânica. Hipótese um: descartada."
-        },
-        {
-          "id": "10",
-          "fala": "Hipótese dois: sequestradores entre os passageiros. Logo no começo, descobriram dois iranianos viajando com passaportes roubados. Parecia a pista perfeita. Mas a Interpol e a polícia concluíram que eram dois jovens tentando emigrar para a Europa, sem nenhuma ligação com terrorismo. Nenhum grupo assumiu o desaparecimento. Ninguém pediu resgate. Os passageiros foram investigados um a um, e nada apareceu. Hipótese dois: descartada."
-        },
-        {
-          "id": "11",
-          "fala": "Hipótese três: o avião foi abatido. Alguns livros defendem que ele teria sido derrubado por engano no mar do Sul da China, durante um exercício militar, e que o resto seria encenação. Mas aí não dá para explicar seis horas de sinais de satélite. Nem o flaperon e os outros destroços, que apareceram do outro lado, nas praias do Oceano Índico, como as correntes previam. Hipótese três: descartada."
-        },
-        {
-          "id": "12",
-          "fala": "Hipótese quatro: o avião pousou escondido. Já falaram em base militar no meio do oceano, em pista secreta, até no Cazaquistão, com os dados do satélite falsificados. Mas um Boeing sete sete sete não pousa sem ser visto, e não existe pista nenhuma no corredor do sul do Índico. Os destroços no mar enterram essa ideia de vez. Hipótese quatro: descartada."
-        },
-        {
-          "id": "13",
-          "fala": "Hipótese cinco: alguém na cabine desviou o avião de propósito. Veja o que se encaixa. O transponder se apagou exatamente na troca entre dois controles. A curva foi manual. O avião cruzou a Malásia sem pedir socorro e depois seguiu para um dos pontos mais remotos do planeta. A rota lembra a do simulador. E nenhuma pane explica esse caminho. Quem fez isso? O comandante é o nome mais citado, mas nunca apareceu um motivo, nem uma prova direta. Até o fim do voo é discutido. Para a agência australiana, os últimos sinais indicam uma queda rápida, sem ninguém no controle. Para outros investigadores, o estado do flaperon sugere um pouso controlado na água. Por isso essa hipótese é a mais provável, mas não está provada."
-        },
-        {
-          "id": "14",
-          "fala": "E a busca? Em dois mil e vinte e cinco, a Malásia fechou um contrato inédito: a Ôuxan Infíniti só recebe setenta milhões de dólares se achar o avião. Se não achar, não ganha nada. Em duas etapas, de março de dois mil e vinte e cinco a janeiro de dois mil e vinte e seis, os robôs mapearam cerca de sete mil e quinhentos quilômetros quadrados. Nada. Em seis de dezembro de dois mil e vinte e seis, o navio Armada oitenta e seis zero cinco voltou ao sul do Índico, para sessenta dias de buscas, com prazo até junho de dois mil e vinte e sete."
-        },
-        {
-          "id": "15",
-          "fala": "Então, qual é o veredito? O lugar, a ciência praticamente resolveu: o avião caiu no sul do Oceano Índico, perto do sétimo arco, quando o combustível acabou. O como, as pistas apontam para um desvio feito de propósito, por alguém que sabia o que estava fazendo. O quem e o porquê continuam sem prova. Veredito do Arquivo: teoria provável. O avião está no fundo do Índico. E só as caixas-pretas podem contar o resto, mesmo que o gravador de voz guarde só as duas últimas horas."
-        },
-        {
-          "id": "16",
-          "fala": "Para se aprofundar, o relatório final da agência australiana, A busca operacional pelo ême agá três sete zero, é gratuito e cheio de mapas. E você? Acha que esse navio vai encontrar o avião desta vez? Comenta aí."
-        },
-        {
-          "id": "17",
-          "fala": "Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
