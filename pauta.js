@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T17:02:41-03:00",
+  "checkedAt": "2026-12-24T18:06:08-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T17:02:41-03:00",
+    "lidoEm": "2026-12-24T18:06:08-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12254,
-        "views7": 1709,
+        "views": 12275,
+        "views7": 1728,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34106,
-        "views7": 6745,
+        "views": 34155,
+        "views7": 6794,
         "videos": 37
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18146,
-        "views7": 2854,
+        "views": 18156,
+        "views7": 2861,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8187,
-        "views7": 1586,
+        "views": 8191,
+        "views7": 1590,
         "videos": 20
       }
     },
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 62,
+        "views": 64,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -121,15 +121,15 @@ window.PAUTA = {
       "jyX7HolltUQ": {
         "canal": "arquivo",
         "titulo": "Acharam mesmo o avião de Amelia Earhart? #Shorts",
-        "views": 4,
-        "likes": null,
+        "views": 17,
+        "likes": 1,
         "comments": null,
         "data": "20261224"
       },
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 193,
+        "views": 199,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 458,
+        "views": 457,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -401,16 +401,16 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 266,
-        "likes": 17,
+        "views": 295,
+        "likes": 18,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 806,
-        "likes": 24,
+        "views": 824,
+        "likes": 26,
         "comments": null,
         "data": "20261223"
       },
@@ -441,7 +441,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1183,
+        "views": 1185,
         "likes": 23,
         "comments": null,
         "data": "20261219"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1786,
+        "views": 1787,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -641,7 +641,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 214,
+        "views": 217,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -649,8 +649,8 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 32,
-        "likes": 2,
+        "views": 39,
+        "likes": 3,
         "comments": null,
         "data": "20261224"
       },
@@ -833,7 +833,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 8,
+        "views": 11,
         "likes": 3,
         "comments": null,
         "data": "20261224"
@@ -841,7 +841,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 56,
+        "views": 57,
         "likes": 3,
         "comments": null,
         "data": "20261223"
@@ -1937,7 +1937,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "HQ × Anime × Cinema",
       "date": "2026-12-07T22:00:00-03:00",
-      "image": "assets/origens_01_cavaleiro_short.webp",
+      "image": "assets/multiverso.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/5oLCR4DJN-M"
     },
@@ -2378,36 +2378,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short da teoria Tony = Victor Von Doom (Latvéria). Gancho nos 2 primeiros segundos. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/efmeSGBwVuQ",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "E se o Tony Stark nunca tivesse existido? E se o Homem de Ferro fosse, desde o começo, o Victor Von Doom?"
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Multiverso. Teoria de fã, número um."
-        },
-        {
-          "id": "02",
-          "fala": "O ponto de partida é real: a Marvel anunciou o Robert Downey Jr. como o Doutor Destino em Vingadores: Doomsday. O mesmo ator do Tony, agora no vilão."
-        },
-        {
-          "id": "03",
-          "fala": "E tem um detalhe dos quadrinhos que pouca gente sabe. Em 2013, uma história revelou que o Tony Stark foi adotado. Howard e Maria Stark criaram o menino como filho deles."
-        },
-        {
-          "id": "04",
-          "fala": "A teoria dos fãs junta as duas coisas: e se, no cinema, esse bebê adotado tivesse vindo da Latvéria, o país do Destino? O Tony e o Victor seriam a mesma pessoa, em caminhos diferentes."
-        },
-        {
-          "id": "05",
-          "fala": "E tem a parte mais doida: o Tony seria único no multiverso do cinema. Em nenhum filme apareceu outro Tony de carne e osso. Talvez porque, nos outros universos, ele virou o Destino."
-        },
-        {
-          "id": "06",
-          "fala": "Por enquanto, é só teoria. Mas o rosto é o mesmo. Você acredita? Comenta aí! Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -2496,40 +2467,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short do Voo 19 (1945): 5 aviões e o avião de resgate que também sumiu.",
       "url": "https://www.youtube.com/shorts/9MX02ez-h0I",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Cinco aviões da Marinha decolaram num dia de céu limpo. Nenhum voltou. E o avião que foi buscá-los também sumiu."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Inexplicado. Dossiê, número três: o Voo dezenove."
-        },
-        {
-          "id": "02",
-          "fala": "Cinco de dezembro de mil novecentos e quarenta e cinco. Cinco bombardeiros Avenger saem da Flórida num voo de treino, com catorze homens."
-        },
-        {
-          "id": "03",
-          "fala": "No rádio, o líder, o tenente Charles Taylor, diz que as duas bússolas pararam de funcionar. Ele acha que está sobre as ilhas da Flórida, e muda o rumo."
-        },
-        {
-          "id": "04",
-          "fala": "As últimas mensagens falam de combustível acabando. Depois, silêncio."
-        },
-        {
-          "id": "05",
-          "fala": "Um hidroavião de resgate decola com treze homens. Ele também desaparece. Um navio na região viu chamas no céu, e um rastro de óleo no mar."
-        },
-        {
-          "id": "06",
-          "fala": "A Marinha culpou o tenente. A família contestou, e o relatório final ficou assim: causas desconhecidas. Foi o caso que criou a lenda do Triângulo das Bermudas."
-        },
-        {
-          "id": "07",
-          "fala": "E você? Erro humano ou algo mais? Comenta aí. Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3611,52 +3549,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~67 s · 171 palavras. Gancho: Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.  [tela: CROATOAN]"
-        },
-        {
-          "id": "7–17 s",
-          "fala": "Arquivo Inexplicado. Dossiê número sete: a colônia perdida de Rôanôuk. Mil quinhentos e oitenta e sete: colonos ingleses chegam a uma ilha da atual Carolina do Norte.  [tela: ROANOKE · 1587 · ATUAL CAROLINA DO NORTE (EUA)]"
-        },
-        {
-          "id": "17–25 s",
-          "fala": "Ali nasce Virgínia Dér, primeira criança inglesa do Novo Mundo. O avô, o governador Djón Uáit, vai à Inglaterra buscar suprimentos.  [tela: VIRGINIA DARE · NETA DO GOVERNADOR JOHN WHITE]"
-        },
-        {
-          "id": "25–31 s",
-          "fala": "Mas vem a guerra com a Armada espanhola, e ele só volta três anos depois.  [tela: 1588: ARMADA ESPANHOLA · VOLTA SÓ EM 18/08/1590]"
-        },
-        {
-          "id": "31–37 s",
-          "fala": "As casas estavam desmontadas. Ninguém. Numa árvore, as letras C, R, O. No poste, a palavra inteira.  [tela: ÁRVORE: \"CRO\" · POSTE: \"CROATOAN\"]"
-        },
-        {
-          "id": "37–45 s",
-          "fala": "A pista: tinham combinado que, se saíssem em perigo, entalhariam uma cruz. Não havia cruz. Nem corpos, nem túmulos.  [tela: SINAL DE PERIGO COMBINADO: UMA CRUZ · NÃO HAVIA]"
-        },
-        {
-          "id": "45–58 s",
-          "fala": "Crôatôan era uma ilha vizinha, hoje Rátteras, e o povo indígena aliado de lá. A teoria mais aceita: os colonos foram viver com eles. Em Rátteras, arqueólogos acharam objetos europeus, mas não a prova definitiva.  [tela: CROATOAN = ATUAL ILHA DE HATTERAS]"
-        },
-        {
-          "id": "58–62 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "62–67 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3671,52 +3564,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~68 s · 172 palavras. Gancho: Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.  [tela: 1948 · SEM NOME · ETIQUETAS ARRANCADAS]"
-        },
-        {
-          "id": "8–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número oito: o Homem de Sâmerton. Adelaide, mil novecentos e quarenta e oito. Encostado no muro da praia, de terno, como se dormisse.  [tela: 01/12/1948 · PRAIA DE SOMERTON · ADELAIDE]"
-        },
-        {
-          "id": "18–22 s",
-          "fala": "A autópsia indicava veneno, mas nenhum foi achado.  [tela: VENENO? NÃO ENCONTRADO · NINGUÉM O RECONHECEU]"
-        },
-        {
-          "id": "22–31 s",
-          "fala": "Meses depois, no bolsinho secreto da calça, acharam o papel: a última página de um livro de poemas persas. Tamám Xud quer dizer: acabou.  [tela: \"TAMÁM SHUD\" = \"ACABOU\" (RUBAIYAT)]"
-        },
-        {
-          "id": "31–39 s",
-          "fala": "O livro apareceu num carro. Na contracapa, um código nunca decifrado e o telefone de uma enfermeira que morava perto. Ela negou conhecê-lo.  [tela: CÓDIGO NUNCA DECIFRADO]"
-        },
-        {
-          "id": "39–53 s",
-          "fala": "Em dois mil e vinte e dois, cientistas tiraram DNA de cabelos presos no molde de gesso do rosto. O nome: Carl Uéb, engenheiro de Mélburn. E o nome Kín, na mala, pode ser do cunhado.  [tela: 2022 · DNA: CARL \"CHARLES\" WEBB?]"
-        },
-        {
-          "id": "53–58 s",
-          "fala": "A polícia ainda não confirmou. A morte e o código seguem sem resposta.  [tela: POLÍCIA: CONFIRMAÇÃO PENDENTE]"
-        },
-        {
-          "id": "58–63 s",
-          "fala": "Veredito do Arquivo: teoria provável. E você, o que acha? Comenta aí.  [tela: STATUS: TEORIA PROVÁVEL · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "63–68 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3761,52 +3609,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 174 palavras. Gancho: Um adolescente surge do nada numa cidade alemã, mal sabendo falar, com uma carta na mão. Ninguém sabe de onde ele veio.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Um adolescente surge do nada numa cidade alemã, mal sabendo falar, com uma carta na mão. Ninguém sabe de onde ele veio.  [tela: 1828 · UM MENINO SEM PASSADO]"
-        },
-        {
-          "id": "8–17 s",
-          "fala": "Arquivo Inexplicado. Dossiê número onze: Káspar Ráuzer. Nuremberg, mil oitocentos e vinte e oito. Repetia: quero ser da cavalaria, como meu pai.  [tela: 26/05/1828 · NUREMBERG · \"QUERO SER DA CAVALARIA\"]"
-        },
-        {
-          "id": "17–23 s",
-          "fala": "A carta dizia que ele foi deixado bebê com um trabalhador pobre e nunca saíra de casa.  [tela: A CARTA QUE ELE CARREGAVA (1828)]"
-        },
-        {
-          "id": "23–32 s",
-          "fala": "Ele contou que cresceu numa cela escura, a pão e água. Surgiu o boato: seria um príncipe de Báden, trocado no berço.  [tela: CELA ESCURA · PÃO E ÁGUA · \"PRÍNCIPE DE BADEN?\"]"
-        },
-        {
-          "id": "32–42 s",
-          "fala": "Cinco anos depois, ele chega em casa esfaqueado. Diz que um estranho o atacou e deixou uma bolsinha. Dentro, este bilhete, escrito ao contrário. Três dias depois, morre.  [tela: 1833 · O BILHETE EM ESCRITA ESPELHADA]"
-        },
-        {
-          "id": "42–49 s",
-          "fala": "Mas o bilhete tinha os erros de escrita do próprio Káspar. Muitos acham que ele se feriu sozinho.  [tela: OS ERROS DE ESCRITA ERAM DO PRÓPRIO KASPAR]"
-        },
-        {
-          "id": "49–59 s",
-          "fala": "E o príncipe? Em dois mil e vinte e quatro, o DNA dos cabelos dele descartou a família de Báden. Quem ele era, ninguém sabe.  [tela: DNA (2024): NÃO ERA PRÍNCIPE]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3821,52 +3624,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Num vale da Noruega, bolas de luz surgem do nada, ficam paradas no ar e às vezes disparam em alta velocidade. Ninguém sabe explicar.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Num vale da Noruega, bolas de luz surgem do nada, ficam paradas no ar e às vezes disparam em alta velocidade. Ninguém sabe explicar.  [tela: LUZES QUE NINGUÉM EXPLICA]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número doze: as luzes de Réssdalen. Um vale de doze quilômetros, com relatos desde pelo menos os anos trinta.  [tela: HESSDALEN · NORUEGA · RELATOS DESDE OS ANOS 1930]"
-        },
-        {
-          "id": "18–25 s",
-          "fala": "Brancas, amarelas ou vermelhas, de dia ou de noite. Às vezes duram segundos. Às vezes, mais de uma hora.  [tela: BRANCAS · AMARELAS · VERMELHAS · DE SEGUNDOS A +1 HORA]"
-        },
-        {
-          "id": "25–31 s",
-          "fala": "Entre oitenta e um e oitenta e quatro, virou febre: de quinze a vinte aparições por semana.  [tela: 1981–1984: 15 A 20 APARIÇÕES POR SEMANA]"
-        },
-        {
-          "id": "31–42 s",
-          "fala": "E aí o mistério virou ciência: desde mil novecentos e noventa e oito, uma estação automática registra as luzes com câmeras e sensores, e cientistas analisam a luz delas.  [tela: DESDE 1998: ESTAÇÃO AUTOMÁTICA DE MEDIÇÃO]"
-        },
-        {
-          "id": "42–48 s",
-          "fala": "Parte dos casos era avião, farol de carro, estrela ou miragem. Outra parte, não.  [tela: ALGUNS: AVIÕES, CARROS, ESTRELAS · OUTROS: ?]"
-        },
-        {
-          "id": "48–59 s",
-          "fala": "As hipóteses: poeira das minas queimando no ar, um plasma gerado pelo gás radônio, ou o vale funcionando como uma bateria natural, com o rio no meio. Nenhuma foi comprovada.  [tela: POEIRA? PLASMA? BATERIA NATURAL? NADA COMPROVADO]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
