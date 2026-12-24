@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T16:41:23-03:00",
+  "checkedAt": "2026-12-24T17:02:41-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T16:41:23-03:00",
+    "lidoEm": "2026-12-24T17:02:41-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12252,
-        "views7": 1707,
+        "views": 12254,
+        "views7": 1709,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34084,
-        "views7": 6724,
+        "views": 34106,
+        "views7": 6745,
         "videos": 37
       },
       "genesis": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 112,
+        "views": 114,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 457,
+        "views": 458,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -401,16 +401,16 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 252,
-        "likes": 16,
+        "views": 266,
+        "likes": 17,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 799,
-        "likes": 23,
+        "views": 806,
+        "likes": 24,
         "comments": null,
         "data": "20261223"
       },
@@ -1601,7 +1601,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis_02_short_altura.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -1797,7 +1797,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-11T19:00:00-03:00",
-      "image": "assets/genesis_03_moises.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=fUFb_DkUcJ0"
     },
@@ -2422,136 +2422,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Ficha 03 · Moisés: Êxodo, cesto no Nilo, pragas, mar Vermelho, Sinai; filmes (Os Dez Mandamentos, O Príncipe do Egito, Êxodo: Deuses e Reis); arqueologia (Ramsés, Merneptah, falta de evidência do êxodo). Longo ≥ 8 min.",
       "url": "https://www.youtube.com/watch?v=fUFb_DkUcJ0",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Um bebê num cesto, descendo o rio Nilo. Dez pragas sobre o Egito. Um mar que se abre ao meio. A história de Moisés é uma das mais contadas do mundo. Mas o que dela dá pra comprovar?"
-        },
-        {
-          "id": "01",
-          "fala": "Porque a Bíblia conta uma coisa, o cinema conta outra, e a arqueologia… a arqueologia tem a resposta mais surpreendente de todas."
-        },
-        {
-          "id": "01b",
-          "fala": "Arquivo Gênesis, ficha número três: Moisés. Vamos abrir!"
-        },
-        {
-          "id": "02",
-          "fala": "Primeiro, o texto. A história está no livro do Êxodo. Os hebreus vivem como escravos no Egito, e o faraó, com medo de que eles se multipliquem, manda matar todos os meninos recém-nascidos."
-        },
-        {
-          "id": "03",
-          "fala": "Uma mãe esconde o filho por três meses. Depois, coloca o bebê num cesto de juncos, vedado com betume, e deixa nas margens do Nilo. Quem encontra o cesto é a própria filha do faraó. Ela adota o menino e dá a ele o nome de Moisés."
-        },
-        {
-          "id": "03b",
-          "fala": "E o nome guarda uma pista. Em egípcio, a palavra mose quer dizer filho, ou nascido de. Ela aparece em nomes de faraós, como Tutmés e Ramsés. Ou seja: Moisés tem um nome com cara de nome egípcio."
-        },
-        {
-          "id": "04",
-          "fala": "Adulto, Moisés mata um capataz egípcio que espancava um hebreu e foge para o deserto de Midiã. Lá, vira pastor, casa e, um dia, vê uma sarça que pega fogo, mas não se consome. É ali que Deus o manda voltar ao Egito e libertar o seu povo."
-        },
-        {
-          "id": "05",
-          "fala": "O faraó diz não. E vêm as dez pragas: a água do Nilo vira sangue, depois rãs, piolhos, moscas, a morte do gado, úlceras, granizo, gafanhotos, escuridão… e, por último, a morte dos primogênitos."
-        },
-        {
-          "id": "06",
-          "fala": "Na noite da última praga, os hebreus marcam as portas com sangue de cordeiro, e a morte passa por cima das suas casas. Essa é a origem da Páscoa judaica, que é celebrada até hoje."
-        },
-        {
-          "id": "07",
-          "fala": "Então vem a saída. E o texto dá um número enorme: seiscentos mil homens a pé, sem contar mulheres e crianças. Isso daria uns dois milhões de pessoas atravessando o deserto."
-        },
-        {
-          "id": "08",
-          "fala": "O mar se abre, o povo passa e o exército do faraó é engolido pelas águas. Depois, no monte Sinai, Moisés recebe as tábuas da lei, com os dez mandamentos. E o povo vaga quarenta anos pelo deserto."
-        },
-        {
-          "id": "09",
-          "fala": "E o final é surpreendente: Moisés nunca entra na terra prometida. Ele sobe o monte Nebo, olha a terra de longe, e morre ali. A Bíblia diz que ninguém sabe onde ele foi enterrado."
-        },
-        {
-          "id": "10",
-          "fala": "Antes de continuar: se você curte abrir essas fichas comigo, se inscreve no canal. Toda semana tem ficha nova por aqui."
-        },
-        {
-          "id": "11",
-          "fala": "Agora, um detalhe que pouca gente conhece. Na Mesopotâmia, circulava a lenda de Sargão, rei da Acádia. E ela começa assim: a mãe coloca o bebê num cesto de juncos, vedado com betume, e solta no rio."
-        },
-        {
-          "id": "11b",
-          "fala": "Igualzinho. Isso não prova que uma história copiou a outra, mas mostra que o bebê salvo das águas era um tema conhecido no mundo antigo, usado pra contar a origem de grandes líderes."
-        },
-        {
-          "id": "12",
-          "fala": "Agora, a tela. Em mil novecentos e cinquenta e seis, Os Dez Mandamentos, de Cecil B. DeMille, com Charlton Heston como Moisés, criou a imagem que todo mundo tem na cabeça: o mar se abrindo em duas paredes de água. A cena ganhou o Oscar de efeitos especiais."
-        },
-        {
-          "id": "13",
-          "fala": "Em mil novecentos e noventa e oito, a animação O Príncipe do Egito mudou o foco: Moisés e o futuro faraó crescem juntos, como irmãos. Isso não está na Bíblia, mas virou o coração do filme."
-        },
-        {
-          "id": "14",
-          "fala": "Em dois mil e catorze, Êxodo: Deuses e Reis, de Ridley Scott, foi pelo caminho oposto. As pragas aparecem como uma reação em cadeia natural: crocodilos atacam, a água fica vermelha, as rãs fogem, vêm moscas e doenças. E o mar não se abre de repente: ele recua, como antes de um tsunami."
-        },
-        {
-          "id": "15",
-          "fala": "E aqui no Brasil teve um fenômeno. A novela Os Dez Mandamentos, da Record, em dois mil e quinze, virou filme no ano seguinte e anunciou um recorde de público, num caso cercado de polêmica sobre ingressos comprados em grandes lotes por igrejas."
-        },
-        {
-          "id": "16",
-          "fala": "Agora, a parte mais delicada: a terra. O que a arqueologia encontrou?"
-        },
-        {
-          "id": "17",
-          "fala": "Primeiro, o que bate. A Bíblia diz que os hebreus construíram uma cidade-armazém chamada Ramsés. E essa cidade existiu: Pi-Ramessés, a capital do faraó Ramsés segundo, no delta do Nilo. Hoje, as ruínas ficam perto da cidade de Qantir."
-        },
-        {
-          "id": "18",
-          "fala": "Também é certo que povos semitas, vindos de Canaã, viveram no delta do Nilo por séculos. E um documento egípcio, o Papiro de Leiden, fala de trabalhadores estrangeiros carregando pedras para uma obra de Ramsés."
-        },
-        {
-          "id": "19",
-          "fala": "E tem a Estela de Merneptah, de mais ou menos mil duzentos e oito antes de Cristo. Nela, um faraó se gaba de ter vencido povos em Canaã. E aparece um nome: Israel. É a primeira vez que essa palavra aparece na história, e ela já está em Canaã, não no Egito."
-        },
-        {
-          "id": "20",
-          "fala": "Agora, o que não bate. Não existe nenhum registro egípcio de Moisés, das pragas ou da fuga de um povo inteiro. Nenhum."
-        },
-        {
-          "id": "21",
-          "fala": "E dois milhões de pessoas por quarenta anos no deserto deixariam rastros: acampamentos, cerâmica, túmulos. Arqueólogos escavaram Cades-Barneia, onde o povo teria passado a maior parte desse tempo, e não acharam sinais de ocupação da época."
-        },
-        {
-          "id": "22",
-          "fala": "Muitos pesquisadores hoje acham que a história pode guardar a memória de um grupo pequeno que saiu do Egito, e que foi crescendo ao ser contada por gerações. Mas é uma hipótese."
-        },
-        {
-          "id": "23",
-          "fala": "E as pragas? Já tentaram explicar com uma erupção de vulcão na ilha de Santorini, com proliferação de algas vermelhas no Nilo, com um papiro egípcio que fala de um rio de sangue. Mas nenhuma explicação fecha as datas ao mesmo tempo."
-        },
-        {
-          "id": "24",
-          "fala": "Veredito do Arquivo. O texto: uma história completa, no Êxodo. A tela: cada época contou o seu Moisés. A terra: confirma o cenário, o Egito de Ramsés, os semitas no delta e Israel em Canaã. Mas não confirma o próprio Moisés, nem a saída de dois milhões de pessoas."
-        },
-        {
-          "id": "25",
-          "fala": "O que sobra é uma das histórias mais influentes da humanidade. Dela vieram a Páscoa, os dez mandamentos e a ideia de um povo que sai da escravidão para a liberdade. Seja qual for a origem, ela mudou o mundo."
-        },
-        {
-          "id": "25x",
-          "fala": "E se você curte os deuses do Egito que aparecem por trás dessas pragas, como Anúbis e Osíris, o Arquivo Mitológico, nosso canal irmão, conta essas histórias."
-        },
-        {
-          "id": "26",
-          "fala": "Pra ler na fonte: Êxodo, capítulos um a quinze. Repare no capítulo catorze, versículo vinte e um: o texto fala de um forte vento leste soprando a noite inteira."
-        },
-        {
-          "id": "27",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir a próxima ficha com a gente. Arquivo fechado!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -2688,40 +2559,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short: a pesagem do coração e Ammit, a devoradora. Voz do Narrador.",
       "url": "https://www.youtube.com/shorts/Ogjv3FkjsWY",
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Depois da morte, os egípcios acreditavam que o seu coração ia pra uma balança. E do outro lado tinha uma pena."
-        },
-        {
-          "id": "01",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número três: Anúbis e a pesagem do coração."
-        },
-        {
-          "id": "02",
-          "fala": "Anúbis, o deus com cabeça de chacal, guiava o morto até o salão do julgamento. Era ele quem cuidava da balança."
-        },
-        {
-          "id": "03",
-          "fala": "Num prato ia o coração, onde os egípcios achavam que ficavam a memória e as escolhas da vida inteira. No outro, a pena de Maat, a deusa da verdade e da justiça."
-        },
-        {
-          "id": "04",
-          "fala": "O deus Thoth anotava o resultado. Se o coração fosse mais leve que a pena, a pessoa seguia pro paraíso de Osíris."
-        },
-        {
-          "id": "05",
-          "fala": "Se pesasse mais, ali do lado esperava Ammit: cabeça de crocodilo, corpo de leão e traseiro de hipopótamo. Ela devorava o coração, e a pessoa morria de vez."
-        },
-        {
-          "id": "06",
-          "fala": "Tanto que muitas múmias levavam um amuleto de escaravelho com um pedido escrito: coração, não testemunhe contra mim!"
-        },
-        {
-          "id": "07",
-          "fala": "Qual mito você quer no próximo? Comenta aí! Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -2736,52 +2574,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 184 palavras. Gancho: A primeira vez que o nome Davi aparece fora da Bíblia não foi escrita por um amigo. Foi escrita por um inimigo.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "A primeira vez que o nome Davi aparece fora da Bíblia não foi escrita por um amigo. Foi escrita por um inimigo.  [tela: DAVI FORA DA BÍBLIA? · destaque dourado: INIMIGO]"
-        },
-        {
-          "id": "8–9 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 10]"
-        },
-        {
-          "id": "9–17 s",
-          "fala": "Em mil novecentos e noventa e três, em Tel Dan, no norte de Israel, arqueólogos viram letras numa pedra reaproveitada num muro.  [tela: TEL DAN · JULHO DE 1993 · Gila Cook · equipe de Avraham Biran]"
-        },
-        {
-          "id": "17–22 s",
-          "fala": "Um pedaço de basalto, em aramaico, do século nove antes de Cristo.  [tela: BASALTO · ARAMAICO · SÉC. IX a.C. · +2 fragmentos em 1994]"
-        },
-        {
-          "id": "22–30 s",
-          "fala": "Quem fala é um rei de Damasco, provavelmente Hazaél, se gabando de matar o rei de Israel e o da Casa de Davi.  [tela: Hazael, rei de Damasco · destaque dourado: “CASA DE DAVI” (BYTDWD)]"
-        },
-        {
-          "id": "30–37 s",
-          "fala": "Casa de Davi era a dinastia dos reis de Judá. Detalhe: na Bíblia, quem mata esses dois reis é Jeú.  [tela: DINASTIA DE JUDÁ · 2 Reis 9: JEÚ mata os dois reis]"
-        },
-        {
-          "id": "37–46 s",
-          "fala": "Uma minoria contesta, porque falta o ponto entre as palavras. Mas, para a maioria, é a menção mais antiga de Davi fora da Bíblia.  [tela: DEBATE: sem ponto entre BYT e DWD · destaque dourado: MAIORIA ACEITA]"
-        },
-        {
-          "id": "46–60 s",
-          "fala": "Ou seja: a pedra não prova as histórias de Davi. Mas mostra que, mais de um século depois, até os inimigos conheciam a dinastia dele. E você, acha que vão achar o nome do próprio Davi? Comenta aí!  [tela: RESPOSTA: até os inimigos conheciam a CASA DE DAVI · c. 1000 a.C. → c. 840 a.C. · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "60–67 s",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acha que vão achar o nome do próprio Davi? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curtiu esse arquivo? Deixa o like, se inscreve e ativa o sininho pra abrir o próximo com a gente."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3396,52 +3189,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: O pai de Ramsés Segundo se chamava Séti: 'o de Set'. Por que um faraó teria o nome do vilão do Egito?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "O pai de Ramsés Segundo se chamava Séti: 'o de Set'. Por que um faraó teria o nome do vilão do Egito?  [tela: SETI I = 'O DE SET' · PAI DE RAMSÉS II]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número onze.  [tela: MITOS EM 1 MINUTO Nº 11]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Porque, por muito tempo, Set não foi vilão: ia na proa da barca do Sol, furando a serpente Apófis, o caos que queria engolir o Sol.  [tela: SET CONTRA APÓFIS · LIVRO DOS MORTOS DE CHERITWEBESHET · MUSEU DO CAIRO]"
-        },
-        {
-          "id": "20–30 s",
-          "fala": "Há mais de quatro mil e seiscentos anos, o rei Péribsen pôs o animal de Set no alto do próprio nome, no lugar do falcão de Hórus.  [tela: PERIBSEN · 2ª DINASTIA · c. 2700 a.C. · SET NO LUGAR DO FALCÃO]"
-        },
-        {
-          "id": "30–35 s",
-          "fala": "E nesta estátua, Hórus e Set coroam juntos o faraó Ramsés Terceiro.  [tela: HÓRUS E SET COROAM RAMSÉS III · c. 1180 a.C. · MUSEU DO CAIRO]"
-        },
-        {
-          "id": "35–43 s",
-          "fala": "Já nos Textos das Pirâmides, Set mata o irmão, Osíris. Mas era um caos necessário: a força do deserto, das tempestades e dos estrangeiros.  [tela: TEXTOS DAS PIRÂMIDES · c. 2350 a.C. · SET MATA OSÍRIS]"
-        },
-        {
-          "id": "43–55 s",
-          "fala": "A virada veio quando o Egito foi dominado por povos de fora, como os persas. O deus dos estrangeiros virou o deus do inimigo e foi raspado das paredes, como em Karnak.  [tela: KARNAK: SET RASPADO DA PAREDE · ESTELA DE PERIBSEN: ANIMAL DE SET APAGADO]"
-        },
-        {
-          "id": "55–63 s",
-          "fala": "Então, Set virou vilão não só pelo mito, mas porque o Egito ganhou inimigos de fora, e ele era o deus deles.  [tela: DEUS DOS ESTRANGEIROS → DEUS DO INIMIGO]"
-        },
-        {
-          "id": "63–69 s",
-          "fala": "Pra você, Set era vilão ou incompreendido? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: VILÃO OU INCOMPREENDIDO? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Pra você, Set era vilão ou incompreendido? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -3456,52 +3204,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~67 s · 185 palavras. Gancho: Por que um olho arrancado virou o amuleto mais famoso do Egito?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–4 s",
-          "fala": "Por que um olho arrancado virou o amuleto mais famoso do Egito?  [tela: POR QUE O OLHO DE HÓRUS VIROU AMULETO?]"
-        },
-        {
-          "id": "4–7 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número doze.  [tela: MITOS EM 1 MINUTO Nº 12]"
-        },
-        {
-          "id": "7–18 s",
-          "fala": "Na briga pelo trono, Set arrancou o olho de Hórus. Os Textos das Pirâmides, de mais de quatro mil anos, citam esse olho em cerca de um quarto dos feitiços.  [tela: TEXTOS DAS PIRÂMIDES · c. 2350–2200 a.C. · O OLHO EM ~1/4 DOS FEITIÇOS]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "Quem cura é Tót, o deus da sabedoria. Num papiro mais novo, é a deusa Hátor, com leite de gazela. O olho curado virou udját: 'o inteiro', 'o que está são'.  [tela: TOT (THOTH) · PAPIRO CHESTER BEATTY I · HATHOR · WEDJAT = 'O INTEIRO']"
-        },
-        {
-          "id": "29–39 s",
-          "fala": "E Hórus deu esse olho ao pai morto, Osíris, pra ele voltar a viver. Por isso, toda oferenda aos mortos passou a se chamar Olho de Hórus.  [tela: OFERENDA = 'OLHO DE HÓRUS' · TUMBA DE PASHEDU (TT3), DEIR EL-MEDINA]"
-        },
-        {
-          "id": "39–45 s",
-          "fala": "Repara: a risca embaixo do olho lembra a marca que o falcão tem no rosto.  [tela: A RISCA DO OLHO = A MARCA DO FALCÃO]"
-        },
-        {
-          "id": "45–52 s",
-          "fala": "E os embalsamadores punham o olho bem em cima do corte por onde tiravam os órgãos da múmia, como nesta placa.  [tela: PLACA SOBRE O CORTE DO EMBALSAMAMENTO · MET]"
-        },
-        {
-          "id": "52–61 s",
-          "fala": "Então, virou amuleto porque era o olho que foi destruído e voltou inteiro. Quem usava queria isso: proteção, cura e voltar inteiro, até da morte.  [tela: PROTEÇÃO · CURA · VOLTAR INTEIRO]"
-        },
-        {
-          "id": "61–67 s",
-          "fala": "Você já viu esse olho por aí? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: JÁ VIU ESSE OLHO POR AÍ? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você já viu esse olho por aí? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4028,52 +3731,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.  [tela: O SOM DE 1997 · MICROFONES A +3.000 km UM DO OUTRO]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número nove: o Blup. Mil novecentos e noventa e sete. A Nôa, agência oceânica americana, escutava vulcões submarinos com microfones debaixo d'água.  [tela: NOAA · HIDROFONES NO PACÍFICO]"
-        },
-        {
-          "id": "18–26 s",
-          "fala": "E gravou um ronco grave, que subia de tom por quase um minuto, vindo do extremo sul do Pacífico.  [tela: ~1 MINUTO · SUBINDO DE TOM · PACÍFICO SUL]"
-        },
-        {
-          "id": "26–30 s",
-          "fala": "Parecia som de animal. Mas era forte demais para qualquer baleia.  [tela: FORTE DEMAIS PARA UMA BALEIA]"
-        },
-        {
-          "id": "30–38 s",
-          "fala": "A internet enlouqueceu. Monstro marinho? Teve quem ligasse o som ao Ktúlu, a criatura inventada por Lâvcraft, que dormiria no Pacífico Sul.  [tela: CTHULHU? É FICÇÃO (LOVECRAFT, 1928)]"
-        },
-        {
-          "id": "38–51 s",
-          "fala": "A resposta veio do gelo. A agência levou microfones para perto da Antártida e gravou terremotos de gelo. Em dois mil e oito, ouviu um áisberg gigante se partir: som quase igual ao do Blup.  [tela: 2008 · ICEBERG A53A SE PARTINDO · MESMO \"SOM\"]"
-        },
-        {
-          "id": "51–57 s",
-          "fala": "Conclusão da Nôa: o Blup foi um áisberg se soltando de uma geleira da Antártida.  [tela: EXPLICAÇÃO OFICIAL: TERREMOTO DE GELO]"
-        },
-        {
-          "id": "57–64 s",
-          "fala": "Veredito do Arquivo: caso resolvido. E você, o que acha? Ainda tem algo lá embaixo? Comenta aí.  [tela: STATUS: RESOLVIDO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Ainda tem algo lá embaixo? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4088,52 +3746,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Esta foto foi tirada com a tripulação a bordo. Dias depois, o navio apareceu encalhado, de velas abertas e sem ninguém.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Esta foto foi tirada com a tripulação a bordo. Dias depois, o navio apareceu encalhado, de velas abertas e sem ninguém.  [tela: JAN. 1921 · A ÚLTIMA FOTO COM A TRIPULAÇÃO]"
-        },
-        {
-          "id": "8–18 s",
-          "fala": "Arquivo Inexplicado. Dossiê número dez: o Kérol Díring. Uma escuna de cinco mastros voltando do Rio de Janeiro, em mil novecentos e vinte e um.  [tela: CARROLL A. DEERING · 5 MASTROS · VOLTANDO DO RIO]"
-        },
-        {
-          "id": "18–24 s",
-          "fala": "A viagem ia mal. Numa parada em Barbados, o imediato, bêbado, jurou que ia pegar o capitão.  [tela: AMEAÇA EM BARBADOS]"
-        },
-        {
-          "id": "24–33 s",
-          "fala": "Perto da costa americana, um homem ruivo, com sotaque estrangeiro, gritou a um navio-farol que tinham perdido as âncoras. Não parecia oficial.  [tela: \"PERDEMOS AS ÂNCORAS\"]"
-        },
-        {
-          "id": "33–43 s",
-          "fala": "Trinta e um de janeiro: a escuna é achada no Cabo Rátteras. Sem botes, diário de bordo, instrumentos ou pertences. Na cozinha, comida separada. A bordo, só gatos.  [tela: 31/01/1921 · ENCALHADA · SEM NINGUÉM]"
-        },
-        {
-          "id": "43–49 s",
-          "fala": "Um bilhete numa garrafa falava de piratas. Era falso: o próprio pescador que achou tinha escrito.  [tela: BILHETE NA GARRAFA = FRAUDE]"
-        },
-        {
-          "id": "49–58 s",
-          "fala": "O governo investigou piratas, contrabandistas, até comunistas. A suspeita mais forte foi motim. Mas ninguém foi achado, e o caso fechou sem conclusão.  [tela: SUSPEITA MAIS FORTE: MOTIM · SEM CONCLUSÃO]"
-        },
-        {
-          "id": "58–64 s",
-          "fala": "Veredito do Arquivo: em aberto. E você, o que acha? Motim ou piratas? Comenta aí.  [tela: STATUS: EM ABERTO · E VOCÊ, O QUE ACHA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, o que acha? Motim ou piratas? Comenta aí."
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4360,52 +3973,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~66 s · 180 palavras. Gancho: A primeira vez que Jesus aparece fora da Bíblia não foi num texto cristão. Foi no livro de um judeu que tinha lutado contra Roma.\nEm alta: {\"termo\": \"“Jesus existiu?” / Josefo e Tácito (fontes romanas sobre Jesus)\", \"provas\": [{\"titulo\": \"Os arquivos de Roma sobre Jesus: o que o Império escreveu e nunca conseguiu apagar | Documentário\", \"canal\": \"Arquivo Bíblico\", \"views\": 151742, \"data\": \"30/11/2026\", \"url\": \"https://www.youtube.com/watch?v=k7AxDy6wA_w\"}, {\"titulo\": \"Jesus realmente existiu? As provas arqueológicas que mudam tudo\", \"canal\": \"Island Echo Music\", \"views\": 108342, \"data\": \"27/11/2026\", \"url\": \"https://www.youtube.com/watch?v=bDnkoxQ7G_0\"}, {\"titulo\": \"O traidor que escreveu sobre Jesus: Flávio Josefo\", \"canal\": \"O ",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "A primeira vez que Jesus aparece fora da Bíblia não foi num texto cristão. Foi no livro de um judeu que tinha lutado contra Roma.  [tela: JESUS FORA DA BÍBLIA? · destaque dourado: LUTOU CONTRA ROMA]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 17]"
-        },
-        {
-          "id": "11–19 s",
-          "fala": "O nome dele era Flávio Josefo. Ele comandou rebeldes na Galileia, se rendeu aos romanos em sessenta e sete e acabou vivendo em Roma.  [tela: FLÁVIO JOSEFO (c. 37–100 d.C.) · JOTAPATA, GALILEIA · 67 d.C.: rende-se a Vespasiano]"
-        },
-        {
-          "id": "19–25 s",
-          "fala": "Lá, por volta do ano noventa e três, terminou uma história do povo judeu em vinte livros.  [tela: ANTIGUIDADES JUDAICAS · 20 LIVROS · c. 93–94 d.C.]"
-        },
-        {
-          "id": "25–34 s",
-          "fala": "No livro vinte, ele conta a morte de Tiago, que chama de irmão de Jesus, chamado Cristo. A maioria dos historiadores aceita esse trecho.  [tela: ANTIGUIDADES 20.200 · “o irmão de Jesus, chamado Cristo, cujo nome era Tiago” · destaque dourado: MAIORIA ACEITA]"
-        },
-        {
-          "id": "34–44 s",
-          "fala": "No livro dezoito, há um parágrafo maior sobre Jesus, mas um copista cristão acrescentou frases, como “ele era o Cristo”. Muitos estudiosos veem ali um núcleo original.  [tela: ANTIGUIDADES 18.63–64 · FRASES ACRESCENTADAS por copista cristão · NÚCLEO ORIGINAL? (maioria: sim)]"
-        },
-        {
-          "id": "44–51 s",
-          "fala": "Uns vinte anos depois, o romano Tácito, que desprezava os cristãos, escreveu que Cristo foi executado por Pôncio Pilatos.  [tela: TÁCITO, ANAIS 15.44 · c. 116 d.C. · “Cristo… executado por Pôncio Pilatos”]"
-        },
-        {
-          "id": "51–63 s",
-          "fala": "Ou seja: isso não prova milagres. Mas, para quase todos os historiadores, até os sem religião, Jesus existiu. E você, sabia que um judeu que lutou contra Roma escreveu sobre Jesus? Comenta aí!  [tela: RESPOSTA: JESUS EXISTIU (consenso dos historiadores) · milagres: fora do alcance da história · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "63–66 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, sabia que um judeu que lutou contra Roma escreveu sobre Jesus? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4420,52 +3988,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~64 s · 176 palavras. Gancho: No filme Os Caçadores da Arca Perdida, um faraó invade Jerusalém e leva a Arca da Aliança para o Egito. Esse faraó existiu.\nEm alta: {\"termo\": \"Arca da Aliança (onde está / Indiana Jones)\", \"provas\": [{\"titulo\": \"Eles sabiam onde a Arca da Aliança estava esse tempo todo!\", \"canal\": \"Ligado no Desconhecido\", \"views\": 157656, \"data\": \"08/12/2026\", \"url\": \"https://www.youtube.com/watch?v=JOYBorEk6jA\"}, {\"titulo\": \"O Segundo Templo Funcionava Sem a Arca da Aliança? O Que a Bíblia e as Fontes Judaicas Mostram\", \"canal\": \"Oração Ilustrada\", \"views\": 96305, \"data\": \"28/11/2026\", \"url\": \"https://www.youtube.com/watch?v=nZ13GDyA2Bk\"}, {\"titulo\": \"O Mistério da Arca da Aliança\", \"canal\": \"Inteligentista\", \"views\": 58926, \"data\": \"18/",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "No filme Os Caçadores da Arca Perdida, um faraó invade Jerusalém e leva a Arca da Aliança para o Egito. Esse faraó existiu.  [tela: O FARAÓ DO INDIANA JONES EXISTIU? · destaque dourado: EXISTIU]"
-        },
-        {
-          "id": "8–10 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 18]"
-        },
-        {
-          "id": "10–19 s",
-          "fala": "A Bíblia chama ele de Sisaque. No quinto ano do rei Roboão, ele sobe contra Jerusalém e leva os tesouros do Templo e do palácio.  [tela: 1 REIS 14:25–26 · SISAQUE leva “os tesouros da casa do Senhor”]"
-        },
-        {
-          "id": "19–28 s",
-          "fala": "Quase todos os egiptólogos identificam Sisaque com o faraó Chechonque primeiro, que reinou por volta de novecentos e vinte e cinco antes de Cristo.  [tela: SISAQUE = SHESHONQ I (Shoshenq I) · c. 925 a.C. · consenso dos egiptólogos]"
-        },
-        {
-          "id": "28–40 s",
-          "fala": "No templo de Carnac, ele mandou gravar a lista das cidades que conquistou em Canaã: mais de cento e cinquenta nomes, como Megido. E em Megido acharam um pedaço de pedra com o nome dele.  [tela: KARNAK · ~150 CIDADES · MEGIDO ✔ · fragmento com o nome do faraó achado em Megido (1925)]"
-        },
-        {
-          "id": "40–47 s",
-          "fala": "Mas tem dois detalhes. Na lista, Jerusalém não aparece. E a Bíblia fala em tesouros, nunca na Arca.  [tela: JERUSALÉM: FORA DA LISTA · A BÍBLIA: TESOUROS, NÃO A ARCA]"
-        },
-        {
-          "id": "47–53 s",
-          "fala": "Em Tânis, a cidade do filme, arqueólogos acharam túmulos de faraós com máscaras de ouro. Arca, nenhuma.  [tela: TÂNIS · túmulos reais achados em 1939–40 · máscara de ouro de Sheshonq II · ARCA: NENHUMA]"
-        },
-        {
-          "id": "53–62 s",
-          "fala": "Então: o faraó é real. O roubo da Arca, o cinema inventou. E você, onde acha que a Arca foi parar? Comenta aí!  [tela: FARAÓ: REAL · ROUBO DA ARCA: INVENTADO · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "62–64 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, onde acha que a Arca foi parar? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4480,52 +4003,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~68 s · 188 palavras. Gancho: O rei Herodes, o vilão do Natal, voltou aos cinemas. Mas o túmulo do Herodes de verdade levou trinta e cinco anos pra ser achado.\nEm alta: {\"termo\": \"Herodes / “O Nascimento de Cristo: Zero D.C.” (Jim Caviezel como Herodes) + Dia de Reis\", \"provas\": [{\"titulo\": \"O Nascimento de Cristo: ZERO D.C. - Trailer - HOJE, somente nos cinemas\", \"canal\": \"Imagem Filmes\", \"views\": 2610238, \"data\": \"04/11/2026\", \"url\": \"https://www.youtube.com/watch?v=wTm-PRCDyBk\", \"obs\": \"enviado em 04/11, título atualizado na estreia de 03/12\"}, {\"titulo\": \"O Nascimento de Cristo: ZERO D.C. - Trailer Novo Legendado - 3 de dezembro nos cinemas\", \"canal\": \"Imagem Filmes\", \"views\": 2326368, \"data\": \"26/11/2026\", \"url\": \"https://www.youtube.com/watch?v=GzufRJbj",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "O rei Herodes, o vilão do Natal, voltou aos cinemas. Mas o túmulo do Herodes de verdade levou trinta e cinco anos pra ser achado.  [tela: O TÚMULO DE HERODES? · no cinema: Jim Caviezel é Herodes em “O Nascimento de Cristo: Zero D.C.” · destaque dourado: 35 ANOS]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 19]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Flávio Josefo conta que Herodes morreu em Jericó e foi levado em cortejo até o Heródio, a fortaleza que ele ergueu num morro perto de Belém.  [tela: JERICÓ → HERÓDIO · Josefo, Guerra Judaica 1.673 · 4 a.C.]"
-        },
-        {
-          "id": "20–31 s",
-          "fala": "O arqueólogo Erúd Nétzer começou a escavar ali em mil novecentos e setenta e dois. Só em dois mil e sete achou, na encosta, os restos de um mausoléu.  [tela: EHUD NETZER · 1972 → 2007 · MAUSOLÉU NA ENCOSTA]"
-        },
-        {
-          "id": "31–36 s",
-          "fala": "No meio, um sarcófago de calcário avermelhado, quebrado em centenas de pedaços. Sem nenhum osso.  [tela: CENTENAS DE PEDAÇOS · NENHUM OSSO]"
-        },
-        {
-          "id": "36–45 s",
-          "fala": "A hipótese é que rebeldes judeus destruíram o túmulo do rei odiado, na revolta contra Roma. Remontado, o sarcófago está no Museu de Israel.  [tela: QUEBRADO POR REBELDES? (66–73 d.C.) · MUSEU DE ISRAEL]"
-        },
-        {
-          "id": "45–56 s",
-          "fala": "Mas dois arqueólogos de Jerusalém acham o mausoléu modesto demais para Herodes. E Nétzer não viu o fim do debate: morreu em dois mil e dez, após cair no sítio.  [tela: DEBATE: Joseph Patrich e Benjamin Arubas (Univ. Hebraica, 2013–2015) · Ehud Netzer (1934–2010)]"
-        },
-        {
-          "id": "56–66 s",
-          "fala": "Então: é provável que seja o túmulo dele, mas não há unanimidade. E hoje, Dia de Reis, fica a pergunta: você acha que acharam o Herodes? Comenta aí!  [tela: RESPOSTA: PROVÁVEL, NÃO UNÂNIME · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "66–68 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E hoje, Dia de Reis, fica a pergunta: você acha que acharam o Herodes? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4540,52 +4018,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~64 s · 177 palavras. Gancho: A Bíblia conta que João Batista foi decapitado numa festa do rei Herodes Antipas. Mas não diz onde. Quem diz é um historiador judeu.\nEm alta: {\"termo\": \"Herodes Antipas (The Chosen, 6ª temporada) / “os inimigos de Jesus”\", \"provas\": [{\"titulo\": \"Como Morreu Realmente Cada Inimigo de Jesus\", \"canal\": \"Sr. Origem\", \"views\": 1109118, \"data\": \"02/12/2026\", \"url\": \"https://www.youtube.com/watch?v=5vs8gwz5JZY\"}, {\"titulo\": \"Herodes Antipas zomba de Jesus - Cena da 6ª temporada (The Chosen)\", \"canal\": \"Yeshua is King\", \"views\": 241727, \"data\": \"últimos 30 dias (filtro “Este mês” do YouTube, consulta de 21/12/2026)\", \"url\": \"https://www.youtube.com/watch?v=pcU-E6wE6K8\"}, {\"titulo\": \"O Fim TERRÍVEL dos Homens que Condenaram Jesus (Judas, Aná",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "A Bíblia conta que João Batista foi decapitado numa festa do rei Herodes Antipas. Mas não diz onde. Quem diz é um historiador judeu.  [tela: ONDE JOÃO BATISTA MORREU? · destaque dourado: NÃO DIZ ONDE]"
-        },
-        {
-          "id": "9–10 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 20]"
-        },
-        {
-          "id": "10–19 s",
-          "fala": "Nos Evangelhos de Marcos e Mateus, a filha de Herodias dança no aniversário de Herodes, e pede a cabeça de João num prato.  [tela: MARCOS 6:17–29 · MATEUS 14:3–12 · a filha de Herodias (Salomé, nome dado por Josefo)]"
-        },
-        {
-          "id": "19–27 s",
-          "fala": "Flávio Josefo confirma que João existiu e diz o lugar: Maqueronte, uma fortaleza de Herodes num morro sobre o mar Morto, hoje na Jordânia.  [tela: JOSEFO, ANTIGUIDADES 18.116–119 · MAQUERONTE (Machaerus) · JORDÂNIA]"
-        },
-        {
-          "id": "27–36 s",
-          "fala": "Desde dois mil e nove, uma equipe húngara escava o palácio. No pátio real, ela identificou um nicho que seria o lugar do trono.  [tela: ESCAVAÇÃO HÚNGARA · Győző Vörös · desde 2009 · NICHO DO TRONO?]"
-        },
-        {
-          "id": "36–44 s",
-          "fala": "Para o arqueólogo que dirige a escavação, foi ali que a dança aconteceu. Outros especialistas acham o nicho pequeno demais para um trono.  [tela: A FAVOR: Győző Vörös · CONTRA: Jodi Magness · EM DEBATE]"
-        },
-        {
-          "id": "44–52 s",
-          "fala": "E tem um detalhe: Josefo dá outro motivo. Pra ele, Antipas mandou matar João por medo da influência dele sobre o povo.  [tela: EVANGELHOS: Herodias · JOSEFO: medo de uma revolta]"
-        },
-        {
-          "id": "52–62 s",
-          "fala": "Então: João Batista existiu, e Maqueronte é real. Já o salão da dança ainda está em debate. E você, acha que acharam o lugar? Comenta aí!  [tela: JOÃO BATISTA: EXISTIU · MAQUERONTE: REAL · PÁTIO DA DANÇA: EM DEBATE · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "62–64 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acha que acharam o lugar? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4600,52 +4033,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~68 s · 188 palavras. Gancho: Em mil oitocentos e noventa e oito, um fotógrafo amador fotografou um pano de linho em Turim. Quando revelou o negativo, apareceu um rosto.\nEm alta: {\"termo\": \"Sudário de Turim (DNA, “O Homem do Sudário”, Diary of a CEO)\", \"provas\": [{\"titulo\": \"cientistas estudaram o SUDÁRIO de TURIM e descobriram algo IMPOSSÍVEL\", \"canal\": \"Fatos Explicados\", \"views\": 112645, \"data\": \"27/11/2026\", \"url\": \"https://www.youtube.com/watch?v=sW0kINbQEeU\"}, {\"titulo\": \"O Santo Sudário ganha vida | O Homem do Sudário, Ep. 1 Parte 1\", \"canal\": \"Wider Perspective Production\", \"views\": 280983, \"data\": \"01/12/2026\", \"url\": \"https://www.youtube.com/watch?v=tmloFu-2kfg\", \"obs\": \"original em inglês; aparece com título em português no Brasil\"}, {\"titulo\": \"O Santo Sudá",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Em mil oitocentos e noventa e oito, um fotógrafo amador fotografou um pano de linho em Turim. Quando revelou o negativo, apareceu um rosto.  [tela: 1898 · Secondo Pia · destaque dourado: APARECEU UM ROSTO]"
-        },
-        {
-          "id": "9–10 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 21]"
-        },
-        {
-          "id": "10–18 s",
-          "fala": "O Sudário de Turim tem mais de quatro metros e a marca de um homem crucificado. Muitos acreditam que envolveu Jesus.  [tela: SUDÁRIO DE TURIM · 4,4 m × 1,1 m · LINHO]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "A pista mais antiga é uma medalha de peregrino achada no rio Sena, que mostra o pano exposto em Lirê, na França, por volta de mil trezentos e cinquenta e cinco.  [tela: MEDALHA DE LIREY · Museu de Cluny, Paris · exposições em Lirey c. 1355]"
-        },
-        {
-          "id": "29–38 s",
-          "fala": "Em mil trezentos e oitenta e nove, o bispo da região escreveu ao papa que um artista tinha confessado ter pintado a imagem.  [tela: 1389 · bispo Pierre d’Arcis ao papa Clemente VII (Avinhão): “um artista confessou”]"
-        },
-        {
-          "id": "38–47 s",
-          "fala": "Em mil novecentos e oitenta e oito, três laboratórios dataram o linho por carbono quatorze: entre mil duzentos e sessenta e mil trezentos e noventa.  [tela: CARBONO-14 (1988) · Oxford · Zurique · Arizona · 1260–1390 d.C. · revista Nature, 1989]"
-        },
-        {
-          "id": "47–58 s",
-          "fala": "Em dois mil e vinte e cinco, o brasileiro Cícero Moraes mostrou em 3D que a imagem bate mais com um baixo-relevo do que com um corpo. Defensores contestam a amostra.  [tela: CÍCERO MORAES · Archaeometry, 2025 · BAIXO-RELEVO ✔ · CORPO ✖ · defensores: amostra de remendo?]"
-        },
-        {
-          "id": "58–66 s",
-          "fala": "Então: para a ciência, é uma peça medieval. E a Igreja nunca declarou oficialmente que é autêntico. E você, acredita? Comenta aí!  [tela: RESPOSTA: PEÇA MEDIEVAL (ciência) · Igreja: nunca declarou autêntico · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "66–68 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, acredita? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4660,52 +4048,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 183 palavras. Gancho: Na Bíblia, o rei Acabe e a rainha Jezabel perseguem o profeta Elias. Mas uma pedra assíria mostra Acabe numa batalha que a Bíblia nem conta.\nEm alta: {\"termo\": \"Profeta Elias / Acabe e Jezabel (“filmes bíblicos” completos em alta + novela Reis)\", \"provas\": [{\"titulo\": \"ELIAS – O Filme (2027) | O profeta que nunca morreu | Filme bíblico completo\", \"canal\": \"Archivo Santo\", \"views\": 4954495, \"data\": \"27/11/2026\", \"url\": \"https://www.youtube.com/watch?v=8hkQgKS-Ol4\", \"obs\": \"original em espanhol; aparece com título e dublagem em português no Brasil\"}, {\"titulo\": \"Como Morreu Cada Rei de Israel (Um Durou Só 7 Dias)\", \"canal\": \"Sr. Origem\", \"views\": 156447, \"data\": \"últimos 30 dias (filtro “Este mês” do YouTube, consulta de 21/12/2026)\", \"url\": ",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Na Bíblia, o rei Acabe e a rainha Jezabel perseguem o profeta Elias. Mas uma pedra assíria mostra Acabe numa batalha que a Bíblia nem conta.  [tela: ACABE EXISTIU? · destaque dourado: A BÍBLIA NEM CONTA]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 22]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Em mil oitocentos e sessenta e um, um cônsul britânico achou no sul da Turquia uma estela do rei assírio Salmaneser terceiro, coberta de escrita.  [tela: ESTELA DE KURKH · SALMANASAR III (Shalmaneser III) · achada em 1861 por J. G. Taylor]"
-        },
-        {
-          "id": "20–29 s",
-          "fala": "No fim do texto, ele narra a batalha de Carcar, em oitocentos e cinquenta e três antes de Cristo, contra uma aliança de doze reis.  [tela: BATALHA DE QARQAR · 853 a.C. · ALIANÇA DE “12 REIS”]"
-        },
-        {
-          "id": "29–38 s",
-          "fala": "Na lista dos inimigos está Acabe, o israelita, com dez mil soldados e dois mil carros de guerra. Mais carros do que qualquer outro aliado.  [tela: “ACABE, O ISRAELITA” · 2.000 CARROS · 10.000 SOLDADOS · Damasco: 1.200 carros]"
-        },
-        {
-          "id": "38–43 s",
-          "fala": "Alguns estudiosos acham que o número foi exagerado ou copiado errado: talvez fossem duzentos.  [tela: DEBATE: 2.000 OU 200?]"
-        },
-        {
-          "id": "43–53 s",
-          "fala": "Mesmo assim, é uma das menções mais antigas de um rei de Israel fora da Bíblia, gravada na época dele. A pedra está no Museu Britânico.  [tela: UMA DAS 1ªs MENÇÕES DE UM REI DE ISRAEL · MUSEU BRITÂNICO]"
-        },
-        {
-          "id": "53–64 s",
-          "fala": "Então: Acabe existiu, e era um rei poderoso. Os milagres de Elias, a pedra não confirma. E você, sabia que o vilão de Elias tinha tantos carros de guerra? Comenta aí!  [tela: RESPOSTA: ACABE EXISTIU · milagres de Elias: a pedra não fala · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "64–67 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, sabia que o vilão de Elias tinha tantos carros de guerra? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -4720,52 +4063,7 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 184 palavras. Gancho: Antes de mil novecentos e quarenta e sete, a cópia completa mais antiga do livro de Isaías, em hebraico, era da Idade Média. Aí, numa caverna, apareceu uma mil anos mais velha.\nEm alta: {\"termo\": \"“A Bíblia foi alterada?” / Manuscritos do Mar Morto (IA e DNA)\", \"provas\": [{\"titulo\": \"Os Manuscritos do Mar Morto acabaram de passar por testes de DNA — e os resultados são chocantes\", \"canal\": \"Mystery Decoded\", \"views\": 151675, \"data\": \"10/12/2026\", \"url\": \"https://www.youtube.com/watch?v=XjztC_G_mNc\", \"obs\": \"original em inglês\"}, {\"titulo\": \"A bíblia não caiu do céu pronta, quem escolheu os livros? | Henrique Caldeira\", \"canal\": \"MetanoiaRecortes\", \"views\": 138674, \"data\": \"últimos 30 dias (filtro “Este mês” do YouTube, consulta de 21/12/2026)\", \"url\": \"https://www.youtube.com",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–12 s",
-          "fala": "Antes de mil novecentos e quarenta e sete, a cópia completa mais antiga do livro de Isaías, em hebraico, era da Idade Média. Aí, numa caverna, apareceu uma mil anos mais velha.  [tela: A BÍBLIA FOI ALTERADA? · destaque dourado: MIL ANOS MAIS VELHA]"
-        },
-        {
-          "id": "12–13 s",
-          "fala": "Arquivo Gênesis. Ficha rápida!  [tela: ARQUIVO GÊNESIS · FICHA RÁPIDA Nº 23]"
-        },
-        {
-          "id": "13–18 s",
-          "fala": "Pastores beduínos acharam jarros com rolos numa caverna em Cumrân, perto do mar Morto.  [tela: QUMRAN · CAVERNA 1 · 1946–1947]"
-        },
-        {
-          "id": "18–29 s",
-          "fala": "Um deles é o Grande Rolo de Isaías: mais de sete metros, os sessenta e seis capítulos completos, copiados por volta de cento e vinte e cinco antes de Cristo.  [tela: 1QIsaª · 7,34 m · 54 COLUNAS · 66 CAPÍTULOS · c. 125 a.C.]"
-        },
-        {
-          "id": "29–36 s",
-          "fala": "Ele permitiu um teste raro: comparar com as cópias medievais, como o Códice de Leningrado, do ano mil e oito.  [tela: ROLO DE ISAÍAS (c. 125 a.C.) VS CÓDICE DE LENINGRADO (1008 d.C.)]"
-        },
-        {
-          "id": "36–48 s",
-          "fala": "Resultado: mais de duas mil e seiscentas diferenças. Parece muito, mas a maioria é pequena: grafia, uma letra, singular ou plural, ordem das palavras. Algumas mudam o sentido de um versículo.  [tela: +2.600 DIFERENÇAS · MAIORIA PEQUENA · ALGUMAS MUDAM O SENTIDO (ex.: Isaías 53:11)]"
-        },
-        {
-          "id": "48–54 s",
-          "fala": "E um segundo rolo de Isaías, da mesma caverna, é muito mais próximo do texto medieval.  [tela: 2º ROLO (1QIsaᵇ) · MUITO PRÓXIMO DO TEXTO MEDIEVAL]"
-        },
-        {
-          "id": "54–64 s",
-          "fala": "Então: o livro não foi reescrito em mil anos. Mas também não foi copiado sem nenhum erro. E você, achava que a Bíblia tinha mudado mais ou menos? Comenta aí!  [tela: RESPOSTA: NÃO FOI REESCRITO · MAS TEM VARIAÇÕES · E VOCÊ? COMENTA AÍ!]"
-        },
-        {
-          "id": "64–67 s",
-          "fala": "Curte, se inscreve e ativa o sininho.  [tela: Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, achava que a Bíblia tinha mudado mais ou menos? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5000,52 +4298,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~65 s · 179 palavras. Gancho: O novo Gód of Uór se chama Láufei. E, na mitologia, Láufei é a mãe do Lóki. Mas por que o Lóki usava o nome da mãe?\nEm alta: {\"termo\": \"God of War Laufey / Laufey mãe do Loki\", \"provas\": [{\"titulo\": \"God of War Laufey - Official Story Trailer | The Game Awards 2026\", \"canal\": \"IGN\", \"views\": 1755209, \"data\": \"11/12/2026\", \"url\": \"https://www.youtube.com/watch?v=SNNsW-6QKPU\"}, {\"titulo\": \"130 DESCOBERTAS NO TRAILER DE HISTÓRIA DE GOD OF WAR LAUFEY\", \"canal\": \"O Meu Canal de Games\", \"views\": 122849, \"data\": \"17/12/2026\", \"url\": \"https://www.youtube.com/watch?v=f8-29gT129s\"}, {\"titulo\": \"O Nome da Mãe do Loki Já Entregava o Poder Dela 🌿 #shorts\", \"canal\": \"Além do Mito\", \"views\": 1244, \"data\": \"13/12/2026\", \"url\": \"htt",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–10 s",
-          "fala": "O novo Gód of Uór se chama Láufei. E, na mitologia, Láufei é a mãe do Lóki. Mas por que o Lóki usava o nome da mãe?  [tela: POR QUE O LOKI TINHA O NOME DA MÃE?]"
-        },
-        {
-          "id": "10–13 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número quinze.  [tela: MITOS EM 1 MINUTO Nº 15]"
-        },
-        {
-          "id": "13–22 s",
-          "fala": "Na Escandinávia, o sobrenome vinha do pai. Mas neste poema, copiado por volta de mil duzentos e setenta, está escrito: 'falou Lóki, filho de Láufei'.  [tela: ÞRYMSKVIÐA 18 E 20 · CODEX REGIUS (c. 1270) · 'LOKI, FILHO DE LAUFEY']"
-        },
-        {
-          "id": "22–31 s",
-          "fala": "O pai era o gigante Fárbauti, 'o que golpeia perigoso', diz o Snórri. A mãe: Láufei, ou Nál, 'agulha'. Um texto tardio diz que era magrinha.  [tela: PAI: FÁRBAUTI · MÃE: LAUFEY OU NÁL ('AGULHA') · GYLFAGINNING 33]"
-        },
-        {
-          "id": "31–40 s",
-          "fala": "Teoria um: Láufei aparece numa lista antiga de deusas. Talvez por isso o Snórri conte o Lóki entre os deuses, mesmo filho de gigante.  [tela: TEORIA 1 · LAUFEY NA LISTA DAS DEUSAS (ÞULUR)]"
-        },
-        {
-          "id": "40–48 s",
-          "fala": "Olha esta moeda: o rei Svéin Éstridsson, da Dinamarca, também usava o nome da mãe, porque o sangue real vinha dela.  [tela: SVEN ESTRIDSEN (SVEINN ÁSTRÍÐARSON) · REI DA DINAMARCA · 1047–1076]"
-        },
-        {
-          "id": "48–57 s",
-          "fala": "Teoria dois, de mil oitocentos e noventa e nove: Fárbauti seria o raio, Láufei, a árvore cheia de folhas. E o filho dos dois, o fogo: Lóki.  [tela: TEORIA 2 · RAIO + FOLHAGEM = FOGO · AXEL KOCK (1899) · RECRIAÇÃO]"
-        },
-        {
-          "id": "57–60 s",
-          "fala": "Ninguém sabe qual é a certa.  [tela: A MITOLOGIA NÃO EXPLICA]"
-        },
-        {
-          "id": "60–65 s",
-          "fala": "Qual teoria você acha mais forte? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: QUAL TEORIA? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Qual teoria você acha mais forte? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5060,52 +4313,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~67 s · 183 palavras. Gancho: Quinta-feira, em inglês, é o dia do Thor. E o martelo dele, muito antes da Marvel, ia no pescoço dos vikings. Por quê?\nEm alta: {\"termo\": \"Vingadores: Doutor Destino (Avengers: Doomsday; estreou em 17/12 no Brasil e 18/12 nos EUA) · Thor\", \"provas\": [{\"titulo\": \"Vingadores: Doutor Destino | Trailer Dublado\", \"canal\": \"Marvel Brasil\", \"views\": 6760708, \"data\": \"23/11/2026\", \"url\": \"https://www.youtube.com/watch?v=OCvR-nay2K0\"}, {\"titulo\": \"Avengers: Doomsday | Official Clip: “Thor & Steve”\", \"canal\": \"Marvel Entertainment\", \"views\": 9660226, \"data\": \"07/12/2026\", \"url\": \"https://www.youtube.com/watch?v=Grd_L0JjeOk\"}, {\"titulo\": \"Every Mythical Inaccuracy in Thor: Love and Thunder\", \"canal\": \"The Mythology Guy\", \"views\":",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–8 s",
-          "fala": "Quinta-feira, em inglês, é o dia do Thor. E o martelo dele, muito antes da Marvel, ia no pescoço dos vikings. Por quê?  [tela: POR QUE OS VIKINGS USAVAM O MARTELO DO THOR?]"
-        },
-        {
-          "id": "8–11 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dezesseis.  [tela: MITOS EM 1 MINUTO Nº 16]"
-        },
-        {
-          "id": "11–20 s",
-          "fala": "Já acharam cerca de mil desses pingentes, da Escandinávia à Inglaterra e à Rússia. Este, de prata, foi achado no sul da Suécia.  [tela: ~1.000 PINGENTES · DA ESCANDINÁVIA À RÚSSIA]"
-        },
-        {
-          "id": "20–32 s",
-          "fala": "O martelo era o Miôlnir, a arma que protegia deuses e humanos dos gigantes. E este amuleto de cobre, achado numa ilha sueca, tem runas pedindo a proteção do Thor e do martelo.  [tela: MJÖLNIR · AMULETO DE KVINNEBY (ÖLAND, séc. XI): RUNAS PEDEM PROTEÇÃO]"
-        },
-        {
-          "id": "32–39 s",
-          "fala": "Agora, o detalhe: a moda explode no século dez. Justo quando a cruz cristã começa a se espalhar pelo norte.  [tela: SÉC. X: O MARTELO VIRA MODA · A CRUZ CHEGA AO NORTE]"
-        },
-        {
-          "id": "39–48 s",
-          "fala": "E tem prova: na Jutlândia, na Dinamarca, apareceu o molde de um ferreiro, em pedra-sabão, com espaço pra duas cruzes e um martelo. No mesmo molde.  [tela: MOLDE DE TREND (JUTLÂNDIA) · 2 CRUZES + 1 MARTELO · séc. X]"
-        },
-        {
-          "id": "48–53 s",
-          "fala": "Em túmulos de Bírka, na Suécia, martelo e cruz aparecem lado a lado.  [tela: BIRKA (SUÉCIA): MARTELO E CRUZ NO MESMO TÚMULO]"
-        },
-        {
-          "id": "53–61 s",
-          "fala": "Então, o martelo no pescoço era proteção. E, pra muitos, uma resposta à cruz. Outros usavam os dois: proteção em dobro.  [tela: RESPOSTA: PROTEÇÃO · E UMA RESPOSTA À CRUZ]"
-        },
-        {
-          "id": "61–67 s",
-          "fala": "Você usaria o martelo ou a cruz? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: MARTELO OU CRUZ? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você usaria o martelo ou a cruz? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5120,56 +4328,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: No Egito antigo, homem e mulher, rico e pobre: todo mundo pintava os olhos. E a química só entendeu o motivo em dois mil e dez.\nEm alta: {\"termo\": \"maquiagem egípcia / Egito antigo curiosidades\", \"provas\": [{\"titulo\": \"Os egípcios usavam MAQUIAGEM nos olhos e o motivo vai te deixar INCRÉDULO\", \"canal\": \"Zona Curiosa\", \"views\": 208349, \"data\": \"21/11/2026\", \"url\": \"https://www.youtube.com/watch?v=OKz8QdJqLUE\"}, {\"titulo\": \"Como Morreu Cada Faraó do Egito (Segredos que as Tomografias Revelaram)\", \"canal\": \"O Pensador Nato\", \"views\": 352625, \"data\": \"07/12/2026\", \"url\": \"https://www.youtube.com/watch?v=a8z-8hCAbuY\"}, {\"titulo\": \"Como Cada Deus Egípcio Foi Destruído\", \"canal\": \"Sr. Origem\", \"views\": 77621, \"data\": \"08/12/2026\", \"ur",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "No Egito antigo, homem e mulher, rico e pobre: todo mundo pintava os olhos. E a química só entendeu o motivo em dois mil e dez.  [tela: POR QUE OS EGÍPCIOS PINTAVAM OS OLHOS?]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dezessete.  [tela: MITOS EM 1 MINUTO Nº 17]"
-        },
-        {
-          "id": "12–21 s",
-          "fala": "Olha Nefertíti: o contorno preto é o kôl, feito de galena, um minério de chumbo, guardado em potinhos como este, da rainha Tíi.  [tela: KOHL = GALENA (MINÉRIO DE CHUMBO) · POTE DA RAINHA TIYE (c. 1400 a.C.)]"
-        },
-        {
-          "id": "21–24 s",
-          "fala": "Primeiro motivo: fé. Os deuses eram pintados assim.  [tela: 1. FÉ · OS DEUSES TINHAM O OLHO PINTADO]"
-        },
-        {
-          "id": "24–30 s",
-          "fala": "Segundo: o sol. Acreditava-se que o preto em volta dos olhos protegia da luz forte do deserto.  [tela: 2. O SOL DO DESERTO (CRENÇA)]"
-        },
-        {
-          "id": "30–36 s",
-          "fala": "Terceiro: saúde. O papiro Ébers, de uns três mil e quinhentos anos, já receitava esses pós pros olhos.  [tela: 3. SAÚDE · PAPIRO EBERS (c. 1550 a.C.)]"
-        },
-        {
-          "id": "36–45 s",
-          "fala": "Em mil novecentos e noventa e nove, cientistas do Louvre acharam ali dois compostos de chumbo que não existem na natureza do Egito: eram fabricados.  [tela: LOUVRE · NATURE (1999): LAURIONITA E FOSGENITA, FABRICADAS]"
-        },
-        {
-          "id": "45–59 s",
-          "fala": "E em dois mil e dez, a resposta: em dose mínima, eles fazem as células da pele produzir óxido nítrico, que ajuda a defesa contra bactérias. Na beira do Nilo, isso podia proteger contra infecção nos olhos.  [tela: ANALYTICAL CHEMISTRY (2010): ÓXIDO NÍTRICO · DEFESA CONTRA BACTÉRIAS]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Ou seja: era beleza, fé e remédio. Só não tenta em casa: chumbo é tóxico!  [tela: BELEZA + FÉ + REMÉDIO · ⚠ CHUMBO É TÓXICO]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Você sabia dessa? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: VOCÊ SABIA? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você sabia dessa? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5184,56 +4343,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: No Japão antigo, jogar fora uma panela velha na hora errada podia virar vingança de monstro. Por quê?\nEm alta: {\"termo\": \"yokai / lendas japonesas / faxina japonesa de fim de ano\", \"provas\": [{\"titulo\": \"LOS YOKAI: ¿Por Qué Japón Creó un Monstruo Para Cada Miedo? | Mitología Japonesa\", \"canal\": \"La Casa de Hipnos\", \"views\": 47242, \"data\": \"17/12/2026\", \"url\": \"https://www.youtube.com/watch?v=IOvTDWaCNsg\", \"nota\": \"título PT pela tradução automática: \\\"OS YOKAI: Por Que o Japão Criou um Monstro Para Cada Medo?\\\"\"}, {\"titulo\": \"Les 40 Pires Monstres du Japon (Iceberg des YOKAI)\", \"canal\": \"Volubil\", \"views\": 143441, \"data\": \"≤30 dias (filtro \\\"este mês\\\"; data exata não retornada)\", \"url\": \"https://www.y",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "No Japão antigo, jogar fora uma panela velha na hora errada podia virar vingança de monstro. Por quê?  [tela: POR QUE OS JAPONESES TINHAM MEDO DE JOGAR COISAS VELHAS FORA?]"
-        },
-        {
-          "id": "7–9 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dezoito.  [tela: MITOS EM 1 MINUTO Nº 18]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Olha este pergaminho japonês: objetos de casa desfilando de noite, como o famoso guarda-chuva de um olho só. O nome deles é tsukumogámi.  [tela: HYAKKI YAGYŌ EMAKI · O DESFILE DOS OBJETOS · 付喪神 TSUKUMOGAMI]"
-        },
-        {
-          "id": "18–27 s",
-          "fala": "Quem explica é um conto de mais de quatrocentos anos, o Tsukumogámi-ki: um objeto que chega perto dos cem anos de uso ganha alma.  [tela: TSUKUMOGAMI-KI (PERÍODO MUROMACHI) · ~100 ANOS DE USO = ALMA]"
-        },
-        {
-          "id": "27–34 s",
-          "fala": "Por isso, na faxina de fim de ano, as famílias jogavam as coisas velhas na rua. Antes que virassem espírito.  [tela: SUSUHARAI · A FAXINA DE FIM DE ANO]"
-        },
-        {
-          "id": "34–42 s",
-          "fala": "Só que, no conto, os objetos jogados fora a um ano dos cem ficam furiosos, viram monstros e se vingam dos humanos.  [tela: A UM ANO DOS 100 · FURIOSOS · VINGANÇA]"
-        },
-        {
-          "id": "42–49 s",
-          "fala": "No fim, um monge budista converte os monstros. O conto era propaganda da escola Xíngon: até uma panela pode virar Buda.  [tela: FINAL BUDISTA · ESCOLA SHINGON]"
-        },
-        {
-          "id": "49–57 s",
-          "fala": "E o nome? Vem de um poema do século nove sobre cabelo branco de velhice. Kâmi é cabelo e também espírito.  [tela: CONTOS DE ISE, EP. 63 (séc. IX) · 九十九 = 99 · 髪 / 神 = KAMI]"
-        },
-        {
-          "id": "57–63 s",
-          "fala": "Até hoje, santuários e templos fazem cerimônia pra agulhas quebradas, o hári-kúio. Respeito ao que te serviu.  [tela: HARI-KUYŌ · O MEMORIAL DAS AGULHAS]"
-        },
-        {
-          "id": "63–69 s",
-          "fala": "E você, tem coisa velha guardada? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: TEM COISA VELHA GUARDADA? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "E você, tem coisa velha guardada? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5248,52 +4358,7 @@ window.PAUTA = {
       "image": "assets/mitologico.webp",
       "note": "Short · ~64 s · 177 palavras. Gancho: No século catorze, acharam na Sicília um esqueleto gigante numa caverna. E teve quem dissesse: é o ciclope da Odisseia.\nEm alta: {\"termo\": \"A Odisseia (Christopher Nolan, 2026) · ciclope\", \"provas\": [{\"titulo\": \"TUDO de ERRADO com a ODISSEIA (2026)\", \"canal\": \"Primeira Fila\", \"views\": 377577, \"data\": \"30/11/2026\", \"url\": \"https://www.youtube.com/watch?v=o1UPwd44Szc\"}, {\"titulo\": \"O QUE ESTÁ POR TRÁS DO FILME A ODISSEIA?\", \"canal\": \"MATRIX Z3R0\", \"views\": 154290, \"data\": \"24/11/2026\", \"url\": \"https://www.youtube.com/watch?v=zweRntwAhV8\"}, {\"titulo\": \"Everything GREAT About The Odyssey! (Part 1)\", \"canal\": \"CinemaWins\", \"views\": 844693, \"data\": \"06/12/2026\", \"url\": \"https://www.youtube.com/watch?v=JVyPbCxBTp8\", \"nota\": \"c",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "No século catorze, acharam na Sicília um esqueleto gigante numa caverna. E teve quem dissesse: é o ciclope da Odisseia.  [tela: POR QUE O CICLOPE TINHA UM OLHO SÓ?]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "Arquivo Mitológico. Mitos em um minuto, número dezenove.  [tela: MITOS EM 1 MINUTO Nº 19]"
-        },
-        {
-          "id": "10–16 s",
-          "fala": "Quem conta é Bocátchio: perto de Trápani, um 'gigante' de duzentos côvados. Uns diziam que era Polifemo.  [tela: BOCCACCIO, GENEALOGIA DEORUM GENTILIUM IV.68 · TRAPANI · '200 CÔVADOS']"
-        },
-        {
-          "id": "16–26 s",
-          "fala": "O mesmo Polifemo que o Nólan levou pro cinema, e que este vaso grego de dois mil e seiscentos anos já mostrava: Ulisses furando o olho único.  [tela: A ODISSEIA (2026) · ÂNFORA DE ELÊUSIS (c. 650 a.C.)]"
-        },
-        {
-          "id": "26–33 s",
-          "fala": "Hesíodo explica o nome: ciclope, 'olho redondo'. E Tucídides diz que os ciclopes foram os primeiros moradores da Sicília.  [tela: HESÍODO, TEOGONIA: 'OLHO REDONDO' · TUCÍDIDES VI.2: CICLOPES NA SICÍLIA]"
-        },
-        {
-          "id": "33–43 s",
-          "fala": "Agora, a prova que a Sicília guardava: este crânio de elefante-anão, que viveu lá na pré-história. Repara no buraco grandão no meio: é onde ficava a tromba.  [tela: ELEFANTE-ANÃO DA SICÍLIA · O BURACO DA TROMBA]"
-        },
-        {
-          "id": "43–51 s",
-          "fala": "Em mil novecentos e catorze, o paleontólogo Otênio Ábel sugeriu: quem achava esse crânio via um olho gigante no meio da testa.  [tela: OTHENIO ABEL (1914) · CRÂNIO VS CICLOPE]"
-        },
-        {
-          "id": "51–58 s",
-          "fala": "É hipótese, não certeza: o mito pode ser mais antigo. Mas os 'gigantes' de Bocátchio provavelmente eram ossos de elefante.  [tela: HIPÓTESE · OS 'GIGANTES' ERAM PROVAVELMENTE ELEFANTES]"
-        },
-        {
-          "id": "58–64 s",
-          "fala": "Você acha que o mito veio do crânio? Comenta aí! Curte, se inscreve e ativa o sininho!  [tela: O MITO VEIO DO CRÂNIO? COMENTA! · CURTA · INSCREVA-SE · ATIVE O SININHO]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você acha que o mito veio do crânio? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho!"
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5308,52 +4373,7 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short · ~69 s · 185 palavras. Gancho: No novo Vingadores, a Valéria é a esposa que o Destino perdeu. Nos quadrinhos, quem entregou a Valéria aos demônios foi ele mesmo.\nEm alta: {\"tema\": \"Vingadores: Doutor Destino (Avengers: Doomsday): bruxas da Latvéria e Valéria\", \"termos_buscados\": [\"bruxas da latvéria doomsday\", \"valéria doutor destino doomsday\", \"vingadores doomsday\"], \"provas\": [{\"titulo\": \"CAPITÃ MARVEL É UMA DAS BRUXAS DA LATVÉRIA? REVELADO O NOME DAS BRUXAS!\", \"canal\": \"Ei Nerd\", \"views\": 481470, \"data\": \"2026-12-13\", \"id\": \"YjtPYNZ18eY\"}, {\"titulo\": \"AVENGERS DOOMSDAY | NEW PROMO - VALERIA & MALACHI VON DOOM\", \"canal\": \"keramagz\", \"views\": 159800, \"data\": \"2026-11-30\", \"id\": \"YyTZia-kwbs\"}, {\"titulo\": \"MINHA OPINIÃO SINCERA SOBRE VINGADORES DOOMSDAY!\", \"can",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "No novo Vingadores, a Valéria é a esposa que o Destino perdeu. Nos quadrinhos, quem entregou a Valéria aos demônios foi ele mesmo.  [tela: NO FILME, ESPOSA. NA HQ, SACRIFÍCIO. (destaque: SACRIFÍCIO)]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "Arquivo Multiverso. HQ contra filme, número sete.  [tela: ARQUIVO MULTIVERSO · HQ × FILME Nº 07]"
-        },
-        {
-          "id": "11–18 s",
-          "fala": "A Valéria estreia em mil novecentos e sessenta e nove, como o primeiro amor do Víctor, na Latvéria.  [tela: MARVEL SUPER-HEROES Nº 20 · 1969 (destaque: 1969)]"
-        },
-        {
-          "id": "18–27 s",
-          "fala": "Em dois mil e três, na saga Impensável, de Márk Uêid, o Destino quer mais magia e faz um pacto com três demônios: os Hazarét.  [tela: UNTHINKABLE (2003) · OS TRÊS HAAZARETH (destaque: HAAZARETH)]"
-        },
-        {
-          "id": "27–35 s",
-          "fala": "O preço não foi a alma dele. Foi a Valéria. Os demônios matam a moça e transformam a pele dela numa armadura.  [tela: O PREÇO NÃO FOI A ALMA DELE. FOI A VALÉRIA. (destaque: VALÉRIA)]"
-        },
-        {
-          "id": "35–42 s",
-          "fala": "E quando nasce a filha do Reed e da Sue, quem escolhe o nome é o Destino: Valéria.  [tela: O DESTINO BATIZOU A FILHA DO REED DE VALÉRIA (destaque: BATIZOU)]"
-        },
-        {
-          "id": "42–51 s",
-          "fala": "No filme, a Valéria da Sândra Rúler aparece em lembranças, com o filho Málakai, e morre na explosão que marcou o rosto do Víctor.  [tela: NO FILME: VALÉRIA E MALACHI MORREM NA EXPLOSÃO (destaque: EXPLOSÃO)]"
-        },
-        {
-          "id": "51–59 s",
-          "fala": "E as três bruxas mascaradas do filme? No elenco, elas se chamam Hazarét. Na HQ, eram os demônios que cobraram a Valéria.  [tela: AS BRUXAS SE CHAMAM HAAZARETH (destaque: HAAZARETH)]"
-        },
-        {
-          "id": "59–69 s",
-          "fala": "Nos quadrinhos, o Destino é o carrasco. No filme, é o viúvo. Qual versão é mais assustadora? Comenta aí! Curte, se inscreve e ativa o sininho.  [tela: HQ: CARRASCO · FILME: VIÚVO · QUAL É PIOR? · Curta · Inscreva-se · Ative o sininho]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Qual versão é mais assustadora? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Curte, se inscreve e ativa o sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5780,56 +4800,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 173 palavras. Gancho: Trinta de janeiro de mil novecentos e setenta e nove. Um Boeing da Varig decola de Tóquio e some sobre o Pacífico. Nunca acharam um destroço.\nEm alta: {\"termo\": \"Varig 967 / avião desaparecido Brasil\", \"por_que\": \"Não está entre os mais vistos do mês, mas é o desaparecimento aéreo brasileiro mais buscado de todos os tempos, com vídeos novos saindo em dezembro de 2026.\", \"provas\": [{\"titulo\": \"O Misterioso Desaparecimento do VOO VARIG e o NÚMERO 7\", \"canal\": \"Você Sabia?\", \"views\": 9280944, \"data\": \"antigo (perene)\", \"url\": \"https://www.youtube.com/watch?v=HgGyN-oFzc8\"}, {\"titulo\": \"O VARIG 967 Desapareceu Sem Deixar Vestígios EP. 658\", \"canal\": \"Aviões e Músicas\", \"views\": 916130, \"data\": \"antigo (perene)\", \"url\": \"https://www.youtube.com/wa",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–10 s",
-          "fala": "Trinta de janeiro de mil novecentos e setenta e nove. Um Boeing da Varig decola de Tóquio e some sobre o Pacífico. Nunca acharam um destroço.  [tela: 30/01/1979 · BOEING 707 PP-VLU · NENHUM DESTROÇO]"
-        },
-        {
-          "id": "10–14 s",
-          "fala": "Arquivo Inexplicado. Dossiê número quinze: o voo Varig nove meia sete.  [tela: VARIG 967 · NARITA → LOS ANGELES → RIO]"
-        },
-        {
-          "id": "14–22 s",
-          "fala": "Era um cargueiro, com seis tripulantes e cinquenta e três quadros do pintor Manabu Mabe, vindos de uma exposição.  [tela: 6 TRIPULANTES · 53 QUADROS DE MANABU MABE · US$ 1,24 MI]"
-        },
-        {
-          "id": "22–30 s",
-          "fala": "O comandante, Gilberto Araújo da Silva, tinha sobrevivido ao incêndio do voo Varig oito dois zero, perto de Paris, seis anos antes.  [tela: CMTE. GILBERTO ARAÚJO DA SILVA · SOBREVIVEU AO VARIG 820 (1973)]"
-        },
-        {
-          "id": "30–40 s",
-          "fala": "Vinte e dois minutos após decolar, ele fez o último contato. Tudo normal. Às nove e vinte e três, deveria chamar de novo. Silêncio.  [tela: 20:23 DECOLAGEM · 20:45 ÚLTIMO CONTATO · 21:23 SILÊNCIO]"
-        },
-        {
-          "id": "40–45 s",
-          "fala": "Mais de oito dias de buscas: nenhuma mancha de óleo, nenhum corpo, nenhuma tela.  [tela: +8 DIAS DE BUSCA · ZERO VESTÍGIOS]"
-        },
-        {
-          "id": "45–50 s",
-          "fala": "Vieram as teorias: roubo das obras, abate soviético, até óvni. Nenhuma tem prova.  [tela: TEORIAS: ROUBO · ABATE · ÓVNI → SEM PROVA]"
-        },
-        {
-          "id": "50–61 s",
-          "fala": "A hipótese mais citada é uma despressurização lenta: a tripulação desmaia sem perceber, e o piloto automático segue até o combustível acabar, longe da área de busca.  [tela: HIPÓTESE MAIS CITADA: DESPRESSURIZAÇÃO LENTA]"
-        },
-        {
-          "id": "61–64 s",
-          "fala": "Veredito do Arquivo: em aberto. Você acredita? Comenta aí!  [tela: STATUS: EM ABERTO · VOCÊ ACREDITA?]"
-        },
-        {
-          "id": "64–69 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você acredita? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -5844,52 +4815,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Short · ~70 s · 175 palavras. Gancho: Um objeto vindo de outra estrela cruzou o Sistema Solar, e um astrônomo de Harvard levantou a dúvida: e se for uma nave alienígena?\nEm alta: {\"termo\": \"3I/ATLAS / cometa interestelar\", \"por_que\": \"Segue gerando vídeos em PT no último mês (novas imagens do Webb, estudo de nov/2026); no total, o tema passou de 1 milhão em canais brasileiros.\", \"provas\": [{\"titulo\": \"O James Webb caça o 3I/ATLAS\", \"canal\": \"Jose Manuel Nieves\", \"views\": 285234, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=CJJ8U8_Qee0\"}, {\"titulo\": \"O 3I ATLAS MUDOU DE ROTA… O QUE ESTÁ ACONTECENDO?\", \"canal\": \"Não Adivinho\", \"views\": 122030, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Um objeto vindo de outra estrela cruzou o Sistema Solar, e um astrônomo de Harvard levantou a dúvida: e se for uma nave alienígena?  [tela: VISITANTE INTERESTELAR · NAVE ALIENÍGENA?]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "Arquivo Inexplicado. Dossiê número dezesseis: o três-i Átlas.  [tela: 3I/ATLAS · 3º OBJETO INTERESTELAR]"
-        },
-        {
-          "id": "12–24 s",
-          "fala": "Julho de dois mil e vinte e cinco: um telescópio no Chile detecta um objeto rápido demais pra ficar preso ao Sol. Só o terceiro visitante interestelar da história.  [tela: 01/07/2025 · ATLAS (RÍO HURTADO, CHILE) · ÓRBITA HIPERBÓLICA]"
-        },
-        {
-          "id": "24–32 s",
-          "fala": "Ávi Lôub assinou um artigo dizendo que ele podia ser tecnologia alienígena, até hostil. Chamou de exercício. A internet adorou.  [tela: AVI LOEB (HARVARD) · ARTIGO DE JUL/2025: “EXERCÍCIO PEDAGÓGICO”]"
-        },
-        {
-          "id": "32–40 s",
-          "fala": "Aí vieram as provas. O Râbol viu poeira em volta do núcleo. O Djêims Uéb achou gás carbônico. O Sfírex, água.  [tela: HUBBLE: POEIRA · WEBB: CO₂ · SPHEREx: ÁGUA]"
-        },
-        {
-          "id": "40–50 s",
-          "fala": "Perto do Sol, brilhou mais e ganhou cauda. E a tal mudança de rota? É o empurrão dos jatos de gás, como em todo cometa.  [tela: “MUDOU DE ROTA” = JATOS DE GÁS (ACELERAÇÃO NÃO GRAVITACIONAL)]"
-        },
-        {
-          "id": "50–59 s",
-          "fala": "A NASA foi direta: é um cometa. E um estudo de dois mil e vinte e seis mostrou o núcleo: escuro, típico de cometa.  [tela: NASA (19/11/2025): “É UM COMETA” · MNRAS (NOV/2026): NÚCLEO ESCURO]"
-        },
-        {
-          "id": "59–65 s",
-          "fala": "Veredito do Arquivo: caso resolvido. É um cometa, nascido em outra estrela. Você acredita? Comenta aí!  [tela: STATUS: CASO RESOLVIDO · É UM COMETA]"
-        },
-        {
-          "id": "65–70 s",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho.  [tela: Deixe seu gostei · Inscreva-se · Receba avisos 🔔]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Você acredita? Comenta aí!"
-        },
-        {
-          "id": "chamada",
-          "fala": "Deixe seu gostei, inscreva-se e toque no sininho."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6240,80 +5166,7 @@ window.PAUTA = {
       "image": "assets/arquivo.webp",
       "note": "Longo (modo jogo) · 1634 palavras. Títulos alternativos: MH370: 6 pistas sobre o avião que sumiu com 239 pessoas | O avião que sumiu em 2014 voltou a ser procurado\nEm alta: {\"termo\": \"MH370 (busca retomada em 06/12/2026)\", \"provas\": [{\"titulo\": \"Did the Search for MH370 Go Right Past It?\", \"canal\": \"Postal Silence\", \"views\": 1646552, \"data\": \"2026-12-06\", \"url\": \"https://www.youtube.com/watch?v=Hfm7d_5fN5s\"}, {\"titulo\": \"Buscas pelo MH370 são reabertas. O avião perdido da Malaysia Airlines\", \"canal\": \"Detrás de Sergio Hidalgo\", \"views\": 1045853, \"data\": \"últimos 30 dias (filtro 'Este mês')\", \"url\": \"https://www.youtube.com/watch?v=cLvSR8nGldA\"}, {\"titulo\": \"Satélite flagrou o avião desaparecido? #MH370\", \"canal\": \"Jeff Wise\", \"views\": 534987, \"data\": \"2026-12-19\"",
       "url": null,
-      "roteiro": [
-        {
-          "id": "00",
-          "fala": "Uma e dezenove da madrugada de oito de março de dois mil e catorze. O comandante de um Boeing sete sete sete se despede do controle de tráfego aéreo da Malásia: boa noite, Maléizian três sete zero. Dois minutos depois, o avião some das telas dos radares civis. A bordo, duzentas e trinta e nove pessoas. Doze anos depois, a busca mais cara da história da aviação ainda não achou o avião. E, desde dezembro de dois mil e vinte e seis, um navio voltou ao fundo do Oceano Índico para procurá-lo de novo. Hoje a gente segue seis pistas, testa cinco hipóteses e chega a um veredito. E presta atenção na pista número cinco. Ela quase nunca aparece no noticiário."
-        },
-        {
-          "id": "01",
-          "fala": "O voo ême agá três sete zero, da Maléisia Érlains, decolou de Kuala Lumpur à meia-noite e quarenta e dois, rumo a Pequim. Uma viagem de umas seis horas, numa rota de rotina. Eram duzentos e vinte e sete passageiros, cento e cinquenta e três deles chineses, e doze tripulantes. No comando, Zarríe Ármad Xá, de cinquenta e dois anos, com mais de dezoito mil horas de voo. Ao lado dele, o copiloto Fárik Abdul Rámid, de vinte e seis. O avião, de matrícula nove, ême, ême, érre, ó, voava havia quase doze anos. Nada naquela noite parecia diferente."
-        },
-        {
-          "id": "02",
-          "fala": "Pista um: o silêncio. À uma e dezenove, o avião se aproxima do ponto Igári, sobre o mar, onde o controle da Malásia entrega o voo para o Vietnã. É ali que vem a despedida. À uma e vinte e um, o transponder, o aparelho que identifica o avião nos radares civis, para de responder. O Vietnã nunca recebe a chamada. Os dois lados demoram a perceber, e o centro de resgate só é acionado às cinco e meia da manhã. Se alguém quisesse sumir, não haveria lugar melhor: a fronteira entre dois controles, onde cada um acha que o outro está olhando."
-        },
-        {
-          "id": "03",
-          "fala": "Pista dois: a curva. O que os radares civis perderam, o radar militar da Malásia viu. Um sinal sem identificação deu meia-volta para oeste, cruzou de novo a península malaia, passou perto da ilha de Penang e seguiu pelo Estreito de Malaca. Às duas e vinte e dois, o radar militar perdeu o rastro, a noroeste de Penang, já sobre o mar de Andamão. Os militares acompanharam tudo e não mandaram nenhum caça. Disseram depois que o avião parecia amigo. E o relatório oficial concluiu: essa meia-volta foi feita no controle manual, não no piloto automático."
-        },
-        {
-          "id": "04",
-          "fala": "Pista três: os pings. Depois de sumir do radar, o avião ainda conversou com alguém. Um satélite da empresa Ínmarsat, sobre o Oceano Índico, registrou sete apertos de mão automáticos com o sistema de comunicação de bordo. Sem voz, sem mensagem. Só um sinal de que o avião estava ligado. O último, às oito e dezenove da manhã. Medindo o tempo que cada sinal levou para ir e voltar, os cientistas desenharam arcos no mapa. O avião estava em algum ponto de cada arco. Com o efeito Doppler, sobrou um corredor: o sul do Oceano Índico, longe de qualquer pista de pouso. Ou seja, ele voou mais seis horas, até o combustível acabar."
-        },
-        {
-          "id": "05",
-          "fala": "Aí começou a maior caçada da história da aviação. Primeiro no mar do Sul da China, depois no Índico. A Austrália assumiu a coordenação e, até janeiro de dois mil e dezessete, varreu com sonar mais de cento e vinte mil quilômetros quadrados de fundo do mar. A quase quatro quilômetros de profundidade, achou dois navios do século dezenove, um deles provavelmente desaparecido em mil oitocentos e oitenta e três. O avião, não. Em dois mil e dezoito, a empresa Ôuxan Infíniti tentou de novo, com robôs autônomos, em mais de cento e doze mil quilômetros quadrados. Nada. No relatório final, a agência australiana escreveu que era quase inconcebível, e inaceitável para a sociedade, um avião desse tamanho desaparecer na era moderna."
-        },
-        {
-          "id": "06",
-          "fala": "Pista quatro: o pedaço de asa. Em vinte e nove de julho de dois mil e quinze, uma equipe que limpava uma praia na Ilha da Reunião, perto de Madagascar, encontrou uma peça de uns dois metros, coberta de cracas. Era um flaperon, uma parte móvel da asa de um Boeing sete sete sete. Os números de série confirmaram: era do ême agá três sete zero. Depois vieram outros pedaços, em Moçambique, na África do Sul, nas Ilhas Maurício. Dos vinte e sete itens examinados, três foram confirmados e sete considerados quase certamente do avião. E as correntes do Índico batem com o corredor dos satélites. O avião está mesmo lá embaixo."
-        },
-        {
-          "id": "07",
-          "fala": "Pista cinco, a que quase não aparece no noticiário: o simulador. O comandante tinha em casa um simulador de voo montado por ele mesmo. Em dois mil e dezesseis, uma reportagem revelou que o FBI, ao analisar os discos, encontrou pontos de uma rota simulada: saindo de Kuala Lumpur, subindo para o noroeste e depois descendo até o sul do Oceano Índico, quase sem combustível. A simulação tinha sido feita menos de um mês antes do voo. A agência australiana confirmou a análise. O governo da Malásia disse que isso, sozinho, não prova nada. E é verdade: pilotos testam rotas estranhas por diversão. Mas a coincidência é difícil de ignorar."
-        },
-        {
-          "id": "08",
-          "fala": "Pista seis: o relatório. Em trinta de julho de dois mil e dezoito, a equipe de investigação liderada pela Malásia publicou cerca de mil e quinhentas páginas. As conclusões: a meia-volta foi feita à mão, não houve sinal de pane mecânica que explique o desvio, e nada de anormal apareceu no histórico dos dois pilotos. Mas a equipe não conseguiu determinar quem estava no controle. E não descartou a interferência ilícita de uma terceira pessoa. O chefe da investigação resumiu: a resposta só será conclusiva quando os destroços forem encontrados. Seis pistas na mesa. Agora, os suspeitos."
-        },
-        {
-          "id": "09",
-          "fala": "Hipótese um: um incêndio ou uma pane elétrica. Em dois mil e catorze, viralizou a ideia de que um fogo a bordo teria derrubado os sistemas, e o piloto teria virado para buscar um aeroporto de emergência antes de desmaiar com a fumaça. Só que o avião não fez uma curva só. Fez várias, mudou de rumo de novo depois do último radar e voou mais seis horas, de forma estável. Um avião em chamas não faz isso. E o relatório não encontrou sinal de pane mecânica. Hipótese um: descartada."
-        },
-        {
-          "id": "10",
-          "fala": "Hipótese dois: sequestradores entre os passageiros. Logo no começo, descobriram dois iranianos viajando com passaportes roubados. Parecia a pista perfeita. Mas a Interpol e a polícia concluíram que eram dois jovens tentando emigrar para a Europa, sem nenhuma ligação com terrorismo. Nenhum grupo assumiu o desaparecimento. Ninguém pediu resgate. Os passageiros foram investigados um a um, e nada apareceu. Hipótese dois: descartada."
-        },
-        {
-          "id": "11",
-          "fala": "Hipótese três: o avião foi abatido. Alguns livros defendem que ele teria sido derrubado por engano no mar do Sul da China, durante um exercício militar, e que o resto seria encenação. Mas aí não dá para explicar seis horas de sinais de satélite. Nem o flaperon e os outros destroços, que apareceram do outro lado, nas praias do Oceano Índico, como as correntes previam. Hipótese três: descartada."
-        },
-        {
-          "id": "12",
-          "fala": "Hipótese quatro: o avião pousou escondido. Já falaram em base militar no meio do oceano, em pista secreta, até no Cazaquistão, com os dados do satélite falsificados. Mas um Boeing sete sete sete não pousa sem ser visto, e não existe pista nenhuma no corredor do sul do Índico. Os destroços no mar enterram essa ideia de vez. Hipótese quatro: descartada."
-        },
-        {
-          "id": "13",
-          "fala": "Hipótese cinco: alguém na cabine desviou o avião de propósito. Veja o que se encaixa. O transponder se apagou exatamente na troca entre dois controles. A curva foi manual. O avião cruzou a Malásia sem pedir socorro e depois seguiu para um dos pontos mais remotos do planeta. A rota lembra a do simulador. E nenhuma pane explica esse caminho. Quem fez isso? O comandante é o nome mais citado, mas nunca apareceu um motivo, nem uma prova direta. Até o fim do voo é discutido. Para a agência australiana, os últimos sinais indicam uma queda rápida, sem ninguém no controle. Para outros investigadores, o estado do flaperon sugere um pouso controlado na água. Por isso essa hipótese é a mais provável, mas não está provada."
-        },
-        {
-          "id": "14",
-          "fala": "E a busca? Em dois mil e vinte e cinco, a Malásia fechou um contrato inédito: a Ôuxan Infíniti só recebe setenta milhões de dólares se achar o avião. Se não achar, não ganha nada. Em duas etapas, de março de dois mil e vinte e cinco a janeiro de dois mil e vinte e seis, os robôs mapearam cerca de sete mil e quinhentos quilômetros quadrados. Nada. Em seis de dezembro de dois mil e vinte e seis, o navio Armada oitenta e seis zero cinco voltou ao sul do Índico, para sessenta dias de buscas, com prazo até junho de dois mil e vinte e sete."
-        },
-        {
-          "id": "15",
-          "fala": "Então, qual é o veredito? O lugar, a ciência praticamente resolveu: o avião caiu no sul do Oceano Índico, perto do sétimo arco, quando o combustível acabou. O como, as pistas apontam para um desvio feito de propósito, por alguém que sabia o que estava fazendo. O quem e o porquê continuam sem prova. Veredito do Arquivo: teoria provável. O avião está no fundo do Índico. E só as caixas-pretas podem contar o resto, mesmo que o gravador de voz guarde só as duas últimas horas."
-        },
-        {
-          "id": "16",
-          "fala": "Para se aprofundar, o relatório final da agência australiana, A busca operacional pelo ême agá três sete zero, é gratuito e cheio de mapas. E você? Acha que esse navio vai encontrar o avião desta vez? Comenta aí."
-        },
-        {
-          "id": "17",
-          "fala": "Gostou da história? Deixe seu gostei… e inscreva-se no canal. Toque no sininho para receber um aviso quando sair um vídeo novo."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6328,52 +5181,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 175 palavras. Gancho: The oldest mention of Israel outside the Bible isn't in a scroll. It's carved into ten feet of black granite, by Israel's enemy.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "The oldest mention of Israel outside the Bible isn't in a scroll. It's carved into ten feet of black granite, by Israel's enemy.  [tela: ISRAEL, CARVED IN EGYPTIAN STONE (highlight: STONE)]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "The Archive. Bible Files, number one.  [tela: THE ARCHIVE · BIBLE FILES #01]"
-        },
-        {
-          "id": "11–18 s",
-          "fala": "This is the Merneptah Stele, carved around 1208 B.C. for Pharaoh Merneptah, son of Ramesses the Second.  [tela: MERNEPTAH STELE · c. 1208 B.C.]"
-        },
-        {
-          "id": "18–26 s",
-          "fala": "Flinders Petrie found it at Thebes in 1896, and predicted it would become his most famous find. He was right.  [tela: FOUND 1896 · FLINDERS PETRIE (highlight: 1896)]"
-        },
-        {
-          "id": "26–38 s",
-          "fala": "Most of the text is about Libya. But near the end, he lists places he crushed in Canaan: Ashkelon, Gezer, Yanoam. And Israel: 'Israel is laid waste. His seed is not.'  [tela: “ISRAEL IS LAID WASTE; HIS SEED IS NOT.” (highlight: ISRAEL)]"
-        },
-        {
-          "id": "38–49 s",
-          "fala": "Here's the detail that matters. The three cities get the hieroglyph for a place. Israel gets the sign for a people: a man, a woman, and three plural strokes.  [tela: CITY ≠ PEOPLE (highlight: PEOPLE)]"
-        },
-        {
-          "id": "49–59 s",
-          "fala": "So more than 3,200 years ago, Egypt already knew a people called Israel, living in Canaan. The pharaoh said they were finished. They're still here.  [tela: 3,200+ YEARS AGO · FILE CLOSED]"
-        },
-        {
-          "id": "59–64 s",
-          "fala": "Did you know the first written 'Israel' came from an enemy? Tell me below.  [tela: DID YOU KNOW? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did you know the first written 'Israel' came from an enemy? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6388,100 +5196,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 167 palavras. Gancho: Not one of the six Infinity Stones in the movies kept its comic book color. Not one.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Not one of the six Infinity Stones in the movies kept its comic book color. Not one.  [tela: 0 OF 6 KEPT THEIR COLOR (highlight: 0 OF 6)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Comic versus Film, number one.  [tela: THE ARCHIVE · COMIC vs FILM #01]"
-        },
-        {
-          "id": "10–13 s",
-          "fala": "In the classic comics, the gems go like this.  [tela: THE COMIC COLORS]"
-        },
-        {
-          "id": "13–15 s",
-          "fala": "Power is red.  [tela: POWER = RED]"
-        },
-        {
-          "id": "15–16 s",
-          "fala": "Time, orange.  [tela: TIME = ORANGE]"
-        },
-        {
-          "id": "16–17 s",
-          "fala": "Soul, green.  [tela: SOUL = GREEN]"
-        },
-        {
-          "id": "17–18 s",
-          "fala": "Space, purple.  [tela: SPACE = PURPLE]"
-        },
-        {
-          "id": "18–19 s",
-          "fala": "Mind, blue.  [tela: MIND = BLUE]"
-        },
-        {
-          "id": "19–20 s",
-          "fala": "And Reality, yellow.  [tela: REALITY = YELLOW]"
-        },
-        {
-          "id": "20–24 s",
-          "fala": "Then Marvel Studios spread them across seven years of movies.  [tela: SEVEN YEARS · 2011 → 2018]"
-        },
-        {
-          "id": "24–27 s",
-          "fala": "Space turned blue, inside the Tesseract.  [tela: SPACE → BLUE]"
-        },
-        {
-          "id": "27–29 s",
-          "fala": "Mind turned yellow, in Loki's scepter.  [tela: MIND → YELLOW]"
-        },
-        {
-          "id": "29–31 s",
-          "fala": "Reality became the red Aether.  [tela: REALITY → RED]"
-        },
-        {
-          "id": "31–34 s",
-          "fala": "Power went purple, inside the Orb.  [tela: POWER → PURPLE]"
-        },
-        {
-          "id": "34–37 s",
-          "fala": "Time went green, in the Eye of Agamotto.  [tela: TIME → GREEN]"
-        },
-        {
-          "id": "37–40 s",
-          "fala": "And Soul ended up orange, hidden on Vormir.  [tela: SOUL → ORANGE]"
-        },
-        {
-          "id": "40–46 s",
-          "fala": "Here they are side by side. Comics on the left, movies on the right.  [tela: POWER: RED → PURPLE · TIME: ORANGE → GREEN · SOUL: GREEN → ORANGE · SPACE: PURPLE → BLUE · MIND: BLUE → YELLOW · REALITY: YELLOW → RED]"
-        },
-        {
-          "id": "46–55 s",
-          "fala": "Why? Director James Gunn says his Power Stone was originally red, like the comics. He turned it purple after seeing the red Aether.  [tela: RED WENT TO THE AETHER → POWER WENT PURPLE (highlight: PURPLE)]"
-        },
-        {
-          "id": "55–61 s",
-          "fala": "The twist? Since 2017, the comics call them Infinity Stones too, in the movie colors.  [tela: SINCE 2017: COMICS USE THE MOVIE COLORS (highlight: MOVIE)]"
-        },
-        {
-          "id": "61–64 s",
-          "fala": "Which palette wins, comics or movies? Tell me below.  [tela: COMICS OR MOVIES? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Which palette wins, comics or movies? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6496,52 +5211,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Nine experienced hikers cut their tent open from the inside and ran into the snow in socks, at about minus 22 degrees Fahrenheit. Why?",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Nine experienced hikers cut their tent open from the inside and ran into the snow in socks, at about minus 22 degrees Fahrenheit. Why?  [tela: WHY DID THEY RUN? · −22 °F (highlight: WHY)]"
-        },
-        {
-          "id": "9–12 s",
-          "fala": "The Archive. Mystery File, number one.  [tela: THE ARCHIVE · MYSTERY FILE #001]"
-        },
-        {
-          "id": "12–20 s",
-          "fala": "February 1959, in the Soviet Ural Mountains. A ski team led by Igor Dyatlov camps on the slope of Kholat Syakhl.  [tela: FEB. 1–2, 1959 · URAL MOUNTAINS, USSR]"
-        },
-        {
-          "id": "20–29 s",
-          "fala": "Weeks later, searchers find the tent slashed from within, boots and coats still inside. Footprints lead about a mile downhill, to the trees.  [tela: TENT CUT FROM INSIDE · ~1 MILE TO THE TREES]"
-        },
-        {
-          "id": "29–37 s",
-          "fala": "Some froze. Three had crushed chests or a fractured skull, with almost no outer wounds, as if from enormous pressure.  [tela: CRUSHED RIBS · FRACTURED SKULL · NO OUTER WOUNDS]"
-        },
-        {
-          "id": "37–43 s",
-          "fala": "The Soviet verdict: a compelling natural force. Then the theories: secret weapons, infrasound, even aliens.  [tela: “A COMPELLING NATURAL FORCE”]"
-        },
-        {
-          "id": "43–60 s",
-          "fala": "In 2021, Swiss scientists Johan Gaume and Alexander Puzrin modeled that slope. A small slab of wind-packed snow could have broken loose at night and hit the tent, causing the injuries and the panic. Their snow model uses the same method Disney used for Frozen.  [tela: 2021 · SLAB AVALANCHE MODEL (highlight: AVALANCHE)]"
-        },
-        {
-          "id": "60–65 s",
-          "fala": "Case status: probable avalanche. Do you buy it, or is something missing?  [tela: VERDICT: PROBABLE AVALANCHE · DO YOU BUY IT? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Do you buy it, or is something missing?"
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6556,52 +5226,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Egyptian priests didn't just pray to Anubis. Some of them became him. And one of their masks survived.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Egyptian priests didn't just pray to Anubis. Some of them became him. And one of their masks survived.  [tela: A REAL ANUBIS MASK (highlight: REAL)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Myth in 60, number one.  [tela: THE ARCHIVE · MYTH IN 60 #01]"
-        },
-        {
-          "id": "10–19 s",
-          "fala": "Anubis, the jackal-headed god, watched over embalming. When a body was prepared for eternity, the god himself was supposed to be in the room.  [tela: ANUBIS · GOD OF EMBALMING]"
-        },
-        {
-          "id": "19–30 s",
-          "fala": "The proof sits in Hildesheim, Germany: a painted ceramic Anubis head, made to be worn. It rests on the shoulders, with openings so the priest could see.  [tela: ROEMER- UND PELIZAEUS-MUSEUM · HILDESHEIM]"
-        },
-        {
-          "id": "30–42 s",
-          "fala": "The papyri back it up. In the Book of the Dead of Hunefer, from about 1300 B.C., Anubis holds the mummy upright at the tomb door, during the Opening of the Mouth.  [tela: PAPYRUS OF HUNEFER · c. 1300 B.C.]"
-        },
-        {
-          "id": "42–51 s",
-          "fala": "That ritual let the dead eat, drink and speak again in the afterlife. Egyptologists read that Anubis as a priest wearing the mask.  [tela: A PRIEST IN THE MASK (highlight: PRIEST)]"
-        },
-        {
-          "id": "51–60 s",
-          "fala": "So at an Egyptian funeral, the god of the dead wasn't just painted on the wall. He was standing right there, holding the body.  [tela: THE GOD WAS IN THE ROOM]"
-        },
-        {
-          "id": "60–64 s",
-          "fala": "Would you put on the mask? Tell me below.  [tela: WOULD YOU WEAR IT? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Would you put on the mask? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6616,52 +5241,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~67 s · 172 palavras. Gancho: Goliath was nine foot nine. Or six foot nine. It depends on which Bible you open.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "Goliath was nine foot nine. Or six foot nine. It depends on which Bible you open.  [tela: 9'9\" OR 6'9\"? (highlight: OR)]"
-        },
-        {
-          "id": "6–9 s",
-          "fala": "The Archive. Bible Files, number two.  [tela: THE ARCHIVE · BIBLE FILES #02]"
-        },
-        {
-          "id": "9–18 s",
-          "fala": "Most English Bibles follow the Hebrew Masoretic Text. First Samuel 17: six cubits and a span. With an 18-inch cubit, that's about nine feet nine.  [tela: 1 SAMUEL 17:4 · 6 CUBITS + A SPAN ≈ 9'9\"]"
-        },
-        {
-          "id": "18–25 s",
-          "fala": "That's taller than Robert Wadlow of Alton, Illinois, the tallest man ever reliably measured: eight feet eleven.  [tela: ROBERT WADLOW · 8'11\" (highlight: 8'11\")]"
-        },
-        {
-          "id": "25–37 s",
-          "fala": "But older copies disagree. A Dead Sea Scroll of Samuel, from the first century B.C., says four cubits and a span. The Greek Septuagint says the same. So does the historian Josephus.  [tela: DEAD SEA SCROLL · SEPTUAGINT · JOSEPHUS: 4 CUBITS]"
-        },
-        {
-          "id": "37–48 s",
-          "fala": "Four cubits and a span is about six foot nine, LeBron James' height. A giant next to soldiers who stood around five foot three, but a human one.  [tela: ≈ 6'9\" · SOLDIERS ≈ 5'3\"]"
-        },
-        {
-          "id": "48–59 s",
-          "fala": "Many scholars think the bigger number crept in later, maybe when a copyist's eye slipped to the number six, three verses down, where his spearhead weighs six hundred shekels.  [tela: 1 SAMUEL 17:7 · “600 SHEKELS” (highlight: 6)]"
-        },
-        {
-          "id": "59–63 s",
-          "fala": "Which Goliath did you grow up with? Comment below.  [tela: 9'9\" OR 6'9\"? 💬]"
-        },
-        {
-          "id": "63–67 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Which Goliath did you grow up with? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6676,52 +5256,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~67 s · 172 palavras. Gancho: Spider-Man's most famous line was never said by Uncle Ben. Not in the original comic.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "Spider-Man's most famous line was never said by Uncle Ben. Not in the original comic.  [tela: UNCLE BEN NEVER SAID IT (highlight: NEVER)]"
-        },
-        {
-          "id": "6–9 s",
-          "fala": "The Archive. Comic versus Film, number two.  [tela: THE ARCHIVE · COMIC vs FILM #02]"
-        },
-        {
-          "id": "9–19 s",
-          "fala": "August 1962. Amazing Fantasy number 15, by Stan Lee and Steve Ditko. Peter Parker gets his powers and uses them for money, as a TV wrestler.  [tela: AMAZING FANTASY #15 · AUG. 1962]"
-        },
-        {
-          "id": "19–27 s",
-          "fala": "A burglar runs right past him. Peter lets him go. Not his problem. Days later, that same burglar kills Uncle Ben.  [tela: HE LET THE BURGLAR GO]"
-        },
-        {
-          "id": "27–37 s",
-          "fala": "And the line? It's in the very last panel, and nobody says it. It's a caption, the narrator: with great power there must also come great responsibility.  [tela: “WITH GREAT POWER THERE MUST ALSO COME — GREAT RESPONSIBILITY!” · CAPTION]"
-        },
-        {
-          "id": "37–47 s",
-          "fala": "Later comics gave the words to Uncle Ben, and Sam Raimi's Spider-Man, in 2002, made it his famous advice: with great power comes great responsibility.  [tela: SPIDER-MAN (2002) · UNCLE BEN'S ADVICE]"
-        },
-        {
-          "id": "47–59 s",
-          "fala": "And the idea is older than Spider-Man. Winston Churchill said it in Parliament in 1906. And in the 1948 Superman serial, Clark's father tells him that great powers bring great responsibility.  [tela: 1906 · 1948 · 1962 · 2002]"
-        },
-        {
-          "id": "59–63 s",
-          "fala": "Did you know the line wasn't Uncle Ben's? Comment below.  [tela: DID YOU KNOW? 💬]"
-        },
-        {
-          "id": "63–67 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did you know the line wasn't Uncle Ben's? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6864,52 +5399,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: In his very first story, Doctor Doom sent the Fantastic Four back in time to steal a pirate's treasure.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "In his very first story, Doctor Doom sent the Fantastic Four back in time to steal a pirate's treasure.  [tela: DOOM'S FIRST PLAN: PIRATE TREASURE]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Comic versus Film, number three.  [tela: THE ARCHIVE · COMIC vs FILM #03]"
-        },
-        {
-          "id": "10–21 s",
-          "fala": "The Fantastic Four number 5, July 1962, by Stan Lee and Jack Kirby. Doom ships the team to the Caribbean of the past, to bring him Blackbeard's treasure.  [tela: FANTASTIC FOUR #5 · JULY 1962]"
-        },
-        {
-          "id": "21–27 s",
-          "fala": "And the Thing, in a pirate disguise, turns out to be the Blackbeard of legend himself.  [tela: THE THING WAS BLACKBEARD (highlight: BLACKBEARD)]"
-        },
-        {
-          "id": "27–41 s",
-          "fala": "His full origin came two years later: a forbidden machine, an explosion, a scarred face, and an iron mask forged with monks in Tibet. Kirby said he saw Doom as the Man in the Iron Mask.  [tela: FF ANNUAL #2 · 1964 · “THE MAN IN THE IRON MASK”]"
-        },
-        {
-          "id": "41–52 s",
-          "fala": "The movies kept rebuilding him. In 2005, Julian McMahon played a billionaire whose skin turns to metal. In 2015, Toby Kebbell's Doom fused with his suit on another world.  [tela: 2005: METAL SKIN · 2015: FUSED SUIT]"
-        },
-        {
-          "id": "52–61 s",
-          "fala": "Now it's Robert Downey Jr., in Avengers: Doomsday. And the very first Doom movie, made in 1994, was never officially released.  [tela: 2026: ROBERT DOWNEY JR. · 1994: NEVER RELEASED]"
-        },
-        {
-          "id": "61–65 s",
-          "fala": "Which Doom is the real Doom for you? Comment below.  [tela: WHICH DOOM? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Which Doom is the real Doom for you? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6924,52 +5414,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~63 s · 160 palavras. Gancho: Every single week, you say the name of a Norse god without noticing. Thursday is Thor's day.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "Every single week, you say the name of a Norse god without noticing. Thursday is Thor's day.  [tela: THURSDAY = THOR'S DAY (highlight: THOR)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Myth in 60, number three.  [tela: THE ARCHIVE · MYTH IN 60 #03]"
-        },
-        {
-          "id": "10–20 s",
-          "fala": "In Old English, the day was Thunor's day. Thunor was the Anglo-Saxon name for the same thunder god the Vikings called Thor. In Germany, he was Donar.  [tela: OLD ENGLISH: þunresdæg · THUNOR · THOR · DONAR]"
-        },
-        {
-          "id": "20–30 s",
-          "fala": "And his name never really left. The word thunder comes from the same root. The god's name and the noise he made were the same word.  [tela: THUNOR → THUNDER (highlight: THUNDER)]"
-        },
-        {
-          "id": "30–44 s",
-          "fala": "Why him? The Romans named the day after Jupiter, their god of sky and thunder. Germanic peoples swapped in their own thunder god. That's why it's still Jupiter's day in French and Spanish: jeudi, jueves.  [tela: DIES IOVIS → THUNOR'S DAY]"
-        },
-        {
-          "id": "44–51 s",
-          "fala": "And he isn't alone on your calendar. Tuesday is Tiw's day. Wednesday is Woden's, that's Odin. Friday belongs to Frigg.  [tela: TIW · WODEN · THUNOR · FRIGG]"
-        },
-        {
-          "id": "51–54 s",
-          "fala": "Saturday? That one the Romans kept: Saturn.  [tela: SATURDAY = SATURN]"
-        },
-        {
-          "id": "54–59 s",
-          "fala": "Did you know your week was this Viking? Tell me below.  [tela: DID YOU KNOW? 💬]"
-        },
-        {
-          "id": "59–63 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did you know your week was this Viking? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -6984,56 +5429,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Hercules is named in the Bible. You just won't find him in most Protestant Bibles.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "Hercules is named in the Bible. You just won't find him in most Protestant Bibles.  [tela: HERCULES IN THE BIBLE? (highlight: HERCULES)]"
-        },
-        {
-          "id": "6–8 s",
-          "fala": "The Archive. Bible Files, number four.  [tela: THE ARCHIVE · BIBLE FILES #04]"
-        },
-        {
-          "id": "8–19 s",
-          "fala": "Open Second Maccabees, chapter 4. Around 170 B.C., Judea is ruled by the Greek king Antiochus the Fourth, and the high priest Jason wants to impress him.  [tela: 2 MACCABEES 4 · c. 170 B.C.]"
-        },
-        {
-          "id": "19–28 s",
-          "fala": "In the city of Tyre, there are games every five years, with a sacrifice to Hercules, the Greek name for Tyre's own god, Melqart.  [tela: TYRE · HERCULES = MELQART]"
-        },
-        {
-          "id": "28–34 s",
-          "fala": "So Jason sends envoys from Jerusalem with three hundred silver drachmas, for the sacrifice to Hercules.  [tela: 300 SILVER DRACHMAS]"
-        },
-        {
-          "id": "34–42 s",
-          "fala": "But the men carrying the money think it's wrong. So instead of a sacrifice, the silver pays for warships. Triremes.  [tela: SACRIFICE → WARSHIPS (highlight: WARSHIPS)]"
-        },
-        {
-          "id": "42–52 s",
-          "fala": "Second Maccabees is in Catholic and Orthodox Bibles. Most Protestants call it Apocrypha, though the original 1611 King James printed it anyway, in a separate section.  [tela: IN: CATHOLIC · ORTHODOX · KJV 1611 APOCRYPHA]"
-        },
-        {
-          "id": "52–60 s",
-          "fala": "So yes, Hercules is in the Bible. And the verdict is that his money was better spent on ships.  [tela: FILE CLOSED]"
-        },
-        {
-          "id": "60–64 s",
-          "fala": "Did you know this book was in the Bible? Comment below.  [tela: DID YOU KNOW? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did you know this book was in the Bible? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -7048,92 +5444,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 171 palavras. Gancho: In the movie, Thanos snaps to save the universe. In the comic, he snaps to impress a woman.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–4 s",
-          "fala": "In the movie, Thanos snaps to save the universe.  [tela: THE MOVIE: TO SAVE THE UNIVERSE]"
-        },
-        {
-          "id": "4–7 s",
-          "fala": "In the comic, he snaps to impress a woman.  [tela: THE COMIC: TO IMPRESS… DEATH (highlight: DEATH)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Comic versus Film, number four.  [tela: THE ARCHIVE · COMIC vs FILM #04]"
-        },
-        {
-          "id": "10–15 s",
-          "fala": "The Infinity Gauntlet number 1, 1991, by Jim Starlin and George Pérez.  [tela: THE INFINITY GAUNTLET #1 · 1991 · STARLIN & PÉREZ]"
-        },
-        {
-          "id": "15–17 s",
-          "fala": "Thanos holds all six gems,  [tela: ALL SIX GEMS]"
-        },
-        {
-          "id": "17–20 s",
-          "fala": "and he's in love with Mistress Death.  [tela: IN LOVE WITH DEATH (highlight: DEATH)]"
-        },
-        {
-          "id": "20–23 s",
-          "fala": "She won't even acknowledge him.  [tela: SHE IGNORES HIM]"
-        },
-        {
-          "id": "23–25 s",
-          "fala": "So he rages, destroys stars,  [tela: HE DESTROYS STARS]"
-        },
-        {
-          "id": "25–27 s",
-          "fala": "and then remembers what she wants.  [tela: WHAT DOES SHE WANT?]"
-        },
-        {
-          "id": "27–32 s",
-          "fala": "With one snap, half of all life in the universe vanishes.  [tela: ONE SNAP · 50% GONE (highlight: 50%)]"
-        },
-        {
-          "id": "32–36 s",
-          "fala": "It's a courtship gift. And Death still won't say a word.  [tela: A GIFT FOR DEATH · NO ANSWER]"
-        },
-        {
-          "id": "36–39 s",
-          "fala": "Avengers: Infinity War, 2018, changed the motive.  [tela: THE MOVIE CHANGED THE MOTIVE]"
-        },
-        {
-          "id": "39–42 s",
-          "fala": "Thanos watched his home world, Titan, collapse from overpopulation,  [tela: TITAN · OVERPOPULATION]"
-        },
-        {
-          "id": "42–47 s",
-          "fala": "so he wants balance: half of everyone, chosen at random.  [tela: “BALANCE” · HALF, AT RANDOM]"
-        },
-        {
-          "id": "47–53 s",
-          "fala": "Same snap, different reason. In the comic, love. In the movie, a twisted kind of mercy.  [tela: COMIC: LOVE · FILM: MERCY]"
-        },
-        {
-          "id": "53–59 s",
-          "fala": "And the name is a clue: Starlin came up with Thanos in a college psychology class,  [tela: JIM STARLIN · COLLEGE PSYCH CLASS]"
-        },
-        {
-          "id": "59–62 s",
-          "fala": "from Freud's Thanatos, the death drive.  [tela: FREUD: THANATOS → THANOS (highlight: THANOS)]"
-        },
-        {
-          "id": "62–65 s",
-          "fala": "Which reason is scarier, love or balance? Comment below.  [tela: LOVE OR BALANCE? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Which reason is scarier, love or balance? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -7148,52 +5459,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: The god of thunder once put on a wedding dress, to get his hammer back.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "The god of thunder once put on a wedding dress, to get his hammer back.  [tela: THOR, THE BRIDE (highlight: BRIDE)]"
-        },
-        {
-          "id": "6–9 s",
-          "fala": "The Archive. Myth in 60, number four.  [tela: THE ARCHIVE · MYTH IN 60 #04]"
-        },
-        {
-          "id": "9–21 s",
-          "fala": "It's in an old Norse poem, the Lay of Thrym. Thor wakes up and his hammer, Mjölnir, is gone. The giant Thrym has buried it eight leagues under the earth.  [tela: THE LAY OF THRYM · MJÖLNIR STOLEN]"
-        },
-        {
-          "id": "21–32 s",
-          "fala": "The ransom? A bride: the goddess Freyja. She refuses, furious. So Heimdall suggests dressing Thor as the bride. Veil, keys at the belt, the works. Loki goes as the bridesmaid.  [tela: PLAN: THOR IN A VEIL]"
-        },
-        {
-          "id": "32–44 s",
-          "fala": "At the wedding feast, the bride eats a whole ox and eight salmon, and drinks three casks of mead. Loki explains: Freyja was so eager, she hadn't eaten in eight nights.  [tela: 1 OX · 8 SALMON · 3 CASKS (highlight: 1 OX)]"
-        },
-        {
-          "id": "44–55 s",
-          "fala": "Then Thrym brings out the hammer to bless the marriage, and lays it in the bride's lap. Bad idea. Thor grabs it, and the wedding is over.  [tela: THE HAMMER IN THE BRIDE'S LAP]"
-        },
-        {
-          "id": "55–61 s",
-          "fala": "The poem survives in the Codex Regius, written in Iceland around 1270, more than 750 years ago.  [tela: CODEX REGIUS · ICELAND · c. 1270]"
-        },
-        {
-          "id": "61–65 s",
-          "fala": "What's the funniest myth you know? Comment below.  [tela: FUNNIEST MYTH? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "What's the funniest myth you know? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -7208,52 +5474,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~66 s · 169 palavras. Gancho: In the movies, Moses grows up with a brother who becomes Pharaoh. The Bible never gives him one.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–7 s",
-          "fala": "In the movies, Moses grows up with a brother who becomes Pharaoh. The Bible never gives him one.  [tela: THE BROTHER WHO NEVER EXISTED (highlight: NEVER)]"
-        },
-        {
-          "id": "7–10 s",
-          "fala": "The Archive. Bible Files, number five.  [tela: THE ARCHIVE · BIBLE FILES #05]"
-        },
-        {
-          "id": "10–22 s",
-          "fala": "The Prince of Egypt, 1998: Moses and Rameses race chariots as brothers. The Ten Commandments, 1956: Charlton Heston's Moses and Yul Brynner's Rameses compete for the throne, and for a princess.  [tela: 1998 · 1956: MOSES VS RAMESES]"
-        },
-        {
-          "id": "22–33 s",
-          "fala": "Now open Exodus. Pharaoh's daughter raises Moses. That's it. The pharaoh is never named. Rameses shows up only as the name of a city the Hebrews were forced to build.  [tela: EXODUS 1:11 · 2:10 · PHARAOH NOT NAMED]"
-        },
-        {
-          "id": "33–40 s",
-          "fala": "Moses did have a brother: Aaron, three years older, according to Exodus 7. And a sister, Miriam.  [tela: HIS REAL BROTHER: AARON (highlight: AARON)]"
-        },
-        {
-          "id": "40–49 s",
-          "fala": "Some movie details aren't invented. They're borrowed. Cecil B. DeMille cited ancient historians like Josephus, who wrote that Moses led an Egyptian army against Ethiopia.  [tela: BORROWED FROM JOSEPHUS]"
-        },
-        {
-          "id": "49–58 s",
-          "fala": "And Ridley Scott's Exodus: Gods and Kings, in 2014, turned the plagues into a natural chain reaction: crocodiles, blood-red water, frogs, flies.  [tela: 2014 · PLAGUES AS A CHAIN REACTION]"
-        },
-        {
-          "id": "58–62 s",
-          "fala": "Which movie Moses did you grow up with? Comment below.  [tela: WHICH MOSES? 💬]"
-        },
-        {
-          "id": "62–66 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Which movie Moses did you grow up with? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -7268,52 +5489,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 175 palavras. Gancho: The most heartbreaking scene in Infinity War has no source in the comics. None.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "The most heartbreaking scene in Infinity War has no source in the comics. None.  [tela: VORMIR: NOT IN THE COMICS (highlight: NOT)]"
-        },
-        {
-          "id": "6–8 s",
-          "fala": "The Archive. Comic versus Film, number five.  [tela: THE ARCHIVE · COMIC vs FILM #05]"
-        },
-        {
-          "id": "8–17 s",
-          "fala": "In the movie, Thanos climbs to Vormir, and the Soul Stone demands a sacrifice: someone you love. He throws Gamora off the cliff.  [tela: THE PRICE: SOMEONE YOU LOVE]"
-        },
-        {
-          "id": "17–27 s",
-          "fala": "And the guardian waiting there is the Red Skull, the villain of Captain America: The First Avenger, who vanished when he grabbed the Tesseract.  [tela: THE STONEKEEPER = RED SKULL]"
-        },
-        {
-          "id": "27–38 s",
-          "fala": "None of this is in the comics. In The Thanos Quest, 1990, Thanos takes the gems one by one from the Elders of the Universe, by tricking and beating them.  [tela: THE THANOS QUEST · 1990]"
-        },
-        {
-          "id": "38–47 s",
-          "fala": "The Soul Gem? He frees a cosmic prisoner called the In-Betweener, then takes the gem by force. No cliff. No ritual. No sacrifice.  [tela: NO CLIFF · NO RITUAL · NO SACRIFICE]"
-        },
-        {
-          "id": "47–57 s",
-          "fala": "And in the comics, the Red Skull chases a different cosmic toy: the Cosmic Cube. The movies merged it with the Space Stone as the Tesseract.  [tela: COSMIC CUBE + SPACE STONE = TESSERACT]"
-        },
-        {
-          "id": "57–64 s",
-          "fala": "So the movie invented the scene that made Thanos feel human. Did Vormir make you cry? Be honest.  [tela: THE MOVIE INVENTED IT · DID YOU CRY? 💬]"
-        },
-        {
-          "id": "64–68 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Did Vormir make you cry? Be honest."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -7328,52 +5504,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Five Navy bombers took off from Florida on a training flight. None came back. Neither did the plane sent to find them.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–9 s",
-          "fala": "Five Navy bombers took off from Florida on a training flight. None came back. Neither did the plane sent to find them.  [tela: 5 PLANES + THE RESCUE: GONE (highlight: GONE)]"
-        },
-        {
-          "id": "9–11 s",
-          "fala": "The Archive. Mystery File, number five.  [tela: THE ARCHIVE · MYSTERY FILE #005]"
-        },
-        {
-          "id": "11–21 s",
-          "fala": "December 5, 1945. Flight 19: five TBM Avengers out of Fort Lauderdale, with fourteen men. Their leader, Lieutenant Charles Taylor, radios that his compasses have failed.  [tela: DEC. 5, 1945 · FORT LAUDERDALE · 14 MEN]"
-        },
-        {
-          "id": "21–29 s",
-          "fala": "He believes he's over the Florida Keys and keeps changing course. The last messages are about fuel running out. Then silence.  [tela: “OVER THE KEYS?” · FUEL RUNNING OUT]"
-        },
-        {
-          "id": "29–42 s",
-          "fala": "A Mariner flying boat goes out to search, with thirteen men. It vanishes too. That night, the tanker Gaines Mills reports flames a hundred feet high and a slick of oil and gasoline.  [tela: PBM MARINER · 13 MEN · FLAMES 100 FT HIGH]"
-        },
-        {
-          "id": "42–49 s",
-          "fala": "The Navy first blamed Taylor. His mother fought back, and the report was changed to cause unknown.  [tela: “CAUSE UNKNOWN”]"
-        },
-        {
-          "id": "49–61 s",
-          "fala": "Most likely, the Avengers ran out of fuel and ditched, and the Mariner exploded in midair. But this case built the Bermuda Triangle legend. Spielberg even brought the planes back in Close Encounters.  [tela: VERDICT: PROBABLE · OUT OF FUEL + EXPLOSION]"
-        },
-        {
-          "id": "61–65 s",
-          "fala": "Human error, or something more? Tell me below.  [tela: ERROR OR SOMETHING MORE? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Human error, or something more? Tell me below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
@@ -7388,52 +5519,7 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Ancient Egyptians believed that after death, your heart would be weighed against a single feather.",
       "url": null,
-      "roteiro": [
-        {
-          "id": "0–6 s",
-          "fala": "Ancient Egyptians believed that after death, your heart would be weighed against a single feather.  [tela: YOUR HEART VS. A FEATHER (highlight: FEATHER)]"
-        },
-        {
-          "id": "6–9 s",
-          "fala": "The Archive. Myth in 60, number five.  [tela: THE ARCHIVE · MYTH IN 60 #05]"
-        },
-        {
-          "id": "9–17 s",
-          "fala": "The Papyrus of Hunefer, about 1300 B.C., now in the British Museum. Anubis leads the dead man into the Hall of Judgment.  [tela: PAPYRUS OF HUNEFER · c. 1300 B.C. · BRITISH MUSEUM]"
-        },
-        {
-          "id": "17–31 s",
-          "fala": "On one side of the scale, the heart, which Egyptians believed held your memory and every choice you made. On the other, the feather of Maat, goddess of truth. Thoth, the scribe god, records the result.  [tela: HEART · FEATHER OF MAAT · THOTH]"
-        },
-        {
-          "id": "31–41 s",
-          "fala": "In the same hall, the dead declared the sins they never committed. I have not stolen. I have not lied. Scholars call it the Negative Confession.  [tela: “I HAVE NOT STOLEN. I HAVE NOT LIED.” · SPELL 125]"
-        },
-        {
-          "id": "41–53 s",
-          "fala": "Lighter than the feather? On to the fields of Osiris. Heavier? Ammit is waiting: crocodile head, lion's body, hippo's legs. She eats the heart, and you die a second time.  [tela: AMMIT · THE SECOND DEATH (highlight: AMMIT)]"
-        },
-        {
-          "id": "53–61 s",
-          "fala": "That's why mummies were buried with heart scarabs that plead: O my heart, do not stand up as a witness against me.  [tela: HEART SCARAB · “DO NOT STAND AS A WITNESS AGAINST ME”]"
-        },
-        {
-          "id": "61–65 s",
-          "fala": "Would your heart pass the test? Comment below.  [tela: WOULD YOU PASS? 💬]"
-        },
-        {
-          "id": "65–69 s",
-          "fala": "Like, subscribe and hit the bell for the next file.  [tela: LIKE · SUBSCRIBE · 🔔 NEXT FILE]"
-        },
-        {
-          "id": "pergunta",
-          "fala": "Would your heart pass the test? Comment below."
-        },
-        {
-          "id": "chamada",
-          "fala": "Like, subscribe and hit the bell for the next file."
-        }
-      ],
+      "roteiro": null,
       "revisar": null
     },
     {
