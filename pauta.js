@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T01:16:05-03:00",
+  "checkedAt": "2026-12-24T02:17:02-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T01:16:05-03:00",
+    "lidoEm": "2026-12-24T02:17:01-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 243,
-        "views": 12121,
-        "views7": 1581,
+        "views": 12125,
+        "views7": 1584,
         "videos": 34
       },
       "multiverso": {
-        "inscritos": 266,
-        "views": 33276,
-        "views7": 5928,
+        "inscritos": 267,
+        "views": 33330,
+        "views7": 5982,
         "videos": 36
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18089,
-        "views7": 2807,
+        "views": 18086,
+        "views7": 2806,
         "videos": 23
       },
       "mitologico": {
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 58,
+        "views": 59,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 348,
+        "views": 351,
         "likes": 9,
         "comments": null,
         "data": "20261222"
@@ -330,7 +330,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
         "views": 456,
-        "likes": 8,
+        "likes": 10,
         "comments": null,
         "data": "20261213"
       },
@@ -393,7 +393,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 287,
+        "views": 341,
         "likes": 20,
         "comments": null,
         "data": "20261223"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "IwnuuaAYUxM": {
         "canal": "genesis",
         "titulo": "A estrela de Belém existiu? Testamos as 4 hipóteses",
-        "views": 1,
+        "views": 0,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 209,
+        "views": 207,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -634,7 +634,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
         "views": 165,
-        "likes": 6,
+        "likes": 5,
         "comments": null,
         "data": "20261223"
       },
@@ -666,7 +666,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Qual era o segredo da força de Sansão? #Shorts",
         "views": 4,
-        "likes": null,
+        "likes": 1,
         "comments": null,
         "data": "20261218"
       },
@@ -674,7 +674,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Sansão matou um leão e achou mel dentro dele #Shorts",
         "views": 442,
-        "likes": 8,
+        "likes": 7,
         "comments": null,
         "data": "20261217"
       },
@@ -778,7 +778,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
         "views": 2,
-        "likes": 1,
+        "likes": null,
         "comments": null,
         "data": "20261222"
       },
@@ -5105,8 +5105,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did 9 hikers cut open their tent and run into the snow?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYSTERY FILE #001",
       "date": "2026-12-26T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5120,8 +5120,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Did Egyptian priests turn into Anubis? The mask survived",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYTH IN 60 #01",
       "date": "2026-12-27T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5135,8 +5135,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Was Goliath 9'9\"… or 6'9\"? 📏",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "BIBLE FILES #02",
       "date": "2026-12-28T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5150,8 +5150,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Uncle Ben never said Spider-Man's most famous line",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "COMIC vs FILM #02",
       "date": "2026-12-29T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5165,8 +5165,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "He jumped from a jet with $200,000 and vanished: D.B. Cooper",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYSTERY FILE #002",
       "date": "2026-12-30T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5233,8 +5233,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why does Anubis have a jackal's head? (It may be a wolf)",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYTH IN 60 #02",
       "date": "2026-12-31T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5293,8 +5293,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Doctor Doom's 1962 debut: what did the movies change?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "COMIC vs FILM #03",
       "date": "2027-01-01T21:00:00-03:00",
       "image": "assets/thearchive.webp",
@@ -5308,8 +5308,8 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why is Thursday named after Thor?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYTH IN 60 #03",
       "date": "2027-01-02T21:00:00-03:00",
       "image": "assets/thearchive.webp",
