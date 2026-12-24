@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T19:06:57-03:00",
+  "checkedAt": "2026-12-24T20:07:49-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T19:06:57-03:00",
+    "lidoEm": "2026-12-24T20:07:49-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12279,
-        "views7": 1732,
+        "views": 12280,
+        "views7": 1733,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34209,
-        "views7": 6843,
+        "views": 34323,
+        "views7": 6956,
         "videos": 37
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8193,
-        "views7": 1592,
+        "views": 8192,
+        "views7": 1590,
         "videos": 20
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 114,
+        "views": 117,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "jyX7HolltUQ": {
         "canal": "arquivo",
         "titulo": "Acharam mesmo o avião de Amelia Earhart? #Shorts",
-        "views": 20,
+        "views": 17,
         "likes": 1,
         "comments": null,
         "data": "20261224"
@@ -137,7 +137,7 @@ window.PAUTA = {
       "jghzojCyY0U": {
         "canal": "arquivo",
         "titulo": "Por que a Voyager 1 mandou mensagens sem sentido? #Shorts",
-        "views": 355,
+        "views": 356,
         "likes": 10,
         "comments": null,
         "data": "20261222"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 348,
+        "views": 349,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -401,16 +401,16 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 337,
-        "likes": 18,
+        "views": 366,
+        "likes": 19,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 830,
-        "likes": 26,
+        "views": 910,
+        "likes": 28,
         "comments": null,
         "data": "20261223"
       },
@@ -441,7 +441,7 @@ window.PAUTA = {
       "rJ2HAY-sD7c": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Tony Stark foi adotado #Shorts",
-        "views": 1183,
+        "views": 1186,
         "likes": 23,
         "comments": null,
         "data": "20261219"
@@ -513,7 +513,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1307,
+        "views": 1308,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -817,7 +817,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 57,
+        "views": 58,
         "likes": 2,
         "comments": null,
         "data": "20261214"
@@ -841,7 +841,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 59,
+        "views": 57,
         "likes": 3,
         "comments": null,
         "data": "20261223"
