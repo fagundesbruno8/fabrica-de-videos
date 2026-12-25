@@ -1,25 +1,25 @@
 window.PAUTA = {
-  "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T23:09:58-03:00",
+  "snapshot": "2026-12-25",
+  "checkedAt": "2026-12-25T00:10:37-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T23:09:58-03:00",
+    "lidoEm": "2026-12-25T00:10:37-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12390,
-        "views7": 1415,
+        "views": 12388,
+        "views7": 1413,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 269,
-        "views": 34416,
-        "views7": 5819,
+        "views": 34420,
+        "views7": 5823,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18178,
-        "views7": 2438,
+        "views": 18187,
+        "views7": 2447,
         "videos": 24
       },
       "mitologico": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 121,
+        "views": 119,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 34,
+        "views": 38,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 17,
+        "views": 19,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 56,
+        "views": 63,
         "likes": 3,
         "comments": null,
         "data": "20261224"
