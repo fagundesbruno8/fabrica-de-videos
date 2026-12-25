@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T07:17:09-03:00",
+  "checkedAt": "2026-12-25T08:18:05-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T07:17:09-03:00",
+    "lidoEm": "2026-12-25T08:18:05-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34735,
-        "views7": 6132,
+        "views": 34739,
+        "views7": 6135,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
         "views": 18206,
-        "views7": 2461,
+        "views7": 2460,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8216,
-        "views7": 1487,
+        "views": 8218,
+        "views7": 1489,
         "videos": 20
       }
     },
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 45,
+        "views": 48,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 661,
+        "views": 662,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 71,
+        "views": 70,
         "likes": 4,
         "comments": null,
         "data": "20261224"
@@ -705,7 +705,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5363,
+        "views": 5364,
         "likes": 196,
         "comments": null,
         "data": "20261216"
@@ -841,7 +841,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 62,
+        "views": 64,
         "likes": 3,
         "comments": null,
         "data": "20261223"
