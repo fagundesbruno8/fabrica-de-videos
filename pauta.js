@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T01:41:01-03:00",
+  "checkedAt": "2026-12-25T01:43:05-03:00",
   "metricas": {
     "lidoEm": "2026-12-25T01:11:16-03:00",
     "canais": {
@@ -7442,7 +7442,7 @@ window.PAUTA = {
       "serie": "Comic vs Film",
       "date": "2026-12-25T01:36:00-03:00",
       "image": "assets/thearchive.webp",
-      "note": "Longo L01 (7m14s), aprovado pelo Bruno em 24/12. Programado para 26/12 19:00, mas entrou no ar como estreia em 25/12 às 01:36 sem ação do Claude; decisão do Bruno pendente (manter ou voltar a privado).",
+      "note": "Longo L01 (7m14s), aprovado pelo Bruno em 24/12. Programado para 26/12 19:00; o próprio Bruno mudou para estreia e ele foi ao ar em 25/12 às 01:36. Bruno: \"deixa no ar\".",
       "url": "https://www.youtube.com/watch?v=wQwBh3L5s6k",
       "roteiro": null,
       "revisar": null
