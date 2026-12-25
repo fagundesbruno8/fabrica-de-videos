@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T02:12:22-03:00",
+  "checkedAt": "2026-12-25T03:13:33-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T02:12:22-03:00",
+    "lidoEm": "2026-12-25T03:13:33-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12405,
-        "views7": 1430,
+        "views": 12434,
+        "views7": 1459,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 269,
-        "views": 34574,
-        "views7": 5976,
+        "views": 34615,
+        "views7": 6017,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18191,
-        "views7": 2449,
+        "views": 18196,
+        "views7": 2452,
         "videos": 24
       },
       "mitologico": {
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 273,
+        "views": 302,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 41,
+        "views": 45,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,8 +401,8 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 530,
-        "likes": 25,
+        "views": 567,
+        "likes": 26,
         "comments": null,
         "data": "20261224"
       },
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 19,
+        "views": 22,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -650,7 +650,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
         "views": 64,
-        "likes": 4,
+        "likes": 3,
         "comments": null,
         "data": "20261224"
       },
@@ -705,7 +705,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5361,
+        "views": 5363,
         "likes": 196,
         "comments": null,
         "data": "20261216"
