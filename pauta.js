@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T22:10:20-03:00",
+  "checkedAt": "2026-12-24T23:09:58-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T22:09:21-03:00",
+    "lidoEm": "2026-12-24T23:09:58-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12398,
-        "views7": 1424,
+        "views": 12390,
+        "views7": 1415,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 269,
-        "views": 34411,
-        "views7": 5816,
+        "views": 34416,
+        "views7": 5819,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18177,
+        "views": 18178,
         "views7": 2438,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8202,
+        "views": 8204,
         "views7": 1476,
         "videos": 20
       }
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 117,
+        "views": 121,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -81,7 +81,7 @@ window.PAUTA = {
       "Tq0qVi0OIXQ": {
         "canal": "arquivo",
         "titulo": "As nuvens que salvaram uma cidade da bomba",
-        "views": 9,
+        "views": 10,
         "likes": 2,
         "comments": null,
         "data": "20261203"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 286,
+        "views": 273,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 420,
+        "views": 421,
         "likes": 20,
         "comments": null,
         "data": "20261224"
@@ -409,7 +409,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 943,
+        "views": 945,
         "likes": 29,
         "comments": null,
         "data": "20261223"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1221,
+        "views": 1222,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1789,
+        "views": 1790,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 485,
+        "views": 486,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -825,7 +825,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 70,
+        "views": 72,
         "likes": 7,
         "comments": null,
         "data": "20261210"
