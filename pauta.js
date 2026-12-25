@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T05:15:22-03:00",
+  "checkedAt": "2026-12-25T06:16:15-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T05:15:22-03:00",
+    "lidoEm": "2026-12-25T06:16:15-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12441,
-        "views7": 1466,
+        "views": 12442,
+        "views7": 1467,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34691,
-        "views7": 6090,
+        "views": 34606,
+        "views7": 6003,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18205,
-        "views7": 2460,
+        "views": 18206,
+        "views7": 2462,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8214,
-        "views7": 1486,
+        "views": 8215,
+        "views7": 1487,
         "videos": 20
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "O7kXXj70xRk": {
         "canal": "arquivo",
         "titulo": "Hiroo Onoda: 29 anos na selva por uma guerra que já tinha acabado",
-        "views": 1,
+        "views": 2,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 661,
+        "views": 662,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -401,8 +401,8 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 632,
-        "likes": 25,
+        "views": 544,
+        "likes": 26,
         "comments": null,
         "data": "20261224"
       },
@@ -425,7 +425,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 574,
+        "views": 575,
         "likes": 22,
         "comments": null,
         "data": "20261222"
@@ -505,7 +505,7 @@ window.PAUTA = {
       "efmeSGBwVuQ": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino #Shorts",
-        "views": 3070,
+        "views": 3071,
         "likes": 83,
         "comments": null,
         "data": "20261211"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 487,
+        "views": 486,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 71,
+        "views": 73,
         "likes": 4,
         "comments": null,
         "data": "20261224"
@@ -857,7 +857,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 97,
+        "views": 98,
         "likes": 3,
         "comments": null,
         "data": "20261220"
