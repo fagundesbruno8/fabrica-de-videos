@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T01:58:43-03:00",
+  "checkedAt": "2026-12-25T02:12:22-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T01:11:16-03:00",
+    "lidoEm": "2026-12-25T02:12:22-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12424,
-        "views7": 1449,
+        "views": 12405,
+        "views7": 1430,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 269,
-        "views": 34542,
-        "views7": 5945,
+        "views": 34574,
+        "views7": 5976,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18185,
-        "views7": 2445,
+        "views": 18191,
+        "views7": 2449,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8204,
-        "views7": 1476,
+        "views": 8211,
+        "views7": 1483,
         "videos": 20
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 119,
+        "views": 122,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 295,
+        "views": 273,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 42,
+        "views": 41,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 349,
+        "views": 352,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -401,8 +401,8 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 501,
-        "likes": 24,
+        "views": 530,
+        "likes": 25,
         "comments": null,
         "data": "20261224"
       },
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1790,
+        "views": 1791,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 17,
+        "views": 19,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -625,7 +625,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 26,
+        "views": 28,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -649,8 +649,8 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 63,
-        "likes": 3,
+        "views": 64,
+        "likes": 4,
         "comments": null,
         "data": "20261224"
       },
@@ -689,7 +689,7 @@ window.PAUTA = {
       "qm95zF9iY1Q": {
         "canal": "genesis",
         "titulo": "Qual era o segredo da força de Sansão? #Shorts",
-        "views": 3,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -833,7 +833,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 17,
+        "views": 24,
         "likes": 3,
         "comments": null,
         "data": "20261224"
