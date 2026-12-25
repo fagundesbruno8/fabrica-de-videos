@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T22:01:43-03:00",
+  "checkedAt": "2026-12-24T22:03:55-03:00",
   "metricas": {
     "lidoEm": "2026-12-24T21:30:58-03:00",
     "canais": {
@@ -6925,7 +6925,48 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: o homem que fez a Pedra Filosofal em Harry Potter existiu, e a lápide dele está num museu de Paris.\nProva na tela: a lápide de Nicolas Flamel (morto em 1418), no Musée de Cluny (domínio público), ao lado da capa do livro de 1997 e do pôster ou trailer oficial da série.\nVirada: o Flamel real era escrivão e livreiro. A fama de alquimista só veio em 1612, quase 200 anos depois da morte dele, com um livro atribuído a ele.\nQuadro no padrão das Joias, livro × história: época, profissão, alquimia, imortalidade. Pergunta no fim: \"E você, acha que ele achou a pedra?\"\nEm alta: a série da HBO estreia em 25/12/2026 (A Pedra Filosofal), com episódios semanais até fevereiro. Também serve para o The Archive em inglês.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Em Rárri Póter e a Pedra Filosofal, quem criou a pedra se chama Nicolau Flamel. No livro, ele tem seiscentos e sessenta e cinco anos. E ele existiu de verdade.  [tela: O CRIADOR DA PEDRA FILOSOFAL EXISTIU? · capa do livro (1997) + pôster da série da HBO]"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Livro contra história, número um."
+        },
+        {
+          "id": "02",
+          "fala": "O Nicolau Flamel de verdade viveu em Paris e morreu em mil quatrocentos e dezoito. Era escrivão e vendia livros, perto da igreja de Sân-Jác.  [tela: PARIS · 1418 · foto da Torre Saint-Jacques (domínio público)]"
+        },
+        {
+          "id": "03",
+          "fala": "Ficou rico, doou dinheiro pra igrejas e hospitais, e mandou fazer a própria lápide."
+        },
+        {
+          "id": "04",
+          "fala": "Essa lápide ainda existe. Hoje ela fica no Museu de Clunî, em Paris.  [tela: A PROVA · foto da lápide de Nicolas Flamel no Musée de Cluny (Commons)]"
+        },
+        {
+          "id": "05",
+          "fala": "A fama de alquimista só veio quase duzentos anos depois, em mil seiscentos e doze, com um livro atribuído a ele que dizia que o Flamel tinha achado a pedra filosofal.  [tela: 1612 · O LIVRO QUE CRIOU A LENDA]"
+        },
+        {
+          "id": "06",
+          "fala": "Livro contra história: no livro, seiscentos e sessenta e cinco anos e a pedra. Na vida real, um escrivão rico e uma lápide no museu.  [tela: quadro LIVRO × HISTÓRIA no padrão das Joias]"
+        },
+        {
+          "id": "07",
+          "fala": "E a série nova da HBO estreou no Natal, começando justamente pela Pedra Filosofal.  [tela: pôster/trailer oficial da série, pequeno]"
+        },
+        {
+          "id": "08",
+          "fala": "E você, acha que ele achou a pedra? Comenta aí!  [tela: COMENTA AÍ!]"
+        },
+        {
+          "id": "09",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -6940,7 +6981,48 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s, no formato do Sukuna (ANIME × MITO 01). Gancho: o Goku não nasceu no Japão. Ele é o Rei Macaco Sun Wukong (Son Goku em japonês), de Jornada ao Oeste, um livro chinês de 1592.\nProva na tela: uma ilustração antiga do Sun Wukong (domínio público) ao lado de uma imagem oficial pequena do Goku.\nComparativo no padrão das Joias, com cada item entrando quando é citado: o bastão que estica, a nuvem voadora, o rabo de macaco, o porco guloso (Zhu Bajie e Oolong) e a viagem ao Oeste (o monge e a Bulma). No fim, o quadro parado.\nVirada: o próprio Toriyama contou que partiu do livro e depois largou a história.\nEm alta: Dragon Ball Xenoverse 3 foi revelado em 2026 e sai em 2027. Também serve para o The Archive.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "O Gokú não nasceu no Japão. Ele está num livro chinês de mil quinhentos e noventa e dois.  [tela: O GOKU ESTÁ NUM LIVRO DE 1592? · ilustração antiga do Rei Macaco (domínio público) + imagem oficial pequena do Goku]"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Anime contra mito, número três."
+        },
+        {
+          "id": "02",
+          "fala": "O livro é Jornada ao Oeste. O herói é o Rei Macaco, Sun Ukóng. E em japonês, esse nome se lê Son Gokú.  [tela: 孫悟空 · SUN WUKONG = SON GOKU]"
+        },
+        {
+          "id": "03",
+          "fala": "Agora compara. O Rei Macaco tem um bastão mágico que estica: o Gokú também. Ele voa numa nuvem: a nuvem voadora do Gokú. Ele tem rabo de macaco: o Gokú criança também.  [tela: comparativo no padrão das Joias: bastão, nuvem, rabo]"
+        },
+        {
+          "id": "04",
+          "fala": "No livro, um monge viaja pro oeste atrás de escrituras sagradas, com um porco guloso, o Djú Batjiê. No Dragon Ball, a Búlma viaja atrás das esferas, e aparece o Úlong, um porco.  [tela: MONGE × BULMA · ZHU BAJIE × OOLONG]"
+        },
+        {
+          "id": "05",
+          "fala": "O próprio Akíra Toriiáma contou que começou baseando a história no livro, e depois foi largando.  [tela: foto/arte oficial pequena · Akira Toriyama]"
+        },
+        {
+          "id": "06",
+          "fala": "Por isso o Gokú é um macaco que quase ninguém percebe: o rabo, a força, o bastão e a nuvem vieram de quatrocentos anos atrás.  [tela: quadro final parado]"
+        },
+        {
+          "id": "07",
+          "fala": "E a franquia ganha um jogo novo em dois mil e vinte e sete, o Xenovérse três.  [tela: Dragon Ball Xenoverse 3 · imagem oficial]"
+        },
+        {
+          "id": "08",
+          "fala": "Você já sabia que o Gokú era o Rei Macaco? Comenta aí!  [tela: COMENTA AÍ!]"
+        },
+        {
+          "id": "09",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -6955,7 +7037,44 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: em 16/12/1997, um episódio de Pokémon mandou centenas de crianças japonesas ao hospital, e quem levou a culpa foi o Porygon.\nProva na tela: manchetes de jornal da época e os números oficiais. O episódio nunca mais foi exibido e o anime ficou meses fora do ar.\nVirada: o clarão que causou as convulsões veio do ataque do Pikachu, não do Porygon. Mesmo assim, o Porygon e as evoluções dele nunca mais tiveram papel no anime (conferir as pontas).\nFecho: o aviso \"assista em lugar iluminado e longe da tela\" nasceu desse caso (conferir). Pergunta: \"Você lembra desse aviso?\"\nSem trecho do episódio, só manchete e cartela. Em alta: Pokémon fez 30 anos em 2026, e Pokémon: The Beginning chegou à HBO Max em 15/12. Também cabe no Arquivo Inexplicado.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Em dezesseis de dezembro de mil novecentos e noventa e sete, um episódio de Pokémon mandou centenas de crianças japonesas pro hospital. E quem levou a culpa foi o Pórigon.  [tela: POR QUE O PORYGON SUMIU? · manchetes de jornal de 1997]"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Arquivo retrô, número um."
+        },
+        {
+          "id": "02",
+          "fala": "O episódio se chamava Soldado Elétrico Pórigon. Numa cena, o Pikatchú solta um choque, e a tela pisca em vermelho e azul por alguns segundos.  [tela: sem trecho do episódio: só cartela das cores piscando (aviso de luz)]"
+        },
+        {
+          "id": "03",
+          "fala": "Milhares de crianças passaram mal, com dor de cabeça e enjoo, e algumas tiveram convulsões. Centenas foram levadas pro hospital.  [tela: OS NÚMEROS · manchetes]"
+        },
+        {
+          "id": "04",
+          "fala": "O episódio nunca mais passou, e o anime ficou quatro meses fora do ar.  [tela: DEZ. 1997 → ABR. 1998]"
+        },
+        {
+          "id": "05",
+          "fala": "A virada: o clarão veio do ataque do Pikatchú, não do Pórigon. Mesmo assim, o Pórigon quase nunca mais apareceu no anime, e as evoluções dele nunca ganharam episódio.  [tela: carimbo INOCENTE? · arte oficial pequena do Porygon]"
+        },
+        {
+          "id": "06",
+          "fala": "E foi depois desse caso que virou regra no Japão o aviso no começo dos desenhos: assista num lugar iluminado e longe da tela.  [tela: o aviso · cartela]"
+        },
+        {
+          "id": "07",
+          "fala": "Você lembra desse aviso? Comenta aí!  [tela: COMENTA AÍ!]"
+        },
+        {
+          "id": "08",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -6970,7 +7089,48 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: o filme que mais inspirou George Lucas não é de ficção científica. É A Fortaleza Escondida (1958), do Akira Kurosawa.\nProva na tela: o pôster japonês do filme, o pôster de Star Wars (1977) e a fala do próprio Lucas.\nComparativo no padrão das Joias: os dois camponeses que brigam o tempo todo (que viram R2-D2 e C-3PO), a princesa disfarçada (Leia), o general veterano (Obi-Wan) e a história contada do ponto de vista dos mais fracos.\nBônus: \"Jedi\" lembra \"jidaigeki\", o gênero dos filmes de samurai (conferir a fonte). Pergunta: \"Você já viu o filme do Kurosawa?\"\nEm alta: Star Wars faz 50 anos em maio de 2027, com relançamento no cinema, e Starfighter estreia em 28/05/2027. Se usar trecho oficial, o Short fica com até 60 s. Também serve para o The Archive.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "O filme que mais inspirou Star Wars não é de ficção científica. É um filme de samurai de mil novecentos e cinquenta e oito.  [tela: STAR WARS NASCEU DE UM FILME DE SAMURAI? · pôster japonês de 1958 × pôster de 1977]"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Origens, número dois."
+        },
+        {
+          "id": "02",
+          "fala": "O nome é A Fortaleza Escondida, do Akíra Kurossáua. E o próprio Djórdj Lúcas já contou que pegou ideias dele.  [tela: A FORTALEZA ESCONDIDA · 1958 · foto livre do George Lucas]"
+        },
+        {
+          "id": "03",
+          "fala": "Compara: no filme do Kurossáua, a história é contada por dois camponeses atrapalhados que brigam o tempo todo. Em Star Wars, são o Ártu-Détu e o Ci-Trípio.  [tela: comparativo no padrão das Joias]"
+        },
+        {
+          "id": "04",
+          "fala": "Tem uma princesa fugindo disfarçada, como a Lêia. E um general veterano que protege ela, como o Óbi-Uan.  [tela: PRINCESA × LEIA · GENERAL × OBI-WAN]"
+        },
+        {
+          "id": "05",
+          "fala": "O Lúcas chegou a pensar no ator desse general, o Toshíro Mifúne, pra fazer o Óbi-Uan.  [tela: foto do Toshiro Mifune (livre)]"
+        },
+        {
+          "id": "06",
+          "fala": "E tem fã que aponta: a palavra Djedái lembra djidáigueki, o nome japonês dos filmes de samurai.  [tela: JEDI ← JIDAIGEKI? (teoria de fã)]"
+        },
+        {
+          "id": "07",
+          "fala": "Em dois mil e vinte e sete, Star Wars faz cinquenta anos, com relançamento no cinema.  [tela: 50 ANOS · 1977–2027]"
+        },
+        {
+          "id": "08",
+          "fala": "Você já viu o filme do Kurossáua? Comenta aí!  [tela: COMENTA AÍ!]"
+        },
+        {
+          "id": "09",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -6985,7 +7145,44 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: em Demon Slayer, os caçadores escondem as espadas da polícia. Isso tem base real: desde 1876, andar de espada em público era proibido no Japão.\nProva na tela: o decreto Haitōrei, de 28/03/1876, e fotos de época da era Meiji (domínio público).\nLinha do tempo no padrão das Joias: 1868, começa a era Meiji. 1876, a lei das espadas. 1877, a Rebelião de Satsuma, a última dos samurais. 1912 a 1926, a era Taishō, quando se passa o anime.\nFecho: é por isso que a Tropa de Caçadores de Onis não é oficial. Pergunta: \"Você sabia dessa lei?\"\nEm alta: Castelo Infinito liderou o ranking de anime da Netflix em outubro de 2026. Só imagem oficial pequena, sem redesenhar personagem.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Em Demon Slayer, os caçadores de onis escondem as espadas da polícia. E isso tem base real: no Japão daquela época, andar de espada era crime.  [tela: ANDAR DE ESPADA ERA CRIME? · imagem oficial pequena do anime]"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Anime contra história, número um."
+        },
+        {
+          "id": "02",
+          "fala": "Em vinte e oito de março de mil oitocentos e setenta e seis, o governo Mêidji proibiu andar armado de espada em público. A lei se chamava Raitôrei.  [tela: O DECRETO HAITŌREI · 28/03/1876 (documento/foto de época, domínio público)]"
+        },
+        {
+          "id": "03",
+          "fala": "Era o fim dos samurais. No ano seguinte, eles se revoltaram em Satsúma, e perderam.  [tela: 1877 · A REBELIÃO DE SATSUMA]"
+        },
+        {
+          "id": "04",
+          "fala": "O Demon Slayer se passa décadas depois, na era Taixô, entre mil novecentos e doze e mil novecentos e vinte e seis.  [tela: linha do tempo 1868 → 1876 → 1877 → 1912–1926]"
+        },
+        {
+          "id": "05",
+          "fala": "Por isso a Tropa de Caçadores de Onis não é oficial: o governo nem reconhece. E por isso, no arco do Trem Infinito, os guardas da estação correm atrás do Inossúke e do Zenítsu: eles estavam armados.  [tela: trecho oficial curto do Trem Infinito em janela (Short ≤ 60 s se usar trecho)]"
+        },
+        {
+          "id": "06",
+          "fala": "E o Castelo Infinito liderou o ranking de anime da Netflix em outubro."
+        },
+        {
+          "id": "07",
+          "fala": "Você sabia dessa lei? Comenta aí!  [tela: COMENTA AÍ!]"
+        },
+        {
+          "id": "08",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
@@ -7000,7 +7197,44 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: todo mundo jura que o Digimon foi uma cópia do Pokémon. A prova diz outra coisa.\nLinha do tempo no padrão das Joias, item por item: Pokémon Red/Green (fev/1996, Game Boy), Tamagotchi (nov/1996, Bandai), Digital Monster, o \"Tamagotchi de menino\" (jun/1997, Bandai), o anime Pokémon (abr/1997) e o anime Digimon Adventure (mar/1999).\nProva na tela: foto do bichinho virtual de 1997 ao lado do Tamagotchi.\nVirada: o Digimon nasceu do Tamagotchi, com luta entre aparelhos, e só virou anime depois do sucesso do Pokémon. No fim, o quadro Pokémon × Digimon.\nPergunta: \"Time Pokémon ou time Digimon?\" (deve render comentário). Em alta: o Digimon tem anime novo previsto para 2027 e faz 30 anos em junho de 2027.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
       "url": null,
-      "roteiro": null,
+      "roteiro": [
+        {
+          "id": "00",
+          "fala": "Todo mundo jura que o Dígimon copiou o Pokémon. A prova está num brinquedo de mil novecentos e noventa e sete.  [tela: DIGIMON COPIOU POKÉMON? · foto do Digital Monster de 1997]"
+        },
+        {
+          "id": "01",
+          "fala": "Arquivo Multiverso. Arquivo retrô, número dois."
+        },
+        {
+          "id": "02",
+          "fala": "Linha do tempo. Fevereiro de noventa e seis: Pokémon Red e Green, no Game Boy. Novembro de noventa e seis: o Tamagótchi, da Bandái. Junho de noventa e sete: o Digital Monster, também da Bandái.  [tela: linha do tempo no padrão das Joias (cada data entra quando citada)]"
+        },
+        {
+          "id": "03",
+          "fala": "O Digital Monster era o Tamagótchi pra meninos: um bichinho virtual que você criava, mas que lutava com o bichinho do amigo, ligando um aparelho no outro.  [tela: TAMAGOTCHI × DIGITAL MONSTER]"
+        },
+        {
+          "id": "04",
+          "fala": "O desenho do Pokémon estreou em abril de noventa e sete. O do Dígimon, Digimon Adventure, só em março de noventa e nove.  [tela: ANIME: ABR. 1997 × MAR. 1999]"
+        },
+        {
+          "id": "05",
+          "fala": "Então a resposta: o Dígimon nasceu do Tamagótchi, não do Pokémon. Mas virou desenho depois do sucesso do Pokémon.  [tela: quadro final parado]"
+        },
+        {
+          "id": "06",
+          "fala": "E em dois mil e vinte e sete, o Dígimon faz trinta anos, com anime novo a caminho."
+        },
+        {
+          "id": "07",
+          "fala": "Time Pokémon ou time Dígimon? Comenta aí!  [tela: COMENTA AÍ!]"
+        },
+        {
+          "id": "08",
+          "fala": "Curte, se inscreve e ativa o sininho."
+        }
+      ],
       "revisar": null
     },
     {
