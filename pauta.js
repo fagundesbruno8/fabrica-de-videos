@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T20:07:49-03:00",
+  "checkedAt": "2026-12-24T21:08:33-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T20:07:49-03:00",
+    "lidoEm": "2026-12-24T21:08:33-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 244,
-        "views": 12280,
-        "views7": 1733,
+        "views": 12377,
+        "views7": 1403,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34323,
-        "views7": 6956,
+        "views": 34339,
+        "views7": 5745,
         "videos": 37
       },
       "genesis": {
         "inscritos": 99,
-        "views": 18158,
-        "views7": 2861,
+        "views": 18175,
+        "views7": 2436,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
         "views": 8192,
-        "views7": 1590,
+        "views7": 1467,
         "videos": 20
       }
     },
@@ -121,15 +121,15 @@ window.PAUTA = {
       "jyX7HolltUQ": {
         "canal": "arquivo",
         "titulo": "Acharam mesmo o avião de Amelia Earhart? #Shorts",
-        "views": 17,
-        "likes": 1,
+        "views": 50,
+        "likes": 2,
         "comments": null,
         "data": "20261224"
       },
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 200,
+        "views": 265,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -225,7 +225,7 @@ window.PAUTA = {
       "iq-VZuGsO7U": {
         "canal": "arquivo",
         "titulo": "306 pessoas sumiram sem pedir socorro: o USS Cyclops #Shorts",
-        "views": 3920,
+        "views": 3919,
         "likes": 439,
         "comments": null,
         "data": "20261210"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 33,
+        "views": 34,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 366,
+        "views": 382,
         "likes": 19,
         "comments": null,
         "data": "20261224"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1221,
+        "views": 1220,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 39,
+        "views": 56,
         "likes": 3,
         "comments": null,
         "data": "20261224"
