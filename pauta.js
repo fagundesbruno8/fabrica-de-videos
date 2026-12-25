@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T22:09:21-03:00",
+  "checkedAt": "2026-12-24T22:10:20-03:00",
   "metricas": {
     "lidoEm": "2026-12-24T22:09:21-03:00",
     "canais": {
@@ -7422,8 +7422,8 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O pai proibido do Shang-Chi: a origem completa do herói",
       "format": "Episódio",
-      "status": "producao",
-      "stage": "render",
+      "status": "em_revisao",
+      "stage": "revisao",
       "serie": "Origens",
       "date": null,
       "image": "assets/multiverso.webp",
