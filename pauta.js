@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T01:43:05-03:00",
+  "checkedAt": "2026-12-25T01:58:43-03:00",
   "metricas": {
     "lidoEm": "2026-12-25T01:11:16-03:00",
     "canais": {
@@ -7257,13 +7257,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "ORIGENS Nº 03",
       "date": "2026-12-26T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s, na série Origens. Gancho: o pai original do Shang-Chi é um vilão que a Marvel não pode mais citar.\nProva na tela: a capa de Special Marvel Edition #15 (dez/1973), a 1ª aparição, criada por Steve Englehart e Jim Starlin (o mesmo do Thanos) na febre do kung fu de 1973 (Operação Dragão, do Bruce Lee), e a capa do romance de Fu Manchu, de Sax Rohmer (1913, domínio público).\nVirada: nas HQs, ele era filho do Fu Manchu. A Marvel perdeu os direitos do personagem nos anos 80, e o pai ficou sem nome até virar Zheng Zu. O filme de 2021 trocou o pai pelo Wenwu, o Mandarim dos Dez Anéis.\nComparativo no padrão das Joias: pai na HQ × pai no filme, os anéis, a origem. Pergunta: \"Você sabia que ele era filho do Fu Manchu?\"\nEm alta: o Shang-Chi voltou em Vingadores: Doutor Destino (nos cinemas desde 18/12), e um dos trechos mostrados à imprensa tem ele contra o Gambit na Mansão X. O Simu Liu também segue falando do Shang-Chi 2. Pedido do Bruno em 24/12 (\"virou meio hypado por causa do ator\"). Também serve para o The Archive em inglês.\nSugestão: 28/12 às 18h (2º horário do teste) ou o horário das 12h de 09/01, que ficou livre.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/CO6sXUTihsQ",
       "roteiro": null,
       "revisar": null
     },
@@ -7422,13 +7422,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O pai proibido do Shang-Chi: a origem completa do herói",
       "format": "Episódio",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "Origens",
-      "date": null,
+      "date": "2026-12-29T19:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Longo de ~5 min (pedido do Bruno em 24/12: \"faz um de 5 minutos o Shang-Chi agora\"). 6 capítulos: a febre do kung fu (1973), o vilão emprestado (Fu Manchu), a estreia, os anos de ouro (Moench/Gulacy), o pai que sumiu (direitos, Zheng Zu, Hickman, Gene Luen Yang, os Dez Anéis em 2022) e o cinema (tuítes do Simu Liu, Wenwu). Comparativo HQ × filme no padrão das Joias. Títulos A/B: \"O pai proibido do Shang-Chi: a origem completa do herói\" × \"Shang-Chi nasceu filho de um vilão que a Marvel não pode citar\". Short de apoio: \"O pai original do Shang-Chi…\" (26/12).",
-      "url": null,
+      "url": "https://www.youtube.com/watch?v=9kQOe_WtRVs",
       "roteiro": null,
       "revisar": null
     },
@@ -7444,6 +7444,21 @@ window.PAUTA = {
       "image": "assets/thearchive.webp",
       "note": "Longo L01 (7m14s), aprovado pelo Bruno em 24/12. Programado para 26/12 19:00; o próprio Bruno mudou para estreia e ele foi ao ar em 25/12 às 01:36. Bruno: \"deixa no ar\".",
       "url": "https://www.youtube.com/watch?v=wQwBh3L5s6k",
+      "roteiro": null,
+      "revisar": null
+    },
+    {
+      "id": "pauta-c6e7895c943858aa8eec66ebd677f5a2",
+      "channel": "genesis",
+      "title": "A estrela de Belém fez o que nenhuma estrela faz?",
+      "format": "Short",
+      "status": "agendado",
+      "stage": "agendado",
+      "serie": "Ficha rápida",
+      "date": "2026-12-25T12:00:00-03:00",
+      "image": "assets/genesis.webp",
+      "note": "Short s25ge (62,8 s), lote 2212. Bruno aprovou em 25/12 (\"sim manda ver\"); capa \"A ESTRELA QUE PAROU?\".",
+      "url": "https://www.youtube.com/shorts/Q73HCG_s2Q4",
       "roteiro": null,
       "revisar": null
     }
