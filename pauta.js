@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T22:03:55-03:00",
+  "checkedAt": "2026-12-24T22:09:21-03:00",
   "metricas": {
-    "lidoEm": "2026-12-24T21:30:58-03:00",
+    "lidoEm": "2026-12-24T22:09:21-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12312,
-        "views7": 1338,
+        "views": 12398,
+        "views7": 1424,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 269,
-        "views": 34339,
-        "views7": 5745,
+        "views": 34411,
+        "views7": 5816,
         "videos": 37
       },
       "genesis": {
-        "inscritos": 101,
+        "inscritos": 102,
         "views": 18177,
         "views7": 2438,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8195,
-        "views7": 1470,
+        "views": 8202,
+        "views7": 1476,
         "videos": 20
       }
     },
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 200,
+        "views": 286,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -401,16 +401,16 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 382,
-        "likes": 19,
+        "views": 420,
+        "likes": 20,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 910,
-        "likes": 28,
+        "views": 943,
+        "likes": 29,
         "comments": null,
         "data": "20261223"
       },
@@ -545,7 +545,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1220,
+        "views": 1221,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -618,7 +618,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
         "views": 17,
-        "likes": 1,
+        "likes": 2,
         "comments": null,
         "data": "20261218"
       },
@@ -825,7 +825,7 @@ window.PAUTA = {
       "3_dMvL47mWA": {
         "canal": "mitologico",
         "titulo": "O Thor de verdade não era loiro",
-        "views": 69,
+        "views": 70,
         "likes": 7,
         "comments": null,
         "data": "20261210"
@@ -833,7 +833,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 11,
+        "views": 17,
         "likes": 3,
         "comments": null,
         "data": "20261224"
