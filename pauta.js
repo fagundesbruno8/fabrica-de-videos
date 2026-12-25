@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T01:24:18-03:00",
+  "checkedAt": "2026-12-25T01:41:01-03:00",
   "metricas": {
     "lidoEm": "2026-12-25T01:11:16-03:00",
     "canais": {
@@ -6454,13 +6454,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Is Hercules in the Bible?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "BIBLE FILES #03",
       "date": "2027-01-03T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 174 palavras. Gancho: Hercules is named in the Bible. You just won't find him in most Protestant Bibles.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/vAENsP15Ax4",
       "roteiro": [
         {
           "id": "0–6 s",
@@ -6518,13 +6518,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Thanos snap his fingers? Comic vs. movie",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "COMIC vs FILM #04",
       "date": "2027-01-04T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 171 palavras. Gancho: In the movie, Thanos snaps to save the universe. In the comic, he snaps to impress a woman.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/7YpJuE11a3A",
       "roteiro": [
         {
           "id": "0–4 s",
@@ -6618,13 +6618,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Thor wear a wedding dress?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYTH IN 60 #04",
       "date": "2027-01-05T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: The god of thunder once put on a wedding dress, to get his hammer back.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/WO2p-d0DOlo",
       "roteiro": [
         {
           "id": "0–6 s",
@@ -6678,13 +6678,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "What did Hollywood invent about Moses?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "BIBLE FILES #04",
       "date": "2027-01-06T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~66 s · 169 palavras. Gancho: In the movies, Moses grows up with a brother who becomes Pharaoh. The Bible never gives him one.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/9xNJOLLzezM",
       "roteiro": [
         {
           "id": "0–7 s",
@@ -6738,13 +6738,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "The Vormir scene doesn't exist in the comics",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "COMIC vs FILM #05",
       "date": "2027-01-07T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~68 s · 175 palavras. Gancho: The most heartbreaking scene in Infinity War has no source in the comics. None.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/66COdnRh09w",
       "roteiro": [
         {
           "id": "0–6 s",
@@ -6798,13 +6798,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Flight 19 vanish, and the rescue plane too?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYSTERY FILE #003",
       "date": "2027-01-08T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Five Navy bombers took off from Florida on a training flight. None came back. Neither did the plane sent to find them.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/vgyWXMumm4U",
       "roteiro": [
         {
           "id": "0–9 s",
@@ -6858,13 +6858,13 @@ window.PAUTA = {
       "channel": "thearchive",
       "title": "Why did Egyptians weigh your heart against a feather?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MYTH IN 60 #05",
       "date": "2027-01-09T21:00:00-03:00",
       "image": "assets/thearchive.webp",
       "note": "Short · ~69 s · 176 palavras. Gancho: Ancient Egyptians believed that after death, your heart would be weighed against a single feather.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/1Efh5vew4AI",
       "roteiro": [
         {
           "id": "0–6 s",
@@ -7429,6 +7429,21 @@ window.PAUTA = {
       "image": "assets/multiverso.webp",
       "note": "Longo de ~5 min (pedido do Bruno em 24/12: \"faz um de 5 minutos o Shang-Chi agora\"). 6 capítulos: a febre do kung fu (1973), o vilão emprestado (Fu Manchu), a estreia, os anos de ouro (Moench/Gulacy), o pai que sumiu (direitos, Zheng Zu, Hickman, Gene Luen Yang, os Dez Anéis em 2022) e o cinema (tuítes do Simu Liu, Wenwu). Comparativo HQ × filme no padrão das Joias. Títulos A/B: \"O pai proibido do Shang-Chi: a origem completa do herói\" × \"Shang-Chi nasceu filho de um vilão que a Marvel não pode citar\". Short de apoio: \"O pai original do Shang-Chi…\" (26/12).",
       "url": null,
+      "roteiro": null,
+      "revisar": null
+    },
+    {
+      "id": "pauta-f14a860118705fa39ce413007158c52c",
+      "channel": "thearchive",
+      "title": "Everything the Movies Changed About Thanos",
+      "format": "Episódio",
+      "status": "publicado",
+      "stage": "publicado",
+      "serie": "Comic vs Film",
+      "date": "2026-12-25T01:36:00-03:00",
+      "image": "assets/thearchive.webp",
+      "note": "Longo L01 (7m14s), aprovado pelo Bruno em 24/12. Programado para 26/12 19:00, mas entrou no ar como estreia em 25/12 às 01:36 sem ação do Claude; decisão do Bruno pendente (manter ou voltar a privado).",
+      "url": "https://www.youtube.com/watch?v=wQwBh3L5s6k",
       "roteiro": null,
       "revisar": null
     }
