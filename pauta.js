@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T04:14:33-03:00",
+  "checkedAt": "2026-12-25T05:15:22-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T04:14:33-03:00",
+    "lidoEm": "2026-12-25T05:15:22-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12428,
-        "views7": 1453,
+        "views": 12441,
+        "views7": 1466,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34674,
-        "views7": 6076,
+        "views": 34691,
+        "views7": 6090,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18194,
-        "views7": 2449,
+        "views": 18205,
+        "views7": 2460,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8212,
-        "views7": 1483,
+        "views": 8214,
+        "views7": 1486,
         "videos": 20
       }
     },
@@ -33,7 +33,7 @@ window.PAUTA = {
       "O7kXXj70xRk": {
         "canal": "arquivo",
         "titulo": "Hiroo Onoda: 29 anos na selva por uma guerra que já tinha acabado",
-        "views": 2,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "jyX7HolltUQ": {
         "canal": "arquivo",
         "titulo": "Acharam mesmo o avião de Amelia Earhart? #Shorts",
-        "views": 64,
+        "views": 70,
         "likes": 2,
         "comments": null,
         "data": "20261224"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 295,
+        "views": 303,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 41,
+        "views": 48,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 31,
+        "views": 33,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 629,
+        "views": 632,
         "likes": 25,
         "comments": null,
         "data": "20261224"
@@ -433,7 +433,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1010,
+        "views": 1012,
         "likes": 28,
         "comments": null,
         "data": "20261220"
@@ -553,7 +553,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1791,
+        "views": 1794,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 19,
+        "views": 22,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 64,
+        "views": 71,
         "likes": 4,
         "comments": null,
         "data": "20261224"
@@ -689,7 +689,7 @@ window.PAUTA = {
       "qm95zF9iY1Q": {
         "canal": "genesis",
         "titulo": "Qual era o segredo da força de Sansão? #Shorts",
-        "views": 3,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "SurLmLNxXXk": {
         "canal": "mitologico",
         "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
-        "views": 11,
+        "views": 10,
         "likes": null,
         "comments": null,
         "data": "20261217"
@@ -833,7 +833,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 24,
+        "views": 25,
         "likes": 3,
         "comments": null,
         "data": "20261224"
@@ -841,7 +841,7 @@ window.PAUTA = {
       "233YE8ekKIE": {
         "canal": "mitologico",
         "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
-        "views": 60,
+        "views": 62,
         "likes": 3,
         "comments": null,
         "data": "20261223"
