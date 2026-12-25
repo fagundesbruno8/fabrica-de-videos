@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T00:29:14-03:00",
+  "checkedAt": "2026-12-25T01:11:16-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T00:10:37-03:00",
+    "lidoEm": "2026-12-25T01:11:16-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12388,
-        "views7": 1413,
+        "views": 12424,
+        "views7": 1449,
         "videos": 35
       },
       "multiverso": {
         "inscritos": 269,
-        "views": 34420,
-        "views7": 5823,
+        "views": 34542,
+        "views7": 5945,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18187,
-        "views7": 2447,
+        "views": 18185,
+        "views7": 2445,
         "videos": 24
       },
       "mitologico": {
@@ -121,7 +121,7 @@ window.PAUTA = {
       "jyX7HolltUQ": {
         "canal": "arquivo",
         "titulo": "Acharam mesmo o avião de Amelia Earhart? #Shorts",
-        "views": 50,
+        "views": 64,
         "likes": 2,
         "comments": null,
         "data": "20261224"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 273,
+        "views": 295,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 38,
+        "views": 42,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,15 +401,15 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 421,
-        "likes": 20,
+        "views": 501,
+        "likes": 24,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 945,
+        "views": 983,
         "likes": 29,
         "comments": null,
         "data": "20261223"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 19,
+        "views": 17,
         "likes": 2,
         "comments": null,
         "data": "20261218"
