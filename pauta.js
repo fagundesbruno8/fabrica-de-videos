@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T03:13:33-03:00",
+  "checkedAt": "2026-12-25T04:14:33-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T03:13:33-03:00",
+    "lidoEm": "2026-12-25T04:14:33-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
-        "views": 12434,
-        "views7": 1459,
+        "views": 12428,
+        "views7": 1453,
         "videos": 35
       },
       "multiverso": {
-        "inscritos": 269,
-        "views": 34615,
-        "views7": 6017,
+        "inscritos": 268,
+        "views": 34674,
+        "views7": 6076,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
-        "views": 18196,
-        "views7": 2452,
+        "views": 18194,
+        "views7": 2449,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8211,
+        "views": 8212,
         "views7": 1483,
         "videos": 20
       }
@@ -33,7 +33,7 @@ window.PAUTA = {
       "O7kXXj70xRk": {
         "canal": "arquivo",
         "titulo": "Hiroo Onoda: 29 anos na selva por uma guerra que já tinha acabado",
-        "views": 1,
+        "views": 2,
         "likes": null,
         "comments": null,
         "data": "20261223"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "CGCeacyqyCU": {
         "canal": "arquivo",
         "titulo": "Como um avião com 239 pessoas sumiu do radar? #Shorts",
-        "views": 302,
+        "views": 295,
         "likes": 4,
         "comments": null,
         "data": "20261223"
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 45,
+        "views": 41,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,15 +401,15 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 567,
-        "likes": 26,
+        "views": 629,
+        "likes": 25,
         "comments": null,
         "data": "20261224"
       },
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 983,
+        "views": 984,
         "likes": 29,
         "comments": null,
         "data": "20261223"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 22,
+        "views": 19,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 486,
+        "views": 487,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -650,14 +650,14 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
         "views": 64,
-        "likes": 3,
+        "likes": 4,
         "comments": null,
         "data": "20261224"
       },
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 182,
+        "views": 183,
         "likes": 5,
         "comments": null,
         "data": "20261223"
@@ -689,7 +689,7 @@ window.PAUTA = {
       "qm95zF9iY1Q": {
         "canal": "genesis",
         "titulo": "Qual era o segredo da força de Sansão? #Shorts",
-        "views": 4,
+        "views": 3,
         "likes": null,
         "comments": null,
         "data": "20261218"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "SurLmLNxXXk": {
         "canal": "mitologico",
         "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
-        "views": 10,
+        "views": 11,
         "likes": null,
         "comments": null,
         "data": "20261217"
