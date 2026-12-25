@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-25",
-  "checkedAt": "2026-12-25T06:16:15-03:00",
+  "checkedAt": "2026-12-25T07:17:09-03:00",
   "metricas": {
-    "lidoEm": "2026-12-25T06:16:15-03:00",
+    "lidoEm": "2026-12-25T07:17:09-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 245,
@@ -12,19 +12,19 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 268,
-        "views": 34606,
-        "views7": 6003,
+        "views": 34735,
+        "views7": 6132,
         "videos": 37
       },
       "genesis": {
         "inscritos": 102,
         "views": 18206,
-        "views7": 2462,
+        "views7": 2461,
         "videos": 24
       },
       "mitologico": {
         "inscritos": 349,
-        "views": 8215,
+        "views": 8216,
         "views7": 1487,
         "videos": 20
       }
@@ -313,7 +313,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 48,
+        "views": 45,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -321,7 +321,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 33,
+        "views": 34,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -361,7 +361,7 @@ window.PAUTA = {
       "dJ2ZwOdnngY": {
         "canal": "multiverso",
         "titulo": "Doutor Destino — da máscara ao Mundo Bélico",
-        "views": 662,
+        "views": 661,
         "likes": 12,
         "comments": null,
         "data": "20261206"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 544,
+        "views": 675,
         "likes": 26,
         "comments": null,
         "data": "20261224"
@@ -545,7 +545,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1222,
+        "views": 1223,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 22,
+        "views": 23,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -633,7 +633,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 486,
+        "views": 487,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -649,7 +649,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 73,
+        "views": 71,
         "likes": 4,
         "comments": null,
         "data": "20261224"
@@ -809,7 +809,7 @@ window.PAUTA = {
       "SurLmLNxXXk": {
         "canal": "mitologico",
         "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
-        "views": 10,
+        "views": 11,
         "likes": null,
         "comments": null,
         "data": "20261217"
