@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-24",
-  "checkedAt": "2026-12-24T21:30:58-03:00",
+  "checkedAt": "2026-12-24T21:39:56-03:00",
   "metricas": {
     "lidoEm": "2026-12-24T21:30:58-03:00",
     "canais": {
@@ -7023,10 +7023,10 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar",
       "format": "Short",
-      "status": "ideias",
-      "stage": "ideias",
+      "status": "em_revisao",
+      "stage": "revisao",
       "serie": "ORIGENS Nº 03",
-      "date": "2026-12-28T18:00:00-03:00",
+      "date": "2026-12-26T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s, na série Origens. Gancho: o pai original do Shang-Chi é um vilão que a Marvel não pode mais citar.\nProva na tela: a capa de Special Marvel Edition #15 (dez/1973), a 1ª aparição, criada por Steve Englehart e Jim Starlin (o mesmo do Thanos) na febre do kung fu de 1973 (Operação Dragão, do Bruce Lee), e a capa do romance de Fu Manchu, de Sax Rohmer (1913, domínio público).\nVirada: nas HQs, ele era filho do Fu Manchu. A Marvel perdeu os direitos do personagem nos anos 80, e o pai ficou sem nome até virar Zheng Zu. O filme de 2021 trocou o pai pelo Wenwu, o Mandarim dos Dez Anéis.\nComparativo no padrão das Joias: pai na HQ × pai no filme, os anéis, a origem. Pergunta: \"Você sabia que ele era filho do Fu Manchu?\"\nEm alta: o Shang-Chi voltou em Vingadores: Doutor Destino (nos cinemas desde 18/12), e um dos trechos mostrados à imprensa tem ele contra o Gambit na Mansão X. O Simu Liu também segue falando do Shang-Chi 2. Pedido do Bruno em 24/12 (\"virou meio hypado por causa do ator\"). Também serve para o The Archive em inglês.\nSugestão: 28/12 às 18h (2º horário do teste) ou o horário das 12h de 09/01, que ficou livre.",
       "url": null,
