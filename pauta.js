@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-26",
-  "checkedAt": "2026-12-26T13:46:58-03:00",
+  "checkedAt": "2026-12-26T14:09:00-03:00",
   "metricas": {
     "lidoEm": "2026-12-26T13:32:32-03:00",
     "canais": {
@@ -6878,13 +6878,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Nicolau Flamel existiu? A lápide dele está num museu de Paris",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "LIVRO × HISTÓRIA Nº 01",
       "date": "2026-12-27T18:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: o homem que fez a Pedra Filosofal em Harry Potter existiu, e a lápide dele está num museu de Paris.\nProva na tela: a lápide de Nicolas Flamel (morto em 1418), no Musée de Cluny (domínio público), ao lado da capa do livro de 1997 e do pôster ou trailer oficial da série.\nVirada: o Flamel real era escrivão e livreiro. A fama de alquimista só veio em 1612, quase 200 anos depois da morte dele, com um livro atribuído a ele.\nQuadro no padrão das Joias, livro × história: época, profissão, alquimia, imortalidade. Pergunta no fim: \"E você, acha que ele achou a pedra?\"\nEm alta: a série da HBO estreia em 25/12/2026 (A Pedra Filosofal), com episódios semanais até fevereiro. Também serve para o The Archive em inglês.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/2LvMW5OYJNs",
       "roteiro": [
         {
           "id": "00",
