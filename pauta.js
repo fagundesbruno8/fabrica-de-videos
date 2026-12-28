@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T05:29:43-03:00",
+  "checkedAt": "2026-12-28T12:12:10-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T03:25:26-03:00",
+    "lidoEm": "2026-12-28T12:12:09-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
         "views": 13557,
         "views7": 1819,
-        "videos": 36
+        "videos": 37
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37678,
-        "views7": 5352,
-        "videos": 42
+        "views": 37749,
+        "views7": 5418,
+        "videos": 43
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18525,
-        "views7": 608,
-        "videos": 25
+        "views": 18531,
+        "views7": 612,
+        "videos": 26
       },
       "mitologico": {
         "inscritos": 344,
         "views": 8295,
         "views7": 159,
-        "videos": 22
+        "videos": 23
       }
     },
     "videos": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 140,
+        "views": 141,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 71,
+        "views": 70,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -117,6 +117,14 @@ window.PAUTA = {
         "likes": 3,
         "comments": null,
         "data": "20261201"
+      },
+      "wDgF9rYj-2I": {
+        "canal": "arquivo",
+        "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261228"
       },
       "lC0RyVuOv1k": {
         "canal": "arquivo",
@@ -321,7 +329,7 @@ window.PAUTA = {
       "R3Np1Ed6EFU": {
         "canal": "multiverso",
         "titulo": "De onde vieram Jiraiya, Tsunade e Orochimaru? A lenda que o Naruto roubou",
-        "views": 2,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261227"
@@ -329,7 +337,7 @@ window.PAUTA = {
       "8d6ldwkN5as": {
         "canal": "multiverso",
         "titulo": "O que Vingadores: Doutor Destino pegou das HQs (e o que inventou)",
-        "views": 5,
+        "views": 6,
         "likes": 1,
         "comments": null,
         "data": "20261225"
@@ -337,7 +345,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 71,
+        "views": 72,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -361,7 +369,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 461,
+        "views": 462,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -369,7 +377,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 867,
+        "views": 868,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -422,18 +430,26 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "veCSh80H_jA": {
+        "canal": "multiverso",
+        "titulo": "Por que existem duas Guerras Secretas? #Shorts",
+        "views": 4,
+        "likes": null,
+        "comments": null,
+        "data": "20261228"
+      },
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 100,
-        "likes": 5,
+        "views": 156,
+        "likes": 7,
         "comments": null,
         "data": "20261227"
       },
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1222,
+        "views": 1224,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -441,7 +457,7 @@ window.PAUTA = {
       "rHhq5ywOxF4": {
         "canal": "multiverso",
         "titulo": "Que Homem-Aranha é esse em Vingadores: Doutor Destino? De que universo ele veio? #Shorts",
-        "views": 1190,
+        "views": 1191,
         "likes": 33,
         "comments": null,
         "data": "20261225"
@@ -457,7 +473,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 985,
+        "views": 986,
         "likes": 29,
         "comments": null,
         "data": "20261223"
@@ -473,7 +489,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 576,
+        "views": 577,
         "likes": 22,
         "comments": null,
         "data": "20261222"
@@ -561,7 +577,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1313,
+        "views": 1314,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -601,7 +617,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1814,
+        "views": 1816,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -681,7 +697,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 506,
+        "views": 508,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -694,6 +710,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "JruN7crlLuA": {
+        "canal": "genesis",
+        "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
+        "views": 3,
+        "likes": null,
+        "comments": null,
+        "data": "20261228"
+      },
       "Q73HCG_s2Q4": {
         "canal": "genesis",
         "titulo": "A estrela de Belém fez o que nenhuma estrela faz? #Shorts",
@@ -705,7 +729,7 @@ window.PAUTA = {
       "2odzD1qO9zQ": {
         "canal": "genesis",
         "titulo": "Kepler calculou a estrela de Belém? #Shorts",
-        "views": 90,
+        "views": 91,
         "likes": 5,
         "comments": null,
         "data": "20261224"
@@ -893,6 +917,14 @@ window.PAUTA = {
         "likes": 7,
         "comments": null,
         "data": "20261210"
+      },
+      "Is8SDwLIs-8": {
+        "canal": "mitologico",
+        "titulo": "Por que Hórus tem cabeça de falcão? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261228"
       },
       "8sZGvfTLofY": {
         "canal": "mitologico",
