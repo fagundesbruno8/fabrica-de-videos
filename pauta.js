@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-27",
-  "checkedAt": "2026-12-27T21:16:31-03:00",
+  "checkedAt": "2026-12-27T21:23:16-03:00",
   "metricas": {
     "lidoEm": "2026-12-27T21:16:31-03:00",
     "canais": {
@@ -2278,13 +2278,13 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "A primeira vez que o nome Davi aparece fora da Bíblia",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "FICHA RÁPIDA Nº 10",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 184 palavras. Gancho: A primeira vez que o nome Davi aparece fora da Bíblia não foi escrita por um amigo. Foi escrita por um inimigo.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/JruN7crlLuA",
       "roteiro": [
         {
           "id": "0–8 s",
@@ -2638,13 +2638,13 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Por que Hórus tem cabeça de falcão?",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MITOS EM 1 MINUTO Nº 06",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/mitologico.webp",
       "note": "Short · ~67 s · 185 palavras. Gancho: Por que o deus que protegia os faraós tinha cabeça de falcão?",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/Is8SDwLIs-8",
       "roteiro": [
         {
           "id": "0–4 s",
@@ -3058,13 +3058,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Por que existem duas Guerras Secretas?",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "HQ × FILME Nº 01",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~68 s · 182 palavras. Gancho: O próximo Vingadores se chama Guerras Secretas. Só que nos quadrinhos existem duas, e elas não contam a mesma guerra.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/veCSh80H_jA",
       "roteiro": [
         {
           "id": "0–8 s",
@@ -3450,13 +3450,13 @@ window.PAUTA = {
       "channel": "arquivo",
       "title": "Por que uma colônia inteira sumiu e deixou só uma palavra?",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "DOSSIÊS INEXPLICADOS Nº 007",
       "date": "2026-12-28T12:00:00-03:00",
       "image": "assets/arquivo.webp",
       "note": "Short · ~67 s · 171 palavras. Gancho: Mais de cem pessoas sumiram de uma vila. E deixaram só uma palavra, entalhada num poste: Crôatôan.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/wDgF9rYj-2I",
       "roteiro": [
         {
           "id": "0–7 s",
