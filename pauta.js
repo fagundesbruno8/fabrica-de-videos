@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T01:19:57-03:00",
+  "checkedAt": "2026-12-28T02:20:44-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T01:19:57-03:00",
+    "lidoEm": "2026-12-28T02:20:44-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
@@ -12,19 +12,19 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37589,
-        "views7": 5264,
+        "views": 37626,
+        "views7": 5300,
         "videos": 42
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18525,
+        "views": 18526,
         "views7": 608,
         "videos": 25
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8291,
+        "views": 8294,
         "views7": 159,
         "videos": 22
       }
@@ -425,8 +425,8 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 63,
-        "likes": 4,
+        "views": 99,
+        "likes": 5,
         "comments": null,
         "data": "20261227"
       },
@@ -513,7 +513,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1223,
+        "views": 1224,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -681,7 +681,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 506,
+        "views": 507,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -881,7 +881,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 85,
+        "views": 88,
         "likes": 3,
         "comments": null,
         "data": "20261214"
