@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-27",
-  "checkedAt": "2026-12-27T21:59:34-03:00",
+  "checkedAt": "2026-12-27T22:17:24-03:00",
   "metricas": {
-    "lidoEm": "2026-12-27T21:16:31-03:00",
+    "lidoEm": "2026-12-27T22:17:24-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
-        "views": 13554,
+        "views": 13555,
         "views7": 1819,
         "videos": 36
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37549,
-        "views7": 5228,
+        "views": 37582,
+        "views7": 5259,
         "videos": 42
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18524,
+        "views": 18525,
         "views7": 608,
         "videos": 25
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8296,
-        "views7": 164,
+        "views": 8292,
+        "views7": 159,
         "videos": 22
       }
     },
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 70,
+        "views": 71,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -425,8 +425,8 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 28,
-        "likes": 2,
+        "views": 59,
+        "likes": 3,
         "comments": null,
         "data": "20261227"
       },
@@ -593,7 +593,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1240,
+        "views": 1242,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -665,7 +665,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 38,
+        "views": 39,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -881,7 +881,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 85,
+        "views": 86,
         "likes": 3,
         "comments": null,
         "data": "20261214"
@@ -905,7 +905,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 27,
+        "views": 22,
         "likes": 4,
         "comments": null,
         "data": "20261224"
