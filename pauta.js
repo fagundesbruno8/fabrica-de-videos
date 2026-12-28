@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T17:15:22-03:00",
+  "checkedAt": "2026-12-28T18:16:12-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T17:15:22-03:00",
+    "lidoEm": "2026-12-28T18:16:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
@@ -11,21 +11,21 @@ window.PAUTA = {
         "videos": 37
       },
       "multiverso": {
-        "inscritos": 279,
-        "views": 38452,
-        "views7": 6118,
+        "inscritos": 278,
+        "views": 38622,
+        "views7": 6288,
         "videos": 43
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18622,
-        "views7": 701,
+        "views": 18627,
+        "views7": 705,
         "videos": 26
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8300,
-        "views7": 161,
+        "views": 8299,
+        "views7": 160,
         "videos": 23
       }
     },
@@ -353,8 +353,8 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 37,
-        "likes": 3,
+        "views": 38,
+        "likes": 2,
         "comments": null,
         "data": "20261221"
       },
@@ -433,9 +433,9 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 648,
-        "likes": 36,
-        "comments": null,
+        "views": 817,
+        "likes": 45,
+        "comments": 1,
         "data": "20261228"
       },
       "2LvMW5OYJNs": {
@@ -697,7 +697,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 508,
+        "views": 509,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -713,7 +713,7 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 92,
+        "views": 96,
         "likes": 6,
         "comments": null,
         "data": "20261228"
@@ -921,7 +921,7 @@ window.PAUTA = {
       "Is8SDwLIs-8": {
         "canal": "mitologico",
         "titulo": "Por que Hórus tem cabeça de falcão? #Shorts",
-        "views": 1,
+        "views": 0,
         "likes": null,
         "comments": null,
         "data": "20261228"
