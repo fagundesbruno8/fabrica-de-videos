@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T18:16:12-03:00",
+  "checkedAt": "2026-12-28T19:17:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T18:16:11-03:00",
+    "lidoEm": "2026-12-28T19:17:04-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
@@ -12,9 +12,9 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 278,
-        "views": 38622,
-        "views7": 6288,
-        "videos": 43
+        "views": 38801,
+        "views7": 6468,
+        "videos": 44
       },
       "genesis": {
         "inscritos": 103,
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8299,
-        "views7": 160,
+        "views": 8300,
+        "views7": 161,
         "videos": 23
       }
     },
@@ -122,7 +122,7 @@ window.PAUTA = {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
         "views": 4,
-        "likes": null,
+        "likes": 1,
         "comments": null,
         "data": "20261228"
       },
@@ -326,6 +326,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "ejmOZ2OZtCM": {
+        "canal": "multiverso",
+        "titulo": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261228"
+      },
       "R3Np1Ed6EFU": {
         "canal": "multiverso",
         "titulo": "De onde vieram Jiraiya, Tsunade e Orochimaru? A lenda que o Naruto roubou",
@@ -433,15 +441,15 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 817,
-        "likes": 45,
+        "views": 994,
+        "likes": 48,
         "comments": 1,
         "data": "20261228"
       },
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 206,
+        "views": 209,
         "likes": 7,
         "comments": null,
         "data": "20261227"
@@ -617,7 +625,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1817,
+        "views": 1816,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -921,7 +929,7 @@ window.PAUTA = {
       "Is8SDwLIs-8": {
         "canal": "mitologico",
         "titulo": "Por que Hórus tem cabeça de falcão? #Shorts",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261228"
