@@ -1,19 +1,19 @@
 window.PAUTA = {
-  "snapshot": "2026-12-27",
-  "checkedAt": "2026-12-27T23:18:19-03:00",
+  "snapshot": "2026-12-28",
+  "checkedAt": "2026-12-28T00:19:11-03:00",
   "metricas": {
-    "lidoEm": "2026-12-27T23:18:19-03:00",
+    "lidoEm": "2026-12-28T00:19:11-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
-        "views": 13554,
+        "views": 13555,
         "views7": 1819,
         "videos": 36
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37589,
-        "views7": 5263,
+        "views": 37585,
+        "views7": 5264,
         "videos": 42
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8297,
-        "views7": 164,
+        "views": 8292,
+        "views7": 159,
         "videos": 22
       }
     },
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 70,
+        "views": 71,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -433,7 +433,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1170,
+        "views": 1171,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1243,
+        "views": 1240,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -601,7 +601,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1814,
+        "views": 1812,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -905,7 +905,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 27,
+        "views": 22,
         "likes": 4,
         "comments": null,
         "data": "20261224"
