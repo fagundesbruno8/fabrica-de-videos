@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T16:14:31-03:00",
+  "checkedAt": "2026-12-28T17:15:22-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T16:14:31-03:00",
+    "lidoEm": "2026-12-28T17:15:22-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
@@ -11,21 +11,21 @@ window.PAUTA = {
         "videos": 37
       },
       "multiverso": {
-        "inscritos": 278,
-        "views": 38287,
-        "views7": 5953,
+        "inscritos": 279,
+        "views": 38452,
+        "views7": 6118,
         "videos": 43
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18602,
-        "views7": 681,
+        "views": 18622,
+        "views7": 701,
         "videos": 26
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8298,
-        "views7": 160,
+        "views": 8300,
+        "views7": 161,
         "videos": 23
       }
     },
@@ -354,7 +354,7 @@ window.PAUTA = {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
         "views": 37,
-        "likes": 2,
+        "likes": 3,
         "comments": null,
         "data": "20261221"
       },
@@ -433,8 +433,8 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 484,
-        "likes": 31,
+        "views": 648,
+        "likes": 36,
         "comments": null,
         "data": "20261228"
       },
@@ -457,7 +457,7 @@ window.PAUTA = {
       "rHhq5ywOxF4": {
         "canal": "multiverso",
         "titulo": "Que Homem-Aranha é esse em Vingadores: Doutor Destino? De que universo ele veio? #Shorts",
-        "views": 1192,
+        "views": 1193,
         "likes": 33,
         "comments": null,
         "data": "20261225"
@@ -713,8 +713,8 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 72,
-        "likes": 5,
+        "views": 92,
+        "likes": 6,
         "comments": null,
         "data": "20261228"
       },
@@ -921,7 +921,7 @@ window.PAUTA = {
       "Is8SDwLIs-8": {
         "canal": "mitologico",
         "titulo": "Por que Hórus tem cabeça de falcão? #Shorts",
-        "views": 0,
+        "views": 1,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -1049,7 +1049,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1626,
+        "views": 1627,
         "likes": 389,
         "comments": null,
         "data": "20261209"
