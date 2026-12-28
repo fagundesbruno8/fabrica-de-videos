@@ -1,30 +1,30 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T02:20:44-03:00",
+  "checkedAt": "2026-12-28T03:25:27-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T02:20:44-03:00",
+    "lidoEm": "2026-12-28T03:25:26-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
-        "views": 13555,
+        "views": 13557,
         "views7": 1819,
         "videos": 36
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37626,
-        "views7": 5300,
+        "views": 37678,
+        "views7": 5352,
         "videos": 42
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18526,
+        "views": 18525,
         "views7": 608,
         "videos": 25
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8294,
+        "views": 8295,
         "views7": 159,
         "videos": 22
       }
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 138,
+        "views": 140,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 99,
+        "views": 100,
         "likes": 5,
         "comments": null,
         "data": "20261227"
@@ -433,7 +433,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1171,
+        "views": 1222,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -681,7 +681,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 507,
+        "views": 506,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -1017,7 +1017,7 @@ window.PAUTA = {
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
-        "views": 1625,
+        "views": 1626,
         "likes": 389,
         "comments": null,
         "data": "20261209"
