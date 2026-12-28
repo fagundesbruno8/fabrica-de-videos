@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-27",
-  "checkedAt": "2026-12-27T22:17:24-03:00",
+  "checkedAt": "2026-12-27T23:18:19-03:00",
   "metricas": {
-    "lidoEm": "2026-12-27T22:17:24-03:00",
+    "lidoEm": "2026-12-27T23:18:19-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
-        "views": 13555,
+        "views": 13554,
         "views7": 1819,
         "videos": 36
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37582,
-        "views7": 5259,
+        "views": 37589,
+        "views7": 5263,
         "videos": 42
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8292,
-        "views7": 159,
+        "views": 8297,
+        "views7": 164,
         "videos": 22
       }
     },
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 71,
+        "views": 70,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -425,8 +425,8 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 59,
-        "likes": 3,
+        "views": 63,
+        "likes": 4,
         "comments": null,
         "data": "20261227"
       },
@@ -513,7 +513,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1223,
+        "views": 1224,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1242,
+        "views": 1243,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -601,7 +601,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1813,
+        "views": 1814,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -905,7 +905,7 @@ window.PAUTA = {
       "TkJQ8dQWgM0": {
         "canal": "mitologico",
         "titulo": "O Papai Noel veio do Odin? #Shorts",
-        "views": 22,
+        "views": 27,
         "likes": 4,
         "comments": null,
         "data": "20261224"
