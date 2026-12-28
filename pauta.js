@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T12:12:10-03:00",
+  "checkedAt": "2026-12-28T16:14:31-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T12:12:09-03:00",
+    "lidoEm": "2026-12-28T16:14:31-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
-        "views": 13557,
-        "views7": 1819,
+        "views": 13561,
+        "views7": 1823,
         "videos": 37
       },
       "multiverso": {
-        "inscritos": 275,
-        "views": 37749,
-        "views7": 5418,
+        "inscritos": 278,
+        "views": 38287,
+        "views7": 5953,
         "videos": 43
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18531,
-        "views7": 612,
+        "views": 18602,
+        "views7": 681,
         "videos": 26
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8295,
-        "views7": 159,
+        "views": 8298,
+        "views7": 160,
         "videos": 23
       }
     },
@@ -121,7 +121,7 @@ window.PAUTA = {
       "wDgF9rYj-2I": {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
-        "views": 0,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -329,7 +329,7 @@ window.PAUTA = {
       "R3Np1Ed6EFU": {
         "canal": "multiverso",
         "titulo": "De onde vieram Jiraiya, Tsunade e Orochimaru? A lenda que o Naruto roubou",
-        "views": 1,
+        "views": 2,
         "likes": null,
         "comments": null,
         "data": "20261227"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 868,
+        "views": 870,
         "likes": 28,
         "comments": null,
         "data": "20261210"
@@ -433,15 +433,15 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 4,
-        "likes": null,
+        "views": 484,
+        "likes": 31,
         "comments": null,
         "data": "20261228"
       },
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 156,
+        "views": 206,
         "likes": 7,
         "comments": null,
         "data": "20261227"
@@ -449,7 +449,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1224,
+        "views": 1227,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "rHhq5ywOxF4": {
         "canal": "multiverso",
         "titulo": "Que Homem-Aranha é esse em Vingadores: Doutor Destino? De que universo ele veio? #Shorts",
-        "views": 1191,
+        "views": 1192,
         "likes": 33,
         "comments": null,
         "data": "20261225"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1816,
+        "views": 1817,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -689,7 +689,7 @@ window.PAUTA = {
       "fUFb_DkUcJ0": {
         "canal": "genesis",
         "titulo": "Moisés existiu? A Bíblia, o cinema e a arqueologia",
-        "views": 37,
+        "views": 39,
         "likes": 3,
         "comments": 1,
         "data": "20261211"
@@ -713,8 +713,8 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 3,
-        "likes": null,
+        "views": 72,
+        "likes": 5,
         "comments": null,
         "data": "20261228"
       },
@@ -929,7 +929,7 @@ window.PAUTA = {
       "8sZGvfTLofY": {
         "canal": "mitologico",
         "titulo": "Por que os vikings usavam o martelo do Thor no pescoço? #Shorts",
-        "views": 29,
+        "views": 30,
         "likes": 1,
         "comments": null,
         "data": "20261225"
@@ -961,7 +961,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 98,
+        "views": 100,
         "likes": 3,
         "comments": null,
         "data": "20261220"
@@ -7563,6 +7563,21 @@ window.PAUTA = {
       "image": "assets/genesis.webp",
       "note": "Short s25ge (62,8 s), lote 2212. Bruno aprovou em 25/12 (\"sim manda ver\"); capa \"A ESTRELA QUE PAROU?\".",
       "url": "https://www.youtube.com/shorts/Q73HCG_s2Q4",
+      "roteiro": null,
+      "revisar": null
+    },
+    {
+      "id": "pauta-2d0574ee4da50afbf4eb04723c93257c",
+      "channel": "multiverso",
+      "title": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
+      "format": "Episódio",
+      "status": "agendado",
+      "stage": "agendado",
+      "serie": "Explicado",
+      "date": "2026-12-28T19:00:00-03:00",
+      "image": "assets/multiverso.webp",
+      "note": "Longo 1 do plano de horas de exibição (Bruno 28/12: \"bora vamos fazer dinheiro\"). 12min02s, os 41 reinos numerados do mapa de Secret Wars nº 2 (2015), cada frase com o reino aceso no mapa esquemático, a capa da HQ e o trailer oficial quando cita filme/série. Teste A/B de 3 miniaturas no Studio (41 REINOS DO DESTINO / O PLANETA DO DESTINO / O REINO 41 DERRUBOU TUDO). Referência em alta: Gabrinerd, 1,37 mi com 1,6 mil inscritos.",
+      "url": "https://www.youtube.com/watch?v=ejmOZ2OZtCM",
       "roteiro": null,
       "revisar": null
     }
