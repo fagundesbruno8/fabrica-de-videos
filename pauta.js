@@ -1,6 +1,6 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T00:19:11-03:00",
+  "checkedAt": "2026-12-28T00:57:58-03:00",
   "metricas": {
     "lidoEm": "2026-12-28T00:19:11-03:00",
     "canais": {
@@ -2338,13 +2338,13 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "As muralhas de Jericó caíram mesmo?",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "FICHA RÁPIDA Nº 12",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/genesis.webp",
       "note": "Short · ~66 s · 182 palavras. Gancho: As muralhas de Jericó caíram de verdade. Os arqueólogos acharam os tijolos desabados. O problema é a data.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/sazgr6oYzq8",
       "roteiro": [
         {
           "id": "0–7 s",
@@ -2698,13 +2698,13 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Por que os egípcios tiravam o cérebro pelo nariz?",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MITOS EM 1 MINUTO Nº 07",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/mitologico.webp",
       "note": "Short · ~68 s · 186 palavras. Gancho: Os egípcios tiravam o cérebro dos mortos pelo nariz. E depois jogavam fora.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/IJ_akeWY_Zw",
       "roteiro": [
         {
           "id": "0–5 s",
@@ -3114,13 +3114,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O Ultron do Tony Stark não existe nos quadrinhos",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "HQ × FILME Nº 02",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 178 palavras. Gancho: No cinema, o Ultron é culpa do Tôni Stárk. Nos quadrinhos, o pai do robô é outro Vingador.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/IOe61bnVpvE",
       "roteiro": [
         {
           "id": "0–7 s",
@@ -3510,13 +3510,13 @@ window.PAUTA = {
       "channel": "arquivo",
       "title": "Quem era o homem da praia com um bilhete secreto?",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "DOSSIÊS INEXPLICADOS Nº 008",
       "date": "2026-12-29T12:00:00-03:00",
       "image": "assets/arquivo.webp",
       "note": "Short · ~68 s · 172 palavras. Gancho: Um homem morto numa praia da Austrália, sem documentos, com as etiquetas das roupas arrancadas. Escondido no bolso, um papel: Tamám Xud.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/sqWngNUDg1g",
       "roteiro": [
         {
           "id": "0–8 s",
@@ -7046,13 +7046,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592",
       "format": "Short",
-      "status": "em_revisao",
-      "stage": "revisao",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "ANIME × MITO Nº 03",
       "date": "2026-12-29T18:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s, no formato do Sukuna (ANIME × MITO 01). Gancho: o Goku não nasceu no Japão. Ele é o Rei Macaco Sun Wukong (Son Goku em japonês), de Jornada ao Oeste, um livro chinês de 1592.\nProva na tela: uma ilustração antiga do Sun Wukong (domínio público) ao lado de uma imagem oficial pequena do Goku.\nComparativo no padrão das Joias, com cada item entrando quando é citado: o bastão que estica, a nuvem voadora, o rabo de macaco, o porco guloso (Zhu Bajie e Oolong) e a viagem ao Oeste (o monge e a Bulma). No fim, o quadro parado.\nVirada: o próprio Toriyama contou que partiu do livro e depois largou a história.\nEm alta: Dragon Ball Xenoverse 3 foi revelado em 2026 e sai em 2027. Também serve para o The Archive.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
-      "url": null,
+      "url": "https://www.youtube.com/shorts/GucoDdy3Ij8",
       "roteiro": [
         {
           "id": "00",
