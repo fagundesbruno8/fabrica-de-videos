@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-27",
-  "checkedAt": "2026-12-27T20:49:36-03:00",
+  "checkedAt": "2026-12-27T21:16:31-03:00",
   "metricas": {
-    "lidoEm": "2026-12-27T20:14:55-03:00",
+    "lidoEm": "2026-12-27T21:16:31-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
-        "views": 13550,
-        "views7": 2511,
+        "views": 13554,
+        "views7": 1819,
         "videos": 36
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37535,
-        "views7": 6231,
+        "views": 37549,
+        "views7": 5228,
         "videos": 42
       },
       "genesis": {
         "inscritos": 103,
         "views": 18524,
-        "views7": 1727,
+        "views7": 608,
         "videos": 25
       },
       "mitologico": {
-        "inscritos": 345,
+        "inscritos": 344,
         "views": 8296,
-        "views7": 262,
+        "views7": 164,
         "videos": 22
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 137,
+        "views": 138,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 67,
+        "views": 70,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -425,7 +425,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 20,
+        "views": 28,
         "likes": 2,
         "comments": null,
         "data": "20261227"
@@ -433,7 +433,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1168,
+        "views": 1170,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1237,
+        "views": 1240,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -601,7 +601,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1812,
+        "views": 1813,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
