@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T00:57:58-03:00",
+  "checkedAt": "2026-12-28T01:19:57-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T00:19:11-03:00",
+    "lidoEm": "2026-12-28T01:19:57-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 248,
@@ -12,7 +12,7 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 275,
-        "views": 37585,
+        "views": 37589,
         "views7": 5264,
         "videos": 42
       },
@@ -24,7 +24,7 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 344,
-        "views": 8292,
+        "views": 8291,
         "views7": 159,
         "videos": 22
       }
@@ -513,7 +513,7 @@ window.PAUTA = {
       "JQBRHBI6ph0": {
         "canal": "multiverso",
         "titulo": "Por que a Marvel trocou o Kang pelo Doutor Destino #Shorts",
-        "views": 1224,
+        "views": 1223,
         "likes": 37,
         "comments": null,
         "data": "20261216"
@@ -593,7 +593,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1240,
+        "views": 1243,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -601,7 +601,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1812,
+        "views": 1814,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -881,7 +881,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 86,
+        "views": 85,
         "likes": 3,
         "comments": null,
         "data": "20261214"
