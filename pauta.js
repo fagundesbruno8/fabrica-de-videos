@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T18:42:48-03:00",
+  "checkedAt": "2026-12-29T19:44:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T18:42:48-03:00",
+    "lidoEm": "2026-12-29T19:44:04-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
-        "views": 13586,
-        "views7": 1845,
+        "views": 13600,
+        "views7": 1857,
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 278,
-        "views": 39718,
-        "views7": 7335,
-        "videos": 46
+        "inscritos": 279,
+        "views": 39844,
+        "views7": 7461,
+        "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18699,
-        "views7": 772,
+        "views": 18703,
+        "views7": 776,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8336,
-        "views7": 192,
+        "views": 8330,
+        "views7": 186,
         "videos": 24
       }
     },
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 143,
+        "views": 144,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 71,
+        "views": 72,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 5,
+        "views": 14,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "wDgF9rYj-2I": {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
-        "views": 21,
+        "views": 24,
         "likes": 2,
         "comments": null,
         "data": "20261228"
@@ -334,6 +334,14 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "9kQOe_WtRVs": {
+        "canal": "multiverso",
+        "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261229"
+      },
       "ejmOZ2OZtCM": {
         "canal": "multiverso",
         "titulo": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
@@ -377,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 362,
+        "views": 363,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -449,23 +457,23 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 23,
-        "likes": 2,
+        "views": 43,
+        "likes": 1,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 532,
-        "likes": 28,
+        "views": 636,
+        "likes": 34,
         "comments": null,
         "data": "20261229"
       },
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1275,
+        "views": 1277,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -593,7 +601,7 @@ window.PAUTA = {
       "a6lT75udLzY": {
         "canal": "multiverso",
         "titulo": "O Doutor Destino estreou em 1962 #Shorts",
-        "views": 1247,
+        "views": 1246,
         "likes": 45,
         "comments": 1,
         "data": "20261212"
@@ -745,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 16,
+        "views": 17,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -753,7 +761,7 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 146,
+        "views": 149,
         "likes": 6,
         "comments": null,
         "data": "20261228"
@@ -961,7 +969,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 30,
+        "views": 24,
         "likes": 1,
         "comments": null,
         "data": "20261229"
