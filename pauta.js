@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T13:39:04-03:00",
+  "checkedAt": "2026-12-29T14:39:54-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T13:39:04-03:00",
+    "lidoEm": "2026-12-29T14:39:54-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,8 +12,8 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 278,
-        "views": 39219,
-        "views7": 6839,
+        "views": 39286,
+        "views7": 6907,
         "videos": 45
       },
       "genesis": {
@@ -369,7 +369,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 39,
+        "views": 38,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -449,8 +449,8 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 72,
-        "likes": 4,
+        "views": 144,
+        "likes": 11,
         "comments": null,
         "data": "20261229"
       },
@@ -465,7 +465,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 262,
+        "views": 258,
         "likes": 8,
         "comments": null,
         "data": "20261227"
