@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T16:41:26-03:00",
+  "checkedAt": "2026-12-29T17:42:06-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T16:41:26-03:00",
+    "lidoEm": "2026-12-29T17:42:06-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -11,21 +11,21 @@ window.PAUTA = {
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 277,
-        "views": 39492,
-        "views7": 7111,
+        "inscritos": 278,
+        "views": 39590,
+        "views7": 7207,
         "videos": 45
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18689,
-        "views7": 762,
+        "views": 18694,
+        "views7": 767,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8317,
-        "views7": 174,
+        "views": 8329,
+        "views7": 186,
         "videos": 24
       }
     },
@@ -121,7 +121,7 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 4,
+        "views": 5,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -129,7 +129,7 @@ window.PAUTA = {
       "wDgF9rYj-2I": {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
-        "views": 21,
+        "views": 20,
         "likes": 2,
         "comments": null,
         "data": "20261228"
@@ -377,7 +377,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 360,
+        "views": 362,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -449,8 +449,8 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 334,
-        "likes": 20,
+        "views": 428,
+        "likes": 27,
         "comments": null,
         "data": "20261229"
       },
@@ -465,7 +465,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 262,
+        "views": 263,
         "likes": 8,
         "comments": null,
         "data": "20261227"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1229,
+        "views": 1230,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 6,
+        "views": 11,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -953,7 +953,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 12,
+        "views": 24,
         "likes": 1,
         "comments": null,
         "data": "20261229"
