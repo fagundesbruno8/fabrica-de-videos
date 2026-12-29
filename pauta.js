@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T19:44:04-03:00",
+  "checkedAt": "2026-12-29T20:44:59-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T19:44:04-03:00",
+    "lidoEm": "2026-12-29T20:44:59-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 279,
-        "views": 39844,
-        "views7": 7461,
+        "views": 40002,
+        "views7": 7618,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18703,
-        "views7": 776,
+        "views": 18706,
+        "views7": 779,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8330,
-        "views7": 186,
+        "views": 8336,
+        "views7": 192,
         "videos": 24
       }
     },
@@ -369,7 +369,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 73,
+        "views": 74,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -401,7 +401,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 872,
+        "views": 873,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -457,23 +457,23 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 43,
-        "likes": 1,
+        "views": 83,
+        "likes": 2,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 636,
-        "likes": 34,
+        "views": 745,
+        "likes": 38,
         "comments": null,
         "data": "20261229"
       },
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1277,
+        "views": 1284,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 17,
+        "views": 20,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -969,7 +969,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 24,
+        "views": 30,
         "likes": 1,
         "comments": null,
         "data": "20261229"
