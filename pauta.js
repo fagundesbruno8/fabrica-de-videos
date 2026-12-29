@@ -1,32 +1,32 @@
 window.PAUTA = {
-  "snapshot": "2026-12-28",
-  "checkedAt": "2026-12-28T19:17:04-03:00",
+  "snapshot": "2026-12-29",
+  "checkedAt": "2026-12-29T13:39:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-28T19:17:04-03:00",
+    "lidoEm": "2026-12-29T13:39:04-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 248,
-        "views": 13561,
-        "views7": 1823,
-        "videos": 37
+        "inscritos": 249,
+        "views": 13584,
+        "views7": 1843,
+        "videos": 38
       },
       "multiverso": {
         "inscritos": 278,
-        "views": 38801,
-        "views7": 6468,
-        "videos": 44
+        "views": 39219,
+        "views7": 6839,
+        "videos": 45
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18627,
-        "views7": 705,
-        "videos": 26
+        "views": 18688,
+        "views7": 761,
+        "videos": 27
       },
       "mitologico": {
-        "inscritos": 344,
-        "views": 8300,
-        "views7": 161,
-        "videos": 23
+        "inscritos": 345,
+        "views": 8317,
+        "views7": 174,
+        "videos": 24
       }
     },
     "videos": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 141,
+        "views": 143,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -49,7 +49,7 @@ window.PAUTA = {
       "QngZCU3P7Lo": {
         "canal": "arquivo",
         "titulo": "O Triângulo das Bermudas é mesmo perigoso? Dossiê completo",
-        "views": 70,
+        "views": 71,
         "likes": 3,
         "comments": null,
         "data": "20261213"
@@ -118,11 +118,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "sqWngNUDg1g": {
+        "canal": "arquivo",
+        "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
+        "views": 4,
+        "likes": 1,
+        "comments": null,
+        "data": "20261229"
+      },
       "wDgF9rYj-2I": {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
-        "views": 4,
-        "likes": 1,
+        "views": 20,
+        "likes": 2,
         "comments": null,
         "data": "20261228"
       },
@@ -329,7 +337,7 @@ window.PAUTA = {
       "ejmOZ2OZtCM": {
         "canal": "multiverso",
         "titulo": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
-        "views": 0,
+        "views": 4,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -353,7 +361,7 @@ window.PAUTA = {
       "vdwENSRa-F0": {
         "canal": "multiverso",
         "titulo": "O tio Ben nunca disse a frase do Homem-Aranha? 8 mudanças da HQ pro filme",
-        "views": 72,
+        "views": 73,
         "likes": null,
         "comments": 2,
         "data": "20261222"
@@ -361,7 +369,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 38,
+        "views": 39,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -385,8 +393,8 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 870,
-        "likes": 28,
+        "views": 871,
+        "likes": 27,
         "comments": null,
         "data": "20261210"
       },
@@ -438,26 +446,34 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "IOe61bnVpvE": {
+        "canal": "multiverso",
+        "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
+        "views": 72,
+        "likes": 4,
+        "comments": null,
+        "data": "20261229"
+      },
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 994,
-        "likes": 48,
+        "views": 1265,
+        "likes": 46,
         "comments": 1,
         "data": "20261228"
       },
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 209,
-        "likes": 7,
+        "views": 262,
+        "likes": 8,
         "comments": null,
         "data": "20261227"
       },
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1227,
+        "views": 1229,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -465,15 +481,15 @@ window.PAUTA = {
       "rHhq5ywOxF4": {
         "canal": "multiverso",
         "titulo": "Que Homem-Aranha é esse em Vingadores: Doutor Destino? De que universo ele veio? #Shorts",
-        "views": 1193,
-        "likes": 33,
+        "views": 1195,
+        "likes": 34,
         "comments": null,
         "data": "20261225"
       },
       "wuSBC6NqX1k": {
         "canal": "multiverso",
         "titulo": "O Sentinela foi uma mentira da Marvel? #Shorts",
-        "views": 980,
+        "views": 981,
         "likes": 47,
         "comments": null,
         "data": "20261224"
@@ -481,7 +497,7 @@ window.PAUTA = {
       "0C4OWOgme2w": {
         "canal": "multiverso",
         "titulo": "O Sukuna existiu? Ele está num livro de 720 #Shorts",
-        "views": 986,
+        "views": 987,
         "likes": 29,
         "comments": null,
         "data": "20261223"
@@ -489,7 +505,7 @@ window.PAUTA = {
       "uHalaJHMBSw": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, o Doutor Destino sacrificou a Valéria #Shorts",
-        "views": 184,
+        "views": 185,
         "likes": 7,
         "comments": null,
         "data": "20261222"
@@ -497,7 +513,7 @@ window.PAUTA = {
       "oTMbBuA_CNs": {
         "canal": "multiverso",
         "titulo": "Itachi refez mesmo um mito de 712?",
-        "views": 577,
+        "views": 578,
         "likes": 22,
         "comments": null,
         "data": "20261222"
@@ -545,7 +561,7 @@ window.PAUTA = {
       "XeSZBCj61Wg": {
         "canal": "multiverso",
         "titulo": "A cena de Vormir não existe nos quadrinhos #Shorts",
-        "views": 1246,
+        "views": 1248,
         "likes": 34,
         "comments": null,
         "data": "20261215"
@@ -625,7 +641,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1816,
+        "views": 1820,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -641,7 +657,7 @@ window.PAUTA = {
       "aC_OtQft6Sc": {
         "canal": "multiverso",
         "titulo": "O pacto que transformou Norrin no Surfista Prateado #Shorts",
-        "views": 474,
+        "views": 475,
         "likes": 14,
         "comments": 1,
         "data": "20261203"
@@ -705,7 +721,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 509,
+        "views": 511,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -718,10 +734,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261208"
       },
+      "sazgr6oYzq8": {
+        "canal": "genesis",
+        "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
+        "views": 6,
+        "likes": 1,
+        "comments": null,
+        "data": "20261229"
+      },
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 96,
+        "views": 146,
         "likes": 6,
         "comments": null,
         "data": "20261228"
@@ -770,7 +794,7 @@ window.PAUTA = {
         "canal": "genesis",
         "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
         "views": 963,
-        "likes": 33,
+        "likes": 32,
         "comments": null,
         "data": "20261219"
       },
@@ -793,7 +817,7 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5365,
+        "views": 5367,
         "likes": 196,
         "comments": null,
         "data": "20261216"
@@ -817,7 +841,7 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1370,
+        "views": 1371,
         "likes": 31,
         "comments": null,
         "data": "20261213"
@@ -897,7 +921,7 @@ window.PAUTA = {
       "WNrTJ2_uzOg": {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
-        "views": 2,
+        "views": 3,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -913,8 +937,8 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 88,
-        "likes": 3,
+        "views": 91,
+        "likes": 4,
         "comments": null,
         "data": "20261214"
       },
@@ -926,10 +950,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "IJ_akeWY_Zw": {
+        "canal": "mitologico",
+        "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
+        "views": 12,
+        "likes": 1,
+        "comments": null,
+        "data": "20261229"
+      },
       "Is8SDwLIs-8": {
         "canal": "mitologico",
         "titulo": "Por que Hórus tem cabeça de falcão? #Shorts",
-        "views": 1,
+        "views": 0,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -937,7 +969,7 @@ window.PAUTA = {
       "8sZGvfTLofY": {
         "canal": "mitologico",
         "titulo": "Por que os vikings usavam o martelo do Thor no pescoço? #Shorts",
-        "views": 30,
+        "views": 31,
         "likes": 1,
         "comments": null,
         "data": "20261225"
@@ -969,7 +1001,7 @@ window.PAUTA = {
       "3b6aF2qnCQU": {
         "canal": "mitologico",
         "titulo": "A túnica envenenada que matou Hércules #Shorts",
-        "views": 100,
+        "views": 101,
         "likes": 3,
         "comments": null,
         "data": "20261220"
