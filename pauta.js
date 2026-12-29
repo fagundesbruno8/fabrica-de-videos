@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T17:42:06-03:00",
+  "checkedAt": "2026-12-29T18:42:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T17:42:06-03:00",
+    "lidoEm": "2026-12-29T18:42:48-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
-        "views": 13585,
-        "views7": 1844,
+        "views": 13586,
+        "views7": 1845,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 278,
-        "views": 39590,
-        "views7": 7207,
-        "videos": 45
+        "views": 39718,
+        "views7": 7335,
+        "videos": 46
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18694,
-        "views7": 767,
+        "views": 18699,
+        "views7": 772,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8329,
-        "views7": 186,
+        "views": 8336,
+        "views7": 192,
         "videos": 24
       }
     },
@@ -129,7 +129,7 @@ window.PAUTA = {
       "wDgF9rYj-2I": {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
-        "views": 20,
+        "views": 21,
         "likes": 2,
         "comments": null,
         "data": "20261228"
@@ -446,11 +446,19 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "GucoDdy3Ij8": {
+        "canal": "multiverso",
+        "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
+        "views": 23,
+        "likes": 2,
+        "comments": null,
+        "data": "20261229"
+      },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 428,
-        "likes": 27,
+        "views": 532,
+        "likes": 28,
         "comments": null,
         "data": "20261229"
       },
@@ -473,7 +481,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1230,
+        "views": 1231,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -737,7 +745,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 11,
+        "views": 16,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -937,7 +945,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 91,
+        "views": 92,
         "likes": 4,
         "comments": null,
         "data": "20261214"
@@ -953,7 +961,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 24,
+        "views": 30,
         "likes": 1,
         "comments": null,
         "data": "20261229"
