@@ -1,25 +1,25 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T14:39:54-03:00",
+  "checkedAt": "2026-12-29T15:40:43-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T14:39:54-03:00",
+    "lidoEm": "2026-12-29T15:40:43-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
-        "views": 13584,
-        "views7": 1843,
+        "views": 13585,
+        "views7": 1844,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 278,
-        "views": 39286,
-        "views7": 6907,
+        "views": 39398,
+        "views7": 7017,
         "videos": 45
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18688,
-        "views7": 761,
+        "views": 18694,
+        "views7": 767,
         "videos": 27
       },
       "mitologico": {
@@ -129,7 +129,7 @@ window.PAUTA = {
       "wDgF9rYj-2I": {
         "canal": "arquivo",
         "titulo": "Por que uma colônia inteira sumiu e deixou só uma palavra? #Shorts",
-        "views": 20,
+        "views": 21,
         "likes": 2,
         "comments": null,
         "data": "20261228"
@@ -369,7 +369,7 @@ window.PAUTA = {
       "5G5oapyq5mU": {
         "canal": "multiverso",
         "titulo": "Naruto roubou os deuses do Japão: Amaterasu, Tsukuyomi e Susanoo",
-        "views": 38,
+        "views": 39,
         "likes": 2,
         "comments": null,
         "data": "20261221"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 871,
+        "views": 872,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -449,15 +449,15 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 144,
-        "likes": 11,
+        "views": 240,
+        "likes": 18,
         "comments": null,
         "data": "20261229"
       },
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1265,
+        "views": 1275,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -465,7 +465,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 258,
+        "views": 262,
         "likes": 8,
         "comments": null,
         "data": "20261227"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 6,
+        "views": 11,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "Q73HCG_s2Q4": {
         "canal": "genesis",
         "titulo": "A estrela de Belém fez o que nenhuma estrela faz? #Shorts",
-        "views": 232,
+        "views": 233,
         "likes": 10,
         "comments": null,
         "data": "20261225"
@@ -938,7 +938,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
         "views": 91,
-        "likes": 4,
+        "likes": 3,
         "comments": null,
         "data": "20261214"
       },
