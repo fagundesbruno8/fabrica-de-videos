@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T15:40:43-03:00",
+  "checkedAt": "2026-12-29T16:41:26-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T15:40:43-03:00",
+    "lidoEm": "2026-12-29T16:41:26-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -11,15 +11,15 @@ window.PAUTA = {
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 278,
-        "views": 39398,
-        "views7": 7017,
+        "inscritos": 277,
+        "views": 39492,
+        "views7": 7111,
         "videos": 45
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18694,
-        "views7": 767,
+        "views": 18689,
+        "views7": 762,
         "videos": 27
       },
       "mitologico": {
@@ -449,8 +449,8 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 240,
-        "likes": 18,
+        "views": 334,
+        "likes": 20,
         "comments": null,
         "data": "20261229"
       },
@@ -737,7 +737,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 11,
+        "views": 6,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -938,7 +938,7 @@ window.PAUTA = {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
         "views": 91,
-        "likes": 3,
+        "likes": 4,
         "comments": null,
         "data": "20261214"
       },
