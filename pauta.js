@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T14:17:22-03:00",
+  "checkedAt": "2026-12-30T15:20:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T14:17:22-03:00",
+    "lidoEm": "2026-12-30T15:20:04-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
@@ -18,14 +18,14 @@ window.PAUTA = {
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18721,
+        "views": 18720,
         "views7": 691,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 8425,
-        "views7": 243,
+        "views": 8442,
+        "views7": 260,
         "videos": 25
       }
     },
@@ -737,7 +737,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 512,
+        "views": 511,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -969,16 +969,16 @@ window.PAUTA = {
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 18,
-        "likes": 2,
+        "views": 32,
+        "likes": 4,
         "comments": null,
         "data": "20261230"
       },
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 92,
-        "likes": 3,
+        "views": 95,
+        "likes": 4,
         "comments": null,
         "data": "20261229"
       },
