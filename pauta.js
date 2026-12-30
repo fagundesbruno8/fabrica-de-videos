@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T03:51:04-03:00",
+  "checkedAt": "2026-12-30T04:51:53-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T03:51:04-03:00",
+    "lidoEm": "2026-12-30T04:51:53-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,8 +12,8 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40467,
-        "views7": 7232,
+        "views": 40477,
+        "views7": 7243,
         "videos": 47
       },
       "genesis": {
@@ -361,7 +361,7 @@ window.PAUTA = {
       "8d6ldwkN5as": {
         "canal": "multiverso",
         "titulo": "O que Vingadores: Doutor Destino pegou das HQs (e o que inventou)",
-        "views": 6,
+        "views": 8,
         "likes": 1,
         "comments": null,
         "data": "20261225"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1295,
+        "views": 1304,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -657,7 +657,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1821,
+        "views": 1820,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
