@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T19:29:48-03:00",
+  "checkedAt": "2026-12-30T20:31:58-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T19:29:48-03:00",
+    "lidoEm": "2026-12-30T20:31:58-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
-        "views": 13638,
-        "views7": 1537,
+        "views": 13645,
+        "views7": 1544,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40608,
-        "views7": 7368,
+        "views": 40611,
+        "views7": 7370,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18725,
-        "views7": 694,
+        "views": 18724,
+        "views7": 693,
         "videos": 27
       },
       "mitologico": {
-        "inscritos": 346,
-        "views": 8471,
+        "inscritos": 347,
+        "views": 8363,
         "views7": 286,
-        "videos": 25
+        "videos": 24
       }
     },
     "videos": {
@@ -121,7 +121,7 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 50,
+        "views": 57,
         "likes": 3,
         "comments": null,
         "data": "20261229"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "9kQOe_WtRVs": {
         "canal": "multiverso",
         "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
-        "views": 8,
+        "views": 10,
         "likes": null,
         "comments": null,
         "data": "20261229"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 372,
+        "views": 373,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 31,
+        "views": 30,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -953,7 +953,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 97,
+        "views": 98,
         "likes": 4,
         "comments": null,
         "data": "20261214"
@@ -1102,19 +1102,11 @@ window.PAUTA = {
         "comments": null,
         "data": "20261211"
       },
-      "3WL90MqSpSQ": {
-        "canal": "mitologico",
-        "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
-        "views": 109,
-        "likes": 5,
-        "comments": 1,
-        "data": "20261210"
-      },
       "8h5qML1QFd4": {
         "canal": "mitologico",
         "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
         "views": 1627,
-        "likes": 389,
+        "likes": 390,
         "comments": null,
         "data": "20261209"
       },
