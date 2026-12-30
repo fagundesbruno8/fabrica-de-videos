@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T05:52:43-03:00",
+  "checkedAt": "2026-12-30T06:53:35-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T05:52:43-03:00",
+    "lidoEm": "2026-12-30T06:53:35-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40479,
-        "views7": 7243,
+        "views": 40497,
+        "views7": 7261,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18717,
-        "views7": 688,
+        "views": 18718,
+        "views7": 689,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 8362,
-        "views7": 181,
+        "views": 8371,
+        "views7": 190,
         "videos": 24
       }
     },
@@ -345,7 +345,7 @@ window.PAUTA = {
       "ejmOZ2OZtCM": {
         "canal": "multiverso",
         "titulo": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
-        "views": 6,
+        "views": 7,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 310,
+        "views": 324,
         "likes": 9,
         "comments": null,
         "data": "20261229"
@@ -465,7 +465,7 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 944,
+        "views": 947,
         "likes": 37,
         "comments": null,
         "data": "20261229"
@@ -761,7 +761,7 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 149,
+        "views": 150,
         "likes": 6,
         "comments": null,
         "data": "20261228"
@@ -969,8 +969,8 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 51,
-        "likes": 2,
+        "views": 60,
+        "likes": 3,
         "comments": null,
         "data": "20261229"
       },
