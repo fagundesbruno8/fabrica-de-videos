@@ -1,31 +1,31 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T20:44:59-03:00",
+  "checkedAt": "2026-12-29T21:45:52-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T20:44:59-03:00",
+    "lidoEm": "2026-12-29T21:45:52-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
         "views": 13600,
-        "views7": 1857,
+        "views7": 1501,
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 279,
-        "views": 40002,
-        "views7": 7618,
+        "inscritos": 280,
+        "views": 40162,
+        "views7": 6936,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
         "views": 18706,
-        "views7": 779,
+        "views7": 681,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8336,
-        "views7": 192,
+        "views": 8338,
+        "views7": 157,
         "videos": 24
       }
     },
@@ -385,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 363,
+        "views": 366,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -393,7 +393,7 @@ window.PAUTA = {
       "Tu7SicBJ-t4": {
         "canal": "multiverso",
         "titulo": "O Tony Stark nunca existiu? A teoria do Doutor Destino",
-        "views": 462,
+        "views": 463,
         "likes": 8,
         "comments": null,
         "data": "20261213"
@@ -457,23 +457,23 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 83,
-        "likes": 2,
+        "views": 150,
+        "likes": 7,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 745,
-        "likes": 38,
+        "views": 826,
+        "likes": 39,
         "comments": null,
         "data": "20261229"
       },
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1284,
+        "views": 1289,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -481,7 +481,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 263,
+        "views": 265,
         "likes": 8,
         "comments": null,
         "data": "20261227"
@@ -617,7 +617,7 @@ window.PAUTA = {
       "CpeMAUkNG9I": {
         "canal": "multiverso",
         "titulo": "As Joias do Infinito mudaram de cor no cinema #Shorts",
-        "views": 1314,
+        "views": 1315,
         "likes": 52,
         "comments": 1,
         "data": "20261210"
@@ -953,7 +953,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 92,
+        "views": 94,
         "likes": 4,
         "comments": null,
         "data": "20261214"
