@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T15:20:04-03:00",
+  "checkedAt": "2026-12-30T16:24:09-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T15:20:04-03:00",
+    "lidoEm": "2026-12-30T16:24:09-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40555,
-        "views7": 7316,
+        "views": 40595,
+        "views7": 7355,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18720,
+        "views": 18722,
         "views7": 691,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 8442,
-        "views7": 260,
+        "views": 8440,
+        "views7": 258,
         "videos": 25
       }
     },
@@ -401,7 +401,7 @@ window.PAUTA = {
       "GVIUX0-UXvo": {
         "canal": "multiverso",
         "titulo": "Por que o Thanos estalou os dedos? HQ × filme",
-        "views": 873,
+        "views": 874,
         "likes": 27,
         "comments": null,
         "data": "20261210"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 373,
+        "views": 411,
         "likes": 9,
         "comments": null,
         "data": "20261229"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1304,
+        "views": 1305,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -721,7 +721,7 @@ window.PAUTA = {
       "piXaixnMQ_A": {
         "canal": "genesis",
         "titulo": "Hércules está na Bíblia? Sansão, o herói parecido",
-        "views": 39,
+        "views": 40,
         "likes": 2,
         "comments": null,
         "data": "20261218"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 511,
+        "views": 512,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -969,15 +969,15 @@ window.PAUTA = {
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 32,
-        "likes": 4,
+        "views": 25,
+        "likes": 3,
         "comments": null,
         "data": "20261230"
       },
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 95,
+        "views": 100,
         "likes": 4,
         "comments": null,
         "data": "20261229"
