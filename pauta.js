@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T01:49:22-03:00",
+  "checkedAt": "2026-12-30T02:50:14-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T01:49:22-03:00",
+    "lidoEm": "2026-12-30T02:50:14-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -11,15 +11,15 @@ window.PAUTA = {
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 281,
-        "views": 40428,
-        "views7": 7196,
+        "inscritos": 280,
+        "views": 40459,
+        "views7": 7226,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18710,
-        "views7": 684,
+        "views": 18714,
+        "views7": 688,
         "videos": 27
       },
       "mitologico": {
@@ -385,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 369,
+        "views": 370,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -457,16 +457,16 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 281,
-        "likes": 10,
+        "views": 310,
+        "likes": 9,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 943,
-        "likes": 38,
+        "views": 944,
+        "likes": 37,
         "comments": null,
         "data": "20261229"
       },
@@ -681,7 +681,7 @@ window.PAUTA = {
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 611,
+        "views": 612,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -705,7 +705,7 @@ window.PAUTA = {
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1241,
+        "views": 1240,
         "likes": 34,
         "comments": 1,
         "data": "20261130"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 23,
+        "views": 26,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -785,7 +785,7 @@ window.PAUTA = {
       "uD6XU9WlYro": {
         "canal": "genesis",
         "titulo": "O túmulo do rei Herodes foi encontrado? #Shorts",
-        "views": 185,
+        "views": 186,
         "likes": 5,
         "comments": null,
         "data": "20261223"
