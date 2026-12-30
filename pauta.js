@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T02:50:14-03:00",
+  "checkedAt": "2026-12-30T03:51:04-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T02:50:14-03:00",
+    "lidoEm": "2026-12-30T03:51:04-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40459,
-        "views7": 7226,
+        "views": 40467,
+        "views7": 7232,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18714,
-        "views7": 688,
+        "views": 18718,
+        "views7": 689,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8356,
-        "views7": 175,
+        "views": 8362,
+        "views7": 181,
         "videos": 24
       }
     },
@@ -337,7 +337,7 @@ window.PAUTA = {
       "9kQOe_WtRVs": {
         "canal": "multiverso",
         "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
-        "views": 2,
+        "views": 8,
         "likes": null,
         "comments": null,
         "data": "20261229"
@@ -657,7 +657,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1820,
+        "views": 1821,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -705,7 +705,7 @@ window.PAUTA = {
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1240,
+        "views": 1241,
         "likes": 34,
         "comments": 1,
         "data": "20261130"
@@ -745,7 +745,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 225,
+        "views": 228,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -761,7 +761,7 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 149,
+        "views": 150,
         "likes": 6,
         "comments": null,
         "data": "20261228"
@@ -929,7 +929,7 @@ window.PAUTA = {
       "MFLsA2GFoQM": {
         "canal": "mitologico",
         "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
-        "views": 7,
+        "views": 9,
         "likes": null,
         "comments": null,
         "data": "20261226"
@@ -969,8 +969,8 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 47,
-        "likes": 1,
+        "views": 51,
+        "likes": 2,
         "comments": null,
         "data": "20261229"
       },
