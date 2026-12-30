@@ -1,8 +1,8 @@
 window.PAUTA = {
-  "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T23:47:42-03:00",
+  "snapshot": "2026-12-30",
+  "checkedAt": "2026-12-30T00:48:32-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T23:47:42-03:00",
+    "lidoEm": "2026-12-30T00:48:32-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,14 +12,14 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40362,
-        "views7": 7133,
+        "views": 40415,
+        "views7": 7184,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18707,
-        "views7": 681,
+        "views": 18710,
+        "views7": 684,
         "videos": 27
       },
       "mitologico": {
@@ -457,15 +457,15 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 229,
-        "likes": 8,
+        "views": 268,
+        "likes": 9,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 934,
+        "views": 942,
         "likes": 38,
         "comments": null,
         "data": "20261229"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1295,
+        "views": 1299,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1013,
+        "views": 1015,
         "likes": 28,
         "comments": null,
         "data": "20261220"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 20,
+        "views": 23,
         "likes": 1,
         "comments": null,
         "data": "20261229"
