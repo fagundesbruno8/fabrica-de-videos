@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T21:45:52-03:00",
+  "checkedAt": "2026-12-29T22:46:50-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T21:45:52-03:00",
+    "lidoEm": "2026-12-29T22:46:50-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
-        "views": 13600,
-        "views7": 1501,
+        "views": 13601,
+        "views7": 1502,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40162,
-        "views7": 6936,
+        "views": 40321,
+        "views7": 7096,
         "videos": 47
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8338,
-        "views7": 157,
+        "views": 8348,
+        "views7": 167,
         "videos": 24
       }
     },
@@ -121,7 +121,7 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 14,
+        "views": 15,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 366,
+        "views": 363,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -457,16 +457,16 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 150,
-        "likes": 7,
+        "views": 214,
+        "likes": 10,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 826,
-        "likes": 39,
+        "views": 922,
+        "likes": 38,
         "comments": null,
         "data": "20261229"
       },
@@ -537,7 +537,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1013,
+        "views": 1015,
         "likes": 28,
         "comments": null,
         "data": "20261220"
@@ -929,7 +929,7 @@ window.PAUTA = {
       "MFLsA2GFoQM": {
         "canal": "mitologico",
         "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
-        "views": 6,
+        "views": 7,
         "likes": null,
         "comments": null,
         "data": "20261226"
@@ -969,7 +969,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 30,
+        "views": 39,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -2486,13 +2486,13 @@ window.PAUTA = {
       "channel": "genesis",
       "title": "O túnel do rei Ezequias existe mesmo?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "FICHA RÁPIDA Nº 13",
       "date": "2026-12-31T12:00:00-03:00",
       "image": "assets/genesis.webp",
       "note": "Short · ~67 s · 185 palavras. Gancho: Há dois mil e setecentos anos, duas equipes cavaram um túnel na rocha, cada uma de um lado. E se encontraram no meio.",
-      "url": null,
+      "url": "https://youtube.com/shorts/g6AJvndbkVw",
       "roteiro": [
         {
           "id": "0–8 s",
@@ -2846,13 +2846,13 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Por que o gato era sagrado no Egito?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MITOS EM 1 MINUTO Nº 08",
       "date": "2026-12-30T12:00:00-03:00",
       "image": "assets/mitologico.webp",
       "note": "Short · ~68 s · 187 palavras. Gancho: No Egito antigo, matar um gato, mesmo sem querer, podia custar a vida. Por que ele era tão sagrado?",
-      "url": null,
+      "url": "https://youtube.com/shorts/BUUOyp6Ukko",
       "roteiro": [
         {
           "id": "0–7 s",
@@ -2906,13 +2906,13 @@ window.PAUTA = {
       "channel": "mitologico",
       "title": "Por que o Thor não matou a serpente do mundo?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "MITOS EM 1 MINUTO Nº 09",
       "date": "2026-12-31T12:00:00-03:00",
       "image": "assets/mitologico.webp",
       "note": "Short · ~69 s · 189 palavras. Gancho: O Thor teve a serpente do mundo presa num anzol. E ela escapou. Por quê?",
-      "url": null,
+      "url": "https://youtube.com/shorts/AO3HH7k1pfQ",
       "roteiro": [
         {
           "id": "0–5 s",
