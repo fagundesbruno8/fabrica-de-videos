@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T06:53:35-03:00",
+  "checkedAt": "2026-12-30T12:11:28-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T06:53:35-03:00",
+    "lidoEm": "2026-12-30T12:11:28-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
-        "views": 13601,
-        "views7": 1502,
+        "views": 13607,
+        "views7": 1507,
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 280,
-        "views": 40497,
-        "views7": 7261,
+        "inscritos": 281,
+        "views": 40510,
+        "views7": 7272,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18718,
-        "views7": 689,
+        "views": 18720,
+        "views7": 691,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 8371,
-        "views7": 190,
-        "videos": 24
+        "views": 8394,
+        "views7": 212,
+        "videos": 25
       }
     },
     "videos": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 144,
+        "views": 145,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -121,7 +121,7 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 15,
+        "views": 20,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 370,
+        "views": 372,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -457,7 +457,7 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 324,
+        "views": 334,
         "likes": 9,
         "comments": null,
         "data": "20261229"
@@ -489,7 +489,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1233,
+        "views": 1234,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 26,
+        "views": 28,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -929,8 +929,8 @@ window.PAUTA = {
       "MFLsA2GFoQM": {
         "canal": "mitologico",
         "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
-        "views": 9,
-        "likes": null,
+        "views": 10,
+        "likes": 1,
         "comments": null,
         "data": "20261226"
       },
@@ -953,7 +953,7 @@ window.PAUTA = {
       "2xHUGVu3s18": {
         "canal": "mitologico",
         "titulo": "Anúbis: o deus que pesava o seu coração",
-        "views": 94,
+        "views": 95,
         "likes": 4,
         "comments": null,
         "data": "20261214"
@@ -966,10 +966,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "BUUOyp6Ukko": {
+        "canal": "mitologico",
+        "titulo": "Por que o gato era sagrado no Egito? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261230"
+      },
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 60,
+        "views": 79,
         "likes": 3,
         "comments": null,
         "data": "20261229"
@@ -985,7 +993,7 @@ window.PAUTA = {
       "8sZGvfTLofY": {
         "canal": "mitologico",
         "titulo": "Por que os vikings usavam o martelo do Thor no pescoço? #Shorts",
-        "views": 31,
+        "views": 33,
         "likes": 1,
         "comments": null,
         "data": "20261225"
