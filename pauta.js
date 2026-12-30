@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T04:51:53-03:00",
+  "checkedAt": "2026-12-30T05:52:43-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T04:51:53-03:00",
+    "lidoEm": "2026-12-30T05:52:43-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,18 +12,18 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40477,
+        "views": 40479,
         "views7": 7243,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18718,
-        "views7": 689,
+        "views": 18717,
+        "views7": 688,
         "videos": 27
       },
       "mitologico": {
-        "inscritos": 345,
+        "inscritos": 346,
         "views": 8362,
         "views7": 181,
         "videos": 24
@@ -649,7 +649,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1243,
+        "views": 1244,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -657,7 +657,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1820,
+        "views": 1821,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -761,7 +761,7 @@ window.PAUTA = {
       "JruN7crlLuA": {
         "canal": "genesis",
         "titulo": "A primeira vez que o nome Davi aparece fora da Bíblia #Shorts",
-        "views": 150,
+        "views": 149,
         "likes": 6,
         "comments": null,
         "data": "20261228"
