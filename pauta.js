@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T18:27:58-03:00",
+  "checkedAt": "2026-12-30T19:29:48-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T18:27:58-03:00",
+    "lidoEm": "2026-12-30T19:29:48-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40611,
-        "views7": 7371,
+        "views": 40608,
+        "views7": 7368,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18724,
-        "views7": 693,
+        "views": 18725,
+        "views7": 694,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 8463,
-        "views7": 278,
+        "views": 8471,
+        "views7": 286,
         "videos": 25
       }
     },
@@ -337,7 +337,7 @@ window.PAUTA = {
       "9kQOe_WtRVs": {
         "canal": "multiverso",
         "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
-        "views": 10,
+        "views": 8,
         "likes": null,
         "comments": null,
         "data": "20261229"
@@ -481,7 +481,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 265,
+        "views": 264,
         "likes": 8,
         "comments": null,
         "data": "20261227"
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 30,
+        "views": 31,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -977,7 +977,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 95,
+        "views": 103,
         "likes": 4,
         "comments": null,
         "data": "20261229"
