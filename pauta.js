@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T00:48:32-03:00",
+  "checkedAt": "2026-12-30T01:49:22-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T00:48:32-03:00",
+    "lidoEm": "2026-12-30T01:49:22-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -11,9 +11,9 @@ window.PAUTA = {
         "videos": 38
       },
       "multiverso": {
-        "inscritos": 280,
-        "views": 40415,
-        "views7": 7184,
+        "inscritos": 281,
+        "views": 40428,
+        "views7": 7196,
         "videos": 47
       },
       "genesis": {
@@ -345,7 +345,7 @@ window.PAUTA = {
       "ejmOZ2OZtCM": {
         "canal": "multiverso",
         "titulo": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
-        "views": 4,
+        "views": 6,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -457,15 +457,15 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 268,
-        "likes": 9,
+        "views": 281,
+        "likes": 10,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 942,
+        "views": 943,
         "likes": 38,
         "comments": null,
         "data": "20261229"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1299,
+        "views": 1295,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -705,7 +705,7 @@ window.PAUTA = {
       "vFS80Fn_64A": {
         "canal": "multiverso",
         "titulo": "Por que Thanos estalou os dedos? HQ vs. filme #Shorts",
-        "views": 1240,
+        "views": 1241,
         "likes": 34,
         "comments": 1,
         "data": "20261130"
