@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T13:14:30-03:00",
+  "checkedAt": "2026-12-30T14:17:22-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T13:14:30-03:00",
+    "lidoEm": "2026-12-30T14:17:22-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
-        "views": 13607,
-        "views7": 1507,
+        "views": 13615,
+        "views7": 1515,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40549,
-        "views7": 7311,
+        "views": 40555,
+        "views7": 7316,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 13308,
+        "views": 18721,
         "views7": 691,
-        "videos": 22
+        "videos": 27
       },
       "mitologico": {
         "inscritos": 346,
-        "views": 0,
-        "views7": 0,
-        "videos": 0
+        "views": 8425,
+        "views7": 243,
+        "videos": 25
       }
     },
     "videos": {
@@ -121,8 +121,8 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 20,
-        "likes": 2,
+        "views": 28,
+        "likes": 3,
         "comments": null,
         "data": "20261229"
       },
@@ -465,7 +465,7 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 947,
+        "views": 952,
         "likes": 37,
         "comments": null,
         "data": "20261229"
@@ -657,7 +657,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1821,
+        "views": 1822,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 511,
+        "views": 512,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -805,6 +805,14 @@ window.PAUTA = {
         "likes": 49,
         "comments": null,
         "data": "20261220"
+      },
+      "V1bhEIrMBgQ": {
+        "canal": "genesis",
+        "titulo": "Arqueólogos acharam um selo com um homem e um leão #Shorts",
+        "views": 963,
+        "likes": 32,
+        "comments": null,
+        "data": "20261219"
       },
       "qm95zF9iY1Q": {
         "canal": "genesis",
@@ -885,6 +893,238 @@ window.PAUTA = {
         "likes": 6,
         "comments": 1,
         "data": "20261209"
+      },
+      "CsOkI4wGFYM": {
+        "canal": "genesis",
+        "titulo": "Golias tinha 2,90 m… ou 2 m? 📏 #Shorts",
+        "views": 1351,
+        "likes": 54,
+        "comments": 2,
+        "data": "20261209"
+      },
+      "hLe52izvDE8": {
+        "canal": "genesis",
+        "titulo": "Quantas piscinas olímpicas cabem na Arca de Noé? #Shorts",
+        "views": 634,
+        "likes": 26,
+        "comments": 2,
+        "data": "20261208"
+      },
+      "L2_cHwYtQo0": {
+        "canal": "genesis",
+        "titulo": "A tábua de argila que conta um dilúvio antes de Noé #Shorts",
+        "views": 1121,
+        "likes": 17,
+        "comments": 1,
+        "data": "20261208"
+      },
+      "y_LrzbubXmo": {
+        "canal": "genesis",
+        "titulo": "Noé não levou só um casal de cada animal? #Shorts",
+        "views": 1343,
+        "likes": 48,
+        "comments": 1,
+        "data": "20261208"
+      },
+      "MFLsA2GFoQM": {
+        "canal": "mitologico",
+        "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
+        "views": 10,
+        "likes": 1,
+        "comments": null,
+        "data": "20261226"
+      },
+      "WNrTJ2_uzOg": {
+        "canal": "mitologico",
+        "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
+        "views": 3,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
+      "SurLmLNxXXk": {
+        "canal": "mitologico",
+        "titulo": "O Hércules de verdade: os 12 trabalhos foram um castigo",
+        "views": 11,
+        "likes": null,
+        "comments": null,
+        "data": "20261217"
+      },
+      "2xHUGVu3s18": {
+        "canal": "mitologico",
+        "titulo": "Anúbis: o deus que pesava o seu coração",
+        "views": 95,
+        "likes": 4,
+        "comments": null,
+        "data": "20261214"
+      },
+      "3_dMvL47mWA": {
+        "canal": "mitologico",
+        "titulo": "O Thor de verdade não era loiro",
+        "views": 74,
+        "likes": 7,
+        "comments": null,
+        "data": "20261210"
+      },
+      "BUUOyp6Ukko": {
+        "canal": "mitologico",
+        "titulo": "Por que o gato era sagrado no Egito? #Shorts",
+        "views": 18,
+        "likes": 2,
+        "comments": null,
+        "data": "20261230"
+      },
+      "IJ_akeWY_Zw": {
+        "canal": "mitologico",
+        "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
+        "views": 92,
+        "likes": 3,
+        "comments": null,
+        "data": "20261229"
+      },
+      "Is8SDwLIs-8": {
+        "canal": "mitologico",
+        "titulo": "Por que Hórus tem cabeça de falcão? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261228"
+      },
+      "8sZGvfTLofY": {
+        "canal": "mitologico",
+        "titulo": "Por que os vikings usavam o martelo do Thor no pescoço? #Shorts",
+        "views": 33,
+        "likes": 1,
+        "comments": null,
+        "data": "20261225"
+      },
+      "TkJQ8dQWgM0": {
+        "canal": "mitologico",
+        "titulo": "O Papai Noel veio do Odin? #Shorts",
+        "views": 22,
+        "likes": 4,
+        "comments": null,
+        "data": "20261224"
+      },
+      "233YE8ekKIE": {
+        "canal": "mitologico",
+        "titulo": "Por que o Loki tinha o nome da mãe? #Shorts",
+        "views": 68,
+        "likes": 3,
+        "comments": null,
+        "data": "20261223"
+      },
+      "-Pm1VabOR8A": {
+        "canal": "mitologico",
+        "titulo": "Por que os egípcios embebedavam a deusa Sekhmet? #Shorts",
+        "views": 32,
+        "likes": null,
+        "comments": null,
+        "data": "20261222"
+      },
+      "3b6aF2qnCQU": {
+        "canal": "mitologico",
+        "titulo": "A túnica envenenada que matou Hércules #Shorts",
+        "views": 101,
+        "likes": 3,
+        "comments": null,
+        "data": "20261220"
+      },
+      "RqxeLuR8vF0": {
+        "canal": "mitologico",
+        "titulo": "Por que quinta-feira em inglês é o dia de Thor #Shorts",
+        "views": 1238,
+        "likes": 30,
+        "comments": 1,
+        "data": "20261219"
+      },
+      "srGHWoSdpVE": {
+        "canal": "mitologico",
+        "titulo": "Como Hércules enganou o titã Atlas #Shorts",
+        "views": 31,
+        "likes": 1,
+        "comments": null,
+        "data": "20261218"
+      },
+      "VcTADBch4Is": {
+        "canal": "mitologico",
+        "titulo": "Os 2 trabalhos de Hércules que NÃO VALERAM #Shorts",
+        "views": 113,
+        "likes": 5,
+        "comments": null,
+        "data": "20261217"
+      },
+      "kNYDMpnWSKc": {
+        "canal": "mitologico",
+        "titulo": "O dia em que o Thor perdeu para um gigante #Shorts",
+        "views": 135,
+        "likes": 5,
+        "comments": null,
+        "data": "20261216"
+      },
+      "l7NZDDPQt8I": {
+        "canal": "mitologico",
+        "titulo": "As catacumbas com 8 milhões de animais para Anúbis #Shorts",
+        "views": 465,
+        "likes": 7,
+        "comments": null,
+        "data": "20261215"
+      },
+      "znJ-qyfeCIM": {
+        "canal": "mitologico",
+        "titulo": "Por que o martelo do Thor tem o cabo curto? #Shorts",
+        "views": 400,
+        "likes": 19,
+        "comments": null,
+        "data": "20261214"
+      },
+      "fK8utK8NYaA": {
+        "canal": "mitologico",
+        "titulo": "O sacerdote que virava Anúbis #Shorts",
+        "views": 1253,
+        "likes": 26,
+        "comments": 1,
+        "data": "20261213"
+      },
+      "M-JvTKPKnOY": {
+        "canal": "mitologico",
+        "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
+        "views": 1207,
+        "likes": 26,
+        "comments": null,
+        "data": "20261212"
+      },
+      "Ogjv3FkjsWY": {
+        "canal": "mitologico",
+        "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
+        "views": 533,
+        "likes": 16,
+        "comments": null,
+        "data": "20261211"
+      },
+      "3WL90MqSpSQ": {
+        "canal": "mitologico",
+        "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
+        "views": 109,
+        "likes": 5,
+        "comments": 1,
+        "data": "20261210"
+      },
+      "8h5qML1QFd4": {
+        "canal": "mitologico",
+        "titulo": "Por que Atenas quase se chamou Poseidônia? #Shorts",
+        "views": 1627,
+        "likes": 389,
+        "comments": null,
+        "data": "20261209"
+      },
+      "mnhZ0zx8mIM": {
+        "canal": "mitologico",
+        "titulo": "Por que Thor se vestiu de noiva? #Shorts",
+        "views": 755,
+        "likes": 69,
+        "comments": 1,
+        "data": "20261208"
       }
     }
   },
