@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-29",
-  "checkedAt": "2026-12-29T22:46:50-03:00",
+  "checkedAt": "2026-12-29T23:47:42-03:00",
   "metricas": {
-    "lidoEm": "2026-12-29T22:46:50-03:00",
+    "lidoEm": "2026-12-29T23:47:42-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 249,
@@ -12,20 +12,20 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40321,
-        "views7": 7096,
+        "views": 40362,
+        "views7": 7133,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18706,
+        "views": 18707,
         "views7": 681,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 345,
-        "views": 8348,
-        "views7": 167,
+        "views": 8356,
+        "views7": 175,
         "videos": 24
       }
     },
@@ -337,7 +337,7 @@ window.PAUTA = {
       "9kQOe_WtRVs": {
         "canal": "multiverso",
         "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
-        "views": 0,
+        "views": 2,
         "likes": null,
         "comments": null,
         "data": "20261229"
@@ -385,7 +385,7 @@ window.PAUTA = {
       "qwJ2VJskF9c": {
         "canal": "multiverso",
         "titulo": "O Hércules da Marvel: o rival que o Thor nunca enfrentou no cinema",
-        "views": 363,
+        "views": 369,
         "likes": 6,
         "comments": null,
         "data": "20261219"
@@ -457,15 +457,15 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 214,
-        "likes": 10,
+        "views": 229,
+        "likes": 8,
         "comments": null,
         "data": "20261229"
       },
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 922,
+        "views": 934,
         "likes": 38,
         "comments": null,
         "data": "20261229"
@@ -473,7 +473,7 @@ window.PAUTA = {
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1289,
+        "views": 1295,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -489,7 +489,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1231,
+        "views": 1233,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -537,7 +537,7 @@ window.PAUTA = {
       "IA6Jp4jtE0Y": {
         "canal": "multiverso",
         "titulo": "Nos quadrinhos, não foram os heróis que derrotaram o Thanos #Shorts",
-        "views": 1015,
+        "views": 1013,
         "likes": 28,
         "comments": null,
         "data": "20261220"
@@ -745,7 +745,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 224,
+        "views": 225,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -969,7 +969,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 39,
+        "views": 47,
         "likes": 1,
         "comments": null,
         "data": "20261229"
