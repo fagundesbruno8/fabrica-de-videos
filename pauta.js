@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T20:31:58-03:00",
+  "checkedAt": "2026-12-30T21:33:42-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T20:31:58-03:00",
+    "lidoEm": "2026-12-30T21:33:42-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
         "views": 13645,
-        "views7": 1544,
+        "views7": 1210,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40611,
-        "views7": 7370,
+        "views": 40633,
+        "views7": 6405,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18724,
-        "views7": 693,
+        "views": 18725,
+        "views7": 505,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 347,
-        "views": 8363,
-        "views7": 286,
-        "videos": 24
+        "views": 8475,
+        "views7": 220,
+        "videos": 25
       }
     },
     "videos": {
@@ -457,8 +457,8 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 424,
-        "likes": 10,
+        "views": 446,
+        "likes": 9,
         "comments": null,
         "data": "20261229"
       },
@@ -753,7 +753,7 @@ window.PAUTA = {
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 30,
+        "views": 31,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -969,8 +969,8 @@ window.PAUTA = {
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 50,
-        "likes": 4,
+        "views": 52,
+        "likes": 5,
         "comments": null,
         "data": "20261230"
       },
@@ -1089,7 +1089,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1207,
+        "views": 1208,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -1101,6 +1101,14 @@ window.PAUTA = {
         "likes": 16,
         "comments": null,
         "data": "20261211"
+      },
+      "3WL90MqSpSQ": {
+        "canal": "mitologico",
+        "titulo": "Thor comia os próprios bodes, e eles voltavam a viver #Shorts",
+        "views": 109,
+        "likes": 5,
+        "comments": 1,
+        "data": "20261210"
       },
       "8h5qML1QFd4": {
         "canal": "mitologico",
