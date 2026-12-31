@@ -1,8 +1,8 @@
 window.PAUTA = {
-  "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T23:37:12-03:00",
+  "snapshot": "2026-12-31",
+  "checkedAt": "2026-12-31T00:38:08-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T23:37:12-03:00",
+    "lidoEm": "2026-12-31T00:38:08-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
@@ -12,19 +12,19 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40654,
+        "views": 40656,
         "views7": 6425,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18730,
+        "views": 18728,
         "views7": 505,
         "videos": 27
       },
       "mitologico": {
         "inscritos": 347,
-        "views": 8486,
+        "views": 8487,
         "views7": 231,
         "videos": 25
       }
@@ -649,7 +649,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1244,
+        "views": 1246,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -745,7 +745,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 230,
+        "views": 228,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -929,7 +929,7 @@ window.PAUTA = {
       "MFLsA2GFoQM": {
         "canal": "mitologico",
         "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
-        "views": 11,
+        "views": 10,
         "likes": 1,
         "comments": null,
         "data": "20261226"
@@ -937,7 +937,7 @@ window.PAUTA = {
       "WNrTJ2_uzOg": {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
-        "views": 4,
+        "views": 5,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -993,7 +993,7 @@ window.PAUTA = {
       "8sZGvfTLofY": {
         "canal": "mitologico",
         "titulo": "Por que os vikings usavam o martelo do Thor no pescoço? #Shorts",
-        "views": 33,
+        "views": 34,
         "likes": 1,
         "comments": null,
         "data": "20261225"
@@ -1089,7 +1089,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1207,
+        "views": 1208,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -1097,7 +1097,7 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 534,
+        "views": 533,
         "likes": 16,
         "comments": null,
         "data": "20261211"
@@ -3269,7 +3269,7 @@ window.PAUTA = {
       "status": "fila",
       "stage": "aprovado",
       "serie": "TEORIA DE FÃ Nº 02",
-      "date": "2026-12-30T12:00:00-03:00",
+      "date": "2027-01-01T18:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 179 palavras. Gancho: E se o Kang fosse da família do Doutor Destino? Essa teoria não veio de fã. Veio da própria Marvel, em mil novecentos e sessenta e quatro.",
       "url": null,
@@ -3322,13 +3322,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Por que o Groot só fala \"Eu sou Groot\"?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "HQ × FILME Nº 03",
       "date": "2026-12-31T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~66 s · 177 palavras. Gancho: A primeira vez que o Grút disse eu sou Grút, a frase não parava aí.",
-      "url": null,
+      "url": "https://youtube.com/shorts/rrQJ1insB_w",
       "roteiro": [
         {
           "id": "0–6 s",
@@ -3666,13 +3666,13 @@ window.PAUTA = {
       "channel": "arquivo",
       "title": "Que som gigante foi esse no fundo do oceano em 1997?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "DOSSIÊS INEXPLICADOS Nº 009",
       "date": "2026-12-31T12:00:00-03:00",
       "image": "assets/arquivo.webp",
       "note": "Short · ~69 s · 175 palavras. Gancho: Escuta esse som. Ele veio do fundo do oceano e foi captado por microfones a mais de três mil quilômetros um do outro.",
-      "url": null,
+      "url": "https://youtube.com/shorts/4B_6EtqxXbw",
       "roteiro": [
         {
           "id": "0–9 s",
@@ -7198,13 +7198,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Por que o Porygon sumiu do desenho do Pokémon?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "ARQUIVO RETRÔ Nº 01",
       "date": "2026-12-31T18:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: em 16/12/1997, um episódio de Pokémon mandou centenas de crianças japonesas ao hospital, e quem levou a culpa foi o Porygon.\nProva na tela: manchetes de jornal da época e os números oficiais. O episódio nunca mais foi exibido e o anime ficou meses fora do ar.\nVirada: o clarão que causou as convulsões veio do ataque do Pikachu, não do Porygon. Mesmo assim, o Porygon e as evoluções dele nunca mais tiveram papel no anime (conferir as pontas).\nFecho: o aviso \"assista em lugar iluminado e longe da tela\" nasceu desse caso (conferir). Pergunta: \"Você lembra desse aviso?\"\nSem trecho do episódio, só manchete e cartela. Em alta: Pokémon fez 30 anos em 2026, e Pokémon: The Beginning chegou à HBO Max em 15/12. Também cabe no Arquivo Inexplicado.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
-      "url": null,
+      "url": "https://youtube.com/shorts/O_SXgdlDf78",
       "roteiro": [
         {
           "id": "00",
