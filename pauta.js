@@ -1,19 +1,19 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T21:33:42-03:00",
+  "checkedAt": "2026-12-30T22:35:42-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T21:33:42-03:00",
+    "lidoEm": "2026-12-30T22:35:42-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
-        "views": 13645,
-        "views7": 1210,
+        "views": 13661,
+        "views7": 1226,
         "videos": 38
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40633,
-        "views7": 6405,
+        "views": 40637,
+        "views7": 6409,
         "videos": 47
       },
       "genesis": {
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 347,
-        "views": 8475,
-        "views7": 220,
+        "views": 8486,
+        "views7": 231,
         "videos": 25
       }
     },
@@ -121,7 +121,7 @@ window.PAUTA = {
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 57,
+        "views": 73,
         "likes": 3,
         "comments": null,
         "data": "20261229"
@@ -337,7 +337,7 @@ window.PAUTA = {
       "9kQOe_WtRVs": {
         "canal": "multiverso",
         "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
-        "views": 10,
+        "views": 13,
         "likes": null,
         "comments": null,
         "data": "20261229"
@@ -465,7 +465,7 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 953,
+        "views": 954,
         "likes": 37,
         "comments": null,
         "data": "20261229"
@@ -969,7 +969,7 @@ window.PAUTA = {
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 52,
+        "views": 58,
         "likes": 5,
         "comments": null,
         "data": "20261230"
@@ -977,7 +977,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 103,
+        "views": 108,
         "likes": 4,
         "comments": null,
         "data": "20261229"
@@ -1089,7 +1089,7 @@ window.PAUTA = {
       "M-JvTKPKnOY": {
         "canal": "mitologico",
         "titulo": "Por que Anúbis tem cabeça de chacal? #Shorts",
-        "views": 1208,
+        "views": 1207,
         "likes": 26,
         "comments": null,
         "data": "20261212"
@@ -1097,7 +1097,7 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 533,
+        "views": 534,
         "likes": 16,
         "comments": null,
         "data": "20261211"
