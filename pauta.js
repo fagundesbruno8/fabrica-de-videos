@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-30",
-  "checkedAt": "2026-12-30T22:35:42-03:00",
+  "checkedAt": "2026-12-30T23:37:12-03:00",
   "metricas": {
-    "lidoEm": "2026-12-30T22:35:42-03:00",
+    "lidoEm": "2026-12-30T23:37:12-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
@@ -12,13 +12,13 @@ window.PAUTA = {
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40637,
-        "views7": 6409,
+        "views": 40654,
+        "views7": 6425,
         "videos": 47
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18725,
+        "views": 18730,
         "views7": 505,
         "videos": 27
       },
@@ -457,8 +457,8 @@ window.PAUTA = {
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 446,
-        "likes": 9,
+        "views": 460,
+        "likes": 10,
         "comments": null,
         "data": "20261229"
       },
@@ -489,7 +489,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1234,
+        "views": 1236,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -657,7 +657,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1822,
+        "views": 1823,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -737,7 +737,7 @@ window.PAUTA = {
       "94HqA5sOpPE": {
         "canal": "genesis",
         "titulo": "Qual era o tamanho real de Golias?",
-        "views": 512,
+        "views": 513,
         "likes": 7,
         "comments": null,
         "data": "20261209"
@@ -745,7 +745,7 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 228,
+        "views": 230,
         "likes": 3,
         "comments": null,
         "data": "20261208"
@@ -857,7 +857,7 @@ window.PAUTA = {
       "E1xLrwxDHas": {
         "canal": "genesis",
         "titulo": "O Hércules aparece na Bíblia? #Shorts",
-        "views": 1371,
+        "views": 1373,
         "likes": 31,
         "comments": null,
         "data": "20261213"
@@ -929,7 +929,7 @@ window.PAUTA = {
       "MFLsA2GFoQM": {
         "canal": "mitologico",
         "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
-        "views": 10,
+        "views": 11,
         "likes": 1,
         "comments": null,
         "data": "20261226"
@@ -969,7 +969,7 @@ window.PAUTA = {
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 58,
+        "views": 57,
         "likes": 5,
         "comments": null,
         "data": "20261230"
