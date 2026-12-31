@@ -1,8 +1,8 @@
 window.PAUTA = {
   "snapshot": "2026-12-31",
-  "checkedAt": "2026-12-31T00:38:08-03:00",
+  "checkedAt": "2026-12-31T01:39:58-03:00",
   "metricas": {
-    "lidoEm": "2026-12-31T00:38:08-03:00",
+    "lidoEm": "2026-12-31T01:39:58-03:00",
     "canais": {
       "arquivo": {
         "inscritos": 250,
@@ -24,8 +24,8 @@ window.PAUTA = {
       },
       "mitologico": {
         "inscritos": 347,
-        "views": 8487,
-        "views7": 231,
+        "views": 8495,
+        "views7": 238,
         "videos": 25
       }
     },
@@ -657,7 +657,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1823,
+        "views": 1822,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -681,7 +681,7 @@ window.PAUTA = {
       "w-pk-fV_rg4": {
         "canal": "multiverso",
         "titulo": "O povo que vivia debaixo dos X-Men | Morlocks",
-        "views": 612,
+        "views": 613,
         "likes": 26,
         "comments": null,
         "data": "20261202"
@@ -929,7 +929,7 @@ window.PAUTA = {
       "MFLsA2GFoQM": {
         "canal": "mitologico",
         "titulo": "Kitsune: a raposa de nove caudas que quase matou um imperador do Japão",
-        "views": 10,
+        "views": 11,
         "likes": 1,
         "comments": null,
         "data": "20261226"
@@ -969,7 +969,7 @@ window.PAUTA = {
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 57,
+        "views": 63,
         "likes": 5,
         "comments": null,
         "data": "20261230"
@@ -1097,7 +1097,7 @@ window.PAUTA = {
       "Ogjv3FkjsWY": {
         "canal": "mitologico",
         "titulo": "Anúbis pesava o seu coração contra uma pena #Shorts",
-        "views": 533,
+        "views": 534,
         "likes": 16,
         "comments": null,
         "data": "20261211"
@@ -3266,13 +3266,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O Kang é descendente do Doutor Destino?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "TEORIA DE FÃ Nº 02",
       "date": "2027-01-01T18:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 179 palavras. Gancho: E se o Kang fosse da família do Doutor Destino? Essa teoria não veio de fã. Veio da própria Marvel, em mil novecentos e sessenta e quatro.",
-      "url": null,
+      "url": "https://youtube.com/shorts/RVyHwqyZNXM",
       "roteiro": [
         {
           "id": "0–10 s",
@@ -3378,13 +3378,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O Coringa nunca matou os pais do Batman nos quadrinhos",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "HQ × FILME Nº 04",
       "date": "2027-01-01T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~68 s · 181 palavras. Gancho: Quem matou os pais do Bátman? No filme de mil novecentos e oitenta e nove, foi o Coringa. Nos quadrinhos, ele não teve nada a ver com isso.",
-      "url": null,
+      "url": "https://youtube.com/shorts/WBm4g5PX5qo",
       "roteiro": [
         {
           "id": "0–10 s",
