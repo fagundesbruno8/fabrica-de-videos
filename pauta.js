@@ -1,32 +1,32 @@
 window.PAUTA = {
   "snapshot": "2026-12-31",
-  "checkedAt": "2026-12-31T01:39:58-03:00",
+  "checkedAt": "2026-12-31T12:53:13-03:00",
   "metricas": {
-    "lidoEm": "2026-12-31T01:39:58-03:00",
+    "lidoEm": "2026-12-31T12:53:13-03:00",
     "canais": {
       "arquivo": {
-        "inscritos": 250,
-        "views": 13661,
-        "views7": 1226,
-        "videos": 38
+        "inscritos": 251,
+        "views": 13734,
+        "views7": 1298,
+        "videos": 39
       },
       "multiverso": {
         "inscritos": 280,
-        "views": 40656,
-        "views7": 6425,
-        "videos": 47
+        "views": 40732,
+        "views7": 6499,
+        "videos": 48
       },
       "genesis": {
         "inscritos": 103,
-        "views": 18728,
-        "views7": 505,
-        "videos": 27
+        "views": 18748,
+        "views7": 522,
+        "videos": 28
       },
       "mitologico": {
         "inscritos": 347,
-        "views": 8495,
-        "views7": 238,
-        "videos": 25
+        "views": 8529,
+        "views7": 269,
+        "videos": 26
       }
     },
     "videos": {
@@ -41,7 +41,7 @@ window.PAUTA = {
       "tZDNEHn6eBM": {
         "canal": "arquivo",
         "titulo": "As Colunas de Hércules e a Atlântida: o mapa de Platão",
-        "views": 146,
+        "views": 147,
         "likes": 1,
         "comments": null,
         "data": "20261220"
@@ -118,11 +118,19 @@ window.PAUTA = {
         "comments": null,
         "data": "20261201"
       },
+      "4B_6EtqxXbw": {
+        "canal": "arquivo",
+        "titulo": "Que som gigante foi esse no fundo do oceano em 1997? #Shorts",
+        "views": 12,
+        "likes": 1,
+        "comments": null,
+        "data": "20261231"
+      },
       "sqWngNUDg1g": {
         "canal": "arquivo",
         "titulo": "Quem era o homem da praia com um bilhete secreto? #Shorts",
-        "views": 73,
-        "likes": 3,
+        "views": 133,
+        "likes": 8,
         "comments": null,
         "data": "20261229"
       },
@@ -337,7 +345,7 @@ window.PAUTA = {
       "9kQOe_WtRVs": {
         "canal": "multiverso",
         "titulo": "O pai proibido do Shang-Chi: a origem completa do herói",
-        "views": 13,
+        "views": 14,
         "likes": null,
         "comments": null,
         "data": "20261229"
@@ -345,7 +353,7 @@ window.PAUTA = {
       "ejmOZ2OZtCM": {
         "canal": "multiverso",
         "titulo": "Os 41 reinos do Mundo Bélico explicados (Guerras Secretas)",
-        "views": 7,
+        "views": 8,
         "likes": null,
         "comments": null,
         "data": "20261228"
@@ -454,10 +462,18 @@ window.PAUTA = {
         "comments": 1,
         "data": "20261130"
       },
+      "rrQJ1insB_w": {
+        "canal": "multiverso",
+        "titulo": "Por que o Groot só fala \"Eu sou Groot\"? #Shorts",
+        "views": 0,
+        "likes": null,
+        "comments": null,
+        "data": "20261231"
+      },
       "GucoDdy3Ij8": {
         "canal": "multiverso",
         "titulo": "Goku existiu antes do Dragon Ball? Ele está num livro chinês de 1592 #Shorts",
-        "views": 460,
+        "views": 472,
         "likes": 10,
         "comments": null,
         "data": "20261229"
@@ -465,15 +481,15 @@ window.PAUTA = {
       "IOe61bnVpvE": {
         "canal": "multiverso",
         "titulo": "O Ultron do Tony Stark não existe nos quadrinhos #Shorts",
-        "views": 954,
-        "likes": 37,
+        "views": 1007,
+        "likes": 38,
         "comments": null,
         "data": "20261229"
       },
       "veCSh80H_jA": {
         "canal": "multiverso",
         "titulo": "Por que existem duas Guerras Secretas? #Shorts",
-        "views": 1305,
+        "views": 1309,
         "likes": 46,
         "comments": 1,
         "data": "20261228"
@@ -481,7 +497,7 @@ window.PAUTA = {
       "2LvMW5OYJNs": {
         "canal": "multiverso",
         "titulo": "Nicolau Flamel existiu? A lápide dele está num museu de Paris #Shorts",
-        "views": 264,
+        "views": 265,
         "likes": 8,
         "comments": null,
         "data": "20261227"
@@ -489,7 +505,7 @@ window.PAUTA = {
       "CO6sXUTihsQ": {
         "canal": "multiverso",
         "titulo": "O pai original do Shang-Chi é um vilão que a Marvel não pode citar #Shorts",
-        "views": 1236,
+        "views": 1237,
         "likes": 39,
         "comments": null,
         "data": "20261226"
@@ -497,7 +513,7 @@ window.PAUTA = {
       "rHhq5ywOxF4": {
         "canal": "multiverso",
         "titulo": "Que Homem-Aranha é esse em Vingadores: Doutor Destino? De que universo ele veio? #Shorts",
-        "views": 1195,
+        "views": 1196,
         "likes": 34,
         "comments": null,
         "data": "20261225"
@@ -649,7 +665,7 @@ window.PAUTA = {
       "7akbqXP9X7Y": {
         "canal": "multiverso",
         "titulo": "As fronteiras do Mundo Bélico",
-        "views": 1246,
+        "views": 1247,
         "likes": 32,
         "comments": 1,
         "data": "20261206"
@@ -657,7 +673,7 @@ window.PAUTA = {
       "SE9GACSPe6k": {
         "canal": "multiverso",
         "titulo": "Como nasceu o Mundo Bélico",
-        "views": 1822,
+        "views": 1823,
         "likes": 38,
         "comments": 1,
         "data": "20261206"
@@ -745,15 +761,23 @@ window.PAUTA = {
       "-b_ify7pTBM": {
         "canal": "genesis",
         "titulo": "A Arca de Noé existiu de verdade?",
-        "views": 228,
+        "views": 230,
         "likes": 3,
         "comments": null,
         "data": "20261208"
       },
+      "g6AJvndbkVw": {
+        "canal": "genesis",
+        "titulo": "O túnel do rei Ezequias existe mesmo? #Shorts",
+        "views": 16,
+        "likes": 1,
+        "comments": null,
+        "data": "20261231"
+      },
       "sazgr6oYzq8": {
         "canal": "genesis",
         "titulo": "As muralhas de Jericó caíram mesmo? #Shorts",
-        "views": 31,
+        "views": 32,
         "likes": 1,
         "comments": null,
         "data": "20261229"
@@ -833,8 +857,8 @@ window.PAUTA = {
       "VbJEe6q8VFk": {
         "canal": "genesis",
         "titulo": "O que o cinema inventou na história de Moisés #Shorts",
-        "views": 5367,
-        "likes": 196,
+        "views": 5368,
+        "likes": 197,
         "comments": null,
         "data": "20261216"
       },
@@ -937,7 +961,7 @@ window.PAUTA = {
       "WNrTJ2_uzOg": {
         "canal": "mitologico",
         "titulo": "Amaterasu, Tsukuyomi e Susanoo: os 3 deuses do Japão que nasceram de um banho",
-        "views": 5,
+        "views": 8,
         "likes": null,
         "comments": null,
         "data": "20261222"
@@ -966,10 +990,18 @@ window.PAUTA = {
         "comments": null,
         "data": "20261210"
       },
+      "AO3HH7k1pfQ": {
+        "canal": "mitologico",
+        "titulo": "Por que o Thor não matou a serpente do mundo? #Shorts",
+        "views": 9,
+        "likes": 2,
+        "comments": null,
+        "data": "20261231"
+      },
       "BUUOyp6Ukko": {
         "canal": "mitologico",
         "titulo": "Por que o gato era sagrado no Egito? #Shorts",
-        "views": 63,
+        "views": 70,
         "likes": 5,
         "comments": null,
         "data": "20261230"
@@ -977,7 +1009,7 @@ window.PAUTA = {
       "IJ_akeWY_Zw": {
         "canal": "mitologico",
         "titulo": "Por que os egípcios tiravam o cérebro pelo nariz? #Shorts",
-        "views": 108,
+        "views": 123,
         "likes": 4,
         "comments": null,
         "data": "20261229"
@@ -1769,7 +1801,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-08T22:50:00-03:00",
-      "image": "assets/genesis_02_short_altura.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/shorts/CsOkI4wGFYM"
     },
@@ -1965,7 +1997,7 @@ window.PAUTA = {
       "stage": "publicado",
       "serie": "Fichas do Gênesis",
       "date": "2026-12-11T19:00:00-03:00",
-      "image": "assets/genesis_03_moises.webp",
+      "image": "assets/genesis.webp",
       "note": "Enviado e conferido no YouTube Studio.",
       "url": "https://www.youtube.com/watch?v=fUFb_DkUcJ0"
     },
@@ -3434,13 +3466,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Por que o Galactus virou uma nuvem no cinema?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "HQ × FILME Nº 05",
       "date": "2027-01-02T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~67 s · 178 palavras. Gancho: Nos quadrinhos, o devorador de planetas é um gigante de armadura e capacete enorme. No cinema, ele já foi uma nuvem.",
-      "url": null,
+      "url": "https://youtube.com/shorts/Cm-9PHv0_zk",
       "roteiro": [
         {
           "id": "0–8 s",
@@ -3490,13 +3522,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "O meteoro do Venom não existe nos quadrinhos",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "HQ × FILME Nº 06",
       "date": "2027-01-03T12:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short · ~66 s · 177 palavras. Gancho: No cinema, o uniforme preto do Homem-Aranha cai do céu num meteoro. Nos quadrinhos, ele vem do Mundo Bélico.",
-      "url": null,
+      "url": "https://youtube.com/shorts/rsovRWmI6gk",
       "roteiro": [
         {
           "id": "0–7 s",
@@ -7250,13 +7282,13 @@ window.PAUTA = {
       "channel": "multiverso",
       "title": "Star Wars nasceu de um filme de samurai de 1958?",
       "format": "Short",
-      "status": "fila",
-      "stage": "aprovado",
+      "status": "agendado",
+      "stage": "agendado",
       "serie": "ORIGENS Nº 02",
       "date": "2027-01-02T18:00:00-03:00",
       "image": "assets/multiverso.webp",
       "note": "Short de 55 a 70 s. Gancho: o filme que mais inspirou George Lucas não é de ficção científica. É A Fortaleza Escondida (1958), do Akira Kurosawa.\nProva na tela: o pôster japonês do filme, o pôster de Star Wars (1977) e a fala do próprio Lucas.\nComparativo no padrão das Joias: os dois camponeses que brigam o tempo todo (que viram R2-D2 e C-3PO), a princesa disfarçada (Leia), o general veterano (Obi-Wan) e a história contada do ponto de vista dos mais fracos.\nBônus: \"Jedi\" lembra \"jidaigeki\", o gênero dos filmes de samurai (conferir a fonte). Pergunta: \"Você já viu o filme do Kurosawa?\"\nEm alta: Star Wars faz 50 anos em maio de 2027, com relançamento no cinema, e Starfighter estreia em 28/05/2027. Se usar trecho oficial, o Short fica com até 60 s. Também serve para o The Archive.\nTeste de 2 Shorts/dia: entra às 18h, além do Short das 12h.",
-      "url": null,
+      "url": "https://youtube.com/shorts/ASOm8CQ289k",
       "roteiro": [
         {
           "id": "00",
